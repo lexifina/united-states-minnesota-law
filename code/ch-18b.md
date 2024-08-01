@@ -132,6 +132,16 @@ The definitions in this section apply to this chapter.
 
 "Apiary" means a place where a collection of one or more hives or colonies of bees or the nuclei of bees are kept.
 
+### Subd. 1d. Application or use of a pesticide.
+
+"Application or use of a pesticide" includes:
+
+(1) the dispersal of a pesticide on, in, at, or directed toward a target site;
+
+(2) preapplication activities that involve the mixing and loading of a restricted use pesticide; and
+
+(3) other restricted use pesticide-related activities, including but not limited to transporting or storing pesticide containers that have been opened; cleaning equipment; and disposing of excess pesticides, spray mix, equipment wash waters, pesticide containers, and other materials that contain pesticide.
+
 ### Subd. 2. Approved agency.
 
 "Approved agency" means a state agency, other than the Department of Agriculture, or an agency of a county, municipality, or other political subdivision that has signed a joint powers agreement under section 471.59 with the commissioner.
@@ -400,7 +410,7 @@ MS 2012 [Renumbered subd 4b]
 
 ### History:
 
-1987 c 358 s 43 ; 1989 c 326 art 5 s 1 -15; 1991 c 250 s 6 -9; 1993 c 367 s 1 ,2; 1Sp2001 c 2 s 34 ; 2009 c 94 art 1 s 44 -47; 2013 c 114 art 2 s 28 ,68; 2014 c 312 art 13 s 3 -8; 1Sp2015 c 4 art 2 s 3 ,4; 2017 c 88 art 2 s 9 ,10,92; 2023 c 43 art 2 s 15 -21; 2023 c 60 art 9 s 1
+1987 c 358 s 43 ; 1989 c 326 art 5 s 1 -15; 1991 c 250 s 6 -9; 1993 c 367 s 1 ,2; 1Sp2001 c 2 s 34 ; 2009 c 94 art 1 s 44 -47; 2013 c 114 art 2 s 28 ,68; 2014 c 312 art 13 s 3 -8; 1Sp2015 c 4 art 2 s 3 ,4; 2017 c 88 art 2 s 9 ,10,92; 2023 c 43 art 2 s 15 -21; 2023 c 60 art 9 s 1 ; 2024 c 126 art 2 s 13 ; 2024 c 127 art 38 s 13
 
 ## 18B.02 PREEMPTION OF LOCAL LAW.
 
@@ -1122,15 +1132,19 @@ If a registration is in effect on December 31 and a renewal application has been
 
 (e) The commissioner may exempt pesticides that have been deregulated or classified as minimum risk by the United States Environmental Protection Agency from the requirement of registration.
 
-### Subd. 6. Discontinuance of registration.
+### Subd. 6. Discontinuance or cancellation of registration.
 
-To ensure complete withdrawal from distribution or further use of a pesticide, a person who intends to discontinue a pesticide registration must:
+(a) To ensure the complete withdrawal from distribution or further use of a pesticide, a person who intends to discontinue a pesticide registration must:
 
-(1) terminate a further distribution within the state and continue to register the pesticide annually for two successive years;
+(1) terminate a further distribution within the state and continue to register the pesticide annually for two successive years; and
 
-(2) initiate and complete a total recall of the pesticide from all distribution in the state within 60 days from the date of notification to the commissioner of intent to discontinue registration; or
+(2) initiate and complete a total recall of the pesticide from all distribution in the state within 60 days from the date of notification to the commissioner of intent to discontinue registration.
 
-(3) submit to the commissioner evidence adequate to document that no distribution of the registered pesticide has occurred in the state.
+(b) Upon the request of a registrant, the commissioner may immediately cancel registration of a pesticide product. The commissioner may immediately cancel registration of a pesticide product at the commissioner's discretion. When requesting that the commissioner immediately cancel registration of a pesticide product, a registrant must provide the commissioner with:
+
+(1) a statement that the pesticide product is no longer in distribution; and
+
+(2) documentation of pesticide gross sales from the previous year supporting the statement under clause (1).
 
 ### Subd. 7. Notification required; waivers and extensions.
 
@@ -1152,7 +1166,7 @@ To ensure complete withdrawal from distribution or further use of a pesticide, a
 
 ### History:
 
-1987 c 358 s 68 ; 1989 c 326 art 5 s 30 -33; 1990 c 597 s 2 ; 1991 c 309 s 11 ; 1992 c 439 s 1 ; 1992 c 513 art 2 s 15 ; 1992 c 603 s 22 ; 1993 c 226 s 15 ; 1993 c 367 s 6 ,7; 1999 c 6 s 1 ; 1999 c 231 s 39 ; 2003 c 128 art 3 s 26 ; 1Sp2005 c 1 art 1 s 17 ; 2007 c 45 art 1 s 24 ; 2008 c 297 art 1 s 7 ; 2009 c 94 art 1 s 55 ,56; 2013 c 114 art 2 s 32 ; 2016 c 189 art 2 s 9 ; 2017 c 88 art 2 s 13 ; 2023 c 43 art 2 s 28 ,29
+1987 c 358 s 68 ; 1989 c 326 art 5 s 30 -33; 1990 c 597 s 2 ; 1991 c 309 s 11 ; 1992 c 439 s 1 ; 1992 c 513 art 2 s 15 ; 1992 c 603 s 22 ; 1993 c 226 s 15 ; 1993 c 367 s 6 ,7; 1999 c 6 s 1 ; 1999 c 231 s 39 ; 2003 c 128 art 3 s 26 ; 1Sp2005 c 1 art 1 s 17 ; 2007 c 45 art 1 s 24 ; 2008 c 297 art 1 s 7 ; 2009 c 94 art 1 s 55 ,56; 2013 c 114 art 2 s 32 ; 2016 c 189 art 2 s 9 ; 2017 c 88 art 2 s 13 ; 2023 c 43 art 2 s 28 ,29; 2024 c 126 art 2 s 14 ; 2024 c 127 art 38 s 14
 
 ## 18B.27 PESTICIDE REGISTRATION FOR SPECIAL LOCAL NEEDS.
 
@@ -1230,9 +1244,13 @@ A person must file an application for experimental use pesticide product registr
 
 (b) An additional fee of $200 must be paid by the applicant for each pesticide distributed or used in the state before an initial experimental use pesticide product registration was issued for the pesticide.
 
+### Subd. 5. Advisory panel.
+
+Before approving the issuance of an experimental use pesticide product registration under this section, the commissioner must convene and consider the advice of a panel of outside scientific and health experts. The panel must include but is not limited to representatives of the Department of Health, the Department of Natural Resources, the Pollution Control Agency, and the University of Minnesota.
+
 ### History:
 
-1987 c 358 s 70 ; 1990 c 597 s 4 ; 2017 c 88 art 2 s 14 ,15; 2023 c 43 art 2 s 30
+1987 c 358 s 70 ; 1990 c 597 s 4 ; 2017 c 88 art 2 s 14 ,15; 2023 c 43 art 2 s 30 ; 2024 c 126 art 2 s 15 ; 2024 c 127 art 38 s 15
 
 18B.285 [Repealed, 2017 c 88 art 2 s 93 ]
 
@@ -1290,7 +1308,7 @@ The commissioner may waive all or part of the examination requirements provided 
 
 ### Subd. 2. Training manual and examination development.
 
-The commissioner, in consultation with University of Minnesota Extension and other higher education institutions, shall continually revise and update pesticide applicator training manuals and examinations. The manuals and examinations must be written to meet or exceed the minimum standards required by the United States Environmental Protection Agency and pertinent state specific information. Questions in the examinations must be determined by the commissioner in consultation with other responsible agencies. Manuals and examinations must include pesticide management practices that discuss prevention of pesticide occurrence in groundwater and surface water of the state, and economic thresholds and guidance for insecticide use.
+The commissioner, in consultation with University of Minnesota Extension and other higher education institutions, shall continually revise and update pesticide applicator training manuals and examinations. The manuals and examinations must be written to meet or exceed the minimum competency standards required by the United States Environmental Protection Agency and pertinent state specific information. Pesticide applicator training manuals and examinations must meet or exceed the competency standards in Code of Federal Regulations, title 40, part 171. Competency standards for training manuals and examinations must be published on the Department of Agriculture website. Questions in the examinations must be determined by the commissioner in consultation with other responsible agencies. Manuals and examinations must include pesticide management practices that discuss prevention of pesticide occurrence in groundwater and surface water of the state, and economic thresholds and guidance for insecticide use.
 
 ### Subd. 3.
 
@@ -1298,7 +1316,7 @@ The commissioner, in consultation with University of Minnesota Extension and oth
 
 ### History:
 
-1989 c 326 art 5 s 34 ; 1997 c 192 s 13 ; 2001 c 161 s 8 ; 2013 c 114 art 2 s 33 ; 2017 c 88 art 2 s 16
+1989 c 326 art 5 s 34 ; 1997 c 192 s 13 ; 2001 c 161 s 8 ; 2013 c 114 art 2 s 33 ; 2017 c 88 art 2 s 16 ; 2024 c 126 art 2 s 16 ; 2024 c 127 art 38 s 16
 
 ## 18B.31 PESTICIDE DEALER LICENSE.
 
@@ -1448,9 +1466,11 @@ A person who is an agricultural pesticide dealer, or is a licensed pesticide dea
 
 (a) A person may not engage in structural pest control applications:
 
-(1) for hire without a structural pest control license; and
+(1) for hire without a structural pest control license;
 
-(2) as a sole proprietorship, company, partnership, or corporation unless the person is or employs a licensed master in structural pest control operations.
+(2) as a sole proprietorship, company, partnership, or corporation unless the person is or employs a licensed master in structural pest control operations; and
+
+(3) unless the person is 18 years of age or older.
 
 (b) A structural pest control licensee must have a valid license identification card to purchase a restricted use pesticide or apply pesticides for hire and must display it upon demand by an authorized representative of the commissioner or a law enforcement officer. The license identification card must contain information required by the commissioner.
 
@@ -1468,7 +1488,7 @@ A person who is an agricultural pesticide dealer, or is a licensed pesticide dea
 
 ### Subd. 3. Application.
 
-(a) A person must apply to the commissioner for a structural pest control license on forms and in the manner required by the commissioner. The commissioner shall require the applicant to pass a written, closed-book, monitored examination or oral examination, or both, and may also require a practical demonstration regarding structural pest control. The commissioner shall establish the examination procedure, including the phases and contents of the examination.
+(a) A person must apply to the commissioner for a structural pest control license on forms and in the manner required by the commissioner. The commissioner shall require the applicant to pass a written, closed-book, monitored examination or oral examination, or both. The commissioner shall establish the examination procedure, including the phases and contents of the examination.
 
 (b) The commissioner may license a person as a master under a structural pest control license if the person has the necessary qualifications through knowledge and experience to properly plan, determine, and supervise the selection and application of pesticides in structural pest control. To demonstrate the qualifications and become licensed as a master under a structural pest control license, a person must:
 
@@ -1496,19 +1516,19 @@ A person who is an agricultural pesticide dealer, or is a licensed pesticide dea
 
 ### Subd. 4. Renewal.
 
-(a) A structural pest control applicator license may be renewed on or before the expiration of an existing license subject to reexamination, attendance at workshops approved by the commissioner, or other requirements imposed by the commissioner to provide the applicator with information regarding changing technology and to help assure a continuing level of competency and ability to use pesticides safely and properly. The commissioner may require an additional demonstration of applicator qualification if the applicator has had a license suspended or revoked or has otherwise had a history of violations of this chapter.
+(a) An applicator may apply to renew a structural pest control applicator license on or before the expiration of an existing license subject to reexamination, attendance at a recertification workshop approved by the commissioner, or other requirements imposed by the commissioner to provide the applicator with information regarding changing technology and to help assure a continuing level of competency and ability to use pesticides safely and properly. A recertification workshop must meet or exceed the competency standards in Code of Federal Regulations, title 40, part 171. Competency standards for a recertification workshop must be published on the Department of Agriculture website. If the commissioner requires an applicator to attend a recertification workshop and the applicator fails to attend the workshop, the commissioner may require the applicator to pass a reexamination. The commissioner may require an additional demonstration of applicator qualification if the applicator has had a license suspended or revoked or has otherwise had a history of violations of this chapter.
 
-(b) If a person fails to renew a structural pest control license within three months of its expiration, the person must obtain a structural pest control license subject to the requirements, procedures, and fees required for an initial license.
+(b) If an applicator fails to renew a structural pest control license within three months of its expiration, the applicator must obtain a structural pest control license subject to the requirements, procedures, and fees required for an initial license.
 
 ### Subd. 5. Financial responsibility.
 
-(a) A structural pest control license may not be issued unless the applicant furnishes proof of financial responsibility. The financial responsibility may be demonstrated by:
+(a) The commissioner may suspend or revoke a structural pest control license if an applicator fails to provide proof of financial responsibility upon the commissioner's request. Financial responsibility may be demonstrated by:
 
 (1) proof of net assets equal to or greater than $50,000; or
 
 (2) a performance bond or insurance of a kind and in an amount determined by the commissioner.
 
-(b) The bond or insurance must cover a period of time at least equal to the term of the applicant's license. The commissioner must immediately suspend the license of a person who fails to maintain the required bond or insurance. The performance bond or insurance policy must contain a provision requiring the insurance or bonding company to notify the commissioner by ten days before the effective date of cancellation, termination, or any other change of the bond or insurance. If there is recovery against the bond or insurance, additional coverage must be secured to maintain financial responsibility equal to the original amount required.
+(b) The bond or insurance must cover a period of time at least equal to the term of the applicator's license. The commissioner must immediately suspend the license of an applicator who fails to maintain the required bond or insurance. The performance bond or insurance policy must contain a provision requiring the insurance or bonding company to notify the commissioner by ten days before the effective date of cancellation, termination, or any other change of the bond or insurance. If there is recovery against the bond or insurance, additional coverage must be secured by the applicator to maintain financial responsibility equal to the original amount required.
 
 (c) An employee of a licensed person is not required to maintain an insurance policy or bond during the time the employer is maintaining the required insurance or bond.
 
@@ -1524,7 +1544,7 @@ A person who is an agricultural pesticide dealer, or is a licensed pesticide dea
 
 ### History:
 
-1987 c 358 s 74 ; 1989 c 326 art 5 s 38 ; 1993 c 283 s 1 ; 1994 c 623 art 1 s 8 ; 1996 c 330 s 5 ; 1Sp2005 c 1 art 1 s 20 ; 1Sp2015 c 4 art 2 s 6
+1987 c 358 s 74 ; 1989 c 326 art 5 s 38 ; 1993 c 283 s 1 ; 1994 c 623 art 1 s 8 ; 1996 c 330 s 5 ; 1Sp2005 c 1 art 1 s 20 ; 1Sp2015 c 4 art 2 s 6 ; 2024 c 126 art 2 s 17 -20; 2024 c 127 art 38 s 17 -20
 
 ## 18B.33 COMMERCIAL APPLICATOR LICENSE.
 
@@ -1537,6 +1557,8 @@ A person who is an agricultural pesticide dealer, or is a licensed pesticide dea
 (c) A person licensed under this section is considered qualified and is not required to verify, document, or otherwise prove a particular need prior to use, except as required by the federal label.
 
 (d) A person who uses a general-use sanitizer or disinfectant for hire in response to COVID-19 is exempt from the commercial applicator license requirements under this section.
+
+(e) A person licensed under this section must be 18 years of age or older.
 
 ### Subd. 2. Responsibility.
 
@@ -1560,17 +1582,17 @@ A commercial applicator license:
 
 ### Subd. 5. Renewal application.
 
-(a) A person must apply to the commissioner to renew a commercial applicator license. The commissioner may renew a commercial applicator license accompanied by the application fee, subject to reexamination, attendance at workshops approved by the commissioner, or other requirements imposed by the commissioner to provide the applicator with information regarding changing technology and to help assure a continuing level of competence and ability to use pesticides safely and properly. The applicant may renew a commercial applicator license within 12 months after expiration of the license without having to meet initial testing requirements. The commissioner may require additional demonstration of applicator qualification if a person has had a license suspended or revoked or has had a history of violations of this chapter.
+(a) An applicator must apply to the commissioner to renew a commercial applicator license. The commissioner may renew a commercial applicator license accompanied by the application fee, subject to reexamination, attendance at a recertification workshop approved by the commissioner, or other requirements imposed by the commissioner to provide the applicator with information regarding changing technology and to help assure a continuing level of competence and ability to use pesticides safely and properly. A recertification workshop must meet or exceed the competency standards in Code of Federal Regulations, title 40, part 171. Competency standards for a recertification workshop must be published on the Department of Agriculture website. Upon the receipt of an applicator's renewal application, the commissioner may require the applicator to attend a recertification workshop. Depending on the application category, the commissioner may require an applicator to complete a recertification workshop once per year, once every two years, or once every three years. If the commissioner requires an applicator to attend a recertification workshop and the applicator fails to attend the workshop, the commissioner may require the applicator to pass a reexamination. An applicator may renew a commercial applicator license within 12 months after expiration of the license without having to meet initial testing requirements. The commissioner may require an additional demonstration of applicator qualification if the applicator has had a license suspended or revoked or has had a history of violations of this chapter.
 
-(b) An applicant that meets renewal requirements by reexamination instead of attending workshops must pay the equivalent workshop fee for the reexamination as determined by the commissioner.
+(b) An applicator that meets renewal requirements by reexamination instead of attending a recertification workshop must pay the equivalent workshop fee for the reexamination as determined by the commissioner.
 
 ### Subd. 6. Financial responsibility.
 
-(a) A commercial applicator license may not be issued unless the applicant furnishes proof of financial responsibility. The financial responsibility may be demonstrated by: (1) proof of net assets equal to or greater than $50,000; or (2) by a performance bond or insurance of the kind and in an amount determined by the commissioner.
+(a) The commissioner may suspend or revoke an applicator's commercial applicator license if the applicator fails to provide proof of financial responsibility upon the commissioner's request. Financial responsibility may be demonstrated by: (1) proof of net assets equal to or greater than $50,000; or (2) by a performance bond or insurance of the kind and in an amount determined by the commissioner.
 
-(b) The bond or insurance must cover a period of time at least equal to the term of the applicant's license. The commissioner must immediately suspend the license of a person who fails to maintain the required bond or insurance. The performance bond or insurance policy must contain a provision requiring the insurance or bonding company to notify the commissioner by ten days before the effective date of cancellation, termination, or any other change of the bond or insurance. If there is recovery against the bond or insurance, additional coverage must be secured to maintain financial responsibility equal to the original amount required.
+(b) The bond or insurance must cover a period of time at least equal to the term of the applicator's license. The commissioner must immediately suspend the license of an applicator who fails to maintain the required bond or insurance. The performance bond or insurance policy must contain a provision requiring the insurance or bonding company to notify the commissioner by ten days before the effective date of cancellation, termination, or any other change of the bond or insurance. If there is recovery against the bond or insurance, additional coverage must be secured by the applicator to maintain financial responsibility equal to the original amount required.
 
-(c) An employee of a licensed person is not required to maintain an insurance policy or bond during the time the employer is maintaining the required insurance or bond.
+(c) An employee of a licensed applicator is not required to maintain an insurance policy or bond during the time the employer is maintaining the required insurance or bond.
 
 (d) Applications for reinstatement of a license suspended under the provisions of this section must be accompanied by proof of satisfaction of judgments previously rendered.
 
@@ -1584,7 +1606,7 @@ A commercial applicator license:
 
 ### History:
 
-1987 c 358 s 75 ; 1989 c 326 art 5 s 39 -41; 1993 c 283 s 2 ,3; 1996 c 330 s 6 ; 1997 c 7 art 1 s 8 ; 1Sp2005 c 1 art 1 s 21 ; 2007 c 45 art 1 s 25 ; 1Sp2015 c 4 art 2 s 7 ; 2017 c 88 art 2 s 17 ; 2021 c 28 s 5
+1987 c 358 s 75 ; 1989 c 326 art 5 s 39 -41; 1993 c 283 s 2 ,3; 1996 c 330 s 6 ; 1997 c 7 art 1 s 8 ; 1Sp2005 c 1 art 1 s 21 ; 2007 c 45 art 1 s 25 ; 1Sp2015 c 4 art 2 s 7 ; 2017 c 88 art 2 s 17 ; 2021 c 28 s 5 ; 2024 c 126 art 2 s 21 -23; 2024 c 127 art 38 s 21 -23
 
 ## 18B.34 NONCOMMERCIAL APPLICATOR LICENSE.
 
@@ -1595,6 +1617,8 @@ A commercial applicator license:
 (b) A licensee must have a valid license identification card when applying pesticides and must display it upon demand by an authorized representative of the commissioner or a law enforcement officer. The license identification card must contain information required by the commissioner.
 
 (c) A person licensed under this section is considered qualified and is not required to verify, document, or otherwise prove a particular need prior to use, except as required by the federal label.
+
+(d) A person licensed under this section must be 18 years of age or older.
 
 ### Subd. 2. License.
 
@@ -1612,11 +1636,11 @@ A person must apply to the commissioner for a noncommercial applicator license o
 
 ### Subd. 4. Renewal.
 
-(a) A person must apply to the commissioner to renew a noncommercial applicator license. The commissioner may renew a license subject to reexamination, attendance at workshops approved by the commissioner, or other requirements imposed by the commissioner to provide the applicator with information regarding changing technology and to help assure a continuing level of competence and ability to use pesticides safely and properly. The commissioner may require an additional demonstration of applicator qualification if the applicator has had a license suspended or revoked or has otherwise had a history of violations of this chapter.
+(a) An applicator must apply to the commissioner to renew a noncommercial applicator license. The commissioner may renew a license subject to reexamination, attendance at a recertification workshop approved by the commissioner, or other requirements imposed by the commissioner to provide the applicator with information regarding changing technology and to help assure a continuing level of competence and ability to use pesticides safely and properly. A recertification workshop must meet or exceed the competency standards in Code of Federal Regulations, title 40, part 171. Competency standards for a recertification website must be published on the Department of Agriculture website. Upon the receipt of an applicator's renewal application, the commissioner may require the applicator to attend a recertification workshop. Depending on the application category, the commissioner may require an applicator to complete a recertification workshop once per year, once every two years, or once every three years. If the commissioner requires an applicator to attend a recertification workshop and the applicator fails to attend the workshop, the commissioner may require the applicator to pass a reexamination. The commissioner may require an additional demonstration of applicator qualification if the applicator has had a license suspended or revoked or has otherwise had a history of violations of this chapter.
 
-(b) An applicant that meets renewal requirements by reexamination instead of attending workshops must pay the equivalent workshop fee for the reexamination as determined by the commissioner.
+(b) An applicator that meets renewal requirements by reexamination instead of attending a recertification workshop must pay the equivalent workshop fee for the reexamination as determined by the commissioner.
 
-(c) An applicant has 12 months to renew the license after expiration without having to meet initial testing requirements.
+(c) An applicator has 12 months to renew the license after expiration without having to meet initial testing requirements.
 
 ### Subd. 5. Fees.
 
@@ -1630,7 +1654,7 @@ A person must apply to the commissioner for a noncommercial applicator license o
 
 ### History:
 
-1987 c 358 s 76 ; 1989 c 326 art 5 s 42 -44; 1993 c 283 s 4 ,5; 1996 c 330 s 7 ; 1Sp2005 c 1 art 1 s 22 ; 2007 c 45 art 1 s 26 ; 2010 c 361 art 4 s 82 ; 1Sp2015 c 4 art 2 s 8 ; 2017 c 88 art 2 s 18 ; 2019 c 38 s 6
+1987 c 358 s 76 ; 1989 c 326 art 5 s 42 -44; 1993 c 283 s 4 ,5; 1996 c 330 s 7 ; 1Sp2005 c 1 art 1 s 22 ; 2007 c 45 art 1 s 26 ; 2010 c 361 art 4 s 82 ; 1Sp2015 c 4 art 2 s 8 ; 2017 c 88 art 2 s 18 ; 2019 c 38 s 6 ; 2024 c 126 art 2 s 24 ,25; 2024 c 127 art 38 s 24 ,25
 
 ## 18B.345 PESTICIDE APPLICATION ON GOLF COURSES.
 
@@ -1676,7 +1700,7 @@ A common carrier railroad or a commercial applicator hired by the common carrier
 
 ### Subdivision 1. Establishment.
 
-(a) The commissioner may establish categories of structural pest control, commercial applicator, and noncommercial applicator licenses for administering and enforcing this chapter. The categories may include pest control operators and ornamental, agricultural, aquatic, forest, and right-of-way pesticide applicators. Separate subclassifications of categories may be specified as to ground, aerial, or manual methods to apply pesticides or to the use of pesticides to control insects, plant diseases, rodents, or weeds.
+(a) The commissioner may establish categories of structural pest control, commercial applicator, noncommercial applicator licenses, and private applicator certification consistent with federal requirements in Code of Federal Regulations, title 40, sections 171.101 and 171.105, including but not limited to the federal categories that are applicable to the state. Application categories must meet or exceed the competency standards in Code of Federal Regulations, title 40, part 171. Competency standards for application categories must be published on the Department of Agriculture website. The categories may include pest control operators and ornamental, agricultural, aquatic, forest, and right-of-way pesticide applicators. Separate subclassifications of categories may be specified as to ground, aerial, or manual methods to apply pesticides or to the use of pesticides to control insects, plant diseases, rodents, or weeds.
 
 (b) Each category is subject to separate testing procedures and requirements.
 
@@ -1686,7 +1710,7 @@ A person may not be required to pay an additional fee for a category or subclass
 
 ### History:
 
-1987 c 358 s 77
+1987 c 358 s 77 ; 2024 c 126 art 2 s 26 ; 2024 c 127 art 38 s 26
 
 ## 18B.36 PRIVATE APPLICATOR CERTIFICATION.
 
@@ -1704,11 +1728,13 @@ A person may not be required to pay an additional fee for a category or subclass
 
 (c) A person certified under this section is considered qualified and is not required to verify, document, or otherwise prove a particular need prior to use, except as required by the federal label.
 
+(d) A person certified under this section must be 18 years of age or older.
+
 ### Subd. 2. Certification.
 
-(a) The commissioner shall prescribe certification requirements and provide training that meets or exceeds United States Environmental Protection Agency standards to certify private applicators and provide information relating to changing technology to help ensure a continuing level of competency and ability to use pesticides properly and safely. The training may be done through cooperation with other government agencies and must be a minimum of three hours in duration.
+(a) The commissioner shall prescribe certification requirements and provide training that meets or exceeds United States Environmental Protection Agency standards to certify private applicators and provide information relating to changing technology to help ensure a continuing level of competency and ability to use pesticides properly and safely. Private applicator certification requirements and training must meet or exceed the competency standards in Code of Federal Regulations, title 40, part 171. Competency standards for private applicator certification and training must be published on the Department of Agriculture website. The training may be done through cooperation with other government agencies and must be a minimum of three hours in duration.
 
-(b) A person must apply to the commissioner for certification as a private applicator. After completing the certification requirements, which must include an examination as determined by the commissioner, an applicant must be certified as a private applicator to use restricted use pesticides. The certification shall expire March 1 of the third calendar year after the initial year of certification.
+(b) A person must apply to the commissioner for certification as a private applicator. After completing the certification requirements, which must include a proctored examination as determined by the commissioner, an applicant must be certified as a private applicator to use restricted use pesticides. The certification shall expire March 1 of the third calendar year after the initial year of certification.
 
 (c) The commissioner shall issue a private applicator card to a private applicator.
 
@@ -1720,7 +1746,7 @@ A person may not be required to pay an additional fee for a category or subclass
 
 ### History:
 
-1987 c 358 s 78 ; 1989 c 326 art 5 s 45 ,46; 1993 c 367 s 9 ; 1995 c 95 s 3 ; 1997 c 131 s 3 ; 2001 c 7 s 12 ; 2002 c 373 s 8 ; 2010 c 333 art 1 s 8 ; 2017 c 88 art 2 s 19
+1987 c 358 s 78 ; 1989 c 326 art 5 s 45 ,46; 1993 c 367 s 9 ; 1995 c 95 s 3 ; 1997 c 131 s 3 ; 2001 c 7 s 12 ; 2002 c 373 s 8 ; 2010 c 333 art 1 s 8 ; 2017 c 88 art 2 s 19 ; 2024 c 126 art 2 s 27 ,28; 2024 c 127 art 38 s 27 ,28
 
 ## 18B.37 RECORDS; PLANS; INSPECTIONS.
 
@@ -1734,7 +1760,7 @@ A person may not be required to pay an additional fee for a category or subclass
 
 ### Subd. 2. Commercial and noncommercial applicators.
 
-(a) A commercial or noncommercial applicator, or the applicator's authorized agent, must maintain a record of pesticides used on each site. Noncommercial applicators must keep records of restricted use pesticides. The record must include the:
+(a) A commercial or noncommercial applicator or the applicator's authorized agent must maintain a record of pesticides used on each site. Noncommercial applicators must keep records of restricted use pesticides. The record must include the:
 
 (1) date of the pesticide use;
 
@@ -1763,6 +1789,8 @@ A person may not be required to pay an additional fee for a category or subclass
 (e) A commercial applicator must give a copy of the record to the customer.
 
 (f) Records must be retained by the applicator, company, or authorized agent for five years after the date of treatment.
+
+(g) A record of a commercial or noncommercial applicator must meet or exceed the requirements in Code of Federal Regulations, title 40, part 171.
 
 ### Subd. 3. Structural pest control applicators.
 
@@ -1794,6 +1822,8 @@ A person may not be required to pay an additional fee for a category or subclass
 
 (f) A structural applicator must post in a conspicuous place inside a renter's apartment where a pesticide application has occurred a list of postapplication precautions contained on the label of the pesticide that was applied in the apartment and any other information required by the commissioner.
 
+(g) A record of a structural applicator must meet or exceed the requirements in Code of Federal Regulations, title 40, part 171.
+
 ### Subd. 4. Incident response plan.
 
 A pesticide dealer, agricultural pesticide dealer, or a commercial, noncommercial, or structural pest control company or a person who is required to be permitted to store or produce bulk agricultural chemicals must develop and maintain an incident response plan that describes the actions that will be taken to prevent and respond to agricultural chemical incidents. The plan must include information the commissioner deems necessary to respond to an agricultural chemical emergency incident. The commissioner shall make sample incident response plan forms available. The plan must be kept at a principal business site or location within this state and must be submitted to the commissioner upon request. The plan must be:
@@ -1820,7 +1850,7 @@ The commissioner may enter a commercial, noncommercial, or structural pest contr
 
 ### History:
 
-1987 c 358 s 79 ; 1989 c 326 art 5 s 47 -50; 1993 c 367 s 10 ; 2003 c 128 art 3 s 27 ; 2009 c 94 art 1 s 61 ; 2010 c 333 art 1 s 9 ; 2013 c 114 art 2 s 39 ; 2015 c 44 s 7 -9; 2017 c 88 art 2 s 20
+1987 c 358 s 79 ; 1989 c 326 art 5 s 47 -50; 1993 c 367 s 10 ; 2003 c 128 art 3 s 27 ; 2009 c 94 art 1 s 61 ; 2010 c 333 art 1 s 9 ; 2013 c 114 art 2 s 39 ; 2015 c 44 s 7 -9; 2017 c 88 art 2 s 20 ; 2024 c 126 art 2 s 29 ,30; 2024 c 127 art 38 s 29 ,30
 
 ## 18B.38 PROTECTION OF TRADE SECRETS.
 
