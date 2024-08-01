@@ -66,7 +66,7 @@ DAIRY TRADE PRACTICES
 
 32D.24 | MS 2022 [Repealed, 2023 c 43 art 2 s 142 ]
 
-32D.25 | MS 2022 [Repealed, 2023 c 43 art 2 s 142 ]
+32D.25 | DUTIES AND POWERS OF COMMISSIONER; DATA PRIVACY.
 
 32D.26 | MS 2022 [Repealed, 2023 c 43 art 2 s 142 ]
 
@@ -656,7 +656,17 @@ Milk or cream from non-rBGH-treated cows used in manufacturing or processing of 
 
 32D.24 MS 2022 [Repealed, 2023 c 43 art 2 s 142 ]
 
-32D.25 MS 2022 [Repealed, 2023 c 43 art 2 s 142 ]
+## 32D.25 DUTIES AND POWERS OF COMMISSIONER; DATA PRIVACY.
+
+### Subdivision 1. MS 2022 [Repealed, 2023 c 43 art 2 s 142]
+
+### Subd. 2. Data privacy.
+
+Financial and production information received by the commissioner on processors, wholesalers, or retailers, including but not limited to financial statements, fee reports, price schedules, cost documentation, books, papers, records, or other documentation for the purpose of administration and enforcement of this chapter is classified private data or nonpublic data pursuant to chapter 13. The classification shall not limit the use of the information in the preparation, institution, or conduct of a legal proceeding by the commissioner in enforcing this chapter.
+
+### History:
+
+2017 c 88 art 3 s 30 ; 2024 c 126 art 2 s 69 ; 2024 c 127 art 38 s 69
 
 32D.26 MS 2022 [Repealed, 2023 c 43 art 2 s 142 ]
 
@@ -668,21 +678,21 @@ Milk or cream from non-rBGH-treated cows used in manufacturing or processing of 
 
 ### Subdivision 1. Program.
 
-The commissioner must implement a dairy development and profitability enhancement program consisting of dairy profitability enhancement teams and dairy business planning grants.
+The commissioner must implement a dairy development and profitability enhancement program consisting of a dairy profitability enhancement program, dairy business planning grants, and other services to support the dairy industry.
 
-### Subd. 2. Dairy profitability enhancement teams.
+### Subd. 2. Dairy profitability enhancement program.
 
-(a) Dairy profitability enhancement teams must provide one-on-one information and technical assistance to dairy farms of all sizes to enhance their financial success and long-term sustainability. Teams must assist dairy producers in all dairy-producing regions of the state and may consist of farm business management instructors, dairy extension specialists, and other dairy industry partners. Teams may engage in activities including comprehensive financial analysis, risk management education, enhanced milk marketing tools and technologies, and facilitating or improving production systems including rotational grazing and other sustainable agriculture methods.
+(a) The dairy profitability enhancement program must provide information and technical assistance to dairy farms of all sizes to enhance their financial success and long-term sustainability. The program must assist dairy producers in all dairy-producing regions of the state. Assistance to producers from the program may be provided individually, as a team, or through other methods by farm business management instructors, dairy extension specialists, and other dairy industry partners. The program may engage in activities such as comprehensive financial analysis, risk management education, enhanced milk marketing tools and technologies, facilitating or improving production systems, including rotational grazing and other sustainable agriculture methods, and value-added opportunities.
 
-(b) The commissioner must make grants to regional or statewide organizations qualified to manage the various components of the teams. Each regional or statewide organization must designate a coordinator responsible for overseeing the program and submitting periodic reports to the commissioner regarding aggregate changes in producer financial stability, productivity, product quality, animal health, environmental protection, and other performance measures attributable to the program. The organizations must submit this information in a format that maintains the confidentiality of individual dairy producers.
+(b) The commissioner must make grants to regional or statewide organizations qualified to manage the various components of the program and serve as program administrators. Each regional or statewide organization must designate a coordinator responsible for overseeing the program and submitting periodic reports to the commissioner regarding aggregate changes in producer financial stability, productivity, product quality, animal health, environmental protection, and other performance measures attributable to the program. The organizations must submit this information in a format that maintains the confidentiality of individual dairy producers.
 
 ### Subd. 3. Dairy business planning grants.
 
-The commissioner may award dairy business planning grants of up to $5,000 per producer to develop comprehensive business plans. Producers must not use dairy business planning grants for capital improvements.
+The commissioner may award dairy business planning grants of up to $5,000 per producer or dairy processor to use technical assistance services for evaluating operations, transitional changes, expansions, improvements, and other business modifications. Producers and processors must not use dairy business planning grants for capital improvements.
 
 ### Subd. 4. Funding allocation.
 
-Except as specified in law, the commissioner may allocate dairy development and profitability enhancement program dollars among the permissible uses specified in this section, including efforts to improve the quality of milk produced in the state, in the proportions that the commissioner deems most beneficial to the state's dairy farmers.
+Except as specified in law, the commissioner may allocate dairy development and profitability enhancement program dollars for the permissible uses specified in this section and other needs to support the dairy industry, including efforts to improve the quality of milk produced in the state, in the proportions that the commissioner deems most beneficial to the state's dairy farmers.
 
 ### Subd. 5. Reporting.
 
@@ -690,4 +700,4 @@ No later than July 1 each year, the commissioner must submit a detailed accompli
 
 ### History:
 
-1Sp2021 c 3 art 1 s 6
+1Sp2021 c 3 art 1 s 6 ; 2024 c 126 art 2 s 55 ; 2024 c 127 art 38 s 55
