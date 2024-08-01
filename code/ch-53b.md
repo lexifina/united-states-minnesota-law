@@ -56,6 +56,8 @@ Section | Headnote
 
 53B.27 | Subdivisions renumbered, repealed, or no longer in effect
 
+MONEY TRANSMISSION
+
 53B.28 | DEFINITIONS.
 
 53B.29 | EXEMPTIONS.
@@ -116,7 +118,7 @@ Section | Headnote
 
 53B.57 | NOTICE.
 
-53B.58 | PAYROLL PROCESSING SERVICES; DISCLOSURES.
+53B.58 | MS 2023 Supp [Repealed, 2024 c 114 art 3 s 104 ]
 
 53B.59 | NET WORTH.
 
@@ -138,6 +140,8 @@ Section | Headnote
 
 53B.68 | TRANSITION PERIOD.
 
+VIRTUAL CURRENCY
+
 53B.69 | DEFINITIONS.
 
 53B.70 | SCOPE.
@@ -149,6 +153,8 @@ Section | Headnote
 53B.73 | PROPERTY INTERESTS AND ENTITLEMENTS TO VIRTUAL CURRENCY.
 
 53B.74 | VIRTUAL CURRENCY BUSINESS ACTIVITIES; ADDITIONAL REQUIREMENTS.
+
+53B.75 | VIRTUAL CURRENCY KIOSKS.
 
 53B.01 MS 2022 [Repealed, 2023 c 57 art 3 s 76 ]
 
@@ -231,6 +237,8 @@ MS 2022 [Repealed, 2023 c 57 art 3 s 76 ]
 ### Subd. 7.
 
 MS 2022 [Repealed, 2023 c 57 art 3 s 76 ]
+
+## MONEY TRANSMISSION
 
 ## 53B.28 DEFINITIONS.
 
@@ -318,7 +326,7 @@ For the purposes of this chapter, the terms defined in this section have the mea
 
 (3) receiving money for transmission from a person located in this state.
 
-(b) Money includes payroll processing services. Money does not include the provision solely of online or telecommunications services or network access.
+(b) Money transmission does not include the provision solely of online or telecommunications services or network access.
 
 ### Subd. 19. Money services business accredited state or MSB accredited state.
 
@@ -362,7 +370,7 @@ For the purposes of this chapter, the terms defined in this section have the mea
 
 ### Subd. 25. Payroll processing services.
 
-"Payroll processing services" means receiving money for transmission pursuant to a contract with a person to deliver wages or salaries, make payment of payroll taxes to state and federal agencies, make payments relating to employee benefit plans, or make distributions of other authorized deductions from wages or salaries. The term payroll processing services does not include an employer performing payroll processing services on the employer's own behalf or on behalf of the employer's affiliate, or a professional employment organization subject to regulation under other applicable state law.
+"Payroll processing services" means delivering wages or salaries, making payment of payroll taxes to state and federal agencies, making payments relating to employee benefit plans, making distributions of other authorized deductions from wages or salaries, or transmitting money on behalf of an employer in connection with transactions related to employees. The term payroll processing services includes an employer performing payroll processing services on the employer's own behalf or on behalf of the employer's affiliate and professional employment organizations.
 
 ### Subd. 26. Person.
 
@@ -384,7 +392,7 @@ For the purposes of this chapter, the terms defined in this section have the mea
 
 ### History:
 
-2023 c 57 art 3 s 15
+2023 c 57 art 3 s 15 ; 2024 c 114 art 2 s 13 ,14
 
 ## 53B.29 EXEMPTIONS.
 
@@ -430,13 +438,15 @@ This chapter does not apply to:
 
 (i) the service provider or agent is engaging in money transmission on behalf of and pursuant to a written agreement with the exempt entity that sets forth the specific functions that the service provider or agent is to perform; and
 
-(ii) the exempt entity assumes all risk of loss and all legal responsibility for satisfying the outstanding money transmission obligations owed to purchasers and holders of the outstanding money transmission obligations upon receipt of the purchaser's or holder's money or monetary value by the service provider or agent; or
+(ii) the exempt entity assumes all risk of loss and all legal responsibility for satisfying the outstanding money transmission obligations owed to purchasers and holders of the outstanding money transmission obligations upon receipt of the purchaser's or holder's money or monetary value by the service provider or agent;
 
-(14) a person exempt by regulation or order if the commissioner finds that (i) the exemption is in the public interest, and (ii) the regulation of the person is not necessary for the purposes of this chapter.
+(14) a payroll processing services provider; or
+
+(15) a person exempt by regulation or order if the commissioner finds that (i) the exemption is in the public interest, and (ii) the regulation of the person is not necessary for the purposes of this chapter.
 
 ### History:
 
-2023 c 57 art 3 s 16
+2023 c 57 art 3 s 16 ; 2024 c 114 art 2 s 15
 
 ## 53B.30 AUTHORITY TO REQUIRE DEMONSTRATION OF EXEMPTION.
 
@@ -1124,19 +1134,7 @@ Every licensee or authorized delegate must include on a receipt or disclose on t
 
 2023 c 57 art 3 s 44
 
-## 53B.58 PAYROLL PROCESSING SERVICES; DISCLOSURES.
-
-(a) A licensee that provides payroll processing services must:
-
-(1) issue reports to clients detailing client payroll obligations in advance of the payroll funds being deducted from an account; and
-
-(2) make available worker pay stubs or an equivalent statement to workers.
-
-(b) Paragraph (a) does not apply to a licensee providing payroll processing services if the licensee's client designates the intended recipients to the licensee and is responsible for providing the disclosures required by paragraph (a), clause (2).
-
-### History:
-
-2023 c 57 art 3 s 45
+53B.58 MS 2023 Supp [Repealed, 2024 c 114 art 3 s 104 ]
 
 ## 53B.59 NET WORTH.
 
@@ -1362,6 +1360,8 @@ If any provision of this chapter or the chapter's application to any person or c
 
 2023 c 57 art 3 s 55
 
+## VIRTUAL CURRENCY
+
 ## 53B.69 DEFINITIONS.
 
 ### Subdivision 1. Terms.
@@ -1379,6 +1379,18 @@ For purposes of sections 53B.70 to 53B.74 , the following terms have the meaning
 (1) virtual currency for money, bank credit, or one or more forms of virtual currency; or
 
 (2) money or bank credit for one or more forms of virtual currency.
+
+### Subd. 3a. Transaction hash.
+
+"Transaction hash" means a unique identifier made up of a string of characters that act as a record of and provide proof that the transaction was verified and added to the blockchain.
+
+### Subd. 3b. New customer.
+
+"New customer" means a consumer transacting at a kiosk in Minnesota who has been a customer with a virtual currency kiosk operator for less than 72 hours. After a 72-hour period has elapsed from the day of first signing up as a customer with a virtual currency kiosk operator, the customer will be considered an existing customer and no longer subject to the new customer transaction limit described in section 53B.75, subdivision 5, paragraph (a).
+
+### Subd. 3c. Existing customer.
+
+"Existing customer" means a consumer transacting at a kiosk in Minnesota who has been a customer with a virtual currency kiosk operator for more than a 72-hour period. A new customer will automatically convert to an existing customer after the 72-hour period of first becoming a new customer. An existing customer is subject to the transaction limits described in section 53B.75, subdivision 5, paragraph (b).
 
 ### Subd. 4. Transfer.
 
@@ -1408,6 +1420,10 @@ For purposes of sections 53B.70 to 53B.74 , the following terms have the meaning
 
 (2) a digital representation of value issued by or on behalf of a publisher and used solely within an online game, game platform, or family of games sold by the same publisher or offered on the same game platform.
 
+### Subd. 6a. Virtual currency address.
+
+"Virtual currency address" means an alphanumeric identifier representing a destination for a virtual currency transfer that is associated with a virtual currency wallet.
+
 ### Subd. 7. Virtual-currency administration.
 
 "Virtual-currency administration" means issuing virtual currency with the authority to redeem the currency for money, bank credit, or other virtual currency.
@@ -1430,9 +1446,25 @@ For purposes of sections 53B.70 to 53B.74 , the following terms have the meaning
 
 "Virtual-currency control-services vendor" means a person that has control of virtual currency solely under an agreement with a person that, on behalf of another person, assumes control of virtual currency.
 
+### Subd. 10. Virtual currency kiosk.
+
+"Virtual currency kiosk" means an electronic terminal acting as a mechanical agent of the virtual currency kiosk operator to enable the virtual currency kiosk operator to facilitate the exchange of virtual currency for money, bank credit, or other virtual currency, including but not limited to by (1) connecting directly to a separate virtual currency exchanger that performs the actual virtual currency transmission, or (2) drawing upon the virtual currency in the possession of the electronic terminal's operator.
+
+### Subd. 11. Virtual currency kiosk operator.
+
+"Virtual currency kiosk operator" means a licensee that operates a virtual currency kiosk within Minnesota.
+
+### Subd. 12. Virtual currency kiosk transaction.
+
+"Virtual currency kiosk transaction" means a transaction conducted or performed, in whole or in part, by electronic means via a virtual currency kiosk. Virtual currency kiosk transaction also means a transaction made at a virtual currency kiosk to purchase currency with fiat currency or to sell virtual currency for fiat currency.
+
+### Subd. 13. Virtual currency wallet.
+
+"Virtual currency wallet" means a software application or other mechanism providing a means to hold, store, or transfer virtual currency.
+
 ### History:
 
-2023 c 57 art 3 s 56
+2023 c 57 art 3 s 56 ; 2024 c 114 art 3 s 2 -9
 
 ## 53B.70 SCOPE.
 
@@ -1544,7 +1576,7 @@ For purposes of sections 53B.70 to 53B.74 , the following terms have the meaning
 
 (9) that virtual currency is not money.
 
-(c) Except as otherwise provided in paragraph (d), at the conclusion of a virtual-currency transaction with or on behalf of a person, a licensee must provide the person a confirmation in a record. The record must contain:
+(c) Except as otherwise provided in paragraph (d), at the conclusion of a virtual currency transaction with or on behalf of a person, a licensee must provide the person a confirmation in a record. The record must contain:
 
 (1) the name and contact information of the licensee, including information the person may need to ask a question or file a complaint;
 
@@ -1613,3 +1645,95 @@ For purposes of sections 53B.70 to 53B.74 , the following terms have the meaning
 ### History:
 
 2023 c 57 art 3 s 61
+
+## 53B.75 VIRTUAL CURRENCY KIOSKS.
+
+### Subdivision 1. Disclosures on material risks.
+
+(a) Before entering into an initial virtual currency transaction for, on behalf of, or with a person, the virtual currency kiosk operator must disclose in a clear, conspicuous, and easily readable manner all material risks generally associated with virtual currency. The disclosures must be displayed on the screen of the virtual currency kiosk with the ability for a person to acknowledge the receipt of the disclosures. The disclosures must include at least the following information:
+
+(1) virtual currency is not legal tender, backed or insured by the government, and accounts and value balances are not subject to Federal Deposit Insurance Corporation, National Credit Union Administration, or Securities Investor Protection Corporation protections;
+
+(2) some virtual currency transactions are deemed to be made when recorded on a public ledger, which may not be the date or time when the person initiates the transaction;
+
+(3) virtual currency's value may be derived from market participants' continued willingness to exchange fiat currency for virtual currency, which may result in the permanent and total loss of a particular virtual currency's value if the market for virtual currency disappears;
+
+(4) a person who accepts a virtual currency as payment today is not required to accept and might not accept virtual currency in the future;
+
+(5) the volatility and unpredictability of the price of virtual currency relative to fiat currency may result in a significant loss over a short period;
+
+(6) the nature of virtual currency means that any technological difficulties experienced by virtual currency kiosk operators may prevent access to or use of a person's virtual currency; and
+
+(7) any bond maintained by the virtual currency kiosk operator for the benefit of a person may not cover all losses a person incurs.
+
+(b) The virtual currency kiosk operator must provide an additional disclosure, which must be acknowledged by the person, written prominently and in bold type, and provided separately from the disclosures above, stating: "WARNING: LOSSES DUE TO FRAUDULENT OR ACCIDENTAL TRANSACTIONS ARE NOT RECOVERABLE AND TRANSACTIONS IN VIRTUAL CURRENCY ARE IRREVERSIBLE. VIRTUAL CURRENCY TRANSACTIONS MAY BE USED BY SCAMMERS IMPERSONATING LOVED ONES, THREATENING JAIL TIME, AND INSISTING YOU WITHDRAW MONEY FROM YOUR BANK ACCOUNT TO PURCHASE VIRTUAL CURRENCY."
+
+### Subd. 2. Disclosures.
+
+(a) A virtual currency kiosk operator must disclose all relevant terms and conditions generally associated with the products, services, and activities of the virtual currency kiosk operator and virtual currency. A virtual currency kiosk operator must make the disclosures in a clear, conspicuous, and easily readable manner. The disclosures under this subdivision must address at least the following:
+
+(1) the person's liability for unauthorized virtual currency transactions;
+
+(2) the person's right to:
+
+(i) stop payment of a virtual currency transfer and the procedure to stop payment;
+
+(ii) receive a receipt, trade ticket, or other evidence of a transaction at the time of the transaction; and
+
+(iii) prior notice of a change in the virtual currency kiosk operator's rules or policies;
+
+(3) under what circumstances the virtual currency kiosk operator, without a court or government order, discloses a person's account information to third parties; and
+
+(4) other disclosures that are customarily provided in connection with opening a person's account.
+
+(b) Before each virtual currency transaction for, on behalf of, or with a person, a virtual currency kiosk operator must disclose the transaction's terms and conditions in a clear, conspicuous, and easily readable manner. The disclosures under this subdivision must address at least the following:
+
+(1) the amount of the transaction;
+
+(2) any fees, expenses, and charges, including applicable exchange rates;
+
+(3) the type and nature of the transaction;
+
+(4) a warning that once completed, the transaction may not be reversed;
+
+(5) a daily virtual currency transaction limit of no more than $2,000;
+
+(6) the difference in the virtual currency's sale price compared to the current market price; and
+
+(7) other disclosures that are customarily given in connection with a virtual currency transaction.
+
+### Subd. 3. Acknowledgment of disclosures.
+
+Before completing a transaction, a virtual currency kiosk operator must ensure that each person who engages in a virtual currency transaction using the virtual currency operator's kiosk acknowledges receipt of all disclosures required under this section via confirmation of consent. Additionally, upon a transaction's completion, the virtual currency kiosk operator must provide a person with a physical receipt, or a virtual receipt sent to the person's email address or SMS number, containing the following information:
+
+(1) the virtual currency kiosk operator's name and contact information, including a telephone number to answer questions and register complaints;
+
+(2) the type, value, date, and precise time of the transaction, transaction hash, and each virtual currency address;
+
+(3) the fees charged;
+
+(4) the exchange rate;
+
+(5) a statement of the virtual currency kiosk operator's liability for nondelivery or delayed delivery;
+
+(6) a statement of the virtual currency kiosk operator's refund policy; and
+
+(7) any additional information the commissioner of commerce may require.
+
+### Subd. 4. Refunds for new customers.
+
+A virtual currency kiosk operator must issue a refund to a new customer for the full amount of all transactions made within the 72-hour new customer time period, as described in section 53B.69, subdivision 3b , upon request of the customer. In order to receive a refund under this subdivision, a customer must:
+
+(1) have been fraudulently induced to engage in the virtual currency transactions; and
+
+(2) within 14 days of the last transaction to occur during the 72-hour new customer time period, contact the virtual currency kiosk operator and a government or law enforcement agency to inform them of the fraudulent nature of the transaction.
+
+### Subd. 5. Transaction limits.
+
+(a) There is an established maximum daily transaction limit of $2,000 for each new customer of a virtual currency kiosk.
+
+(b) The maximum daily transaction limit of an existing customer shall be decided by each virtual currency kiosk operator in compliance with federal law.
+
+### History:
+
+2024 c 114 art 3 s 10
