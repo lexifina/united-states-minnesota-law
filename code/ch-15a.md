@@ -240,6 +240,8 @@ Executive director of the Gambling Control Board;
 
 Executive director of the Minnesota State Lottery;
 
+Executive director of the Office of Cannabis Management;
+
 Commissioner of Iron Range resources and rehabilitation;
 
 Commissioner, Bureau of Mediation Services;
@@ -254,11 +256,13 @@ Chair, Metropolitan Airports Commission;
 
 School trust lands director;
 
-Executive director of pari-mutuel racing; and
+Executive director of pari-mutuel racing;
 
-Commissioner, Public Utilities Commission.
+Commissioner, Public Utilities Commission;
 
-[See Note.]
+Chief Executive Officer, Direct Care and Treatment; and
+
+Director of the Office of Emergency Medical Services.
 
 ### Subd. 3.
 
@@ -274,15 +278,13 @@ MS 2022 [Repealed, 2023 c 62 art 2 s 133 ]
 
 ### History:
 
-2Sp1997 c 3 s 5 ; 1998 c 351 s 1 ; 2000 c 501 s 1 ,2; 1Sp2001 c 4 art 6 s 6 ; 1Sp2001 c 10 art 2 s 18 ,19; 2003 c 130 s 12 ; 1Sp2003 c 2 art 5 s 1 ; 1Sp2003 c 4 s 1 ; 2004 c 206 s 6 ; 2005 c 55 s 3 ; 2005 c 56 s 1 ; 2005 c 107 art 2 s 60 ; 2008 c 204 s 3 ,42; 2008 c 363 art 13 s 15 ,16; 2009 c 101 art 2 s 23 ,109; 2012 c 249 s 1 ; 2013 c 99 art 2 s 29 ; 2013 c 125 art 1 s 8 ; 2013 c 142 art 6 s 2 -5; 2013 c 99 art 2 s 29; 2014 c 151 s 1 ; 2015 c 3 s 2 ,3; 2016 c 173 s 7 ; 2017 c 94 art 7 s 5 ; 1Sp2019 c 5 art 3 s 2 ; 2023 c 62 art 2 s 37 ,38; 2023 c 70 art 12 s 5
-
-NOTE: The amendment to subdivision 2 by Laws 2023, chapter 70, article 12, section 5, is effective July 1, 2024. Laws 2023, chapter 70, article 12, section 5, the effective date.
+2Sp1997 c 3 s 5 ; 1998 c 351 s 1 ; 2000 c 501 s 1 ,2; 1Sp2001 c 4 art 6 s 6 ; 1Sp2001 c 10 art 2 s 18 ,19; 2003 c 130 s 12 ; 1Sp2003 c 2 art 5 s 1 ; 1Sp2003 c 4 s 1 ; 2004 c 206 s 6 ; 2005 c 55 s 3 ; 2005 c 56 s 1 ; 2005 c 107 art 2 s 60 ; 2008 c 204 s 3 ,42; 2008 c 363 art 13 s 15 ,16; 2009 c 101 art 2 s 23 ,109; 2012 c 249 s 1 ; 2013 c 99 art 2 s 29 ; 2013 c 125 art 1 s 8 ; 2013 c 142 art 6 s 2 -5; 2013 c 99 art 2 s 29; 2014 c 151 s 1 ; 2015 c 3 s 2 ,3; 2016 c 173 s 7 ; 2017 c 94 art 7 s 5 ; 1Sp2019 c 5 art 3 s 2 ; 2023 c 62 art 2 s 37 ,38; 2023 c 70 art 12 s 5 ; 2024 c 121 art 2 s 2 ; 2024 c 122 art 2 s 1 ; 2024 c 125 art 5 s 7 ; 2024 c 127 art 50 s 7 ; art 64 s 1
 
 ## 15A.082 COMPENSATION COUNCIL.
 
 ### Subdivision 1. Creation.
 
-A Compensation Council is created each odd-numbered year to establish the compensation of constitutional officers and the heads of state and metropolitan agencies identified in section 15A.0815 , and to assist the legislature in establishing the compensation of justices of the supreme court and judges of the court of appeals and district court.
+A Compensation Council is created each odd-numbered year to establish the compensation of constitutional officers and the heads of state and metropolitan agencies identified in section 15A.0815 , to assist the legislature in establishing the compensation of justices of the supreme court and judges of the court of appeals and district court, and to determine the daily compensation for voting members of the Direct Care and Treatment executive board.
 
 ### Subd. 2. Membership.
 
@@ -306,6 +308,8 @@ A Compensation Council is created each odd-numbered year to establish the compen
 
 (b) By April 1 in each odd-numbered year, the Compensation Council must prescribe salaries for constitutional officers, and for the agency and metropolitan agency heads identified in section 15A.0815 . The prescribed salary for each office must take effect July 1 of that year and July 1 of the subsequent even-numbered year and at whatever interval the council determines thereafter, unless the legislature by law provides otherwise. An appropriation by the legislature to fund the relevant office, branch, or agency of an amount sufficient to pay the salaries prescribed by the council constitutes a prescription by law as provided in the Minnesota Constitution, article V, sections 4 and 5.
 
+(c) By April 1 in each odd-numbered year, the Compensation Council must prescribe daily compensation for voting members of the Direct Care and Treatment executive board. The recommended daily compensation takes effect on July 1 of that year and July 1 of the subsequent even-numbered year and at whatever interval the council recommends thereafter, unless the legislature by law provides otherwise.
+
 ### Subd. 4. Criteria.
 
 In making compensation recommendations and determinations, the council shall consider the amount of compensation paid in government service and the private sector to persons with similar qualifications, the amount of compensation needed to attract and retain experienced and competent persons, and the ability of the state to pay the recommended compensation.
@@ -324,11 +328,11 @@ Each Compensation Council shall expire upon submission of the recommendations re
 
 ### Subd. 7. No ex parte communications.
 
-Members may not have any communication with a constitutional officer, a head of a state agency, or member of the judiciary during the period after the first meeting is convened under this section and the date the prescribed and recommended salaries are submitted under subdivision 3.
+Members may not have any communication with a constitutional officer, a head of a state agency, a member of the judiciary, or a member of the Direct Care and Treatment executive board during the period after the first meeting is convened under this section and the date the prescribed and recommended salaries and daily compensation are submitted under subdivision 3.
 
 ### History:
 
-1983 c 299 s 8 ; 1984 c 654 art 2 s 42 ; 1Sp1985 c 13 s 93 ,94; 1988 c 686 art 1 s 43 ; 1991 c 22 s 1 ; 1991 c 345 art 1 s 51 ; 1992 c 592 s 4 ; 1994 c 560 art 2 s 7 ,8; 1994 c 628 art 1 s 2 ; 1995 c 236 s 1 ; 2Sp1997 c 3 s 18 ; 1998 c 254 art 2 s 4 ,5; 2013 c 124 s 3 -6; 2013 c 142 art 6 s 6 -8; 2014 c 312 art 4 s 4 -6; 2023 c 62 art 2 s 39 -43
+1983 c 299 s 8 ; 1984 c 654 art 2 s 42 ; 1Sp1985 c 13 s 93 ,94; 1988 c 686 art 1 s 43 ; 1991 c 22 s 1 ; 1991 c 345 art 1 s 51 ; 1992 c 592 s 4 ; 1994 c 560 art 2 s 7 ,8; 1994 c 628 art 1 s 2 ; 1995 c 236 s 1 ; 2Sp1997 c 3 s 18 ; 1998 c 254 art 2 s 4 ,5; 2013 c 124 s 3 -6; 2013 c 142 art 6 s 6 -8; 2014 c 312 art 4 s 4 -6; 2023 c 62 art 2 s 39 -43; 2024 c 125 art 5 s 8 -10; 2024 c 127 art 50 s 8 -10
 
 ## 15A.0825 LEGISLATIVE SALARY COUNCIL.
 
@@ -438,7 +442,7 @@ Notwithstanding any other law or ordinance to the contrary, no referee or admini
 
 ### Subd. 6a. Administrative law judge; salaries.
 
-The salary of the chief administrative law judge is 98.52 percent of the salary of a chief district court judge. The salaries of the assistant chief administrative law judge and administrative law judge supervisors are 100 percent of the salary of a district court judge. The salary of an administrative law judge employed by the Office of Administrative Hearings is 98.52 percent of the salary of a district court judge as set under section 15A.082, subdivision 3 .
+The salary of the chief administrative law judge is 98.52 percent of the salary of a chief district court judge. The salaries of the deputy chief judge and judge supervisors employed by the Office of Administrative Hearings are 100 percent of the salary of a district court judge. The salary of an administrative law judge employed by the Office of Administrative Hearings is 98.52 percent of the salary of a district court judge as set under section 15A.082, subdivision 3 .
 
 ### Subd. 7. Workers' Compensation Court of Appeals and compensation judges.
 
@@ -446,7 +450,7 @@ Salaries of judges of the Workers' Compensation Court of Appeals are 105 percent
 
 ### History:
 
-Ex1971 c 32 s 12 ; 1973 c 564 s 3 ; 1973 c 596 s 2 ; 1973 c 598 s 4 ; 1974 c 355 s 35 ; 1975 c 381 s 1 ; 1976 c 2 s 2 ; 1976 c 134 s 78 ; 1977 c 35 s 13 ; 1977 c 307 s 1 ,29; 1977 c 432 s 46 ; 1978 c 674 s 4 ; 1978 c 793 s 40 ,41; 1979 c 332 art 2 s 2 -4; 1980 c 614 s 49 ; 1981 c 224 s 16 ; 1981 c 346 s 7 ; 1983 c 299 s 9 -11; 1983 c 301 s 66 ,236; 1984 c 640 s 32 ; 1984 c 654 art 2 s 43 ; 1986 c 444 ; 1986 c 464 s 1 ; 1987 c 404 s 75 ; 1988 c 667 s 3 ; 1990 c 571 s 3 -5; 1992 c 567 art 3 s 1 ; 1993 c 122 s 1 ; 1994 c 560 art 2 s 9 ; 2Sp1997 c 3 s 6 -8; 1998 c 366 s 89 ; 1998 c 390 art 5 s 1 -3; 1Sp2001 c 9 art 18 s 8 ; 2002 c 379 art 1 s 113 ; 2007 c 54 art 5 s 4 ; 1Sp2017 c 4 art 2 s 17 ,18; 2018 c 185 art 1 s 1 ; 1Sp2019 c 10 art 2 s 8
+Ex1971 c 32 s 12 ; 1973 c 564 s 3 ; 1973 c 596 s 2 ; 1973 c 598 s 4 ; 1974 c 355 s 35 ; 1975 c 381 s 1 ; 1976 c 2 s 2 ; 1976 c 134 s 78 ; 1977 c 35 s 13 ; 1977 c 307 s 1 ,29; 1977 c 432 s 46 ; 1978 c 674 s 4 ; 1978 c 793 s 40 ,41; 1979 c 332 art 2 s 2 -4; 1980 c 614 s 49 ; 1981 c 224 s 16 ; 1981 c 346 s 7 ; 1983 c 299 s 9 -11; 1983 c 301 s 66 ,236; 1984 c 640 s 32 ; 1984 c 654 art 2 s 43 ; 1986 c 444 ; 1986 c 464 s 1 ; 1987 c 404 s 75 ; 1988 c 667 s 3 ; 1990 c 571 s 3 -5; 1992 c 567 art 3 s 1 ; 1993 c 122 s 1 ; 1994 c 560 art 2 s 9 ; 2Sp1997 c 3 s 6 -8; 1998 c 366 s 89 ; 1998 c 390 art 5 s 1 -3; 1Sp2001 c 9 art 18 s 8 ; 2002 c 379 art 1 s 113 ; 2007 c 54 art 5 s 4 ; 1Sp2017 c 4 art 2 s 17 ,18; 2018 c 185 art 1 s 1 ; 1Sp2019 c 10 art 2 s 8 ; 2024 c 123 art 17 s 13
 
 15A.084 [Repealed, 1974 c 511 s 16 ]
 
