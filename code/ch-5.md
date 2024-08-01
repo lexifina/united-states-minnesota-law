@@ -518,9 +518,11 @@ A local unit of government may use the funds allocated pursuant to this section 
 
 (9) programming;
 
-(10) local match for state or federal funds; and
+(10) transitioning to a .gov domain;
 
-(11) any other purpose directly related to election administration.
+(11) local match for state or federal funds; and
+
+(12) any other purpose directly related to election administration.
 
 ### Subd. 6. Reports.
 
@@ -532,7 +534,7 @@ A local unit of government may use the funds allocated pursuant to this section 
 
 ### History:
 
-2023 c 62 art 4 s 6
+2023 c 62 art 4 s 6 ; 2024 c 112 art 2 s 1
 
 ## 5.31 STATEWIDE VOTER REGISTRATION SYSTEM.
 
