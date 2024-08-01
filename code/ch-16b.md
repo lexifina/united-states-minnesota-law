@@ -194,6 +194,14 @@ CAPITAL IMPROVEMENTS
 
 16B.355 | COOPERATIVE LOCAL FACILITIES GRANTS.
 
+16B.356 | DEFINITIONS.
+
+16B.357 | MINNESOTA ADVISORY COUNCIL ON INFRASTRUCTURE.
+
+16B.358 | POWERS; RESPONSIBILITIES AND DUTIES.
+
+16B.359 | PERSONNEL.
+
 SERVICES TO STATE AGENCIES
 
 16B.36 | INVESTIGATIONS.
@@ -1256,7 +1264,7 @@ The commissioner shall review agency requests for state buildings and help agenc
 
 ### Subd. 3. Consultation required.
 
-State agencies and other public bodies considering Capitol Area projects shall consult with the Capitol Area Architectural and Planning Board before developing plans for capital improvements or capital budget proposals for submission to the legislature and governor. The board shall provide to the governor and legislature a statement as to the request's impact upon the capitol area and its compatibility with the comprehensive plan for the capitol area.
+State agencies and other public bodies considering Capitol Area projects shall consult with the Capitol Area Architectural and Planning Board before developing plans for capital improvements or capital budget proposals for submission to the legislature and governor. The board shall provide to the governor and legislature a statement as to the request's impact upon the Capitol Area and its compatibility with the comprehensive plan for the Capitol Area.
 
 ### History:
 
@@ -2080,6 +2088,270 @@ At least one-half of the money provided as grants each fiscal biennium must be f
 
 2010 c 189 s 35 ; 2010 c 392 art 1 s 4
 
+## 16B.356 DEFINITIONS.
+
+### Subdivision 1. Terms.
+
+For the purposes of sections 16B.356 to 16B.359 , the terms defined in this section have the meanings given.
+
+### Subd. 2. Council.
+
+"Council" means the Minnesota Advisory Council on Infrastructure established in section 16B.357 .
+
+### Subd. 3. Infrastructure.
+
+"Infrastructure" means physical structures and facilities, including but not limited to property, lands, buildings, and other assets of a capital nature. The term includes infrastructure related to agriculture, commerce, communications, economic development, energy, food, health, housing, natural resources, public safety, transportation, drinking water, stormwater, and wastewater.
+
+### History:
+
+2024 c 127 art 3 s 4
+
+## 16B.357 MINNESOTA ADVISORY COUNCIL ON INFRASTRUCTURE.
+
+### Subdivision 1. Establishment; purpose.
+
+(a) The Minnesota Advisory Council on Infrastructure is established as provided under sections 16B.356 to 16B.359 .
+
+(b) The purpose of the council is to define and maintain a vision for the future of Minnesota's infrastructure that provides for its proper management, coordination, and investment.
+
+### Subd. 2. Voting membership.
+
+The council consists of the following voting members:
+
+(1) two members appointed by the governor;
+
+(2) two members appointed by the senate majority leader;
+
+(3) two members appointed by the senate minority leader;
+
+(4) two members appointed by the speaker of the house;
+
+(5) two members appointed by the house minority leader; and
+
+(6) one member appointed by the Indian Affairs Council.
+
+### Subd. 3. Nonvoting membership.
+
+The council consists of the following nonvoting members:
+
+(1) the commissioner of administration;
+
+(2) the commissioner of agriculture;
+
+(3) the commissioner of commerce;
+
+(4) the commissioner of employment and economic development;
+
+(5) the commissioner of health;
+
+(6) the commissioner of management and budget;
+
+(7) the commissioner of natural resources;
+
+(8) the commissioner of the Pollution Control Agency;
+
+(9) the commissioner of transportation;
+
+(10) the commissioner of Iron Range resources and rehabilitation;
+
+(11) the chair of the Metropolitan Council;
+
+(12) the chair of the Board of Water and Soil Resources;
+
+(13) the executive director of the Minnesota Public Facilities Authority;
+
+(14) the chancellor of Minnesota State Colleges and Universities; and
+
+(15) the president of the University of Minnesota.
+
+### Subd. 4. Voting members; appointment requirements.
+
+(a) An appointing authority under subdivision 2 may only appoint an individual who has direct and practical expertise and experience, whether from the public or private sector, in any of the following:
+
+(1) asset management in one or more of the areas of planning, design, construction, management, or operations and maintenance, for: (i) drinking water; (ii) wastewater; (iii) stormwater; (iv) transportation; (v) energy; or (vi) communications;
+
+(2) financial management and procurement; or
+
+(3) regional asset management across jurisdictions and infrastructure sectors.
+
+(b) Each appointing authority under subdivision 2, clauses (1) to (5), must appoint one individual who resides in a metropolitan county, as defined in section 473.121, subdivision 4, and one individual who resides outside of a metropolitan county.
+
+(c) No current legislator may be appointed to the council.
+
+(d) Prior to making appointments, the appointing authorities under subdivision 2 must coordinate and provide for:
+
+(1) geographic representation throughout the state;
+
+(2) representation for all major types of infrastructure assets; and
+
+(3) representation from the public and private sectors.
+
+### Subd. 5. Voting members; recommendations for appointment.
+
+Each appointing authority under subdivision 2 must acknowledge and give consideration to appointment recommendations made by interested stakeholders, including but not limited to:
+
+(1) the Association of Minnesota Counties;
+
+(2) the League of Minnesota Cities;
+
+(3) the Coalition of Greater Minnesota Cities;
+
+(4) the Minnesota Association of Townships;
+
+(5) the Minnesota Chapter of the American Public Works Association;
+
+(6) the Associated General Contractors of Minnesota;
+
+(7) a labor union representing the building trades;
+
+(8) a public utility;
+
+(9) the Minnesota Municipal Utilities Association;
+
+(10) the Minnesota Chamber of Commerce;
+
+(11) the Minnesota section of the American Water Works Association;
+
+(12) the Minnesota Rural Water Association; and
+
+(13) the Minnesota Rural Electric Association.
+
+### Subd. 6. Nonvoting members; delegation.
+
+(a) Notwithstanding section 15.06 , subdivision 6, an individual specified under subdivision 3 may appoint a designee to serve on the council only as provided in this subdivision.
+
+(b) An individual specified under subdivision 3 may appoint a designee who serves on an ongoing basis to exercise the powers and duties as a nonvoting council member under this section. The designation must be made by written order, filed with the secretary of state. The designee must be a public employee who is:
+
+(1) a deputy commissioner or deputy director;
+
+(2) an assistant commissioner;
+
+(3) an immediate subordinate of the appointing authority;
+
+(4) a director of a relevant office; or
+
+(5) if the appointing authority is the chair of a board or council specified under subdivision 3, another member of that board or council.
+
+### Subd. 7. Officers.
+
+(a) The council must elect from among its voting members a chair, or cochairs, and vice-chair. As necessary, the council may elect other council members to serve as officers.
+
+(b) The chair is responsible for convening meetings of the council and setting each meeting agenda.
+
+### Subd. 8. Council actions.
+
+(a) A majority of the council, including voting and nonvoting members and excluding vacancies, is a quorum.
+
+(b) The council may conduct business as provided under section 13D.015 .
+
+### Subd. 9. Compensation; terms; removal; vacancies.
+
+The compensation, membership terms, filling of vacancies, and removal of members on the council are as provided in section 15.0575 .
+
+### Subd. 10. Open Meeting Law.
+
+The council is subject to the Minnesota Open Meeting Law under chapter 13D.
+
+### Subd. 11. Data practices.
+
+The council is subject to the Minnesota Data Practices Act under chapter 13.
+
+### History:
+
+2024 c 127 art 3 s 5
+
+## 16B.358 POWERS; RESPONSIBILITIES AND DUTIES.
+
+### Subdivision 1. General powers.
+
+The council has the nonregulatory powers necessary to carry out its responsibilities and duties specified by law.
+
+### Subd. 2. General responsibilities.
+
+(a) The council is responsible for activities in a nonregulatory capacity and in coordination with stakeholders to identify and recommend best practices that:
+
+(1) preserve and extend the longevity of Minnesota's public and privately owned infrastructure; and
+
+(2) provide for effective and efficient management of infrastructure.
+
+(b) Unless specifically provided otherwise, nothing in sections 16B.356 to 16B.359 requires transfer of personnel, specific responsibilities, or administrative functions from a department or agency to the council.
+
+### Subd. 3. Duties.
+
+The duties of the council are to:
+
+(1) identify approaches to enhance and expedite infrastructure coordination across jurisdictions, agencies, state and local government, and public and private sectors, including in planning, design, engineering, construction, maintenance, and operations;
+
+(2) analyze methods to improve efficiency and the use of resources related to (i) public infrastructure, and (ii) public asset management practices;
+
+(3) identify opportunities to reduce duplication in infrastructure projects and asset management;
+
+(4) identify barriers and gaps in effective asset management;
+
+(5) identify objectives and strategies that enhance the longevity and adaptability of infrastructure throughout the state;
+
+(6) develop advisory recommendations, if any, related to the responsibilities and duties specified under this section, including to state agencies for programs, policies, and practices; and
+
+(7) implement the requirements under sections 16B.356 to 16B.359 .
+
+### Subd. 4. Asset managers program.
+
+The council must develop and recommend a plan for a statewide asset managers program that provides for:
+
+(1) identification, exchange, and distribution of (i) information on existing asset management tools and resources, and (ii) best practices on infrastructure management;
+
+(2) training for infrastructure owners and asset managers; and
+
+(3) coordination and collaboration among infrastructure owners and asset managers.
+
+### Subd. 5. Administrative support.
+
+The commissioner must provide the council with suitable space to maintain an office, hold meetings, and keep records. The commissioner must provide administrative staff and information technology resources to the council as necessary for the expeditious conduct of the council's duties and responsibilities.
+
+### Subd. 6. Report.
+
+By December 15 annually, the council must submit a report to the governor and the legislative committees with jurisdiction over capital investment, climate, economic development, energy, and transportation. At a minimum, the report must:
+
+(1) summarize the activities of the council;
+
+(2) provide an overview for each of the duties and requirements under sections 16B.356 to 16B.359 ;
+
+(3) identify any barriers and constraints related to activities of the council; and
+
+(4) provide any recommendations of the council.
+
+### History:
+
+2024 c 127 art 3 s 6
+
+## 16B.359 PERSONNEL.
+
+### Subdivision 1. Executive director.
+
+(a) The commissioner must hire an executive director in the classified service, with the advice of the council. The executive director is the principal administrative officer for the council. The executive director is not an ex officio member of the council.
+
+(b) The executive director must have (1) leadership or management experience, and (2) training and experience in public works or asset management.
+
+(c) The executive director must perform the duties as specified by the council to manage and implement the requirements of sections 16B.356 to 16B.359 .
+
+### Subd. 2. Staffing.
+
+(a) The executive director must:
+
+(1) hire any employees on the basis of merit and fitness that the executive director considers necessary to discharge the functions of the office; and
+
+(2) prescribe the powers and duties of an employee.
+
+(b) The executive director may:
+
+(1) hire a deputy director and other staff; and
+
+(2) delegate the powers, duties, and responsibilities of the executive director to employees, under conditions prescribed by the executive director.
+
+### History:
+
+2024 c 127 art 3 s 7
+
 ## SERVICES TO STATE AGENCIES
 
 ## 16B.36 INVESTIGATIONS.
@@ -2558,7 +2830,7 @@ The commissioner shall manage an enterprise fleet of passenger motor vehicles an
 
 (7) criminal investigators of the Department of Revenue;
 
-(8) state-owned community service facilities in the Department of Human Services;
+(8) state-owned community service facilities in Direct Care and Treatment;
 
 (9) the Office of the Attorney General;
 
@@ -2596,7 +2868,7 @@ This section does not apply to motor vehicles of the State Patrol or the Univers
 
 ### History:
 
-1984 c 544 s 59 ; 1Sp1985 c 13 s 126 ; 1986 c 444 ; 1989 c 277 art 1 s 1 ; 1989 c 334 art 6 s 4 ; 1990 c 506 art 2 s 14 ; 1990 c 572 s 8 ; 1991 c 233 s 109 ; 1992 c 486 s 1 ; 1994 c 483 s 1 ; 1996 c 269 s 1 ; 1996 c 398 s 20 ; 1997 c 129 art 2 s 1 ; 1997 c 206 s 6 ; 1Sp2001 c 8 art 2 s 9 ; 2004 c 206 s 52 ; 2009 c 78 art 2 s 2 ; 2021 c 31 art 1 s 14 ,15,26
+1984 c 544 s 59 ; 1Sp1985 c 13 s 126 ; 1986 c 444 ; 1989 c 277 art 1 s 1 ; 1989 c 334 art 6 s 4 ; 1990 c 506 art 2 s 14 ; 1990 c 572 s 8 ; 1991 c 233 s 109 ; 1992 c 486 s 1 ; 1994 c 483 s 1 ; 1996 c 269 s 1 ; 1996 c 398 s 20 ; 1997 c 129 art 2 s 1 ; 1997 c 206 s 6 ; 1Sp2001 c 8 art 2 s 9 ; 2004 c 206 s 52 ; 2009 c 78 art 2 s 2 ; 2021 c 31 art 1 s 14 ,15,26; 2024 c 125 art 5 s 42 ; 2024 c 127 art 50 s 42
 
 ## 16B.55 USE OF STATE VEHICLES; COMPENSATION FOR USE OF PERSONAL VEHICLES.
 
@@ -3152,8 +3424,6 @@ A state employee who discovers evidence of violation of laws or rules governing 
 
 (e) The attorney general may periodically review and evaluate a sample of state agency grants to ensure compliance with applicable laws.
 
-[See Note.]
-
 ### Subd. 6. Grant administration.
 
 A granting agency shall diligently administer and monitor any grant it has entered into. A granting agency must report to the commissioner at any time at the commissioner's request on the status of any grant to which the agency is a party.
@@ -3192,8 +3462,6 @@ Notwithstanding subdivision 5, paragraph (a), clause (2), or section 16C.05, sub
 
 (3) include a written performance evaluation of the work done under the grant. The evaluation must include an appraisal of the grantee's timeliness, quality, and overall performance in meeting the terms and objectives of the grant. Grantees may request copies of evaluations prepared under this subdivision and may respond in writing. Grantee responses must be maintained with the grant file.
 
-[See Note.]
-
 ### Subd. 13. Limitations on actions.
 
 No action may be maintained by a grantee against an employee or agency who discloses information about a current or former grantee under subdivision 12, unless the grantee demonstrates by clear and convincing evidence that:
@@ -3211,10 +3479,6 @@ Unless amounts are otherwise appropriated for administrative costs, a state agen
 ### History:
 
 2007 c 148 art 2 s 23 ; 2012 c 264 art 5 s 1 ,2; 2014 c 187 s 1 ,2; 2015 c 77 art 2 s 10 ,11; 2023 c 62 art 7 s 5 -10; 2023 c 69 s 9
-
-NOTE: The amendment to subdivision 5 by Laws 2023, chapter 62, article 7, section 5, is effective April 1, 2024, and applies to grants issued on or after that date. Laws 2023, chapter 62, article 7, section 5, the effective date.
-
-NOTE: Subdivision 12, as added by Laws 2023, chapter 62, article 7, section 8, is effective April 1, 2024, and applies to grants issued on or after that date. Laws 2023, chapter 62, article 7, section 8, the effective date.
 
 ## 16B.981 FINANCIAL REVIEW OF GRANT AND BUSINESS SUBSIDY RECIPIENTS.
 
@@ -3269,8 +3533,6 @@ Notwithstanding any other law, an agency may not require an Indian Tribe or band
 ### History:
 
 2023 c 62 art 7 s 11
-
-NOTE: This section, as added by Laws 2023, chapter 62, article 7, section 11, is effective January 15, 2024. Laws 2023, chapter 62, article 7, section 11, the effective date.
 
 16B.99 MS 2010 [Renumbered 16E.30 ]
 
