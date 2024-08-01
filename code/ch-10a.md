@@ -78,7 +78,7 @@ CAMPAIGN FINANCE; ORGANIZATION AND REPORTING
 
 10A.201 | ELECTIONEERING COMMUNICATIONS; DEFINITIONS.
 
-10A.202 | ELECTIONEERING COMMUNICATION; REPORTING REQUIREMENTS.
+10A.202 | ELECTIONEERING COMMUNICATIONS; REPORTING REQUIREMENTS.
 
 10A.21 | [Repealed, 1997 c 202 art 2 s 64 ]
 
@@ -226,13 +226,9 @@ For the purposes of this chapter, the terms defined in this section have the mea
 
 "Ballot question" means a question or proposition that is placed on the ballot and that may be voted on by:
 
-(1) all voters of the state;
+(1) all voters of the state; or
 
-(2) all voters of Hennepin County;
-
-(3) all voters of any home rule charter city or statutory city located wholly within Hennepin County and having a population of 75,000 or more; or
-
-(4) all voters of Special School District No. 1.
+(2) all voters of a county, city, school district, township, or special district.
 
 "Promoting or defeating a ballot question" includes activities, other than lobbying activities, related to qualifying the question for placement on the ballot.
 
@@ -298,13 +294,7 @@ Except as provided in clause (1), "expenditure" includes the dollar value of a d
 
 ### Subd. 10d. Local candidate.
 
-"Local candidate" means an individual who seeks nomination or election to:
-
-(1) any county office in Hennepin County;
-
-(2) any city office in any home rule charter city or statutory city located wholly within Hennepin County and having a population of 75,000 or more; or
-
-(3) the school board in Special School District No. 1.
+"Local candidate" means an individual who seeks nomination or election to a county, city, school district, township, or special district office.
 
 ### Subd. 11. Contribution.
 
@@ -349,6 +339,14 @@ Except as provided in clause (1), "expenditure" includes the dollar value of a d
 (i) the electoral portion of the communication is unmistakable, unambiguous, and suggestive of only one meaning; and
 
 (ii) reasonable minds could not differ as to whether the communication encourages actions to elect or defeat one or more clearly identified candidates or encourages some other kind of action.
+
+### Subd. 16b. Employee of a political subdivision.
+
+"Employee of a political subdivision" includes an individual hired or appointed by the political subdivision. An individual is also an employee of a political subdivision if the individual is:
+
+(1) hired to provide the political subdivision services as a consultant or independent contractor; or
+
+(2) employed by a business that has contracted with the political subdivision to provide legal counsel, professional services, or policy recommendations to the political subdivision.
 
 ### Subd. 17. Financial institution.
 
@@ -408,11 +406,11 @@ Except as provided in clause (1), "expenditure" includes the dollar value of a d
 
 (1) engaged for pay or other consideration of more than $3,000 from all sources in any year:
 
-(i) for the purpose of attempting to influence legislative or administrative action, or the official action of a political subdivision, by communicating or urging others to communicate with public or local officials; or
+(i) for the purpose of attempting to influence legislative or administrative action, or the official action of a political subdivision, by communicating with public or local officials; or
 
 (ii) from a business whose primary source of revenue is derived from facilitating government relations or government affairs services if the individual's job duties include offering direct or indirect consulting or advice that helps the business provide those services to clients; or
 
-(2) who spends more than $3,000 of the individual's personal funds, not including the individual's own traveling expenses and membership dues, in any year for the purpose of attempting to influence legislative or administrative action, or the official action of a political subdivision, by communicating or urging others to communicate with public or local officials.
+(2) who spends more than $3,000 of the individual's personal funds, not including the individual's own traveling expenses and membership dues, in any year for the purpose of attempting to influence legislative or administrative action, or the official action of a political subdivision, by communicating with public or local officials.
 
 (b) "Lobbyist" does not include:
 
@@ -430,9 +428,11 @@ Except as provided in clause (1), "expenditure" includes the dollar value of a d
 
 (7) a news medium or its employees or agents while engaged in the publishing or broadcasting of news items, editorial comments, or paid advertisements which directly or indirectly urge official action;
 
-(8) a paid expert witness whose testimony is requested by the body before which the witness is appearing, but only to the extent of preparing or delivering testimony; or
+(8) a paid expert witness whose testimony is requested by the body before which the witness is appearing, but only to the extent of preparing or delivering testimony;
 
-(9) a party or the party's representative appearing to present a claim to the legislature and communicating to legislators only by the filing of a claim form and supporting documents and by appearing at public hearings on the claim.
+(9) a party or the party's representative appearing to present a claim to the legislature and communicating to legislators only by the filing of a claim form and supporting documents and by appearing at public hearings on the claim; or
+
+(10) an individual providing information or advice to members of a collective bargaining unit when the unit is actively engaged in the collective bargaining process with a state agency or a political subdivision.
 
 (c) An individual who volunteers personal time to work without pay or other consideration on a lobbying campaign, and who does not spend more than the limit in paragraph (a), clause (2), need not register as a lobbyist.
 
@@ -562,9 +562,9 @@ A prima facie determination is a determination that a complaint filed under sect
 
 "Principal" means an individual or association that:
 
-(1) spends more than $500 in the aggregate in any calendar year to engage a lobbyist, compensate a lobbyist, or authorize the expenditure of money by a lobbyist; or
+(1) spends more than $3,000 in the aggregate in any calendar year to engage a lobbyist, compensate a lobbyist, or authorize the expenditure of money by a lobbyist; or
 
-(2) is not included in clause (1) and spends a total of at least $50,000 in any calendar year on efforts to influence legislative action, administrative action, or the official action of metropolitan governmental units, as described in section 10A.04, subdivision 6 .
+(2) spends a total of at least $50,000 in any calendar year to influence legislative action, administrative action, or the official action of political subdivisions, as described in section 10A.04, subdivision 6 .
 
 ### Subd. 34. Principal campaign committee.
 
@@ -658,7 +658,7 @@ A prima facie determination is a determination that a complaint filed under sect
 
 ### History:
 
-1974 c 470 s 1 ; 1975 c 271 s 6 ; 1976 c 307 s 1 -4; 1978 c 463 s 1 -18; 1979 c 59 s 1 -3; 1980 c 509 s 1 ; 1980 c 587 art 2 s 1 -7; 1980 c 607 art 14 s 45 subd 1; art 17 s 1-8; 1980 c 614 s 40 ; 1980 c 615 s 60 ; 1981 c 29 art 7 s 1 ; 1981 c 346 s 1 ; 1981 c 356 s 248 ; 1982 c 424 s 130 ; 1983 c 247 s 5 ,6; 1983 c 258 s 10 ; 1983 c 289 s 114 subd 1; 1984 c 619 s 11 ; 1984 c 640 s 32 ; 1984 c 654 art 3 s 13 ; 1984 c 655 art 1 s 92 ; 1Sp1985 c 14 art 9 s 75 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 2 ; 1987 c 186 s 15 ; 1988 c 686 art 1 s 40 ; 1989 c 209 art 1 s 1 ,2; 1989 c 334 art 6 s 1 ; 1990 c 562 art 8 s 2 ; 1990 c 608 art 1 s 1 -5; art 3 s 1-3; 1991 c 233 s 109 ; 1991 c 322 s 19 ; 1991 c 349 s 1 ,2; 1993 c 13 art 1 s 1 ; 1993 c 318 art 2 s 1 -4; 1994 c 483 s 1 ; 1994 c 628 art 3 s 2 ; 1995 c 189 s 8 ; 1995 c 202 art 1 s 25 ; 1996 c 277 s 1 ; 1997 c 129 art 2 s 15 ; 1997 c 202 art 2 s 63 ; 1998 c 254 art 2 s 3 ; 1999 c 220 s 1 ,50; 2000 c 260 s 2 ,3; 2002 c 363 s 1 ; 1Sp2003 c 1 art 2 s 18 ; 2004 c 206 s 52 ; 2005 c 156 art 5 s 1 ; art 6 s 1,2; 2006 c 242 s 11 ; 2006 c 243 s 1 ; 2006 c 257 s 1 ; 2007 c 57 art 1 s 10 ; 2008 c 290 s 2 ; 2008 c 295 s 1 ,2; 2008 c 300 s 1,51 ; 2008 c 368 art 2 s 1 ; 2009 c 172 art 1 s 8 ; 2010 c 327 s 1 -4; 2010 c 397 s 1 -3; 1Sp2011 c 6 art 2 s 12 ; 2012 c 299 art 1 s 4 ; 2013 c 137 art 3 s 7 ; 2013 c 138 art 1 s 1 -10; art 2 s 1; art 3 s 1; 2014 c 185 s 1 ; 2014 c 275 art 1 s 1 ; 2014 c 309 s 1 -3; 2015 c 73 s 26 ; 2017 c 40 art 1 s 1 ; 1Sp2017 c 4 art 3 s 1 ,2; 2018 c 119 s 1 -4; 2018 c 214 art 5 s 8 ; 2021 c 31 art 4 s 1 -13; 1Sp2021 c 14 art 11 s 6 ; 2023 c 34 art 3 s 1 ; 2023 c 62 art 5 s 1 -10
+1974 c 470 s 1 ; 1975 c 271 s 6 ; 1976 c 307 s 1 -4; 1978 c 463 s 1 -18; 1979 c 59 s 1 -3; 1980 c 509 s 1 ; 1980 c 587 art 2 s 1 -7; 1980 c 607 art 14 s 45 subd 1; art 17 s 1-8; 1980 c 614 s 40 ; 1980 c 615 s 60 ; 1981 c 29 art 7 s 1 ; 1981 c 346 s 1 ; 1981 c 356 s 248 ; 1982 c 424 s 130 ; 1983 c 247 s 5 ,6; 1983 c 258 s 10 ; 1983 c 289 s 114 subd 1; 1984 c 619 s 11 ; 1984 c 640 s 32 ; 1984 c 654 art 3 s 13 ; 1984 c 655 art 1 s 92 ; 1Sp1985 c 14 art 9 s 75 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 2 ; 1987 c 186 s 15 ; 1988 c 686 art 1 s 40 ; 1989 c 209 art 1 s 1 ,2; 1989 c 334 art 6 s 1 ; 1990 c 562 art 8 s 2 ; 1990 c 608 art 1 s 1 -5; art 3 s 1-3; 1991 c 233 s 109 ; 1991 c 322 s 19 ; 1991 c 349 s 1 ,2; 1993 c 13 art 1 s 1 ; 1993 c 318 art 2 s 1 -4; 1994 c 483 s 1 ; 1994 c 628 art 3 s 2 ; 1995 c 189 s 8 ; 1995 c 202 art 1 s 25 ; 1996 c 277 s 1 ; 1997 c 129 art 2 s 15 ; 1997 c 202 art 2 s 63 ; 1998 c 254 art 2 s 3 ; 1999 c 220 s 1 ,50; 2000 c 260 s 2 ,3; 2002 c 363 s 1 ; 1Sp2003 c 1 art 2 s 18 ; 2004 c 206 s 52 ; 2005 c 156 art 5 s 1 ; art 6 s 1,2; 2006 c 242 s 11 ; 2006 c 243 s 1 ; 2006 c 257 s 1 ; 2007 c 57 art 1 s 10 ; 2008 c 290 s 2 ; 2008 c 295 s 1 ,2; 2008 c 300 s 1,51 ; 2008 c 368 art 2 s 1 ; 2009 c 172 art 1 s 8 ; 2010 c 327 s 1 -4; 2010 c 397 s 1 -3; 1Sp2011 c 6 art 2 s 12 ; 2012 c 299 art 1 s 4 ; 2013 c 137 art 3 s 7 ; 2013 c 138 art 1 s 1 -10; art 2 s 1; art 3 s 1; 2014 c 185 s 1 ; 2014 c 275 art 1 s 1 ; 2014 c 309 s 1 -3; 2015 c 73 s 26 ; 2017 c 40 art 1 s 1 ; 1Sp2017 c 4 art 3 s 1 ,2; 2018 c 119 s 1 -4; 2018 c 214 art 5 s 8 ; 2021 c 31 art 4 s 1 -13; 1Sp2021 c 14 art 11 s 6 ; 2023 c 34 art 3 s 1 ; 2023 c 62 art 5 s 1 -10; 2024 c 112 art 4 s 1 -5
 
 ## 10A.02 CAMPAIGN FINANCE AND PUBLIC DISCLOSURE BOARD.
 
@@ -1116,7 +1116,7 @@ If a lobbyist or principal fails to file a report required by this section by th
 
 (a) A principal must report to the board as required in this subdivision by March 15 for the preceding calendar year.
 
-(b) The principal must report the total amount, rounded to the nearest $9,000, spent by the principal during the preceding calendar year on each type of lobbying listed below:
+(b) The principal must report the total amount, rounded to the nearest $5,000, spent by the principal during the preceding calendar year on each type of lobbying listed below:
 
 (1) lobbying to influence legislative action;
 
@@ -1130,7 +1130,7 @@ If a lobbyist or principal fails to file a report required by this section by th
 
 (1) the portion of all direct payments for compensation and benefits paid by the principal to lobbyists in this state for that type of lobbying;
 
-(2) the portion of all expenditures for advertising, mailing, research, consulting, surveys, expert testimony, studies, reports, analysis, compilation and dissemination of information, social media and public relations campaigns, and legal counsel used to support that type of lobbying in this state; and
+(2) the portion of all expenditures for advertising, mailing, research, consulting, surveys, expert testimony, studies, reports, analysis, compilation and dissemination of information, communications and staff costs used for the purpose of urging members of the public to contact public or local officials to influence official actions, social media and public relations campaigns, and legal counsel used to support that type of lobbying in this state; and
 
 (3) a reasonable good faith estimate of the portion of all salaries and administrative overhead expenses attributable to activities of the principal for that type of lobbying in this state.
 
@@ -1162,7 +1162,7 @@ Clauses (1) to (6) apply when a single individual, association, political subdiv
 
 ### History:
 
-1974 c 470 s 4 ; 1975 c 271 s 6 ; 1976 c 307 s 9 ,10; 1978 c 463 s 30 -32; 1984 c 654 art 2 s 37 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 3 ; 1990 c 608 art 1 s 7 -11; 1993 c 318 art 2 s 5 ; 1994 c 377 s 2 ; 1999 c 220 s 5 ,50; 2002 c 363 s 6 -8; 1Sp2003 c 1 art 2 s 22 -27; 1Sp2003 c 23 s 10 ; 2005 c 10 art 1 s 2 ; 2010 c 327 s 6 ; 2012 c 251 s 1 ; 2013 c 138 art 3 s 3 ; 1Sp2017 c 4 art 3 s 4 ; 2023 c 62 art 5 s 15 -18
+1974 c 470 s 4 ; 1975 c 271 s 6 ; 1976 c 307 s 9 ,10; 1978 c 463 s 30 -32; 1984 c 654 art 2 s 37 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 3 ; 1990 c 608 art 1 s 7 -11; 1993 c 318 art 2 s 5 ; 1994 c 377 s 2 ; 1999 c 220 s 5 ,50; 2002 c 363 s 6 -8; 1Sp2003 c 1 art 2 s 22 -27; 1Sp2003 c 23 s 10 ; 2005 c 10 art 1 s 2 ; 2010 c 327 s 6 ; 2012 c 251 s 1 ; 2013 c 138 art 3 s 3 ; 1Sp2017 c 4 art 3 s 4 ; 2023 c 62 art 5 s 15 -18; 2024 c 112 art 4 s 6
 
 ## 10A.05 LOBBYIST REPORT.
 
@@ -2136,13 +2136,13 @@ A report filed under this section is nonpublic data until 8:00 a.m. on the day f
 
 (2) a report covering the calendar year through May 31, which is due June 14;
 
-(3) a pre-primary-election report due 15 days before the local primary election date specified in section 205.065 ;
+(3) a July report due 15 days before the local primary election date specified in section 205.065 ;
 
 (4) a pre-general-election report due 42 days before the local general election; and
 
 (5) a pre-general-election report due ten days before a local general election.
 
-The reporting obligations in this paragraph begin with the first report due after the reporting period in which the entity reaches the spending threshold specified in paragraph (a). The pre-primary report required under clause (3) is required for all entities required to report under paragraph (a), regardless of whether the candidate or issue is on the primary ballot or a primary is not conducted.
+The reporting obligations in this paragraph begin with the first report due after the reporting period in which the entity reaches the spending threshold specified in paragraph (a). The July report required under clause (3) is required for all entities required to report under paragraph (a), regardless of whether the candidate or issue is on the primary ballot or a primary is not conducted.
 
 ### Subd. 3. Contents of report.
 
@@ -2256,15 +2256,15 @@ An individual or association seeking an exemption under subdivision 8 must submi
 
 ### Subd. 12. Failure to file; late fees; penalty.
 
-(a) If an individual or association fails to file a report required by this section or section 10A.202 , the board may impose a late filing fee as provided in this subdivision.
+(a) If an individual or association fails to file a report required by this section or section 10A.202 , the board may impose a late filing fee and a civil penalty as provided in this subdivision.
 
-(b) If an individual or association fails to file a report required by this section that is due January 31, the board may impose a late filing fee of $25 per day, not to exceed $1,000, commencing the day after the report was due.
+(b) If a candidate, political committee, political fund, principal campaign committee, or party unit fails to file a report required by this section that is due January 31, the board may impose a late filing fee of $25 per day, not to exceed $1,000, commencing the day after the report was due.
 
-(c) If an individual or association fails to file a report required by subdivision 2, 2a, or 5, or by section 10A.202 , the board may impose a late filing fee of $50 per day, not to exceed $1,000, commencing on the day after the date the statement was due, provided that if the total receipts received during the reporting period or total expenditure reportable under section 10A.202 exceeds $25,000, then the board may impose a late filing fee of up to two percent of the amount that should have been reported, per day, commencing on the day after the report was due, not to exceed 100 percent of the amount that should have been reported.
+(c) Except for reports governed by paragraph (b), if an individual, political committee, political fund, principal campaign committee, party unit, or association fails to file a report required by subdivision 2, 2a, or 5, or by section 10A.202 , the board may impose a late filing fee of $50 per day, not to exceed $1,000, commencing on the day after the date the statement was due. If the total expenditures or disbursements that occurred during the reporting period exceeds $25,000, then the board may also impose a late filing fee of up to two percent of the expenditures or disbursements that should have been reported, per day, commencing on the day after the report was due, not to exceed 100 percent of the amount that should have been reported.
 
-(d) If an individual or association has been assessed a late filing fee under this subdivision during the prior four years, the board may impose a late filing fee of up to twice the amount otherwise authorized by this subdivision.
+(d) If an individual, political committee, political fund, principal campaign committee, party unit, or association has been assessed a late filing fee or civil penalty under this subdivision during the prior four years, the board may impose a late filing fee, a civil penalty, or both of up to twice the amount otherwise authorized by this subdivision. If an individual, political committee, political fund, principal campaign committee, party unit, or association has been assessed a late filing fee under this subdivision more than two times during the prior four years, the board may impose a late filing fee of up to three times the amount otherwise authorized by this subdivision.
 
-(e) Within ten business days after the report was due or receipt by the board of information disclosing the potential failure to file a report required by this section, the board must send notice by certified mail that the individual or association may be subject to a civil penalty for failure to file the report. An individual who fails to file the report within seven days after the certified mail notice was sent by the board is subject to a civil penalty imposed by the board of up to $1,000 in addition to the late filing fees imposed by this subdivision.
+(e) Within ten business days after the report was due or receipt by the board of information disclosing the potential failure to file a report required by this section, the board must send notice by certified mail that the individual or association may be subject to a civil penalty for failure to file the report. An individual who fails to file the report within seven days after the certified mail notice was sent by the board is subject to a civil penalty imposed by the board of up to $2,000 in addition to the late filing fees imposed by this subdivision.
 
 ### Subd. 13. Third-party reimbursement.
 
@@ -2280,7 +2280,7 @@ A candidate whose opponent does not timely file the report due 15 days before th
 
 ### History:
 
-1974 c 470 s 20 ; 1975 c 271 s 6 ; 1976 c 307 s 14 -18; 1977 c 346 s 1 ; 1978 c 463 s 51 -59; 1978 c 793 s 37 ; 1979 c 59 s 5 ; 1980 c 587 art 2 s 9 ,10; 1980 c 607 art 17 s 10 ,11; 1985 c 40 s 1 ; 1986 c 444 ; 1987 c 214 s 3 ,4; 1990 c 608 art 3 s 5 -7; 1991 c 349 s 11 ,12; 1993 c 318 art 2 s 15 -18; 1996 c 459 s 1 ; 1997 c 202 art 2 s 7 ; 1999 c 220 s 23 ,50; 2002 c 363 s 20 -22; 2005 c 156 art 6 s 6 ; 2008 c 295 s 5 ; 2010 c 327 s 14 -18; 2010 c 397 s 7 -9; 2013 c 138 art 1 s 28 -34; art 3 s 5,6; 2014 c 309 s 18 ,19; 2015 c 73 s 10 -12; 2017 c 40 art 1 s 2 ; 1Sp2017 c 4 art 3 s 10 ; 2018 c 119 s 26 ; 2021 c 31 art 4 s 25 -28; 2023 c 62 art 5 s 32 -34
+1974 c 470 s 20 ; 1975 c 271 s 6 ; 1976 c 307 s 14 -18; 1977 c 346 s 1 ; 1978 c 463 s 51 -59; 1978 c 793 s 37 ; 1979 c 59 s 5 ; 1980 c 587 art 2 s 9 ,10; 1980 c 607 art 17 s 10 ,11; 1985 c 40 s 1 ; 1986 c 444 ; 1987 c 214 s 3 ,4; 1990 c 608 art 3 s 5 -7; 1991 c 349 s 11 ,12; 1993 c 318 art 2 s 15 -18; 1996 c 459 s 1 ; 1997 c 202 art 2 s 7 ; 1999 c 220 s 23 ,50; 2002 c 363 s 20 -22; 2005 c 156 art 6 s 6 ; 2008 c 295 s 5 ; 2010 c 327 s 14 -18; 2010 c 397 s 7 -9; 2013 c 138 art 1 s 28 -34; art 3 s 5,6; 2014 c 309 s 18 ,19; 2015 c 73 s 10 -12; 2017 c 40 art 1 s 2 ; 1Sp2017 c 4 art 3 s 10 ; 2018 c 119 s 26 ; 2021 c 31 art 4 s 25 -28; 2023 c 62 art 5 s 32 -34; 2024 c 112 art 4 s 7 ,8
 
 ## 10A.201 ELECTIONEERING COMMUNICATIONS; DEFINITIONS.
 
@@ -2292,9 +2292,9 @@ The terms defined in this section apply to this section and to section 10A.202 .
 
 "Broadcast, cable, or satellite communication" means a communication that is publicly distributed by a television station, radio station, cable television system, or satellite system.
 
-### Subd. 3. Can be received by 10,000 or more individuals.
+### Subd. 3. Targeted to the relevant electorate.
 
-(a) "Can be received by 10,000 or more individuals" means:
+(a) "Targeted to the relevant electorate" means that a communication can be received in the district the candidate seeks to represent, in the case of a candidate for representative, senator, or other office represented by district; or in the entire state, if the candidate seeks a statewide office, as follows:
 
 (1) in the case of a communication transmitted by an FM radio broadcast station or network, where the district lies entirely within the station's or network's protected or primary service contour, that the population of the district is 10,000 or more;
 
@@ -2312,13 +2312,23 @@ The terms defined in this section apply to this section and to section 10A.202 .
 
 (ii) that the population of the part of the district lying within the station's or network's broadcast contour, when combined with the viewership of that television station or network by cable and satellite subscribers within the district lying outside the broadcast contour, is 10,000 or more;
 
-(7) in the case of a communication appearing exclusively on a cable or satellite television system, but not on a broadcast station or network, that the viewership of the cable system or satellite system lying within a district is 10,000 or more; or
+(7) in the case of a communication appearing exclusively on a cable or satellite television system, but not on a broadcast station or network, that the viewership of the cable system or satellite system lying within a district is 10,000 or more;
 
-(8) in the case of a communication appearing on a cable television network, that the total cable and satellite viewership within a district is 10,000 or more.
+(8) in the case of a communication appearing on a cable television network, that the total cable and satellite viewership within a district is 10,000 or more; or
+
+(9) in the case of a communication disseminated by telephone, in a digital format online, or by other electronic means that:
+
+(i) the communication is capable of generating 2,500 or more contacts within a district at any time during the electioneering communication period identified in subdivision 6, paragraph (a), clause (2), in which it is disseminated; or
+
+(ii) if multiple communications are disseminated by the same person, the communications:
+
+(A) refer to the same candidate; and
+
+(B) are capable of generating 2,500 or more contacts within a district, in aggregate, at any time during the electioneering communication period identified in subdivision 6, paragraph (a), clause (2), in which they are disseminated.
 
 (b) Cable or satellite television viewership is determined by multiplying the number of subscribers within a district, or a part thereof, as appropriate, by the current average household size for Minnesota, as determined by the Bureau of the Census.
 
-(c) A determination that a communication can be received by 10,000 or more individuals based on the application of the formula in this section shall create a rebuttable presumption that may be overcome by demonstrating that:
+(c) A determination that a communication is targeted to the relevant electorate based on the application of the formula in this section shall create a rebuttable presumption that may be overcome by demonstrating that:
 
 (1) one or more cable or satellite systems did not carry the network on which the communication was publicly distributed at the time the communication was publicly distributed; and
 
@@ -2328,9 +2338,11 @@ The terms defined in this section apply to this section and to section 10A.202 .
 
 "Direct costs of producing or airing electioneering communications" means:
 
-(1) costs charged by a vendor, including studio rental time, staff salaries, costs of video or audio recording media, and talent; and
+(1) costs charged by a vendor, including studio rental time, staff salaries, costs of visual or audio media creation or recording, and talent;
 
-(2) the cost of airtime on broadcast, cable, or satellite radio and television stations, studio time, material costs, and the charges for a broker to purchase the airtime.
+(2) the cost of airtime on broadcast, cable, or satellite radio and television stations, studio time, material costs, and the charges for a broker to purchase the airtime; and
+
+(3) the cost to disseminate messages, to access any platform used to disseminate messages, or to promote messages on any platform used to disseminate messages by telephone, in a digital format online, or by other electronic means.
 
 ### Subd. 5. Disclosure date.
 
@@ -2342,25 +2354,29 @@ The terms defined in this section apply to this section and to section 10A.202 .
 
 ### Subd. 6. Electioneering communication.
 
-(a) "Electioneering communication" means any broadcast, cable, or satellite communication that:
+(a) "Electioneering communication" means any broadcast, cable, satellite, telephone, or digital communication that:
 
 (1) refers to a clearly identified candidate for state office;
 
-(2) is publicly distributed within 60 days before a general election for the office sought by the candidate; or within 30 days before a primary election, or a convention or caucus of a political party that has authority to nominate a candidate, for the office sought by the candidate, and the candidate referenced is seeking the nomination of that political party; and
+(2) is publicly distributed within 60 days before a general election for the office sought by the candidate, within 30 days before a primary election for the office sought by the candidate, or within 30 days before a convention of a political party unit that has authority to endorse a candidate for the office sought by the candidate; and
 
 (3) is targeted to the relevant electorate.
 
 (b) A communication is not an electioneering communication if it:
 
-(1) is publicly disseminated through a means of communication other than a broadcast, cable, or satellite television or radio station;
+(1) is publicly disseminated through a means of communication other than a broadcast, cable, satellite television, or radio station, by telephone, in a digital format online, or by other electronic means;
 
 (2) appears in a news story, commentary, or editorial distributed through the facilities of any broadcast, cable, or satellite television or radio station, unless such facilities are owned or controlled by any political party, political committee, or candidate, provided that a news story distributed through a broadcast, cable, or satellite television or radio station owned or controlled by any political party, political committee, or candidate is not an electioneering communication if the news story meets the requirements described in Code of Federal Regulations, title 11, section 100.132 (a) and (b);
 
 (3) constitutes an expenditure or independent expenditure, provided that the expenditure or independent expenditure is required to be reported under this chapter;
 
-(4) constitutes a candidate debate or forum, or that solely promotes such a debate or forum and is made by or on behalf of the person sponsoring the debate or forum; or
+(4) constitutes a candidate debate or forum, or that solely promotes such a debate or forum and is made by or on behalf of the person sponsoring the debate or forum;
 
-(5) is paid for by a candidate.
+(5) is paid for by a candidate;
+
+(6) is a noncommercial solicitation for the purposes of opinion research, including but not limited to opinion research designed for understanding the impact of exposure to political messages and content, provided that the solicitation is not designed to influence respondents' views by presenting biased or manipulative content under the guise of it being an opinion poll, survey, or other form of scientific data collection; or
+
+(7) is a communication disseminated by telephone, in a digital format online, or by other electronic means that the recipient has affirmatively and voluntarily consented to receive from the sender.
 
 ### Subd. 7. Identification.
 
@@ -2372,29 +2388,25 @@ The terms defined in this section apply to this section and to section 10A.202 .
 
 ### Subd. 9. Publicly distributed.
 
-"Publicly distributed" means aired, broadcast, cablecast, or otherwise disseminated through the facilities of a television station, radio station, cable television system, or satellite system.
+"Publicly distributed" means aired, broadcast, cablecast, or otherwise disseminated through the facilities of a television station, radio station, cable television system, or satellite system, or disseminated to a recipient by telephone, in a digital format online, or by other electronic means.
 
 ### Subd. 10. Refers to a clearly identified candidate.
 
 "Refers to a clearly identified candidate" means that the candidate's name, nickname, photograph, or drawing appears, or the identity of the candidate is otherwise apparent through an unambiguous reference such as "the governor," "your legislator," or "the incumbent," or through an unambiguous reference to the candidate's status as a candidate such as "the [political party] gubernatorial nominee" or "the [political party] candidate for senate."
 
-### Subd. 11. Targeted to the relevant electorate.
+### Subd. 11.
 
-"Targeted to the relevant electorate" means the communication can be received by 10,000 or more individuals:
-
-(1) in the district the candidate seeks to represent, in the case of a candidate for representative, senator, or other office represented by district; or
-
-(2) in the entire state, if the candidate seeks a statewide office.
+MS 2023 Supp [Repealed, 2024 c 112 art 4 s 28 ]
 
 ### History:
 
-2023 c 62 art 5 s 35
+2023 c 62 art 5 s 35 ; 2024 c 112 art 4 s 9 -12
 
-## 10A.202 ELECTIONEERING COMMUNICATION; REPORTING REQUIREMENTS.
+## 10A.202 ELECTIONEERING COMMUNICATIONS; REPORTING REQUIREMENTS.
 
 ### Subdivision 1. Reports required.
 
-Any person who has made an electioneering communication, as defined in section 10A.201 , aggregating in excess of $10,000 during any calendar year shall file a statement with the board no later than 11:59 p.m. on the day following the disclosure date. The statement shall be filed under penalty of perjury, and must contain the information set forth in subdivision 2. Political committees that make a communication described in section 10A.201 must report the communication as a campaign expenditure or independent expenditure as otherwise provided by this chapter and are not required to file a report under this section.
+Any person who has made an electioneering communication, as defined in section 10A.201 , aggregating in excess of $10,000 during any calendar year shall file a statement with the board no later than 11:59 p.m. on the day following the disclosure date. The statement shall be filed under penalty of perjury, and must contain the information set forth in subdivision 2. Political committees, political funds, and political party units that make a communication described in section 10A.201 must report the communication as a campaign expenditure or independent expenditure as otherwise provided by this chapter and are not required to file a report under this section.
 
 ### Subd. 2. Content of report.
 
@@ -2432,7 +2444,7 @@ A person who fails to file a report required by this section is subject to the l
 
 ### History:
 
-2023 c 62 art 5 s 36
+2023 c 62 art 5 s 36 ; 2024 c 112 art 4 s 13
 
 10A.21 [Repealed, 1997 c 202 art 2 s 64 ]
 
@@ -2590,7 +2602,7 @@ The expenditure limits imposed by this section apply only to a candidate who has
 
 (4) for state senator, $109,100 in the election segment and $32,800 in a nonelection segment;
 
-(5) for state representative, $72,700 in the election segment.
+(5) for state representative, $80,300 in the election segment.
 
 (b) In addition to the amount in paragraph (a), clause (1), a candidate for endorsement for the office of lieutenant governor at the convention of a political party may make campaign expenditures and approved expenditures of five percent of that amount to seek endorsement.
 
@@ -2756,9 +2768,11 @@ A candidate must not permit the candidate's principal campaign committee to acce
 
 [Repealed by amendment, 1999 c 220 s 34 ]
 
-### Subd. 8. Excess loans prohibited.
+### Subd. 8. Excess loans prohibited; limitation on interest.
 
-A candidate must not permit the candidate's principal campaign committee to accept a loan from other than a financial institution for an amount in excess of the contribution limits imposed by this section. A candidate must not permit the candidate's principal campaign committee to accept a loan from a financial institution for which the financial institution may hold an endorser of the loan liable to pay an amount in excess of the amount that the endorser may contribute to that candidate.
+(a) A candidate must not permit the candidate's principal campaign committee to accept a loan from other than a financial institution for an amount in excess of the contribution limits imposed by this section. A candidate must not permit the candidate's principal campaign committee to accept a loan from a financial institution for which the financial institution may hold an endorser of the loan liable to pay an amount in excess of the amount that the endorser may contribute to that candidate.
+
+(b) A candidate's principal campaign committee must not accept a loan from the candidate if the terms of the loan require the candidate's principal campaign committee to pay interest to the candidate.
 
 ### Subd. 9. Contributions to and from other candidates.
 
@@ -2850,15 +2864,17 @@ Contribution limits apply independently for election segments, nonelection segme
 
 ### Subd. 17. Penalty.
 
-(a) An association that makes a contribution under subdivision 15 and fails to provide the required statement within the time specified is subject to a civil penalty of up to four times the amount of the contribution, but not to exceed $25,000, except when the violation was intentional.
+(a) An association that makes a contribution under subdivision 15 and fails to provide the required statement within the time specified is subject to a late filing fee of $100 a day not to exceed $1,000, commencing the day after the statement was due. The board must send notice by certified mail that the individual or association may be subject to a civil penalty for failure to file the statement. An association that fails to provide the required statement within seven days after the certified mail notice was sent by the board is subject to a civil penalty of up to four times the amount of the contribution, but not to exceed $25,000.
 
-(b) An independent expenditure political committee or an independent expenditure political fund that files a report without including the statement required under subdivision 15 is subject to a civil penalty of up to four times the amount of the contribution for which disclosure was not filed, but not to exceed $25,000, except when the violation was intentional.
+(b) An independent expenditure political committee or an independent expenditure political fund that files a report without including the statement required under subdivision 15 is subject to a late filing fee of $100 a day not to exceed $1,000, commencing the day after the report was due. The board must send notice by certified mail that the independent expenditure political committee or independent expenditure fund may be subject to a civil penalty for failure to file the statement. An association that fails to provide the required statement within seven days after the certified mail notice was sent by the board is subject to a civil penalty of up to four times the amount of the contribution for which disclosure was not filed, but not to exceed $25,000.
 
-(c) No other penalty provided in law may be imposed for conduct that is subject to a civil penalty under this section.
+(c) If an independent expenditure political committee or an independent expenditure political fund has been assessed a late filing fee under this subdivision during the prior four years, the board may impose a late filing fee of up to twice the amount otherwise authorized by this subdivision. If an independent expenditure political committee or an independent expenditure political fund has been assessed a late filing fee under this subdivision more than two times during the prior four years, the board may impose a late filing fee of up to three times the amount otherwise authorized by this subdivision.
+
+(d) No other penalty provided in law may be imposed for conduct that is subject to a civil penalty under this section.
 
 ### History:
 
-1974 c 470 s 22 ,27; 1975 c 271 s 6 ; 1976 c 307 s 24 ; 1978 c 463 s 62 -65,76-82; 1978 c 793 s 38 ; 1986 c 444 ; 1990 c 608 art 3 s 8 ,17,18; 1991 c 349 s 17 ; 1993 c 318 art 2 s 26 -31; 1Sp1993 c 3 s 2 ; 1996 c 305 art 1 s 1 ; 1999 c 220 s 34 ,50; 2002 c 363 s 26 -30; 2005 c 156 art 6 s 7 ; 2010 c 327 s 19 ; 2010 c 397 s 10 -13; 2013 c 138 art 1 s 44 -49; art 4 s 2; 2015 c 73 s 14 ,15; 1Sp2017 c 4 art 3 s 12 -14; 2018 c 119 s 28 ; 2021 c 31 art 4 s 29 ; 2023 c 34 art 3 s 2
+1974 c 470 s 22 ,27; 1975 c 271 s 6 ; 1976 c 307 s 24 ; 1978 c 463 s 62 -65,76-82; 1978 c 793 s 38 ; 1986 c 444 ; 1990 c 608 art 3 s 8 ,17,18; 1991 c 349 s 17 ; 1993 c 318 art 2 s 26 -31; 1Sp1993 c 3 s 2 ; 1996 c 305 art 1 s 1 ; 1999 c 220 s 34 ,50; 2002 c 363 s 26 -30; 2005 c 156 art 6 s 7 ; 2010 c 327 s 19 ; 2010 c 397 s 10 -13; 2013 c 138 art 1 s 44 -49; art 4 s 2; 2015 c 73 s 14 ,15; 1Sp2017 c 4 art 3 s 12 -14; 2018 c 119 s 28 ; 2021 c 31 art 4 s 29 ; 2023 c 34 art 3 s 2 ; 2024 c 112 art 4 s 14 ,15
 
 ## 10A.271 SALE OF GOODS AND SERVICES FOR FUNDRAISING PURPOSES.
 
@@ -3004,7 +3020,7 @@ An account is established in the special revenue fund of the state known as the 
 
 ### Subdivision 1. Designation.
 
-An individual resident of this state who files an income tax return or a renter and homeowner property tax refund return with the commissioner of revenue may designate on their original return that $5 be paid from the general fund of the state into the state elections campaign account. If a husband and wife file a joint return, each spouse may designate that $5 be paid. No individual is allowed to designate $5 more than once in any year. The taxpayer may designate that the amount be paid into the account of a political party or into the general account.
+An individual resident of this state who files an income tax return or a renter and homeowner property tax refund return with the commissioner of revenue may designate on their original return that $5 be paid from the general fund of the state into the state elections campaign account. If spouses file a joint return, each spouse may designate that $5 be paid. No individual is allowed to designate $5 more than once in any year. The taxpayer may designate that the amount be paid into the account of a political party or into the general account.
 
 ### Subd. 2.
 
@@ -3144,7 +3160,7 @@ For the purposes of this section, a write-in candidate is a candidate only upon 
 
 ### History:
 
-1974 c 470 s 31 ; 1975 c 271 s 6 ; 1976 c 307 s 26 -33; 1978 c 463 s 87 -95; 1980 c 587 art 3 s 4 -6; 1981 c 343 s 1 ; 1982 c 523 art 5 s 1 ; 1983 c 216 art 1 s 2 ; 1984 c 502 art 2 s 1 ,2; 1984 c 514 art 2 s 1 ; 1985 c 248 s 3 ; 1Sp1985 c 14 art 1 s 1 ,2; 1986 c 444 ; 1987 c 268 art 1 s 1 -3; 1988 c 686 art 1 s 42 ; 1Sp1989 c 1 art 10 s 1 ; 1990 c 480 art 5 s 1 ; 1991 c 199 art 2 s 1 ; 1991 c 349 s 19 ,20; 1992 c 513 art 3 s 20 ; 1993 c 13 art 2 s 1 ; 1993 c 318 art 2 s 33 -36; 1Sp1993 c 3 s 3 ,4; 1996 c 471 art 1 s 1 ; 1997 c 202 art 2 s 63 ; 1999 c 220 s 39 ,50; 2000 c 467 s 1 ; 1Sp2001 c 10 art 18 s 1 ,2; 2002 c 363 s 38 ; 2004 c 277 s 1 ; 2005 c 156 art 6 s 9 ,10; 2009 c 101 art 2 s 18 ; 2010 c 184 s 1 ; 2010 c 327 s 20 ; 2013 c 138 art 3 s 10 ; art 4 s 3,4; 1Sp2017 c 4 art 3 s 15 ; 2023 c 62 art 1 s 50
+1974 c 470 s 31 ; 1975 c 271 s 6 ; 1976 c 307 s 26 -33; 1978 c 463 s 87 -95; 1980 c 587 art 3 s 4 -6; 1981 c 343 s 1 ; 1982 c 523 art 5 s 1 ; 1983 c 216 art 1 s 2 ; 1984 c 502 art 2 s 1 ,2; 1984 c 514 art 2 s 1 ; 1985 c 248 s 3 ; 1Sp1985 c 14 art 1 s 1 ,2; 1986 c 444 ; 1987 c 268 art 1 s 1 -3; 1988 c 686 art 1 s 42 ; 1Sp1989 c 1 art 10 s 1 ; 1990 c 480 art 5 s 1 ; 1991 c 199 art 2 s 1 ; 1991 c 349 s 19 ,20; 1992 c 513 art 3 s 20 ; 1993 c 13 art 2 s 1 ; 1993 c 318 art 2 s 33 -36; 1Sp1993 c 3 s 3 ,4; 1996 c 471 art 1 s 1 ; 1997 c 202 art 2 s 63 ; 1999 c 220 s 39 ,50; 2000 c 467 s 1 ; 1Sp2001 c 10 art 18 s 1 ,2; 2002 c 363 s 38 ; 2004 c 277 s 1 ; 2005 c 156 art 6 s 9 ,10; 2009 c 101 art 2 s 18 ; 2010 c 184 s 1 ; 2010 c 327 s 20 ; 2013 c 138 art 3 s 10 ; art 4 s 3,4; 1Sp2017 c 4 art 3 s 15 ; 2023 c 62 art 1 s 50 ; 2024 c 101 art 3 s 2
 
 NOTE: The amendment to subdivision 4 by Laws 2023, chapter 62, article 1, section 50, is effective July 1, 2025. Laws 2023, chapter 62, article 1, section 50, the effective date.
 
