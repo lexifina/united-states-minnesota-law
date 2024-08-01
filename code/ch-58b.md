@@ -14,6 +14,8 @@ Section | Headnote
 
 58B.05 | LICENSE RENEWAL.
 
+58B.051 | REGISTRATION FOR LENDERS.
+
 58B.06 | DUTIES OF STUDENT LOAN SERVICERS.
 
 58B.07 | PROHIBITED CONDUCT.
@@ -122,7 +124,25 @@ For purposes of this chapter, the following terms have the meanings given them.
 
 ### Subd. 8. Student loan.
 
-"Student loan" means a government, commercial, or foundation loan for actual costs paid for tuition and reasonable education and living expenses.
+"Student loan" means a government, commercial, or foundation extension of credit for actual costs paid for tuition and reasonable education and living expenses.
+
+### Subd. 8a. Lender.
+
+"Lender" means an entity engaged in the business of securing, making, or extending student loans. Lender does not include, to the extent that state regulation is preempted by federal law:
+
+(1) a bank, savings banks, savings and loan association, or credit union;
+
+(2) a wholly owned subsidiary of a bank or credit union;
+
+(3) an operating subsidiary where each owner is wholly owned by the same bank or credit union;
+
+(4) the United States government, through Title IV of the Higher Education Act of 1965, as amended, and administered by the United States Department of Education;
+
+(5) an agency, instrumentality, or political subdivision of Minnesota;
+
+(6) a regulated lender organized under chapter 56, except that a regulated lender must file the annual report required for lenders under section 58B.03, subdivision 11 ; or
+
+(7) a person who is not in the business of making student loans and who makes no more than three student loans, with the person's own funds, during any 12-month period.
 
 ### Subd. 9. Student loan servicer.
 
@@ -130,7 +150,7 @@ For purposes of this chapter, the following terms have the meanings given them.
 
 ### History:
 
-1Sp2021 c 4 art 6 s 3
+1Sp2021 c 4 art 6 s 3 ; 2024 c 114 art 3 s 11 ,12
 
 ## 58B.03 LICENSING OF STUDENT LOAN SERVICERS.
 
@@ -214,9 +234,69 @@ Licenses issued under this chapter expire on December 31 of each year and are re
 
 Section 58A.04 , subdivision 2, applies to this chapter.
 
+### Subd. 10. Annual report.
+
+(a) Beginning March 15, 2025, a student loan lender that secures, makes, or extends student loans in Minnesota must report to the commissioner on the form the commissioner provides:
+
+(1) a list of all schools attended by borrowers who received a student loan from the student loan lender and resided within Minnesota at the time of the transaction and whose debt is still outstanding, including student loans used to refinance an existing debt;
+
+(2) the total outstanding dollar amount owed by borrowers residing in Minnesota who received student loans from the student loan lender;
+
+(3) the total number of student loans owed by borrowers residing in Minnesota who received student loans from the student loan lender;
+
+(4) the total outstanding dollar amount and number of student loans owed by borrowers who reside in Minnesota, associated with each school identified under clause (1);
+
+(5) the total dollar amount of student loans provided by the student loan lender to borrowers who resided in Minnesota in the prior calendar year;
+
+(6) the total outstanding dollar amount and number of student loans owed by borrowers who resided in Minnesota, associated with each school identified under clause (1), that were provided in the prior calendar year;
+
+(7) the rate of default for borrowers residing in Minnesota who obtained student loans from the student loan lender, if applicable;
+
+(8) the rate of default for borrowers residing in Minnesota who obtained student loans from the student loan lender associated with each school identified under clause (1), if applicable;
+
+(9) the range of initial interest rates for student loans provided by the student loan lender to borrowers who resided in Minnesota in the prior calendar year;
+
+(10) the total number of borrowers who received student loans identified under clause (9), and the percentage of borrowers who received each rate identified under clause (9);
+
+(11) the total dollar amount and number of student loans provided in the prior calendar year by the student loan lender to borrowers who resided in Minnesota at the time of the transaction and had a cosigner for the student loans;
+
+(12) the total dollar amount and number of student loans provided by the student loan lender to borrowers residing in Minnesota used to refinance a prior student loan or federal student loan in the prior calendar year;
+
+(13) the total dollar amount and number of student loans for which the student loan lender had sued to collect from a borrower residing in Minnesota in the prior calendar year;
+
+(14) a copy of any model promissory note, agreement, contract, or other instrument used by the student loan lender in the previous year to substantiate that a borrower owes a new debt to the student loan lender; and
+
+(15) any other information considered necessary by the commissioner to assess the total size and status of the student loan market and well-being of borrowers in Minnesota.
+
+(b) In addition to annual reports, the commissioner may require additional regular or special reports as the commissioner deems necessary to properly supervise student loan lenders under this chapter.
+
+(c) The commissioner of commerce must share data collected under this subdivision with the commissioner of higher education.
+
+### Subd. 11. Annual report from student loan servicers.
+
+(a) Beginning March 15, 2025, a student loan servicer that services student loans in Minnesota must report to the commissioner on the form the commissioner provides. The report must include:
+
+(1) a list of any outstanding student loans owed by borrowers who reside in Minnesota that are serviced by the student loan servicer;
+
+(2) the total outstanding dollar amount and number of student loans that are serviced by the student loan servicer and owed by borrowers who reside in Minnesota;
+
+(3) the total dollar amount and number of student loans owed by borrowers who resided in Minnesota that were serviced by the student loan servicer in the prior calendar year;
+
+(4) the rate of default for student loans owed by borrowers who reside in Minnesota that are serviced by the student loan servicer, if applicable;
+
+(5) the range of interest rates for student loans serviced by the student loan servicers to borrowers who resided in Minnesota in the prior calendar year;
+
+(6) the total outstanding dollar amount and number of student loans that were serviced by the student loan servicer and owed by borrowers residing in Minnesota to refinance a prior student loan or federal student loan; and
+
+(7) any other information considered necessary by the commissioner to assess the total size and status of the student loan market and well-being of borrowers in Minnesota.
+
+(b) In addition to annual reports, the commissioner may require additional regular or special reports as the commissioner deems necessary to properly supervise student loan servicers under this chapter.
+
+(c) The commissioner of commerce must share data collected under this subdivision with the commissioner of higher education.
+
 ### History:
 
-1Sp2021 c 4 art 6 s 4
+1Sp2021 c 4 art 6 s 4 ; 2024 c 114 art 3 s 13 ,14
 
 ## 58B.04 LICENSING MULTIPLE PLACES OF BUSINESS.
 
@@ -258,6 +338,36 @@ The following fees must be paid to the commissioner for a renewal license:
 
 1Sp2021 c 4 art 6 s 6
 
+## 58B.051 REGISTRATION FOR LENDERS.
+
+(a) Beginning January 1, 2025, a lender must register with the commissioner as a lender before providing services in Minnesota. A lender must not offer or make a student loan to a resident of Minnesota without first registering with the commissioner as provided in this section.
+
+(b) A registration application must include:
+
+(1) the lender's name;
+
+(2) the lender's address;
+
+(3) the names of all officers, directors, owners, or other persons in control of an applicant, as defined in section 58B.02, subdivision 6 ; and
+
+(4) any other information the commissioner requires by rule.
+
+(c) Registration issued or renewed expires December 31 of each year. A lender must renew the lender's registration on an annual basis.
+
+(d) The commissioner may adopt and enforce:
+
+(1) registration procedures for lenders, which may include using the Nationwide Multistate Licensing System and Registry;
+
+(2) nonrefundable registration fees for lenders, which may include fees for using the Nationwide Multistate Licensing System and Registry, to be paid directly by the lender;
+
+(3) procedures and nonrefundable fees to renew a lender's registration, which may include fees for the renewed use of Nationwide Multistate Licensing System and Registry, to be paid directly by the lender; and
+
+(4) alternate registration procedures and nonrefundable fees for postsecondary education institutions that offer student loans.
+
+### History:
+
+2024 c 121 art 4 s 2
+
 ## 58B.06 DUTIES OF STUDENT LOAN SERVICERS.
 
 ### Subdivision 1. Response requirements.
@@ -284,7 +394,7 @@ Upon receiving a written communication from a borrower, a student loan servicer 
 
 (a) If a borrower's student loan servicer changes pursuant to the sale, assignment, or transfer of the servicing, the original student loan servicer must:
 
-(1) require the new student loan servicer to honor all benefits that were made available, or which may have become available, to a borrower from the original student loan servicer; and
+(1) require the new student loan servicer to honor all benefits that were made available, or which may have become available, to a borrower from the original student loan servicer or are authorized under the student loan contract, including any benefits for which the student loan borrower has not yet qualified unless that benefit is no longer available under the federal or state laws and regulations; and
 
 (2) transfer to the new student loan servicer all information regarding the borrower, the account of the borrower, and the borrower's student loan, including but not limited to the repayment status of the student loan and the benefits described in clause (1).
 
@@ -296,7 +406,13 @@ Upon receiving a written communication from a borrower, a student loan servicer 
 
 ### Subd. 5. Income-driven repayment.
 
-A student loan servicer must evaluate a borrower for eligibility for an income-driven repayment program before placing a borrower in forbearance or default.
+(a) A student loan servicer must evaluate a borrower for eligibility for an income-driven repayment program before placing a borrower in forbearance or default.
+
+(b) A student loan servicer must provide the following information on the student loan servicer's website:
+
+(1) a description of any income-driven repayment programs available under the student loan contract or federal or state laws and regulations; and
+
+(2) information on the policies and procedures the student loan servicer implements to facilitate the evaluation of student loan income-driven repayment program requests, including accurate information regarding any options that may be available to the borrower through the promissory note or that may have been marketed to the borrower through marketing materials.
 
 ### Subd. 6. Records.
 
@@ -304,13 +420,13 @@ A student loan servicer must maintain adequate records of each student loan for 
 
 ### History:
 
-1Sp2021 c 4 art 6 s 7
+1Sp2021 c 4 art 6 s 7 ; 2024 c 114 art 3 s 15 ,16
 
 ## 58B.07 PROHIBITED CONDUCT.
 
 ### Subdivision 1. Misleading borrowers.
 
-A student loan servicer must not directly or indirectly attempt to mislead a borrower.
+A student loan servicer must not directly or indirectly employ any scheme, device, or artifice to attempt to defraud or mislead a borrower.
 
 ### Subd. 2. Misrepresentation.
 
@@ -318,7 +434,7 @@ A student loan servicer must not engage in any unfair or deceptive practice or m
 
 ### Subd. 3. Misapplication of payments.
 
-A student loan servicer must not knowingly or negligently misapply student loan payments.
+A student loan servicer must not knowingly or negligently misapply student loan payments to the outstanding balance of a student loan.
 
 ### Subd. 4. Inaccurate information.
 
@@ -340,17 +456,45 @@ A student loan servicer must not knowingly or negligently make any false stateme
 
 A student loan servicer must not violate any other federal, state, or local laws, including those related to fraudulent, coercive, or dishonest practices.
 
-### Subd. 9. Incorrect information regarding student loan forgiveness.
+### Subd. 9. Incorrect information regarding student loans.
 
-A student loan servicer must not misrepresent the availability of student loan forgiveness for which the servicer has reason to know the borrower is eligible. This includes but is not limited to student loan forgiveness programs specific to military borrowers, borrowers working in public service, or borrowers with disabilities.
+(a) A student loan servicer must not misrepresent the availability of student loan forgiveness for which the servicer has reason to know the borrower is eligible. This includes but is not limited to student loan forgiveness programs specific to military borrowers, borrowers working in public service, or borrowers with disabilities.
+
+(b) A student loan servicer must not provide incorrect information related to forbearance. If a student loan servicer suggests placing a borrower in forbearance in lieu of a repayment program that would result in savings to the borrower and the borrower relies on this information, the student loan servicer shall be subject to the penalties provided under section 58B.09 .
 
 ### Subd. 10. Compliance with servicer duties.
 
 A student loan servicer must comply with the duties and obligations under section 58B.06 .
 
+### Subd. 11. Property.
+
+A student loan servicer must not obtain property by fraud or misrepresentation.
+
+### Subd. 12. Customer service.
+
+A student loan servicer must not allow a borrower to remain on hold during an individual call for more than two hours unless the student loan servicer returns the borrower's phone call within 24 hours of the two hours expiring. A student loan servicer must not allow a call on hold to automatically lapse or end upon reaching a duration of two hours to satisfy this requirement.
+
+### Subd. 13. Abusive acts or practices.
+
+A student loan servicer must not engage in abusive acts or practices when servicing a student loan in this state. An act or practice is abusive in connection with the servicing of a student loan if that act or practice:
+
+(1) materially interferes with the ability of a borrower to understand a term or condition of a student loan; or
+
+(2) takes unreasonable advantage of any of the following:
+
+(i) a lack of understanding on the part of a borrower of the material risks, costs, or conditions of the student loan;
+
+(ii) the inability of a borrower to protect the interests of the borrower when selecting or using a student loan or feature, term, or condition of a student loan; or
+
+(iii) the reasonable reliance by the borrower on a student loan servicer to act in the interests of the borrower.
+
+### Subd. 14. Violations.
+
+A violation of this section is an unlawful practice under section 325D.44 .
+
 ### History:
 
-1Sp2021 c 4 art 6 s 8
+1Sp2021 c 4 art 6 s 8 ; 2024 c 114 art 3 s 17 -23
 
 ## 58B.08 EXAMINATIONS.
 
@@ -410,9 +554,55 @@ To begin a proceeding under this section, the commissioner shall issue an order 
 
 If a license or certificate of exemption lapses; is surrendered, withdrawn, or terminated; or otherwise becomes ineffective, the commissioner may (1) institute a proceeding under this subdivision within two years after the license or certificate of exemption was last effective and enter a revocation or suspension order as of the last date on which the license or certificate of exemption was in effect, and (2) impose a civil penalty as provided for in this section or section 45.027, subdivision 6 .
 
+### Subd. 4. Private right of action.
+
+(a) A borrower who suffers damage as a result of the failure of a student loan servicer to comply with this chapter may bring an action on a borrower's own behalf and on behalf of a similarly situated class of persons against that student loan servicer to recover or obtain:
+
+(1) actual damages, except that the total award of damages must be at least $500 per plaintiff, per violation;
+
+(2) an order enjoining the methods, acts, or practices;
+
+(3) restitution of property;
+
+(4) punitive damages;
+
+(5) reasonable attorney fees; and
+
+(6) any other relief that the court deems proper.
+
+(b) In addition to any other remedies provided by this subdivision or otherwise provided by law, if a student loan servicer is shown, by a preponderance of the evidence, to have engaged in conduct that substantially interferes with a borrower's right to an alternative payment arrangement; loan forgiveness, cancellation, or discharge; or any other financial benefit established under the terms of a borrower's promissory note or under the Higher Education Act of 1965, United States Code, title 20, section 1070a, et seq., a borrower is entitled to damages of at least $1,500 per plaintiff, per violation.
+
+(c) At least 45 days before bringing an action for damages or injunctive relief under this chapter, a borrower must:
+
+(1) provide written notice to the student loan servicer alleged to have violated this chapter regarding the nature of the alleged violations; and
+
+(2) demand that the student loan servicer correct and remedy the method, act, or practice identified in the notice under clause (1).
+
+(d) The notice required by this subdivision must be sent by certified or registered mail, return receipt requested, to the student loan servicer's address on file with the Department of Commerce or to the student loan servicer's principal place of business in Minnesota.
+
+(e) An action for damages or injunctive relief brought by a borrower only on the individual borrower's behalf must not be maintained under paragraph (a) upon a showing by a student loan servicer that an appropriate correction and remedy is given, or is agreed to be given within a reasonable time, to the borrower within 30 days after the notice is received.
+
+(f) An action for damages brought by a borrower on both the borrower's behalf and on behalf of a similarly situated class of persons must not be maintained under paragraph (a) upon a showing by a student loan servicer alleged to have employed or committed a method, act, or practice declared unlawful if:
+
+(1) all borrowers similarly situated have been identified or a reasonable effort to identify other borrowers has been made;
+
+(2) all borrowers identified have been notified that, upon the borrower's request, the student loan servicer must make the appropriate correction and remedy;
+
+(3) the correction and remedy requested by the borrower has been given or is given within a reasonable amount of time; and
+
+(4) the student loan servicer has ceased from engaging, or if immediate cessation is impossible or unreasonably expensive under the circumstances, the student loan servicer ceases to engage within a reasonable amount of time, in the method, act, or practice.
+
+(g) An attempt to comply with a demand described in paragraph (c) by a student loan servicer that receives the demand is construed as an offer to compromise and is inadmissible as evidence under Minnesota Rules of Evidence, rule 408. An attempt to comply with a demand is not an admission of engaging in an act or practice declared unlawful by paragraph (a). Evidence of compliance or attempts to comply with this section may be introduced by a defendant to establish good faith or to show compliance with paragraph (a).
+
+(h) An award of damages must not be given in an action based on a method, act, or practice in violation of paragraph (a) if the student loan servicer alleged to have employed or committed that method, act, or practice:
+
+(1) proves by a preponderance of the evidence that the violation was not intentional and resulted from a bona fide error, notwithstanding the use of reasonable procedures adopted to avoid that error; and
+
+(2) makes an appropriate correction, repair, replacement, or other remedy under paragraphs (e) and (f).
+
 ### History:
 
-1Sp2021 c 4 art 6 s 10
+1Sp2021 c 4 art 6 s 10 ; 2024 c 114 art 3 s 24
 
 ## 58B.10 DATA PRACTICES.
 
