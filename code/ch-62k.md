@@ -340,8 +340,6 @@ The maximum travel distance or time shall be the lesser of 60 miles or 60 minute
 
 (8) the volume of technological and specialty care services available to serve the needs of enrollees that need technologically advanced or specialty care services.
 
-[See Note.]
-
 ### Subd. 5. Waiver.
 
 (a) A health carrier may apply to the commissioner of health for a waiver of the requirements in subdivision 2 or 3 if it is unable to meet the statutory requirements. A waiver application must be submitted on a form provided by the commissioner, must be accompanied by an application fee of $500 for each application to waive the requirements in subdivision 2 or 3 for one or more provider types per county, and must:
@@ -380,51 +378,7 @@ The commissioner of health shall enforce this section.
 
 ### History:
 
-2013 c 84 art 2 s 11 ,17; 2017 c 2 art 2 s 11 ; 2017 c 13 art 2 s 1 ; 1Sp2019 c 9 art 8 s 10 ; 1Sp2021 c 7 art 6 s 28 ; 2023 c 57 art 2 s 39 ; 2023 c 70 art 2 s 22
-
-NOTE: The amendment to subdivision 4, paragraph (b), by Laws 2023, chapter 70, article 2, section 22, is effective January 1, 2025, and applies to health plans offered, issued, or renewed on or after that date. The amendment to subdivision 4 by Laws 2023, chapter 70, article 2, section 22, supersedes the amendment to subdivision 4 in Laws 2023, chapter 57, article 2, section 39. Laws 2023, chapter 70, article 2, section 22, the effective date.
-
-NOTE: Subdivision 4 was also amended in Laws 2023, chapter 57, article 2, section 39, to read:
-
-"Subd. 4. Network adequacy. (a) Each designated provider network must include a sufficient​ number and type of providers, including providers that specialize in mental health and substance​ use disorder services, to ensure that covered services are available to all enrollees without​ unreasonable delay. In determining network adequacy, the commissioner of health shall consider​ availability of services, including the following:​
-
-(1) primary care physician services are available and accessible 24 hours per day, seven days​ per week, within the network area;​
-
-(2) a sufficient number of primary care physicians have hospital admitting privileges at one or more participating hospitals within the network area so that necessary admissions are made on a timely basis consistent with generally accepted practice parameters;
-
-(3) specialty physician service is available through the network or contract arrangement;​
-
-(4) mental health and substance use disorder treatment providers, including but not limited to​ psychiatric residential treatment facilities, are available and accessible through the network or​ contract arrangement;​
-
-(5) to the extent that primary care services are provided through primary care providers other​ than physicians, and to the extent permitted under applicable scope of practice in state law for a​ given provider, these services shall be available and accessible; and
-
-(6) the network has available, either directly or through arrangements, appropriate and sufficient​ personnel, physical resources, and equipment to meet the projected needs of enrollees for covered​ health care services.​
-
-(b) The commissioner must determine network sufficiency in a manner that is consistent with​ the requirements of thissection and may establish sufficiency by referencing any reasonable criteria,​ which may include but is not limited to:
-
-(1) provider-covered person ratios by specialty;
-
-(2) primary care professional-covered person ratios;
-
-(3) geographic accessibility of providers;
-
-(4) geographic variation and population dispersion;
-
-(5) waiting times for an appointment with participating providers;
-
-(6) hours of operation;
-
-(7) the ability of the network to meet the needs of covered persons, which may include:
-
-(i) low-income persons;
-
-(ii) children and adults with serious, chronic, or complex health conditions, physical disabilities,​ or mental illness; or
-
-(iii) persons with limited English proficiency and persons from underserved communities;
-
-(8) other health care service delivery system options, including telemedicine or telehealth,​ mobile clinics, centers of excellence, and other ways of delivering care; and
-
-(9) the volume of technological and specialty care services available to serve the needs of​ covered persons that need technologically advanced or specialty care services."
+2013 c 84 art 2 s 11 ,17; 2017 c 2 art 2 s 11 ; 2017 c 13 art 2 s 1 ; 1Sp2019 c 9 art 8 s 10 ; 1Sp2021 c 7 art 6 s 28 ; 2023 c 57 art 2 s 39 ; 2023 c 70 art 2 s 22 ; 2024 c 85 s 115
 
 ## 62K.105 NETWORK ADEQUACY COMPLAINTS.
 
