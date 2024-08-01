@@ -1290,9 +1290,23 @@ It is unlawful for a person to offer or sell a security in this state unless:
 
 (c) Offering limit. Offers and sales of securities under a small corporate offering registration as set forth in this section are allowed up to the limit prescribed by Code of Federal Regulations, title 17, part 230.504 (b)(2), as amended.
 
+(d) Regulation A - Tier 2 filing requirements.
+
+(1) Initial filing. An issuer planning to offer and sell securities in Minnesota in an offering exempt under Tier 2 of federal Regulation A must, at least 21 calendar days before the date of the initial sale of securities in Minnesota, submit to the administrator:
+
+(A) a completed Regulation A - Tier 2 offering notice filing form or copies of all the documents filed with the Securities Exchange Commission; and
+
+(B) a consent to service of process on Form U-2, if consent to service of process is not provided in the Regulation A - Tier 2 offering notice filing form.
+
+The initial notice filing made in Minnesota is effective for 12 months after the date the filing is made.
+
+(2) Renewal. For each additional 12-month period in which the same offering is continued, an issuer conducting a Tier 2 offering under federal Regulation A may renew the notice filing by filing (i) the Regulation A - Tier 2 offering notice filing form marked "renewal," or (ii) a cover letter or other document requesting renewal. The renewal filing must be made on or before the date notice filing expires.
+
+(3) Amendment. An issuer may increase the amount of securities offered in Minnesota by submitting a Regulation A - Tier 2 offering notice filing form or other document describing the transaction.
+
 ### History:
 
-2006 c 196 art 1 s 11 ,52; 2008 c 256 s 4 ; 2023 c 57 art 3 s 68
+2006 c 196 art 1 s 11 ,52; 2008 c 256 s 4 ; 2023 c 57 art 3 s 68 ; 2024 c 114 art 2 s 39
 
 ## 80A.51 SECTION 303; SECURITIES REGISTRATION BY COORDINATION.
 
@@ -1704,7 +1718,7 @@ The administrator may waive or modify, in whole or in part, any or all of the re
 
 (A) the Uniform Investment Adviser Law Examination (Series 65); or
 
-(B) the Uniform Combined State Law Examination (Series 66);
+(B) the General Securities Representative Examination (Series 7) and the Uniform Combined State Law Examination (Series 66);
 
 (ii) any other information the administrator may reasonably require.
 
@@ -1722,7 +1736,7 @@ The administrator may waive or modify, in whole or in part, any or all of the re
 
 ### History:
 
-2006 c 196 art 1 s 21 ,52; 2013 c 106 s 4 ; 2017 c 94 art 8 s 6 ; 2022 c 93 art 2 s 34
+2006 c 196 art 1 s 21 ,52; 2013 c 106 s 4 ; 2017 c 94 art 8 s 6 ; 2022 c 93 art 2 s 34 ; 2024 c 114 art 2 s 40
 
 ## 80A.62 SECTION 407; SUCCESSION AND CHANGE IN REGISTRATION OF BROKER-DEALER OR INVESTMENT ADVISER.
 
@@ -1872,11 +1886,11 @@ No filing for which a fee is required shall be deemed to be filed or given any e
 
 (h) Investment adviser brochure rule. With respect to an investment adviser registered or required to be registered under this chapter, a rule adopted or order issued under this chapter may require that information or other record be furnished or disseminated to clients or prospective clients in this state as necessary or appropriate in the public interest and for the protection of investors and advisory clients.
 
-(i) Continuing education. A rule adopted or order issued under this chapter may require an individual registered under section 80A.57 to participate in a continuing education program approved by the Securities and Exchange Commission and administered by a self-regulatory organization.
+(i) Continuing education. A rule adopted or order issued under this chapter may require an individual registered under section 80A.57 or 80A.58 to participate in a continuing education program approved by the Securities and Exchange Commission and administered by a self-regulatory organization.
 
 ### History:
 
-2006 c 196 art 1 s 26 ,52; 2008 c 256 s 14 ; 2013 c 106 s 5
+2006 c 196 art 1 s 26 ,52; 2008 c 256 s 14 ; 2013 c 106 s 5 ; 2024 c 114 art 2 s 41
 
 ## 80A.67 SECTION 412; DENIAL, REVOCATION, SUSPENSION, WITHDRAWAL, RESTRICTION, CONDITION, OR LIMITATION OF REGISTRATION.
 
