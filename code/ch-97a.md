@@ -46,7 +46,7 @@ GENERAL PROVISIONS
 
 97A.0459 | APPROVING FORM OF EMERGENCY RULE.
 
-97A.051 | PUBLISHING RULES AND LAWS.
+97A.051 | PUBLISHING LAW SUMMARY; PENALTIES FOR RULE VIOLATIONS.
 
 97A.052 | PEACE OFFICER TRAINING ACCOUNT.
 
@@ -82,7 +82,9 @@ GENERAL PROVISIONS
 
 97A.101 | PUBLIC WATER RESERVES AND MANAGEMENT DESIGNATION.
 
-97A.105 | GAME AND FUR FARMS.
+97A.105 | GAME FARMS.
+
+97A.106 | FUR FARMS.
 
 97A.111 | [Repealed, 1997 c 226 s 51 ]
 
@@ -186,7 +188,7 @@ LICENSES AND PERMITS
 
 97A.418 | PERMIT RULES.
 
-97A.420 | SEIZURE OF LICENSES.
+97A.420 | SEIZURE OR INVALIDATION OF LICENSES.
 
 97A.421 | VALIDITY AND ISSUANCE OF LICENSES AFTER CONVICTION.
 
@@ -294,11 +296,13 @@ The terms defined in this section apply to this chapter and chapters 97B and 97C
 
 ### Subd. 3a. Bonus permit.
 
-"Bonus permit" means a license to take and tag deer by archery or firearms, in addition to deer authorized to be taken under regular firearms or archery licenses, or a license issued under section 97A.441, subdivision 7 .
+"Bonus permit" means a license to take deer by archery or firearms, in addition to deer authorized to be taken under regular firearms or archery licenses, or a license issued under section 97A.441, subdivision 7 .
+
+[See Note.]
 
 ### Subd. 3b. Bow fishing.
 
-"Bow fishing" means taking rough fish by archery where the arrows are tethered or controlled by an attached line.
+"Bow fishing" means taking native rough fish and common carp by archery where the arrows are tethered or controlled by an attached line.
 
 ### Subd. 4. Buy.
 
@@ -434,6 +438,8 @@ The terms defined in this section apply to this chapter and chapters 97B and 97C
 
 "License identification number" means a verification number issued under the authority of the commissioner in conjunction with the electronic purchase of a license or stamp and valid until the license is received by the purchaser.
 
+[See Note.]
+
 ### Subd. 27b.
 
 [Repealed, 1Sp2011 c 2 art 5 s 70 ]
@@ -478,7 +484,15 @@ The terms defined in this section apply to this chapter and chapters 97B and 97C
 
 "Muzzleloader season" means the deer season open only for legal muzzle-loading firearms, as prescribed by the commissioner.
 
-### Subd. 32b. Native swan.
+### Subd. 32b.
+
+[Renumbered subd 32d]
+
+### Subd. 32c. Native rough fish.
+
+"Native rough fish" means Amiidae (bowfin), Catostomidae (bigmouth, smallmouth, and black buffalo; white, blue, spotted, and longnose sucker; northern hogsucker; quillback; river and highfin carpsucker; and black, river, shorthead, golden, silver, and greater redhorse), Hiodontidae (goldeye and mooneye), Ictaluridae (black, brown, and yellow bullhead), Lepisosteidae (longnose and shortnose gar), and Sciaenidae (freshwater drum), except for any fish species listed as endangered, threatened, or of special concern in Minnesota Rules, chapter 6134.
+
+### Subd. 32d. Native swan.
 
 "Native swan" means a trumpeter swan or a tundra swan but does not include a mute swan.
 
@@ -516,7 +530,7 @@ The terms defined in this section apply to this chapter and chapters 97B and 97C
 
 ### Subd. 39. Protected wild animals.
 
-"Protected wild animals" means big game, small game, game fish, rough fish, minnows, leeches, alewives, ciscoes, chubs, lake whitefish and the subfamily Coregoninae, rainbow smelt, frogs, turtles, clams, mussels, wolf, mourning doves, bats, snakes, salamanders, lizards, any animal species listed as endangered, threatened, or of special concern in Minnesota Rules, chapter 6134, and wild animals that are protected by a restriction in the time or manner of taking, other than a restriction in the use of artificial lights, poison, or motor vehicles.
+"Protected wild animals" means big game, small game, game fish, native rough fish, minnows, leeches, chubs, frogs, turtles, clams, mussels, wolf, mourning doves, bats, snakes, salamanders, lizards, any animal species listed as endangered, threatened, or of special concern in Minnesota Rules, chapter 6134, and wild animals that are protected by a restriction in the time or manner of taking, other than a restriction in the use of artificial lights, poison, or motor vehicles.
 
 ### Subd. 40. Public access.
 
@@ -550,9 +564,9 @@ The terms defined in this section apply to this chapter and chapters 97B and 97C
 
 (2) the values determined by the court under section 97A.341, subdivision 4 , if the values are not established under section 97A.345 .
 
-### Subd. 43. Rough fish.
+### Subd. 43.
 
-"Rough fish" means carp, buffalo, sucker, sheepshead, bowfin, gar, goldeye, and bullhead, except for any fish species listed as endangered, threatened, or of special concern in Minnesota Rules, chapter 6134.
+[Renumbered subd 32c]
 
 ### Subd. 44. Sale.
 
@@ -573,6 +587,10 @@ The terms defined in this section apply to this chapter and chapters 97B and 97C
 ### Subd. 47. Taking.
 
 "Taking" means pursuing, shooting, killing, capturing, trapping, snaring, angling, spearing, or netting wild animals, or placing, setting, drawing, or using a net, trap, or other device to take wild animals. Taking includes attempting to take wild animals, and assisting another person in taking wild animals.
+
+### Subd. 47a. Taxidermist.
+
+"Taxidermist" means a person who engages in the business or operation of preserving or mounting wild animals or parts thereof that do not belong to the person.
 
 ### Subd. 48. Transport, transportation.
 
@@ -610,6 +628,12 @@ The terms defined in this section apply to this chapter and chapters 97B and 97C
 
 "Unprotected wild animals" means wild animals that are not protected wild animals including coyote, plains pocket gopher, porcupine, striped skunk, and unprotected birds, except any animal species listed as endangered, threatened, or of special concern in Minnesota Rules, chapter 6134.
 
+### Subd. 53a. Validation.
+
+"Validation" means the documentation process for taking a specific species under a license for that species, which can be completed electronically or on the corresponding paper license, permit, or endorsement to include information specified by the commissioner.
+
+[See Note.]
+
 ### Subd. 54. Waters of this state; state waters.
 
 "Waters of this state" and "state waters" include all boundary and inland waters.
@@ -620,7 +644,13 @@ The terms defined in this section apply to this chapter and chapters 97B and 97C
 
 ### History:
 
-1986 c 386 art 1 s 2 ; 1987 c 149 art 1 s 2 -6; 1988 c 588 s 1 ; 1990 c 391 art 8 s 21 ; 1991 c 254 art 2 s 25 ; 1992 c 462 s 4 ,5; 1993 c 269 s 4 ,5; 1994 c 623 art 1 s 20 ,21; 1Sp1995 c 1 s 15 -17; 1996 c 410 s 22 ,23; 1997 c 216 s 77 ; 1997 c 226 s 12 -14; 2000 c 463 s 22 ; 2002 c 270 s 1 ; 2002 c 323 s 2 ,3; 2004 c 215 s 1 ; 2005 c 104 s 1 ; 2005 c 146 s 6 ,7; 2006 c 214 s 20 ; 2006 c 281 art 1 s 20 ; art 2 s 10-16; 2007 c 131 art 1 s 19 ,20; 2008 c 307 s 11 ; 2008 c 368 art 2 s 8 -10; 2009 c 176 art 2 s 10 ; 1Sp2011 c 2 art 5 s 15 -19; 2012 c 277 art 1 s 19 ,20,90; 1Sp2015 c 4 art 5 s 9 ; 2017 c 93 art 2 s 62 -67; 1Sp2019 c 4 art 3 s 44 ,45; 2023 c 60 art 4 s 38 ,39
+1986 c 386 art 1 s 2 ; 1987 c 149 art 1 s 2 -6; 1988 c 588 s 1 ; 1990 c 391 art 8 s 21 ; 1991 c 254 art 2 s 25 ; 1992 c 462 s 4 ,5; 1993 c 269 s 4 ,5; 1994 c 623 art 1 s 20 ,21; 1Sp1995 c 1 s 15 -17; 1996 c 410 s 22 ,23; 1997 c 216 s 77 ; 1997 c 226 s 12 -14; 2000 c 463 s 22 ; 2002 c 270 s 1 ; 2002 c 323 s 2 ,3; 2004 c 215 s 1 ; 2005 c 104 s 1 ; 2005 c 146 s 6 ,7; 2006 c 214 s 20 ; 2006 c 281 art 1 s 20 ; art 2 s 10-16; 2007 c 131 art 1 s 19 ,20; 2008 c 307 s 11 ; 2008 c 368 art 2 s 8 -10; 2009 c 176 art 2 s 10 ; 1Sp2011 c 2 art 5 s 15 -19; 2012 c 277 art 1 s 19 ,20,90; 1Sp2015 c 4 art 5 s 9 ; 2017 c 93 art 2 s 62 -67; 1Sp2019 c 4 art 3 s 44 ,45; 2023 c 60 art 4 s 38 ,39; 2024 c 90 art 1 s 19 ,20; art 2 s 9-11,44; 2024 c 116 art 3 s 26
+
+NOTE: The amendment to subdivision 3a by Laws 2024, chapter 90, article 1, section 19, is effective upon full implementation of the replacement electronic license system. The commissioner of natural resources must notify the revisor of statutes when the replacement electronic license system is fully implemented. Laws 2024, chapter 90, article 1, section 52.
+
+NOTE: Subdivision 27a is repealed by Laws 2024, chapter 90, article 1, section 51, effective upon full implementation of the replacement electronic license system. The commissioner of natural resources must notify the revisor of statutes when the replacement electronic license system is fully implemented. Laws 2024, chapter 90, article 1, section 52.
+
+NOTE: Subdivision 53a, as added by Laws 2024, chapter 90, article 1, section 20, is effective upon full implementation of the replacement electronic license system. The commissioner of natural resources must notify the revisor of statutes when the replacement electronic license system is fully implemented. Laws 2024, chapter 90, article 1, section 52.
 
 ## 97A.021 CONSTRUCTION.
 
@@ -972,7 +1002,7 @@ No approved emergency rule shall be filed with the secretary of state or publish
 
 1995 c 233 art 2 s 48
 
-## 97A.051 PUBLISHING RULES AND LAWS.
+## 97A.051 PUBLISHING LAW SUMMARY; PENALTIES FOR RULE VIOLATIONS.
 
 ### Subdivision 1.
 
@@ -1088,25 +1118,33 @@ To reduce yearly fluctuations of the game and fish fund balance and to provide i
 
 [Repealed, 2001 c 161 s 58 ]
 
-### Subd. 4b. Citizen oversight committees.
+### Subd. 4b. Fish and Wildlife Advisory Committee.
 
-(a) The commissioner shall appoint committees of affected persons to review the reports prepared under subdivision 4; review the proposed work plans and budgets for the coming year; propose changes in policies, activities, and revenue enhancements or reductions; review other relevant information; and make recommendations to the legislature and the commissioner for improvements in the management and use of money in the game and fish fund.
+(a) The commissioner shall appoint a committee of at least 15 affected persons to:
 
-(b) The commissioner shall appoint the following committees, each comprised of at least ten affected persons:
+(1) review the reports prepared under subdivision 4;
 
-(1) a Fisheries Oversight Committee to review fisheries funding and expenditures, including activities related to trout-and-salmon stamps and walleye stamps; and
+(2) review annual outcomes achieved from game and fish fund expenditures; and
 
-(2) a Wildlife Oversight Committee to review wildlife funding and expenditures, including activities related to migratory waterfowl, pheasant, and wild turkey management and deer and big game management.
+(3) make recommendations to the legislature and the commissioner for desired outcomes related to:
 
-(c) The chairs of the Fisheries Oversight Committee and the Wildlife Oversight Committee, and four additional members from each committee, shall form a Budgetary Oversight Committee to coordinate the integration of the fisheries and wildlife oversight committee reports into an annual report to the legislature; recommend changes on a broad level in policies, activities, and revenue enhancements or reductions; and provide a forum to address issues that transcend the fisheries and wildlife oversight committees.
+(i) protecting, restoring, and enhancing fish and wildlife habitat;
 
-(d) The Budgetary Oversight Committee shall develop recommendations for a biennial budget plan and report for expenditures on game and fish activities. By August 15 of each even-numbered year, the committee shall submit the budget plan recommendations to the commissioner and to the senate and house of representatives committees with jurisdiction over natural resources finance.
+(ii) fish and wildlife population management;
 
-(e) The chairs of the Fisheries Oversight Committee and the Wildlife Oversight Committee shall be chosen by their respective committees. The chair of the Budgetary Oversight Committee shall be appointed by the commissioner and may not be the chair of either of the other oversight committees.
+(iii) fish and wildlife monitoring and research;
 
-(f) The Budgetary Oversight Committee may make recommendations to the commissioner and to the senate and house of representatives committees with jurisdiction over natural resources finance for outcome goals from expenditures.
+(iv) communications and engagement; and
 
-(g) The committees authorized under this subdivision are not advisory councils or committees governed by section 15.059 and are not subject to section 15.059 . Committee members appointed by the commissioner may request reimbursement for mileage expenses in the same manner and amount as authorized by the commissioner's plan adopted under section 43A.18, subdivision 2 . Committee members must not receive daily compensation for oversight activities. The Fisheries Oversight Committee, the Wildlife Oversight Committee, and the Budgetary Oversight Committee expire June 30, 2025.
+(v) improvements in the management and use of money in the game and fish fund.
+
+(b) The chair of the Fish and Wildlife Advisory Committee is appointed by the commissioner.
+
+(c) By September 15 each year, the committee must submit a report to the commissioner and to the chairs and ranking minority members of the legislative committees with jurisdiction over natural resources finance and policy. Each even-numbered year, the report must focus on biennial budget outcomes achieved from game and fish fund expenditures. Each odd-numbered year, the report must focus on outcomes related to protecting habitat, fish and wildlife population management, monitoring and research, and communications and engagement.
+
+(d) Annually, the Fish and Wildlife Advisory Committee must hold a meeting for the public to review proposed priorities for the next reporting period. The meeting must be organized to allow virtual participation.
+
+(e) The committee authorized under this subdivision is not an advisory council or committee governed by section 15.059 and is not subject to section 15.059 . Committee members appointed by the commissioner may request reimbursement for mileage expenses in the same manner and amount as authorized by the commissioner's plan adopted under section 43A.18, subdivision 2 . Committee members must not receive daily compensation for committee activities. The Fish and Wildlife Advisory Committee expires June 30, 2033.
 
 ### Subd. 5. Pelting fees.
 
@@ -1118,7 +1156,7 @@ Except as provided in section 97A.475 , subdivision 4, revenue from the sale of 
 
 ### History:
 
-1986 c 386 art 1 s 10 ; 1987 c 149 art 1 s 7 ; 1989 c 335 art 1 s 85 ; 1993 c 172 s 51 ,52; 1993 c 231 s 7 ; 1994 c 561 s 2 ,3; 1996 c 364 s 1 ,2; 2000 c 418 art 1 s 44 ; 2000 c 463 s 2 ,3; 2000 c 488 art 3 s 26 ; 1Sp2001 c 2 s 105 ; 2002 c 376 s 6 ; 2003 c 112 art 2 s 50 ; 2004 c 228 art 1 s 21 ; 2004 c 255 s 27 ; 1Sp2005 c 1 art 2 s 95 ; 2006 c 281 art 2 s 17 ; 2007 c 57 art 1 s 80 ; 2008 c 357 s 24 ; 2008 c 368 art 2 s 12 ,13; 2009 c 101 art 2 s 109 ; 2011 c 107 s 49 ; 1Sp2011 c 2 art 4 s 10 ; 2012 c 277 art 2 s 1 ; 2014 c 286 art 8 s 11 ; 2014 c 290 s 15 ; 1Sp2015 c 4 art 4 s 69 ; 2017 c 93 art 2 s 69 ; 2019 c 50 art 1 s 21 ; 1Sp2019 c 4 art 3 s 47
+1986 c 386 art 1 s 10 ; 1987 c 149 art 1 s 7 ; 1989 c 335 art 1 s 85 ; 1993 c 172 s 51 ,52; 1993 c 231 s 7 ; 1994 c 561 s 2 ,3; 1996 c 364 s 1 ,2; 2000 c 418 art 1 s 44 ; 2000 c 463 s 2 ,3; 2000 c 488 art 3 s 26 ; 1Sp2001 c 2 s 105 ; 2002 c 376 s 6 ; 2003 c 112 art 2 s 50 ; 2004 c 228 art 1 s 21 ; 2004 c 255 s 27 ; 1Sp2005 c 1 art 2 s 95 ; 2006 c 281 art 2 s 17 ; 2007 c 57 art 1 s 80 ; 2008 c 357 s 24 ; 2008 c 368 art 2 s 12 ,13; 2009 c 101 art 2 s 109 ; 2011 c 107 s 49 ; 1Sp2011 c 2 art 4 s 10 ; 2012 c 277 art 2 s 1 ; 2014 c 286 art 8 s 11 ; 2014 c 290 s 15 ; 1Sp2015 c 4 art 4 s 69 ; 2017 c 93 art 2 s 69 ; 2019 c 50 art 1 s 21 ; 1Sp2019 c 4 art 3 s 47 ; 2024 c 90 art 4 s 4
 
 ## 97A.056 OUTDOOR HERITAGE FUND; LESSARD-SAMS OUTDOOR HERITAGE COUNCIL.
 
@@ -1514,7 +1552,7 @@ The wildlife acquisition account may be used for developing, preserving, restori
 
 (a) Ninety percent of the revenue from the Minnesota migratory-waterfowl stamps must be credited to the waterfowl habitat improvement account and is appropriated to the commissioner only for:
 
-(1) development of wetlands and lakes in the state and designated waterfowl management lakes for maximum migratory waterfowl production including habitat evaluation, the construction of dikes, water control structures and impoundments, nest cover, rough fish barriers, acquisition of sites and facilities necessary for development and management of existing migratory waterfowl habitat and the designation of waters under section 97A.101 ;
+(1) development of wetlands and lakes in the state and designated waterfowl management lakes for maximum migratory waterfowl production including habitat evaluation, the construction of dikes, water control structures and impoundments, nest cover, common carp barriers, acquisition of sites and facilities necessary for development and management of existing migratory waterfowl habitat and the designation of waters under section 97A.101 ;
 
 (2) management of migratory waterfowl;
 
@@ -1594,7 +1632,7 @@ Revenue from walleye stamps must be credited to the walleye stamp account and is
 
 ### History:
 
-1986 c 386 art 1 s 14 ; 1987 c 149 art 1 s 9 ; 1991 c 254 art 2 s 24 ; 1993 c 172 s 54 ; 1994 c 561 s 10 -12; 1996 c 294 s 1 ; 1996 c 364 s 3 ; 1997 c 216 s 80 ; 1997 c 226 s 16 ; 1999 c 249 s 11 ; 2000 c 341 s 2 ; 2002 c 376 s 8 ; 2003 c 128 art 1 s 51 -53; 1Sp2005 c 1 art 2 s 97 ; 2006 c 281 art 2 s 19 ; 2008 c 368 art 2 s 15 -18; 2009 c 37 art 1 s 33 ; 2009 c 176 art 2 s 12 ,13; 1Sp2011 c 2 art 4 s 12 ; art 5 s 21; 2012 c 277 art 1 s 22 ,23; art 2 s 2,38; 2016 c 189 art 3 s 36 ; 2017 c 40 art 1 s 9 ; 2017 c 93 art 2 s 70 ; 1Sp2019 c 4 art 3 s 48 ; 1Sp2021 c 6 art 2 s 50 ,51
+1986 c 386 art 1 s 14 ; 1987 c 149 art 1 s 9 ; 1991 c 254 art 2 s 24 ; 1993 c 172 s 54 ; 1994 c 561 s 10 -12; 1996 c 294 s 1 ; 1996 c 364 s 3 ; 1997 c 216 s 80 ; 1997 c 226 s 16 ; 1999 c 249 s 11 ; 2000 c 341 s 2 ; 2002 c 376 s 8 ; 2003 c 128 art 1 s 51 -53; 1Sp2005 c 1 art 2 s 97 ; 2006 c 281 art 2 s 19 ; 2008 c 368 art 2 s 15 -18; 2009 c 37 art 1 s 33 ; 2009 c 176 art 2 s 12 ,13; 1Sp2011 c 2 art 4 s 12 ; art 5 s 21; 2012 c 277 art 1 s 22 ,23; art 2 s 2,38; 2016 c 189 art 3 s 36 ; 2017 c 40 art 1 s 9 ; 2017 c 93 art 2 s 70 ; 1Sp2019 c 4 art 3 s 48 ; 1Sp2021 c 6 art 2 s 50 ,51; 2024 c 90 art 2 s 12
 
 NOTE: The amendment to subdivision 1 by Laws 2017, chapter 93, article 2, section 70, is effective July 1 of the year following the year the wolf is delisted under the federal Endangered Species Act. Laws 2017, chapter 93, article 2, section 70, the effective date.
 
@@ -1766,11 +1804,11 @@ Seasons or methods of taking fish other than minnows may not be restricted under
 
 1986 c 386 art 1 s 19 ; 1990 c 391 art 8 s 23 ; 1991 c 199 art 1 s 13 ; 1997 c 226 s 18 ; 2004 c 221 s 37 ; 2006 c 281 art 2 s 21 ; 1Sp2011 c 2 art 5 s 22
 
-## 97A.105 GAME AND FUR FARMS.
+## 97A.105 GAME FARMS.
 
 ### Subdivision 1. License requirements.
 
-(a) A person may breed and propagate fur-bearing animals, game birds, bear, or mute swans only on privately owned or leased land and after obtaining a license. Any of the permitted animals on a game farm may be sold to other licensed game farms. "Privately owned or leased land" includes waters that are shallow or marshy, are not actually navigable, and are not of substantial beneficial public use. Before an application for a license is considered, the applicant must enclose the area to sufficiently confine the animals to be raised in a manner approved by the commissioner. A license may be granted only if the commissioner finds the application is made in good faith with intention to actually carry on the business described in the application and the commissioner determines that the facilities are adequate for the business.
+(a) A person may breed and propagate game birds, bear, or mute swans only on privately owned or leased land and after obtaining a license. Any of the permitted animals on a game farm may be sold to other licensed game farms. "Privately owned or leased land" includes waters that are shallow or marshy, are not actually navigable, and are not of substantial beneficial public use. Before an application for a license is considered, the applicant must enclose the area to sufficiently confine the animals to be raised in a manner approved by the commissioner. A license may be granted only if the commissioner finds the application is made in good faith with intention to actually carry on the business described in the application and the commissioner determines that the facilities are adequate for the business.
 
 (b) A person may purchase live game birds or their eggs without a license if the birds or eggs, or birds hatched from the eggs, are released into the wild, consumed, or processed for consumption within one year after they were purchased or hatched. This paragraph does not apply to the purchase of migratory waterfowl or their eggs.
 
@@ -1778,7 +1816,7 @@ Seasons or methods of taking fish other than minnows may not be restricted under
 
 ### Subd. 2. Transfer of license.
 
-(a) A game or fur farm license is transferable with the transfer of all or a portion of the title or leasehold of the land if:
+(a) A game farm license is transferable with the transfer of all or a portion of the title or leasehold of the land if:
 
 (1) the land transferred complies with the license requirements;
 
@@ -1786,11 +1824,11 @@ Seasons or methods of taking fish other than minnows may not be restricted under
 
 (3) a verified written report of the existing and intended land use is made to the commissioner, accompanied by a copy of deed, assignment, lease, or other instrument transferring the corresponding title or leasehold in the enclosed land.
 
-(b) A transfer of less than the whole interest in the license is not valid. Each bona fide partner or associate in the ownership or operation of a game or fur farm must obtain a separate license.
+(b) A transfer of less than the whole interest in the license is not valid. Each bona fide partner or associate in the ownership or operation of a game farm must obtain a separate license.
 
 ### Subd. 3. Ownership of wild animals.
 
-All wild animals and their offspring, of the species identified in the license, that are within the enclosure are the property of the game and fur farm licensee.
+All wild animals and their offspring, of the species identified in the license, that are within the enclosure are the property of the game farm licensee.
 
 ### Subd. 3a.
 
@@ -1802,47 +1840,129 @@ All wild animals and their offspring, of the species identified in the license, 
 
 ### Subd. 4. Sale of live animals.
 
-(a) A sale of live animals from a licensed fur or game farm is not valid unless the animals are delivered to the purchaser or they are identified and kept separately.
+(a) A sale of live animals from a licensed game farm is not valid unless the animals are delivered to the purchaser or they are identified and kept separately.
 
 (b) Live animals sold through auction or through a broker are considered to be sold by the game farm licensee.
 
 (c) The sale agreement or contract must be in writing. The licensee must notify a purchaser of the death of an animal within 30 days and of the number of increase before July 20 of each year.
 
-### Subd. 5. Sale of pelts.
+### Subd. 5. Sale of products.
 
 The commissioner shall prescribe:
 
-(1) the manner that pelts and products of wild animals raised on fur or game farms may be sold or transported; and
+(1) the manner that products of wild animals raised on game farms may be sold or transported; and
 
-(2) the tags or seals to be affixed to the pelts and products.
+(2) the tags or seals to be affixed to the products.
 
-### Subd. 6. Fox and mink.
+### Subd. 6.
 
-Fox and mink may not be bought or sold for breeding or propagating unless they have been pen-bred for at least two generations.
+MS 2022 [Repealed by amendment, 2024 c 116 art 6 s 2 ]
 
-### Subd. 7. Transporting live beaver.
+### Subd. 7.
 
-Live beaver may not be transported without a permit from the commissioner.
+MS 2022 [Repealed by amendment, 2024 c 116 art 6 s 2 ]
 
 ### Subd. 8. Penalty.
 
-A licensee that does not comply with a provision of this section subjects all wild animals on the game or fur farm to confiscation.
+A licensee that does not comply with a provision of this section subjects all wild animals on the game farm to confiscation.
 
 ### Subd. 9. Rules.
 
 The commissioner may adopt rules for:
 
-(1) the issuance of game farm licenses;
+(1) issuing game farm licenses;
 
-(2) the inspection of game farm facilities;
+(2) inspecting game farm facilities;
 
-(3) the acquisition and disposal of game farm animals; and
+(3) acquiring and disposing of game farm animals; and
 
 (4) record keeping and reporting by game farm licensees, including transactions handled by auction or broker.
 
 ### History:
 
-1986 c 386 art 1 s 20 ; 1987 c 121 s 1 ; 1987 c 404 s 119 ; 1993 c 231 s 13 ,14; 1996 c 385 art 2 s 2 ; 2001 c 185 s 24 ,25; 2002 c 373 s 28 ,29; 2003 c 128 art 1 s 54
+1986 c 386 art 1 s 20 ; 1987 c 121 s 1 ; 1987 c 404 s 119 ; 1993 c 231 s 13 ,14; 1996 c 385 art 2 s 2 ; 2001 c 185 s 24 ,25; 2002 c 373 s 28 ,29; 2003 c 128 art 1 s 54 ; 2024 c 116 art 6 s 2
+
+## 97A.106 FUR FARMS.
+
+### Subdivision 1. License requirements.
+
+A person may breed and propagate fur-bearing animals only on privately owned or leased land and after obtaining a license. Any of the permitted animals on a fur farm may be sold to other licensed fur farms. "Privately owned or leased land" includes waters that are shallow or marshy, are not actually navigable, and are not of substantial beneficial public use. Before an application for a license is considered, the applicant must enclose the area to sufficiently confine the animals to be raised in a manner approved by the commissioner. A license may be granted only if the commissioner finds the application is made in good faith with intention to actually carry on the business described in the application and the commissioner determines that the facilities are adequate for the business.
+
+### Subd. 2. Transfer of license.
+
+(a) A fur farm license is transferable with the transfer of all or a portion of the title or leasehold of the land if:
+
+(1) the land transferred complies with the license requirements;
+
+(2) the land is used for the purposes of the license; and
+
+(3) a verified written report of the existing and intended land use is made to the commissioner, accompanied by a copy of deed, assignment, lease, or other instrument transferring the corresponding title or leasehold in the enclosed land.
+
+(b) A transfer of less than the whole interest in the license is not valid. Each bona fide partner or associate in the ownership or operation of a fur farm must obtain a separate license.
+
+### Subd. 3. License fee.
+
+For each fur farm, the owner must, on or before January 1, pay to the commissioner an annual fee of $250.
+
+### Subd. 4. Fur farm account.
+
+The fur farm account is established in the game and fish fund. Fees collected under this section and interest attributable to money in the account must be deposited in the account. Money in the account, including interest earned, is appropriated to the commissioner for administration and enforcement of this section.
+
+### Subd. 5. Ownership of wild animals.
+
+All wild animals and their offspring, of the species identified in the license, that are within the enclosure are the property of the fur farm licensee.
+
+### Subd. 6. Containment and disease control.
+
+The commissioner, in consultation with the Board of Animal Health and the commissioners of agriculture and health, must develop:
+
+(1) containment and disposal requirements for farmed fur-bearers; and
+
+(2) farmed fur-bearer disease testing and reporting requirements.
+
+### Subd. 7. Sale of live animals.
+
+(a) A sale of live animals from a licensed fur farm is not valid unless the animals are delivered to the purchaser or they are identified and kept separately.
+
+(b) Live animals sold through auction or through a broker are considered to be sold by the fur farm licensee.
+
+(c) The sale agreement or contract must be in writing. The licensee must notify a purchaser of the death of an animal within 30 days and of the number of increase before July 20 of each year.
+
+### Subd. 8. Sale of pelts and products.
+
+The commissioner must prescribe:
+
+(1) the manner that pelts and products of wild animals raised on fur farms may be sold or transported; and
+
+(2) the tags or seals to be affixed to the pelts and products.
+
+### Subd. 9. Fox and mink.
+
+Fox and mink may not be bought or sold for breeding or propagating unless they have been pen-bred for at least two generations.
+
+### Subd. 10. Transporting live beaver.
+
+Live beaver may not be transported without a permit from the commissioner.
+
+### Subd. 11. Penalty.
+
+A licensee that does not comply with a provision of this section subjects all wild animals on the fur farm to confiscation.
+
+### Subd. 12. Rules.
+
+The commissioner may adopt rules for:
+
+(1) issuing fur farm licenses;
+
+(2) inspecting fur farm facilities;
+
+(3) acquiring fur farm animals; and
+
+(4) record keeping and reporting by fur farm licensees, including transactions handled by auction or broker.
+
+### History:
+
+2024 c 116 art 6 s 3
 
 97A.111 [Repealed, 1997 c 226 s 51 ]
 
@@ -2892,9 +3012,21 @@ An enforcement officer may, at reasonable times:
 
 (2) stop and inspect a motor vehicle requiring a license under the game and fish laws.
 
+### Subd. 4. Electronic devices.
+
+During an inspection under subdivision 3, if a person uses an electronic device to display a document to a conservation officer or peace officer:
+
+(1) the officer is immune from liability for any damage to the device, unless the officer does not exercise due care in handling the device; and
+
+(2) it does not constitute consent for the officer to access other contents on the device.
+
+[See Note.]
+
 ### History:
 
-1986 c 386 art 1 s 36 ; 1987 c 169 s 1
+1986 c 386 art 1 s 36 ; 1987 c 169 s 1 ; 2024 c 90 art 1 s 21 ; 2024 c 92 s 1
+
+NOTE: Subdivision 4, as added by Laws 2024, chapter 90, article 1, section 21, is effective upon full implementation of the replacement electronic license system. The commissioner of natural resources must notify the revisor of statutes when the replacement electronic license system is fully implemented. Laws 2024, chapter 90, article 1, section 52.
 
 ## 97A.221 SEIZURE AND CONFISCATION OF PROPERTY.
 
@@ -3140,7 +3272,7 @@ A prosecution under the game and fish laws may not be brought more than three ye
 
 When two or more people intentionally aid, advise, counsel, conspire with, or act in concert with each other to unlawfully take, transport, or possess wild animals when the restitution value of the wild animals exceeds $500, each person is jointly and severally liable for the wild animals for purposes of:
 
-(1) license seizure and revocation under sections 97A.420 and 97A.421 ;
+(1) license seizure, invalidation, and revocation under sections 97A.420 and 97A.421 ;
 
 (2) equipment and property seizure under section 97A.221 ;
 
@@ -3148,9 +3280,13 @@ When two or more people intentionally aid, advise, counsel, conspire with, or ac
 
 (4) restitution under section 97A.341 .
 
+[See Note.]
+
 ### History:
 
-1986 c 386 art 1 s 44 ; 1987 c 149 art 1 s 20 ; 1993 c 231 s 16 ; 2002 c 270 s 3 ; 1Sp2015 c 4 art 5 s 14
+1986 c 386 art 1 s 44 ; 1987 c 149 art 1 s 20 ; 1993 c 231 s 16 ; 2002 c 270 s 3 ; 1Sp2015 c 4 art 5 s 14 ; 2024 c 90 art 1 s 22
+
+NOTE: The amendment to subdivision 5 by Laws 2024, chapter 90, article 1, section 22, is effective upon full implementation of the replacement electronic license system. The commissioner of natural resources must notify the revisor of statutes when the replacement electronic license system is fully implemented. Laws 2024, chapter 90, article 1, section 52.
 
 ## PENALTIES
 
@@ -3378,17 +3514,17 @@ A person who takes or possesses a muskellunge in violation of the game and fish 
 
 ### Subdivision 1. Liability for restitution.
 
-A person who kills, injures, or possesses a wild animal in violation of the game and fish laws is liable to the state for the value of the wild animal as provided in this section. Species afforded protection include members of the following groups as defined by statute or rule: game fish, game birds, big game, small game, fur-bearing animals, minnows, and threatened and endangered animal species. Other animal species may be added by rule of the commissioner as determined after public meetings and notification of the chairs of the environment and natural resources committees in the senate and house of representatives.
+A person who kills, injures, or possesses a wild animal in violation of the game and fish laws or section 343.21 is liable to the state for the value of the wild animal as provided in this section. Species afforded protection include members of the following groups as defined by statute or rule: game fish, native rough fish, game birds, big game, small game, fur-bearing animals, minnows, and threatened and endangered animal species. Other animal species may be added by rule of the commissioner as determined after public meetings and notification of the chairs of the environment and natural resources committees in the senate and house of representatives.
 
 ### Subd. 2. Arrest and charging procedure.
 
-(a) An enforcement officer who arrests a person for killing, injuring, or possessing a wild animal in violation of the game and fish laws must describe the number, species, and restitution value of wild animals illegally killed, injured, or possessed on the warrant or the notice to appear in court.
+(a) An enforcement officer who arrests a person for killing, injuring, or possessing a wild animal in violation of the game and fish laws or section 343.21 must describe the number, species, and restitution value of wild animals illegally killed, injured, or possessed on the warrant or the notice to appear in court.
 
-(b) As part of the charge against a person arrested for killing, injuring, or possessing a wild animal in violation of the game and fish laws, the prosecuting attorney must include a demand that restitution be made to the state for the value of the wild animal killed, injured, or possessed. The demand for restitution is in addition to the criminal penalties otherwise provided for the violation.
+(b) As part of the charge against a person arrested for killing, injuring, or possessing a wild animal in violation of the game and fish laws or section 343.21 , the prosecuting attorney must include a demand that restitution be made to the state for the value of the wild animal killed, injured, or possessed. The demand for restitution is in addition to the criminal penalties otherwise provided for the violation.
 
 ### Subd. 3. Sentencing procedure.
 
-If a person is convicted of or pleads guilty to killing, injuring, or possessing a wild animal in violation of the game and fish laws, the court must require the person to pay restitution to the state for replacement of the wild animal as part of the sentence or state in writing why restitution was not imposed. The court may consider the economic circumstances of the person and, in lieu of monetary restitution, order the person to perform conservation work representing the amount of restitution that will aid the propagation of wild animals. If the court does not order a person to pay restitution, the court administrator must send a copy of the court order to the commissioner.
+If a person is convicted of or pleads guilty to killing, injuring, or possessing a wild animal in violation of the game and fish laws or section 343.21 , the court must require the person to pay restitution to the state for replacement of the wild animal as part of the sentence or state in writing why restitution was not imposed. The court may consider the economic circumstances of the person and, in lieu of monetary restitution, order the person to perform conservation work representing the amount of restitution that will aid the propagation of wild animals. If the court does not order a person to pay restitution, the court administrator must send a copy of the court order to the commissioner.
 
 ### Subd. 4. Amount of restitution.
 
@@ -3400,7 +3536,7 @@ The court administrator shall forward restitution collected under this section t
 
 ### History:
 
-1989 c 298 s 2 ; 1991 c 259 s 23 ; 2009 c 101 art 2 s 109
+1989 c 298 s 2 ; 1991 c 259 s 23 ; 2009 c 101 art 2 s 109 ; 2024 c 90 art 2 s 13 ; 2024 c 116 art 3 s 27 -29
 
 ## 97A.345 RESTITUTION VALUE OF WILD ANIMALS.
 
@@ -3410,9 +3546,11 @@ The court administrator shall forward restitution collected under this section t
 
 (c) The commissioner shall report annually to the legislature the amount of restitution collected under section 97A.341 and the manner in which the funds were expended.
 
+(d) When a person kills, injures, or possesses a wild animal in violation of section 343.21 , the restitution value prescribed by the commissioner under paragraph (a) is doubled.
+
 ### History:
 
-1989 c 298 s 3
+1989 c 298 s 3 ; 2024 c 116 art 3 s 30
 
 ## LICENSES AND PERMITS
 
@@ -3472,31 +3610,35 @@ Unless allowed under the game and fish laws, a person may not take, buy, sell, t
 
 (a) A person acting under a license or traveling from an area where a licensed activity was performed must have in personal possession:
 
-(1) the proper paper license, if the license has been issued to and received by the person;
+(1) the proper paper license;
 
 (2) a driver's license or Minnesota identification card that bears a valid designation of the proper lifetime license, as provided under section 171.07, subdivision 19 ;
 
-(3) the proper paper license identification number or stamp validation, if the license has been sold to the person by electronic means but the actual license has not been issued and received; or
+(3) the proper paper license identification number or stamp validation, if the license has been sold to the person by electronic means; or
 
 (4) electronic or other evidence satisfactory to the commissioner that the person has the proper paperless license.
 
-(b) If possession of a license or a license identification number is required, a person must exhibit, as requested by a conservation officer or peace officer: (1) the proper paper license if the license has been issued to and received by the person; (2) a driver's license or Minnesota identification card that bears a valid designation of the proper lifetime license, as provided under section 171.07, subdivision 19 ; (3) the proper paper license identification number or stamp validation and a valid state driver's license, state identification card, or other form of identification provided by the commissioner, if the license has been sold to the person by electronic means but the actual license has not been issued and received; or (4) electronic or other evidence satisfactory to the commissioner that the person has the proper paperless license. A person charged with violating the license possession requirement shall not be convicted if the person produces in court or the office of the arresting officer, the actual license previously issued to that person, which was valid at the time of arrest, or satisfactory proof that at the time of the arrest the person was validly licensed. Upon request of a conservation officer or peace officer, a licensee shall write the licensee's name in the presence of the officer to determine the identity of the licensee.
+(b) If possession of a license or a license identification number is required, a person must exhibit, as requested by a conservation officer or peace officer: (1) the proper paper license; (2) a driver's license or Minnesota identification card that bears a valid designation of the proper lifetime license, as provided under section 171.07, subdivision 19 ; (3) the proper paper license identification number or stamp validation and a valid state driver's license, state identification card, or other form of identification provided by the commissioner; or (4) electronic or other evidence satisfactory to the commissioner that the person has the proper paperless license. A person charged with violating the license possession requirement shall not be convicted if the person produces in court or the office of the arresting officer, the actual license previously issued to that person, which was valid at the time of arrest, or satisfactory proof that at the time of the arrest the person was validly licensed. Upon request of a conservation officer or peace officer, a licensee shall write the licensee's name in the presence of the officer to determine the identity of the licensee.
 
 (c) Except as provided in paragraph (a), clauses (2) and (4), if the actual license has been issued and received, a receipt for license fees, a copy of a license, or evidence showing the issuance of a license, including the license identification number or stamp validation, does not entitle a licensee to exercise the rights or privileges conferred by a license.
 
-(d) A paper license issued electronically and not immediately provided to the licensee shall be mailed to the licensee within 30 days of purchase of the license. A pictorial migratory waterfowl, pheasant, trout and salmon, or walleye stamp shall be provided to the licensee after purchase of a stamp validation only if the licensee pays an additional fee that covers the costs of producing and mailing a pictorial stamp. A pictorial turkey stamp may be purchased for a fee that covers the costs of producing and mailing the pictorial stamp. Notwithstanding section 16A.1283 , the commissioner may, by written order published in the State Register, establish fees for providing the pictorial stamps. The fees must be set in an amount that does not recover significantly more or less than the cost of producing and mailing the stamps. The fees are not subject to the rulemaking provisions of chapter 14, and section 14.386 does not apply.
+(d) A pictorial migratory waterfowl, pheasant, trout and salmon, or walleye stamp shall be provided to the licensee after purchase of a stamp validation only if the licensee pays an additional fee that covers the costs of producing and mailing a pictorial stamp. A pictorial turkey stamp may be purchased for a fee that covers the costs of producing and mailing the pictorial stamp. Notwithstanding section 16A.1283 , the commissioner may, by written order published in the State Register, establish fees for providing the pictorial stamps. The fees must be set in an amount that does not recover significantly more or less than the cost of producing and mailing the stamps. The fees are not subject to the rulemaking provisions of chapter 14, and section 14.386 does not apply.
+
+(e) Notwithstanding paragraphs (a), (b), and (c), a person may use a digital image of a paper license issued to and received by the person to meet the requirement to possess the proper paper license under paragraph (a), clause (1), and may exhibit to a conservation officer or peace officer a digital image of a paper license issued to and received by the person to meet the requirements of paragraph (b). This paragraph expires March 5, 2025.
 
 [See Note.]
 
 ### Subd. 3. Duplicate licenses.
 
-The commissioner shall prescribe rules for issuing duplicate licenses to persons whose licenses are lost or destroyed. A duplicate license may not be issued unless the applicant takes an oath covering the facts of loss or destruction of the license.
+The commissioner shall prescribe rules for issuing duplicate licenses to persons whose licenses are lost or destroyed.
+
+[See Note.]
 
 ### Subd. 4. Replacement deer licenses.
 
-(a) The commissioner may permit licensed deer hunters to change zone, license, or season options. The commissioner may issue a replacement deer license if the applicant submits the original deer license and unused tags that are being replaced and the applicant pays any increase in cost between the original and the replacement deer license. A refund of the difference in fees may be issued when a person changes from a regular deer license to a youth deer license.
+(a) The commissioner may permit licensed deer hunters to change zone, license, or season options. The commissioner may issue a replacement deer license if the applicant pays any increase in cost between the original and the replacement deer license. A refund of the difference in fees may be issued when a person changes from a regular deer license to a youth deer license.
 
-(b) A replacement deer license may be issued only if the applicant has not used any tag from the original deer license or licenses and meets the conditions of paragraph (c). The original deer license or licenses and all unused tags for the deer licenses being replaced must be submitted to the issuing agent at the time the replacement deer license is issued.
+(b) A replacement deer license may be issued only if the applicant has not harvested a deer under the original deer license or licenses and meets the conditions of paragraph (c).
 
 (c) A replacement deer license may be issued under the following conditions, or as otherwise prescribed by rule of the commissioner:
 
@@ -3506,17 +3648,21 @@ The commissioner shall prescribe rules for issuing duplicate licenses to persons
 
 (d) Notwithstanding section 97A.411, subdivision 3 , a replacement deer license is valid immediately upon issuance if the deer license being surrendered is valid at that time.
 
+[See Note.]
+
 ### Subd. 4a. Replacement turkey licenses.
 
-(a) The commissioner may permit licensed turkey hunters to change permit areas, licenses, or time periods within the fall turkey season, or within the spring turkey season. The commissioner may issue a replacement turkey license if the applicant submits the original turkey license and unused tags that are being replaced, and the applicant pays the fee for a replacement license under section 97A.475, subdivision 44 .
+(a) The commissioner may permit licensed turkey hunters to change permit areas, licenses, or time periods within the fall turkey season, or within the spring turkey season. The commissioner may issue a replacement turkey license if the applicant pays the fee for a replacement license under section 97A.475, subdivision 44 .
 
-(b) A replacement turkey license may be issued only if the applicant has not used the tag from the original turkey license and meets the requirements of paragraph (c). The original turkey licenses and all unused tags for the turkey licenses being replaced must be submitted to the issuing agent at the time the replacement turkey license is issued.
+(b) A replacement turkey license may be issued only if the applicant has not harvested a turkey under the original turkey license and meets the requirements of paragraph (c).
 
 (c) A turkey replacement license may be issued under the following conditions, or as otherwise prescribed by rule of the commissioner:
 
 (1) when the permit area or time period for the turkey license being surrendered has not yet opened; and
 
 (2) licenses are available for the replacement turkey license permit area or time period for (i) areas that are not lottery areas, (ii) lottery areas that have remaining licenses, or (iii) the applicant is a youth hunter age 17 or younger.
+
+[See Note.]
 
 ### Subd. 5. Resident licenses.
 
@@ -3544,9 +3690,11 @@ When an application deadline is specified, including an application deadline for
 
 ### History:
 
-1986 c 386 art 1 s 54 ; 1987 c 149 art 1 s 25 ; 1997 c 216 s 81 ; 2000 c 495 s 31 ; 1Sp2001 c 2 s 106 ; 2005 c 146 s 10 ,11; 2006 c 281 art 2 s 28 ; 2007 c 57 art 1 s 84 ; 2007 c 131 art 1 s 22 ,23; 2008 c 368 art 2 s 20 ; 2009 c 176 art 2 s 18 ; 1Sp2011 c 2 art 5 s 26 ; 2012 c 277 art 1 s 29 ,30; 2014 c 290 s 21 ; 2016 c 189 art 3 s 37 ; 1Sp2019 c 4 art 3 s 50 ; 2023 c 60 art 4 s 48 ,49
+1986 c 386 art 1 s 54 ; 1987 c 149 art 1 s 25 ; 1997 c 216 s 81 ; 2000 c 495 s 31 ; 1Sp2001 c 2 s 106 ; 2005 c 146 s 10 ,11; 2006 c 281 art 2 s 28 ; 2007 c 57 art 1 s 84 ; 2007 c 131 art 1 s 22 ,23; 2008 c 368 art 2 s 20 ; 2009 c 176 art 2 s 18 ; 1Sp2011 c 2 art 5 s 26 ; 2012 c 277 art 1 s 29 ,30; 2014 c 290 s 21 ; 2016 c 189 art 3 s 37 ; 1Sp2019 c 4 art 3 s 50 ; 2023 c 60 art 4 s 48 ,49; 2024 c 90 art 1 s 23 -26; 2024 c 92 s 2
 
 NOTE: The amendment to subdivision 2 by Laws 2023, chapter 60, article 4, section 48, is effective March 1, 2026. Laws 2023, chapter 60, article 4, section 48, the effective date.
+
+NOTE: The amendments to subdivisions 2, 3, 4, and 4a by Laws 2024, chapter 90, article 1, sections 23 to 26, are effective upon full implementation of the replacement electronic license system. The commissioner of natural resources must notify the revisor of statutes when the replacement electronic license system is fully implemented. Laws 2024, chapter 90, article 1, section 52.
 
 ## 97A.408 ANATOMICAL GIFT OPTION; EDUCATION.
 
@@ -3632,63 +3780,65 @@ Wherever the game and fish laws specifically provide for the issuance of a permi
 
 1993 c 231 s 19
 
-## 97A.420 SEIZURE OF LICENSES.
+## 97A.420 SEIZURE OR INVALIDATION OF LICENSES.
 
-### Subdivision 1. Seizure.
+### Subdivision 1. Seizure or invalidation.
 
-(a) An enforcement officer shall immediately seize the license of a person who unlawfully takes, transports, or possesses wild animals when the restitution value of the wild animals exceeds $500. Except as provided in subdivisions 2, 4, and 5, the person may not use or obtain any license to take the same type of wild animals involved, including a duplicate license, until an action is taken under subdivision 6. If the license seized under this paragraph was for a big game animal, the license seizure applies to all licenses to take big game issued to the individual. If the license seized under this paragraph was for small game animals, the license seizure applies to all licenses to take small game issued to the individual.
+(a) An enforcement officer shall immediately seize or invalidate the license of a person who unlawfully takes, transports, or possesses wild animals when the restitution value of the wild animals exceeds $500. Except as provided in subdivisions 2, 4, and 5, the person may not use or obtain any license to take the same type of wild animals involved, including a duplicate license, until an action is taken under subdivision 6. If the license seized or invalidated under this paragraph was for a big game animal, the license seizure or invalidation applies to all licenses to take big game issued to the individual. If the license seized or invalidated under this paragraph was for small game animals, the license seizure or invalidation applies to all licenses to take small game issued to the individual.
 
-(b) In addition to the license seizure under paragraph (a), if the restitution value of the wild animals unlawfully taken, possessed, or transported is $1,000 or more, all other game and fish licenses held by the person shall be immediately seized. Except as provided in subdivision 2, 4, or 5, the person may not obtain any game or fish license or permit, including a duplicate license, until an action is taken under subdivision 6.
+(b) In addition to the license seizure or invalidation under paragraph (a), if the restitution value of the wild animals unlawfully taken, possessed, or transported is $1,000 or more, all other game and fish licenses held by the person shall be immediately seized or invalidated. Except as provided in subdivision 2, 4, or 5, the person may not obtain any game or fish license or permit, including a duplicate license, until an action is taken under subdivision 6.
 
-(c) A person may not take wild animals covered by a license seized under this subdivision until an action is taken under subdivision 6.
+(c) A person may not take wild animals covered by a license seized or invalidated under this subdivision until an action is taken under subdivision 6.
 
-(d) The commissioner must make a means of seizing and releasing a paperless license under this section available to enforcement officers.
+(d) The commissioner must make a means of seizing or invalidating and releasing a paperless license under this section available to enforcement officers.
 
 [See Note.]
 
 ### Subd. 2. Administrative review.
 
-(a) At any time after the seizure of a license under subdivision 1 and before revocation under section 97A.421 , a person may request in writing a review of the seizure under this section. Upon receiving the request for review, the commissioner shall review the seizure, the evidence upon which it was based, and other material information brought to the attention of the commissioner, and determine whether sufficient cause exists to sustain the seizure.
+(a) At any time after the seizure or invalidation of a license under subdivision 1 and before revocation under section 97A.421 , a person may request in writing a review of the seizure or invalidation under this section. Upon receiving the request for review, the commissioner shall review the seizure or invalidation, the evidence upon which it was based, and other material information brought to the attention of the commissioner, and determine whether sufficient cause exists to sustain the seizure or invalidation.
 
-(b) Within 15 days after receiving the request for administrative review, the commissioner shall issue a written report of the review and shall order that the seizure be either sustained or rescinded.
+(b) Within 15 days after receiving the request for administrative review, the commissioner shall issue a written report of the review and shall order that the seizure or invalidation be either sustained or rescinded.
 
 (c) The review provided in this subdivision is not subject to the contested case provisions of the Administrative Procedure Act under chapter 14. The availability of administrative review does not preclude judicial review under this section.
 
 ### Subd. 3. Judicial review.
 
-(a) Within 30 days following the seizure of a license under subdivision 1, a person may petition the court for review. The petition must be filed with the district court administrator in the county where the incident occurred, together with proof of service of a copy on the commissioner and the county attorney. A responsive pleading is not required of the commissioner of natural resources and court fees may not be charged for the appearance of the representative of the commissioner in the matter.
+(a) Within 30 days following the seizure or invalidation of a license under subdivision 1, a person may petition the court for review. The petition must be filed with the district court administrator in the county where the incident occurred, together with proof of service of a copy on the commissioner and the county attorney. A responsive pleading is not required of the commissioner of natural resources and court fees may not be charged for the appearance of the representative of the commissioner in the matter.
 
-(b) The petition must be captioned in the name of the person making the petition as petitioner and the commissioner as respondent. The petition must state specifically the grounds upon which the petitioner seeks rescission of the license seizure.
+(b) The petition must be captioned in the name of the person making the petition as petitioner and the commissioner as respondent. The petition must state specifically the grounds upon which the petitioner seeks rescission of the license seizure or invalidation.
 
-(c) The filing of the petition does not stay the license seizure. The judicial review shall be conducted according to the Rules of Civil Procedure.
+(c) The filing of the petition does not stay the license seizure or invalidation. The judicial review shall be conducted according to the Rules of Civil Procedure.
 
 ### Subd. 4. Hearing.
 
-(a) A hearing under subdivision 3 must be before a district court judge in the county where the incident occurred giving rise to the license seizure. The hearing must be to the court and may be conducted at the same time as hearings upon pretrial motions in a related criminal prosecution. The commissioner must be represented by the county attorney.
+(a) A hearing under subdivision 3 must be before a district court judge in the county where the incident occurred giving rise to the license seizure or invalidation. The hearing must be to the court and may be conducted at the same time as hearings upon pretrial motions in a related criminal prosecution. The commissioner must be represented by the county attorney.
 
 (b) The hearing must be held at the earliest practicable date and in any event no later than 60 days following the filing of the petition for review.
 
 (c) The scope of the hearing must be limited to the issue of whether there is probable cause to believe that the person had unlawfully taken, possessed, or transported wild animals with a restitution value over $500.
 
-(d) The court shall order that the license seizure be either sustained or rescinded. Within 14 days following the hearing, the court shall forward a copy of the order to the commissioner.
+(d) The court shall order that the license seizure or invalidation be either sustained or rescinded. Within 14 days following the hearing, the court shall forward a copy of the order to the commissioner.
 
 (e) Any party aggrieved by the decision of the reviewing court may appeal the decision as provided in the Rules of Civil Appellate Procedure.
 
 ### Subd. 5. Temporary release of commercial licenses.
 
-At any time during the period that a game or fish license is seized under subdivision 1, a person possessing a commercial license issued under the game and fish laws may make a written request to the commissioner to temporarily release the commercial license. If the commissioner determines that the public welfare will not be injured, the commissioner may temporarily reinstate the commercial license upon payment of a temporary reinstatement fee of $1,000 cash or bond in favor of the state for each commercial license to be released. An additional fee is not required for vehicles licensed under section 97A.475, subdivision 26 , clause (2) or (4). If the license is returned under subdivision 6, paragraph (a), the temporary reinstatement fee shall be returned to the licensee. If the license is revoked under subdivision 6, paragraph (b), the temporary reinstatement fee shall be deposited in the game and fish fund and is not refundable.
+At any time during the period that a game or fish license is seized or invalidated under subdivision 1, a person possessing a commercial license issued under the game and fish laws may make a written request to the commissioner to temporarily release the commercial license. If the commissioner determines that the public welfare will not be injured, the commissioner may temporarily reinstate the commercial license upon payment of a temporary reinstatement fee of $1,000 cash or bond in favor of the state for each commercial license to be released. An additional fee is not required for vehicles licensed under section 97A.475, subdivision 26 , clause (2) or (4). If the license is returned under subdivision 6, paragraph (a), the temporary reinstatement fee shall be returned to the licensee. If the license is revoked under subdivision 6, paragraph (b), the temporary reinstatement fee shall be deposited in the game and fish fund and is not refundable.
 
-### Subd. 6. Return or revocation of licenses upon dismissal or conviction.
+### Subd. 6. Action upon dismissal or conviction.
 
-(a) Upon acquittal, dismissal, or determination not to charge a person for a violation, the license seizure under subdivision 1 is immediately rescinded and any license seized in connection with the incident must be returned to the licensee.
+(a) Upon acquittal, dismissal, or determination not to charge a person for a violation, the license seizure or invalidation under subdivision 1 is immediately rescinded and any license seized or invalidated in connection with the incident must be returned to the licensee or reinstated.
 
 (b) Upon conviction of a violation when the restitution value of the wild animals exceeds $500, revocation of licenses and license privileges must be imposed as provided under section 97A.421, subdivision 2a .
 
 ### History:
 
-2002 c 270 s 5 ; 2004 c 215 s 8 ; 2013 c 121 s 29 ; 2017 c 93 art 2 s 77 ; 2023 c 60 art 4 s 50
+2002 c 270 s 5 ; 2004 c 215 s 8 ; 2013 c 121 s 29 ; 2017 c 93 art 2 s 77 ; 2023 c 60 art 4 s 50 ; 2024 c 90 art 1 s 27
 
 NOTE: The amendment to subdivision 1 by Laws 2023, chapter 60, article 4, section 50, is effective March 1, 2026. Laws 2023, chapter 60, article 4, section 50, the effective date.
+
+NOTE: The amendments to this section by Laws 2024, chapter 90, article 1, section 27, are effective upon full implementation of the replacement electronic license system. The commissioner of natural resources must notify the revisor of statutes when the replacement electronic license system is fully implemented. Laws 2024, chapter 90, article 1, section 52.
 
 ## 97A.421 VALIDITY AND ISSUANCE OF LICENSES AFTER CONVICTION.
 
@@ -3712,7 +3862,7 @@ NOTE: The amendment to subdivision 1 by Laws 2023, chapter 60, article 4, sectio
 
 ### Subd. 2. Issuance after conviction; buying and selling wild animals.
 
-A person may not obtain a license to take any wild animal or take wild animals under a lifetime license, issued under section 97A.473 or 97A.474 , for a period of three years after being convicted of buying or selling game fish, big game, or small game, and the total amount of the sale is $300 or more.
+A person may not obtain a license to take any wild animal or take wild animals under a lifetime license, issued under section 97A.473 or 97A.474 , for a period of three years after being convicted of buying or selling game fish, native rough fish, big game, or small game, and the total amount of the sale is $300 or more.
 
 ### Subd. 2a. Issuance after conviction; gross overlimits.
 
@@ -3806,7 +3956,7 @@ A person who takes a protected wild animal during the time the person is prohibi
 
 ### History:
 
-1986 c 386 art 1 s 57 ; 1987 c 149 art 1 s 27 ; 1987 c 373 s 3 ; 1992 c 589 s 1 ; 1997 c 226 s 21 ; 2000 c 341 s 4 ; 2001 c 185 s 26 ; 2002 c 270 s 6 ,7; 2002 c 351 s 6 ; 2004 c 215 s 9 ; 2007 c 131 art 1 s 25 ; 2009 c 176 art 2 s 19 ; 2012 c 272 s 25 ; 2012 c 277 art 1 s 31 ; 2015 c 65 art 3 s 3 ; 2017 c 93 art 2 s 78 ; 1Sp2021 c 6 art 2 s 55 ,56; 2023 c 60 art 4 s 51
+1986 c 386 art 1 s 57 ; 1987 c 149 art 1 s 27 ; 1987 c 373 s 3 ; 1992 c 589 s 1 ; 1997 c 226 s 21 ; 2000 c 341 s 4 ; 2001 c 185 s 26 ; 2002 c 270 s 6 ,7; 2002 c 351 s 6 ; 2004 c 215 s 9 ; 2007 c 131 art 1 s 25 ; 2009 c 176 art 2 s 19 ; 2012 c 272 s 25 ; 2012 c 277 art 1 s 31 ; 2015 c 65 art 3 s 3 ; 2017 c 93 art 2 s 78 ; 1Sp2021 c 6 art 2 s 55 ,56; 2023 c 60 art 4 s 51 ; 2024 c 90 art 2 s 14
 
 ## 97A.425 RECORD AND REPORTING REQUIREMENTS FOR DEALERS, TANNERS, AND TAXIDERMISTS.
 
@@ -3840,13 +3990,25 @@ A person who takes a protected wild animal during the time the person is prohibi
 
 Except for persons licensed to mount specimens of wild animals, an annual report covering the preceding license year must be submitted to the commissioner by March 15. The commissioner may require other reports for statistical purposes. The reports must be on forms supplied or approved by the commissioner.
 
+### Subd. 3a. Waste disposal.
+
+(a) Licensed taxidermists must dispose of all cervid carcasses or cervid parts not returned to the patron, all biosolids resulting from cleaning cervid skulls, and all carrion beetles and beetle waste used to clean cervid skulls. All disposals must be to a disposal facility or transfer station that is permitted to accept it, and proof of the disposal must be retained for inspection.
+
+(b) The following cervid parts are exempt from the disposal requirement:
+
+(1) cervid hides from which all excess tissue has been removed;
+
+(2) if free of brain and muscle tissues, whole or portions of skulls, antlers, or teeth; and
+
+(3) finished taxidermy mounts.
+
 ### Subd. 4. Rules.
 
-The commissioner may adopt rules, not inconsistent with subdivisions 1 to 3, governing record keeping, reporting, and marking of specimens by taxidermists.
+The commissioner may adopt rules, not inconsistent with subdivisions 1 to 3a, governing record keeping, reporting, and marking of specimens by taxidermists.
 
 ### History:
 
-1986 c 386 art 1 s 58 ; 1987 c 149 art 1 s 28 ; 1992 c 589 s 2 ; 2001 c 185 s 27 ; 1Sp2011 c 2 art 5 s 28
+1986 c 386 art 1 s 58 ; 1987 c 149 art 1 s 28 ; 1992 c 589 s 2 ; 2001 c 185 s 27 ; 1Sp2011 c 2 art 5 s 28 ; 2024 c 116 art 3 s 31 ,32
 
 ## 97A.431 MOOSE LICENSES.
 
@@ -3896,7 +4058,7 @@ The commissioner shall include in a rule setting the dates for an elk season:
 
 (1) the number of licenses to be issued; and
 
-(2) the size of an elk hunting party, not to exceed two persons.
+(2) the size of an elk-hunting party, not to exceed two persons.
 
 ### Subd. 2. Eligibility.
 
@@ -4022,13 +4184,13 @@ A person authorized to issue licenses must issue, without a fee, a permanent lic
 
 ### Subd. 5. Angling; disabled veterans.
 
-(a) A person authorized to issue licenses must issue, without a fee, a permanent license to take fish by angling to a resident who is a veteran, as defined in section 197.447 , and that has a 100 percent service connected disability as defined by the United States Veterans Administration upon being furnished satisfactory evidence.
+(a) A person authorized to issue licenses must issue, without a fee, a permanent license to take fish by angling to a resident who is a veteran, as defined in section 197.447 , and that has a 100 percent service-connected disability as defined by the United States Veterans Administration upon being furnished satisfactory evidence.
 
 (b) A driver's license or Minnesota identification card bearing the designation under section 171.07, subdivision 15 , paragraph (a), clause (2), serves as satisfactory evidence to obtain a license under this subdivision at all agent locations.
 
 ### Subd. 6. Taking deer; disabled veterans.
 
-(a) A person authorized to issue licenses must issue, without a fee, a license to take deer with firearms or by archery to a resident that is a veteran, as defined in section 197.447 , and that has a 100 percent service connected disability as defined by the United States Veterans Administration upon being furnished satisfactory evidence.
+(a) A person authorized to issue licenses must issue, without a fee, a license to take deer with firearms or by archery to a resident that is a veteran, as defined in section 197.447 , and that has a 100 percent service-connected disability as defined by the United States Veterans Administration upon being furnished satisfactory evidence.
 
 (b) The commissioner, upon request, must issue a permanent card documenting satisfactory evidence of 100 percent permanently disabled status.
 
@@ -4040,7 +4202,7 @@ A person authorized to issue licenses must issue, without a fee, a permanent lic
 
 ### Subd. 6a. Taking small game; disabled veterans.
 
-(a) A person authorized to issue licenses must issue, without a fee, a license to take small game to a resident who is a veteran, as defined in section 197.447 , and who has a 100 percent service connected disability as defined by the United States Veterans Administration upon being furnished satisfactory evidence.
+(a) A person authorized to issue licenses must issue, without a fee, a license to take small game to a resident who is a veteran, as defined in section 197.447 , and who has a 100 percent service-connected disability as defined by the United States Veterans Administration upon being furnished satisfactory evidence.
 
 (b) The commissioner, upon request, must issue a permanent card documenting satisfactory evidence of 100 percent permanently disabled status.
 
@@ -4076,9 +4238,9 @@ The commissioner may issue, without a fee, licenses to take wild animals for the
 
 ### Subdivision 1. Angling; Take a Kid Fishing Weekends.
 
-(a) A resident age 16 years or older may take fish by angling without an angling license and may take fish by spearing from a dark house without a spearing license and without a fish house or dark house license during one three-day consecutive period of the open water angling season and one three-day consecutive period of the ice angling season designated by the commissioner if the resident is accompanied by a child who is under age 16. The commissioner may, by written order published in the State Register, establish the three-day consecutive periods. The written order is not subject to the rulemaking provisions of chapter 14 and section 14.386 does not apply.
+(a) A resident age 16 years or older may take fish by angling without an angling license and may take fish by spearing from a dark house without a spearing license and without a fish house or dark house license during one three-day consecutive period of the open-water angling season and one three-day consecutive period of the ice angling season designated by the commissioner if the resident is accompanied by a child who is under age 16. The commissioner may, by written order published in the State Register, establish the three-day consecutive periods. The written order is not subject to the rulemaking provisions of chapter 14 and section 14.386 does not apply.
 
-(b) The commissioner may designate and publicize the three-day periods as "Take a Kid Fishing Weekend" for the open water angling season and "Take a Kid Ice Fishing Weekend" for the ice angling season. The commissioner shall announce the date of each three-day weekend at least 30 days in advance of the date it occurs.
+(b) The commissioner may designate and publicize the three-day periods as "Take a Kid Fishing Weekend" for the open-water angling season and "Take a Kid Ice Fishing Weekend" for the ice angling season. The commissioner shall announce the date of each three-day weekend at least 30 days in advance of the date it occurs.
 
 ### Subd. 1a. Angling in state parks.
 
@@ -4116,9 +4278,17 @@ Any mother who is a resident of Minnesota may take fish by angling without a lic
 
 A resident over age 18 may take small game by hunting without a license during one Saturday and Sunday of the small-game-hunting season designated by rule of the commissioner if accompanied by a child who is under age 16. The commissioner shall publicize the Saturday and Sunday as "Take a Kid Hunting Weekend."
 
+### Subd. 6. License system.
+
+In the event of a disruption in the availability of hunting and angling licenses, the commissioner may publish in the State Register a notice that exempts residents and nonresidents from requirements to possess a license to take game or fish.
+
+[See Note.]
+
 ### History:
 
-1986 c 386 art 1 s 62 ; 1987 c 149 art 1 s 29 ; 1987 c 384 art 1 s 8 ; 1987 c 404 s 120 ; 1988 c 588 s 5 ; 1989 c 242 s 1 ; 1990 c 605 s 4 ; 1991 c 241 s 5 ; 1991 c 259 s 23 ; 2000 c 473 s 4 ; 2006 c 212 art 1 s 4 ; 2007 c 131 art 1 s 27 ; 2009 c 176 art 2 s 21 ,22; 1Sp2011 c 2 art 5 s 31 ; 2013 c 121 s 32
+1986 c 386 art 1 s 62 ; 1987 c 149 art 1 s 29 ; 1987 c 384 art 1 s 8 ; 1987 c 404 s 120 ; 1988 c 588 s 5 ; 1989 c 242 s 1 ; 1990 c 605 s 4 ; 1991 c 241 s 5 ; 1991 c 259 s 23 ; 2000 c 473 s 4 ; 2006 c 212 art 1 s 4 ; 2007 c 131 art 1 s 27 ; 2009 c 176 art 2 s 21 ,22; 1Sp2011 c 2 art 5 s 31 ; 2013 c 121 s 32 ; 2024 c 90 art 1 s 28
+
+NOTE: Subdivision 6, as added by Laws 2024, chapter 90, article 1, section 28, is effective upon full implementation of the replacement electronic license system. The commissioner of natural resources must notify the revisor of statutes when the replacement electronic license system is fully implemented. Laws 2024, chapter 90, article 1, section 52.
 
 ## 97A.451 LICENSE REQUIREMENTS AND EXEMPTIONS RELATING TO AGE.
 
@@ -4160,7 +4330,7 @@ Residents age 16 or over and under age 18 may take fish by spearing without a sp
 
 ### Subd. 3b. Nonresidents age 16 or over and under age 18; small game.
 
-A nonresident age 16 or over and under age 18 may take small game by firearms or archery and may obtain a small-game license at the youth fee under section 97A.475, subdivision 3 , paragraph (a), clause (15), if the nonresident possesses a firearms safety certificate or an apprentice-hunter validation as provided under section 97B.022 .
+A nonresident age 16 or over and under age 18 may take small game by firearms or archery and may obtain a small-game license at the youth fee under section 97A.475, subdivision 3 , paragraph (a), clause (14), if the nonresident possesses a firearms safety certificate or an apprentice-hunter validation as provided under section 97B.022 .
 
 ### Subd. 4. Residents and nonresidents under age 16; big game.
 
@@ -4332,7 +4502,9 @@ The commissioner shall not sell or issue in any place outside this state a nonre
 
 (2) the purchase of stamps for the license; or
 
-(3) registration and tag issuance, in the case of the resident lifetime deer license.
+(3) registration, in the case of the resident lifetime deer license.
+
+[See Note.]
 
 ### Subd. 2. Lifetime angling license; fee.
 
@@ -4378,7 +4550,7 @@ The commissioner shall not sell or issue in any place outside this state a nonre
 
 ### Subd. 3. Lifetime small-game-hunting license; fee.
 
-(a) A resident lifetime small-game-hunting license authorizes a person to hunt and trap small game, other than wolves, in the state. The license authorizes those hunting and trapping activities authorized by the annual resident small-game-hunting license and the trapping license for fur-bearing animals other than wolves. The license does not include a turkey stamp validation or any other hunting stamps required by law.
+(a) A resident lifetime small-game-hunting license authorizes a person to hunt and trap small game, other than wolves, in the state. The license authorizes those hunting and trapping activities authorized by the annual resident small-game-hunting license and the trapping license for fur-bearing animals other than wolves. The license does not include any hunting stamps required by law.
 
 (b) The fees for a resident lifetime small-game-hunting license are:
 
@@ -4390,9 +4562,11 @@ The commissioner shall not sell or issue in any place outside this state a nonre
 
 (4) age 51 and over, $274.
 
+[See Note.]
+
 ### Subd. 4. Lifetime deer-hunting license; fee.
 
-(a) A resident lifetime deer-hunting license authorizes a person to take deer with firearms or by archery in the state. The license authorizes those activities authorized by the annual resident firearm deer-hunting license or the annual resident archery deer-hunting license. The licensee must register and receive tags each year that the license is used. The tags shall be issued at no charge to the licensee.
+(a) A resident lifetime deer-hunting license authorizes a person to take deer with firearms or by archery in the state. The license authorizes those activities authorized by the annual resident firearm deer-hunting license or the annual resident archery deer-hunting license. The licensee must review and confirm information each year that the license is used.
 
 (b) The fees for a resident lifetime firearm or archery deer-hunting license are:
 
@@ -4404,9 +4578,11 @@ The commissioner shall not sell or issue in any place outside this state a nonre
 
 (4) age 51 and over, $528.
 
+[See Note.]
+
 ### Subd. 5. Lifetime sporting license; fee.
 
-(a) A resident lifetime sporting license authorizes a person to take fish by angling and hunt and trap small game, other than wolves, in the state. The license authorizes those activities authorized by the annual resident angling and resident small-game-hunting licenses and the resident trapping license for fur-bearing animals other than wolves. The license does not include a trout-and-salmon stamp validation, a turkey stamp validation, a walleye stamp validation, or any other hunting stamps required by law.
+(a) A resident lifetime sporting license authorizes a person to take fish by angling and hunt and trap small game, other than wolves, in the state. The license authorizes those activities authorized by the annual resident angling and resident small-game-hunting licenses and the resident trapping license for fur-bearing animals other than wolves. The license does not include a trout-and-salmon stamp validation, a walleye stamp validation, or any other stamps required by law.
 
 (b) The fees for a resident lifetime sporting license are:
 
@@ -4418,9 +4594,11 @@ The commissioner shall not sell or issue in any place outside this state a nonre
 
 (4) age 51 and over, $603.
 
+[See Note.]
+
 ### Subd. 5a. Lifetime sporting with spearing option license; fee.
 
-(a) A resident lifetime sporting with spearing option license authorizes a person to take fish by angling or spearing and hunt and trap small game, other than wolves, in the state. The license authorizes those activities authorized by the annual resident angling, spearing, and resident small-game-hunting licenses and the resident trapping license for fur-bearing animals other than wolves. The license does not include a trout-and-salmon stamp validation, a turkey stamp validation, a walleye stamp validation, or any other hunting stamps required by law.
+(a) A resident lifetime sporting with spearing option license authorizes a person to take fish by angling or spearing and hunt and trap small game, other than wolves, in the state. The license authorizes those activities authorized by the annual resident angling, spearing, and resident small-game-hunting licenses and the resident trapping license for fur-bearing animals other than wolves. The license does not include a trout-and-salmon stamp validation, a walleye stamp validation, or any other stamps required by law.
 
 (b) The fees for a resident lifetime sporting with spearing option license are:
 
@@ -4432,9 +4610,13 @@ The commissioner shall not sell or issue in any place outside this state a nonre
 
 (4) age 51 and over, $666.
 
+[See Note.]
+
 ### History:
 
-2000 c 341 s 5 ; 1Sp2001 c 2 s 108 -110; 2002 c 351 s 8 ,9; 2007 c 57 art 1 s 89 ,90; 2008 c 368 art 2 s 27 ,28; 2009 c 176 art 2 s 26 -29; 2012 c 277 art 1 s 39 -41; art 2 s 10-14,38; 2014 c 290 s 27 -30; 2017 c 93 art 2 s 80 -85
+2000 c 341 s 5 ; 1Sp2001 c 2 s 108 -110; 2002 c 351 s 8 ,9; 2007 c 57 art 1 s 89 ,90; 2008 c 368 art 2 s 27 ,28; 2009 c 176 art 2 s 26 -29; 2012 c 277 art 1 s 39 -41; art 2 s 10-14,38; 2014 c 290 s 27 -30; 2017 c 93 art 2 s 80 -85; 2024 c 90 art 1 s 29 -33
+
+NOTE: The amendments to subdivisions 1, 3, 4, 5, and 5a by Laws 2024, chapter 90, article 1, sections 29 to 33, are effective upon full implementation of the replacement electronic license system. The commissioner of natural resources must notify the revisor of statutes when the replacement electronic license system is fully implemented. Laws 2024, chapter 90, article 1, section 52.
 
 ## 97A.474 NONRESIDENT LIFETIME LICENSES.
 
@@ -4464,7 +4646,7 @@ The commissioner shall not sell or issue in any place outside this state a nonre
 
 ### Subd. 3. Nonresident lifetime small-game-hunting license; fee.
 
-(a) A nonresident lifetime small-game-hunting license authorizes a person to hunt small game in the state. The license authorizes those hunting activities authorized by the annual nonresident small-game-hunting license. The license does not include a turkey stamp validation or any other hunting stamps required by law.
+(a) A nonresident lifetime small-game-hunting license authorizes a person to hunt small game in the state. The license authorizes those hunting activities authorized by the annual nonresident small-game-hunting license. The license does not include any hunting stamps required by law.
 
 (b) The fees for a nonresident lifetime small-game-hunting license are:
 
@@ -4476,9 +4658,13 @@ The commissioner shall not sell or issue in any place outside this state a nonre
 
 (4) age 51 and over, $1,083.
 
+[See Note.]
+
 ### History:
 
-2000 c 341 s 6 ; 1Sp2001 c 2 s 111 ,112; 2008 c 368 art 2 s 29 ; 2012 c 277 art 2 s 15 ,38; 2017 c 93 art 2 s 86
+2000 c 341 s 6 ; 1Sp2001 c 2 s 111 ,112; 2008 c 368 art 2 s 29 ; 2012 c 277 art 2 s 15 ,38; 2017 c 93 art 2 s 86 ; 2024 c 90 art 1 s 34
+
+NOTE: The amendment to subdivision 3 by Laws 2024, chapter 90, article 1, section 34, is effective upon full implementation of the replacement electronic license system. The commissioner of natural resources must notify the revisor of statutes when the replacement electronic license system is fully implemented. Laws 2024, chapter 90, article 1, section 52.
 
 ## 97A.4742 LIFETIME FISH AND WILDLIFE TRUST FUND.
 
@@ -4532,37 +4718,35 @@ Fees for the following licenses, to be issued to residents only, are:
 
 (10) to take elk, for a party of not more than two persons, $287;
 
-(11) to take Canada geese during a special season, $4;
+(11) to take light geese during the light goose conservation order, $2.50;
 
-(12) to take light geese during the light goose conservation order, $2.50;
+(12) to take sandhill crane during the sandhill crane season, $3;
 
-(13) to take sandhill crane during the sandhill crane season, $3;
+(13) to take prairie chickens, $23;
 
-(14) to take prairie chickens, $23;
+(14) for persons age 13 or over and under age 18 to take deer with firearms during the regular firearms season, $5;
 
-(15) for persons age 13 or over and under age 18 to take deer with firearms during the regular firearms season, $5;
+(15) for persons age 13 or over and under age 18 to take deer by archery, $5;
 
-(16) for persons age 13 or over and under age 18 to take deer by archery, $5;
+(16) for persons age 13 or over and under age 18 to take deer by muzzleloader during the muzzleloader season, $5;
 
-(17) for persons age 13 or over and under age 18 to take deer by muzzleloader during the muzzleloader season, $5;
+(17) for persons age 10, 11, or 12 to take bear, no fee;
 
-(18) for persons age 10, 11, or 12 to take bear, no fee;
+(18) for persons age 13 or over and under age 18 to take bear, $5;
 
-(19) for persons age 13 or over and under age 18 to take bear, $5;
+(19) for persons age 18 or over to take small game for a consecutive 72-hour period selected by the licensee, $19, of which an amount equal to one-half of the fee for the migratory-waterfowl stamp under subdivision 5, clause (1), shall be deposited in the waterfowl habitat improvement account under section 97A.075, subdivision 2 ; one-half of the fee for the pheasant stamp under subdivision 5, clause (2), shall be deposited in the pheasant habitat improvement account under section 97A.075, subdivision 4 ; and one-half of the small-game surcharge under subdivision 4, shall be deposited in the wildlife acquisition account;
 
-(20) for persons age 18 or over to take small game for a consecutive 72-hour period selected by the licensee, $19, of which an amount equal to one-half of the fee for the migratory-waterfowl stamp under subdivision 5, clause (1), shall be deposited in the waterfowl habitat improvement account under section 97A.075, subdivision 2 ; one-half of the fee for the pheasant stamp under subdivision 5, clause (2), shall be deposited in the pheasant habitat improvement account under section 97A.075, subdivision 4 ; and one-half of the small-game surcharge under subdivision 4, shall be deposited in the wildlife acquisition account;
+(20) for persons age 16 or over and under age 18 to take small game, $5;
 
-(21) for persons age 16 or over and under age 18 to take small game, $5;
+(21) to take wolf, $30;
 
-(22) to take wolf, $30;
+(22) for persons age 12 and under to take turkey, no fee;
 
-(23) for persons age 12 and under to take turkey, no fee;
+(23) for persons age 10, 11, or 12 to take deer by firearm, no fee;
 
-(24) for persons age 10, 11, or 12 to take deer by firearm, no fee;
+(24) for persons age 10, 11, or 12 to take deer by archery, no fee; and
 
-(25) for persons age 10, 11, or 12 to take deer by archery, no fee; and
-
-(26) for persons age 10, 11, or 12 to take deer by muzzleloader during the muzzleloader season, no fee.
+(25) for persons age 10, 11, or 12 to take deer by muzzleloader during the muzzleloader season, no fee.
 
 ### Subd. 3. Nonresident hunting.
 
@@ -4584,35 +4768,33 @@ Fees for the following licenses, to be issued to residents only, are:
 
 (8) to take raccoon or bobcat, $178;
 
-(9) to take Canada geese during a special season, $4;
+(9) to take light geese during the light goose conservation order, $2.50;
 
-(10) to take light geese during the light goose conservation order, $2.50;
+(10) to take sandhill crane during the sandhill crane season, $3;
 
-(11) to take sandhill crane during the sandhill crane season, $3;
+(11) for persons age 13 or over and under age 18 to take deer with firearms during the regular firearms season in any open season option or time period, $5;
 
-(12) for persons age 13 or over and under age 18 to take deer with firearms during the regular firearms season in any open season option or time period, $5;
+(12) for persons age 13 or over and under age 18 to take deer by archery, $5;
 
-(13) for persons age 13 or over and under age 18 to take deer by archery, $5;
+(13) for persons age 13 or over and under age 18 to take deer during the muzzleloader season, $5;
 
-(14) for persons age 13 or over and under age 18 to take deer during the muzzleloader season, $5;
+(14) for persons age 13 or over and under 18 to take bear, $5;
 
-(15) for persons age 13 or over and under 18 to take bear, $5;
+(15) for persons age 18 or over to take small game for a consecutive 72-hour period selected by the licensee, $75, of which an amount equal to one-half of the fee for the migratory-waterfowl stamp under subdivision 5, clause (1), shall be deposited in the waterfowl habitat improvement account under section 97A.075, subdivision 2 ; one-half of the fee for the pheasant stamp under subdivision 5, clause (2), shall be deposited in the pheasant habitat improvement account under section 97A.075, subdivision 4 ; and one-half of the small-game surcharge under subdivision 4, shall be deposited into the wildlife acquisition account;
 
-(16) for persons age 18 or over to take small game for a consecutive 72-hour period selected by the licensee, $75, of which an amount equal to one-half of the fee for the migratory-waterfowl stamp under subdivision 5, clause (1), shall be deposited in the waterfowl habitat improvement account under section 97A.075, subdivision 2 ; one-half of the fee for the pheasant stamp under subdivision 5, clause (2), shall be deposited in the pheasant habitat improvement account under section 97A.075, subdivision 4 ; and one-half of the small-game surcharge under subdivision 4, shall be deposited into the wildlife acquisition account;
+(16) for persons age 16 or 17 to take small game, $5;
 
-(17) for persons age 16 or 17 to take small game, $5;
+(17) to take wolf, $250;
 
-(18) to take wolf, $250;
+(18) for persons age 12 and under to take turkey, no fee;
 
-(19) for persons age 12 and under to take turkey, no fee;
+(19) for persons age 10, 11, or 12 to take deer by firearm, no fee;
 
-(20) for persons age 10, 11, or 12 to take deer by firearm, no fee;
+(20) for persons age 10, 11, or 12 to take deer by archery, no fee;
 
-(21) for persons age 10, 11, or 12 to take deer by archery, no fee;
+(21) for persons age 10, 11, or 12 to take deer by muzzleloader during the muzzleloader season, no fee; and
 
-(22) for persons age 10, 11, or 12 to take deer by muzzleloader during the muzzleloader season, no fee; and
-
-(23) for persons age 10, 11, or 12 to take bear, no fee.
+(22) for persons age 10, 11, or 12 to take bear, no fee.
 
 (b) A $5 surcharge shall be added to nonresident hunting licenses issued under paragraph (a), clauses (1) to (6) and (8). An additional commission may not be assessed on this surcharge.
 
@@ -4914,7 +5096,7 @@ The fees to take commercial fish are:
 
 ### Subd. 39. Fish packer.
 
-The fee for a license to prepare dressed game fish for transportation or shipment is $40.
+The fee for a license to prepare dressed game fish or native rough fish for transportation or shipment is $40.
 
 ### Subd. 40. Fish vendors.
 
@@ -4952,25 +5134,27 @@ The application fee for the Camp Ripley archery deer hunt is $14.
 
 ### History:
 
-1986 c 386 art 1 s 68 ; 1987 c 149 art 1 s 32 ; 1987 c 318 s 2 ; 1987 c 373 s 9 ; 1987 c 404 s 122 -131; 1988 c 437 s 1 ,2; 1989 c 266 s 1 ; 1989 c 335 art 1 s 87 -123; 1990 c 605 s 5 ; 1991 c 254 art 2 s 30 -32; 1993 c 172 s 56 ; 1993 c 231 s 27 ; 1994 c 561 s 16 -20; 1994 c 623 art 1 s 24 ; 1Sp1995 c 1 s 23 ,24; 1996 c 364 s 4 ; 1996 c 410 s 29 -36; 1997 c 216 s 83 ; 1997 c 226 s 23 ,24; 1999 c 57 s 1 ; 2000 c 341 s 8 ; 2000 c 463 s 5 -13; 2000 c 473 s 5 ; 2000 c 495 s 34 ,35; 1Sp2001 c 2 s 113 -115; 2002 c 351 s 11 ,12; 2003 c 128 art 1 s 58 -73; 2004 c 215 s 12 -15; 2004 c 255 s 31 ,51; 2005 c 146 s 18 ,19; 1Sp2005 c 1 art 2 s 100 ; 2006 c 281 art 2 s 30 -32; 2007 c 57 art 1 s 91 -95; 2007 c 131 art 1 s 29 ,30; 2008 c 363 art 5 s 13 ; 2008 c 368 art 2 s 30 -35; 2009 c 176 art 2 s 31 -36; 1Sp2011 c 2 art 5 s 33 ; 2012 c 277 art 1 s 42 -47; art 2 s 16-27,38; 2013 c 121 s 38 -40; 2014 c 290 s 31 ,32; 2017 c 93 art 2 s 87 -92; 2018 c 182 art 1 s 7 ,8; 1Sp2021 c 6 art 2 s 57 -60; 2023 c 60 art 4 s 54
+1986 c 386 art 1 s 68 ; 1987 c 149 art 1 s 32 ; 1987 c 318 s 2 ; 1987 c 373 s 9 ; 1987 c 404 s 122 -131; 1988 c 437 s 1 ,2; 1989 c 266 s 1 ; 1989 c 335 art 1 s 87 -123; 1990 c 605 s 5 ; 1991 c 254 art 2 s 30 -32; 1993 c 172 s 56 ; 1993 c 231 s 27 ; 1994 c 561 s 16 -20; 1994 c 623 art 1 s 24 ; 1Sp1995 c 1 s 23 ,24; 1996 c 364 s 4 ; 1996 c 410 s 29 -36; 1997 c 216 s 83 ; 1997 c 226 s 23 ,24; 1999 c 57 s 1 ; 2000 c 341 s 8 ; 2000 c 463 s 5 -13; 2000 c 473 s 5 ; 2000 c 495 s 34 ,35; 1Sp2001 c 2 s 113 -115; 2002 c 351 s 11 ,12; 2003 c 128 art 1 s 58 -73; 2004 c 215 s 12 -15; 2004 c 255 s 31 ,51; 2005 c 146 s 18 ,19; 1Sp2005 c 1 art 2 s 100 ; 2006 c 281 art 2 s 30 -32; 2007 c 57 art 1 s 91 -95; 2007 c 131 art 1 s 29 ,30; 2008 c 363 art 5 s 13 ; 2008 c 368 art 2 s 30 -35; 2009 c 176 art 2 s 31 -36; 1Sp2011 c 2 art 5 s 33 ; 2012 c 277 art 1 s 42 -47; art 2 s 16-27,38; 2013 c 121 s 38 -40; 2014 c 290 s 31 ,32; 2017 c 93 art 2 s 87 -92; 2018 c 182 art 1 s 7 ,8; 1Sp2021 c 6 art 2 s 57 -60; 2023 c 60 art 4 s 54 ; 2024 c 90 art 2 s 15 ; 2024 c 116 art 3 s 33 ,34
 
 ## 97A.481 LICENSE APPLICATIONS; PENALTY.
 
-All information required on a license application form must be furnished. The application must be made in writing and is subject to the penalty prescribed in section 97A.301, subdivision 1 , clause (5).
+All information required on a license application form must be furnished. The applicant is subject to the penalty prescribed in section 97A.301, subdivision 1 , clause (5).
 
 ### History:
 
-1986 c 386 art 1 s 69 ; 1987 c 149 art 1 s 33 ; 1989 c 287 s 3
+1986 c 386 art 1 s 69 ; 1987 c 149 art 1 s 33 ; 1989 c 287 s 3 ; 2024 c 90 art 1 s 35
+
+NOTE: The amendment to this section by Laws 2024, chapter 90, article 1, section 35, is effective upon full implementation of the replacement electronic license system. The commissioner of natural resources must notify the revisor of statutes when the replacement electronic license system is fully implemented. Laws 2024, chapter 90, article 1, section 52.
 
 ## 97A.482 LICENSE APPLICATIONS; COLLECTING SOCIAL SECURITY NUMBERS.
 
 (a) All applicants for individual noncommercial game and fish licenses under this chapter and chapters 97B and 97C must include the applicant's Social Security number on the license application. If an applicant does not have a Social Security number, the applicant must certify that the applicant does not have a Social Security number.
 
-(b) The Social Security numbers collected by the commissioner on game and fish license applications are private data under section 13.355, subdivision 1 , and must be provided by the commissioner to the commissioner of human services for child support enforcement purposes. Title IV-D of the Social Security Act, United States Code, title 42, section 666(a)(13), requires the collection of Social Security numbers on game and fish license applications for child support enforcement purposes.
+(b) The Social Security numbers collected by the commissioner on game and fish license applications are private data under section 13.355, subdivision 1 , and must be provided by the commissioner to the commissioner of children, youth, and families for child support enforcement purposes. Title IV-D of the Social Security Act, United States Code, title 42, section 666(a)(13), requires the collection of Social Security numbers on game and fish license applications for child support enforcement purposes.
 
 ### History:
 
-1Sp2003 c 14 art 10 s 2 ; 2004 c 228 art 1 s 22 ; 1Sp2005 c 1 art 2 s 101 ; 2012 c 277 art 1 s 48
+1Sp2003 c 14 art 10 s 2 ; 2004 c 228 art 1 s 22 ; 1Sp2005 c 1 art 2 s 101 ; 2012 c 277 art 1 s 48 ; 2024 c 80 art 8 s 70
 
 ## 97A.485 ISSUANCE OF LICENSES.
 
@@ -5048,7 +5232,7 @@ An agent must promptly deposit and remit all money received from the sale of lic
 
 (2) for other licenses, 50 cents.
 
-(g) The commissioner may issue one-day angling licenses in books of ten licenses each to fishing guides operating charter boats upon receipt of payment of all license fees, excluding the issuing fee required under this section. Copies of sold and unsold licenses shall be returned to the commissioner. The commissioner shall refund the charter boat captain for the license fees of all unsold licenses. Copies of sold licenses shall be maintained by the commissioner for one year.
+[See Note.]
 
 ### Subd. 7. Electronic licensing system; commission.
 
@@ -5078,9 +5262,15 @@ The commissioner shall prescribe rules for the accounting and procedural require
 
 The commissioner must allow one-day paper fishing licenses to be sold by fishing guides operating charter boats.
 
+[See Note.]
+
 ### History:
 
-1986 c 386 art 1 s 70 ; 1987 c 404 s 132 ; 1988 c 437 s 3 ; 1989 c 287 s 4 ; 1989 c 335 art 1 s 124 ; 1990 c 608 art 7 s 1 ; 1991 c 227 s 1 ; 1991 c 254 art 2 s 33 ; 1991 c 259 s 23 ; 1992 c 462 s 14 ; 1993 c 231 s 28 ,29; 1993 c 310 s 5 ; 1994 c 561 s 21 ,22; 1994 c 623 art 1 s 25 ; 1994 c 632 art 2 s 25 ; 1997 c 226 s 25 -27; 2000 c 463 s 14 ; 1Sp2001 c 2 s 116 ; 2002 c 376 s 9 ; 2003 c 128 art 1 s 74 ; 2004 c 255 s 32 -37; 2005 c 146 s 20 ; 1Sp2005 c 1 art 2 s 102 ,103; 2007 c 57 art 1 s 96 ; 2008 c 368 art 2 s 36 ; 2012 c 277 art 2 s 28 ,38; 2013 c 121 s 41 ; 2014 c 290 s 33
+1986 c 386 art 1 s 70 ; 1987 c 404 s 132 ; 1988 c 437 s 3 ; 1989 c 287 s 4 ; 1989 c 335 art 1 s 124 ; 1990 c 608 art 7 s 1 ; 1991 c 227 s 1 ; 1991 c 254 art 2 s 33 ; 1991 c 259 s 23 ; 1992 c 462 s 14 ; 1993 c 231 s 28 ,29; 1993 c 310 s 5 ; 1994 c 561 s 21 ,22; 1994 c 623 art 1 s 25 ; 1994 c 632 art 2 s 25 ; 1997 c 226 s 25 -27; 2000 c 463 s 14 ; 1Sp2001 c 2 s 116 ; 2002 c 376 s 9 ; 2003 c 128 art 1 s 74 ; 2004 c 255 s 32 -37; 2005 c 146 s 20 ; 1Sp2005 c 1 art 2 s 102 ,103; 2007 c 57 art 1 s 96 ; 2008 c 368 art 2 s 36 ; 2012 c 277 art 2 s 28 ,38; 2013 c 121 s 41 ; 2014 c 290 s 33 ; 2024 c 90 art 1 s 36
+
+NOTE: The amendment to subdivision 6 by Laws 2024, chapter 90, article 1, section 36, is effective upon full implementation of the replacement electronic license system. The commissioner of natural resources must notify the revisor of statutes when the replacement electronic license system is fully implemented. Laws 2024, chapter 90, article 1, section 52.
+
+NOTE: Subdivision 13 is repealed by Laws 2024, chapter 90, article 1, section 51, effective upon full implementation of the replacement electronic license system. The commissioner of natural resources must notify the revisor of statutes when the replacement electronic license system is fully implemented. Laws 2024, chapter 90, article 1, section 52.
 
 ## POSSESSING AND TRANSPORTING WILD ANIMALS
 
@@ -5156,9 +5346,21 @@ This section does not apply to mounted specimens of wild animals, antlers, tanne
 
 ### Subd. 8. Importing Cervidae carcasses.
 
-(a) Importing Cervidae carcasses procured by any means into Minnesota is prohibited except for cut and wrapped meat, quarters or other portions of meat with no part of the spinal column or head attached, antlers, hides, teeth, finished taxidermy mounts, and antlers attached to skull caps that are cleaned of all brain tissue.
+(a) Importing Cervidae carcasses procured by any means into Minnesota is prohibited except for:
+
+(1) cut and wrapped meat;
+
+(2) quarters or other portions of meat with no part of the spinal column or head attached;
+
+(3) antlers, hides, or teeth;
+
+(4) if cleaned of all brain tissue, antlers attached to skull caps or whole skulls; and
+
+(5) finished taxidermy mounts.
 
 (b) Cervidae carcasses originating from outside Minnesota may be transported on a direct route through the state by nonresidents.
+
+(c) Heads from cervids with or without the cape and neck attached that originate from outside Minnesota may be transported into Minnesota only if they are delivered to a licensed taxidermist within 48 hours of entering Minnesota.
 
 ### Subd. 9. Possessing live Cervidae.
 
@@ -5166,7 +5368,7 @@ A person may not possess live Cervidae, except as authorized in sections 17.452 
 
 ### History:
 
-1986 c 386 art 1 s 72 ; 1987 c 149 art 1 s 34 ,35; 1993 c 231 s 30 ,31; 2000 c 406 s 1 ; 2003 c 128 art 1 s 75 ,76; 2004 c 215 s 16 ; 1Sp2005 c 1 art 1 s 97 ; 2007 c 131 art 1 s 31 ; 1Sp2011 c 2 art 5 s 35 ; 1Sp2019 c 4 art 3 s 53 ; 1Sp2021 c 6 art 2 s 61 ,62
+1986 c 386 art 1 s 72 ; 1987 c 149 art 1 s 34 ,35; 1993 c 231 s 30 ,31; 2000 c 406 s 1 ; 2003 c 128 art 1 s 75 ,76; 2004 c 215 s 16 ; 1Sp2005 c 1 art 1 s 97 ; 2007 c 131 art 1 s 31 ; 1Sp2011 c 2 art 5 s 35 ; 1Sp2019 c 4 art 3 s 53 ; 1Sp2021 c 6 art 2 s 61 ,62; 2024 c 116 art 3 s 35
 
 ## 97A.510 GAME FOR CONSUMPTION AT FUNDRAISING EVENTS.
 
@@ -5196,13 +5398,13 @@ The skins of fur-bearing animals and the flesh of beaver, muskrat, raccoon, rabb
 
 ## 97A.512 SALE OF INEDIBLE PORTIONS OF BIG GAME ANIMALS, FUR-BEARING ANIMALS, FISH, AND GAME BIRDS OTHER THAN MIGRATORY WATERFOWL.
 
-(a) Except as otherwise provided by the game and fish laws and as restricted in this section, a person may possess, transport, buy, or sell the following inedible portions of lawfully taken or acquired big game animals, fur-bearing animals, fish, and game birds other than migratory waterfowl: bones, including skulls; sinews; hides and skins; hooves; teeth; claws; and antlers.
+(a) Except as otherwise provided by the game and fish laws and as restricted in this section, a person may possess, transport, buy, or sell the following inedible portions of lawfully taken or acquired big game animals, fur-bearing animals, fish, and game birds other than migratory waterfowl: bones, including skulls; sinews; adipose tissue, hides, and skins; hooves; teeth; claws; and antlers.
 
 (b) A person may not buy or sell bear paws, unless attached to the hide, or bear gallbladders.
 
 ### History:
 
-1992 c 589 s 3 ; 2001 c 185 s 29
+1992 c 589 s 3 ; 2001 c 185 s 29 ; 2024 c 116 art 3 s 36
 
 ## 97A.515 PELTS, SKINS, AND HIDES TAKEN ON INDIAN RESERVATIONS.
 
@@ -5308,29 +5510,25 @@ A person may ship, within or out of the state, wild animals lawfully taken and p
 
 ## 97A.535 POSSESSING AND TRANSPORTING DEER, BEAR, ELK, AND MOOSE.
 
-### Subdivision 1. Tags required.
+### Subdivision 1. Validation required.
 
-(a) A person may not possess or transport deer, bear, elk, or moose taken in the state unless a tag is attached to the carcass in a manner prescribed by the commissioner. The commissioner must prescribe the type of tag that has the license number of the owner, the year of its issue, and other information prescribed by the commissioner.
+(a) A person may not possess or transport deer, bear, elk, or moose taken in the state unless the person has the required license and validation for that animal as prescribed by the commissioner.
 
-(b) The tag must be validated at the site of the kill as prescribed by the commissioner.
+(b) The license must be validated at the site of the kill as prescribed by the commissioner.
 
-(c) Except as otherwise provided in this section, the tag must be attached to the deer, bear, elk, or moose at the site of the kill before the animal is removed from the site of the kill.
-
-(d) The tag must remain attached to the animal until the animal is processed for storage.
-
-(e) A person may move a lawfully taken deer, bear, elk, or moose from the site of the kill without attaching the validated tag to the animal only while in the act of manually or mechanically dragging, carrying, or carting the animal across the ground and while possessing the validated tag on their person. A motor vehicle may be used to drag the animal across the ground. At all other times, the validated tag must be attached to the deer, bear, elk, or moose:
-
-(1) as otherwise provided in this section; and
-
-(2) prior to the animal being placed onto and transported on a motor vehicle, being hung from a tree or other structure or device, or being brought into a camp or yard or other place of habitation.
+[See Note.]
 
 ### Subd. 2. Registration required.
 
-Deer, bear, elk, and moose must be registered as prescribed by the commissioner, in addition to the tag required in subdivision 1.
+Deer, bear, elk, and moose must be registered as prescribed by the commissioner.
+
+[See Note.]
 
 ### Subd. 2a. Quartering deer allowed.
 
-A deer that has been tagged as required in subdivision 1 may be quartered at the site of the kill. The animal's head must remain attached to one of the quarters. The quarters must be presented together for registration under subdivision 2 and must remain together until the deer is processed for storage.
+A deer that has been validated as required in subdivision 1 may be quartered at the site of the kill. The animal's head must remain attached to one of the quarters. The quarters must be presented together for registration under subdivision 2 and must remain together until the deer is processed for storage.
+
+[See Note.]
 
 ### Subd. 3. Transportation period restricted.
 
@@ -5338,7 +5536,9 @@ A person may transport deer, bear, one elk, or moose during the open season and 
 
 ### Subd. 4. Transporting by person other than licensee.
 
-A person other than the licensee may transport deer, bear, elk, or moose that the licensee has registered as prescribed by the commissioner. A tag must be attached to the animal and marked in ink with the address, license number, signature of the licensee, and the locations from which and to which the animal is being transported.
+A person other than the licensee may transport deer, bear, elk, or moose that the licensee has registered as prescribed by the commissioner. The person transporting the animal must possess documentation with the address, license number, and full legal name of the licensee and the locations from which and to which the animal is being transported.
+
+[See Note.]
 
 ### Subd. 5. Heads, hides, and claws.
 
@@ -5346,7 +5546,9 @@ A resident that has a license to take deer, bear, elk, or moose may transport th
 
 ### History:
 
-1986 c 386 art 1 s 78 ; 1987 c 149 art 1 s 36 ,37; 1987 c 373 s 11 ; 1991 c 241 s 6 ; 1993 c 231 s 32 ; 1996 c 410 s 37 ; 2006 c 281 art 2 s 33 ; 2008 c 368 art 2 s 37
+1986 c 386 art 1 s 78 ; 1987 c 149 art 1 s 36 ,37; 1987 c 373 s 11 ; 1991 c 241 s 6 ; 1993 c 231 s 32 ; 1996 c 410 s 37 ; 2006 c 281 art 2 s 33 ; 2008 c 368 art 2 s 37 ; 2024 c 90 art 1 s 37 -40
+
+NOTE: The amendments to subdivisions 1, 2, 2a, and 4 by Laws 2024, chapter 90, article 1, sections 37 to 40, are effective upon full implementation of the replacement electronic license system. The commissioner of natural resources must notify the revisor of statutes when the replacement electronic license system is fully implemented. Laws 2024, chapter 90, article 1, section 52.
 
 97A.541 [Repealed, 1993 c 269 s 32 ]
 
@@ -5396,7 +5598,7 @@ A person must obtain a permit from the commissioner to ship game birds to anothe
 
 ### Subd. 2. Fish transported through state.
 
-A person may not transport game fish taken in another state or country through the state during the closed season or in excess of the possession limit unless the fish are:
+A person may not transport game fish or native rough fish taken in another state or country through the state during the closed season or in excess of the possession limit unless the fish are:
 
 (1) transported by common carrier; or
 
@@ -5414,34 +5616,52 @@ Walleye and northern pike may be possessed, transported, or shipped in a dressed
 
 The commissioner may adopt rules for the preparation and packing of fish for transportation.
 
-### Subd. 6. Tagging and registration.
+### Subd. 6. Registration.
 
-The commissioner may, by rule, require persons taking, possessing, and transporting certain species of fish to tag the fish with a special fish management tag and may require registration of tagged fish. A person may not possess or transport a fish species taken in the state for which a special fish-management tag is required unless a tag is attached to the fish in a manner prescribed by the commissioner. The commissioner shall prescribe the manner of issuance and the type of tag as authorized under section 97C.087 . The tag must be attached to the fish as prescribed by the commissioner immediately upon reducing the fish to possession and must remain attached to the fish until the fish is processed or consumed. Species for which a special fish management tag is required must be transported undressed, except as otherwise prescribed by the commissioner.
+The commissioner may, by rule, require persons taking, possessing, and transporting certain species of fish to possess an endorsement for and register the fish. A person may not possess or transport a fish species taken in the state for which a special fish-management registration is required unless the fish is registered or validated in a manner prescribed by the commissioner. The commissioner shall prescribe the manner of issuance and the type of endorsement as authorized under section 97C.087 . Immediately upon reducing the fish to possession, the licensee must validate the license and the license must remain with the fish until the fish is registered. Species for which a special fish management registration is required must be transported undressed, except as otherwise prescribed by the commissioner.
+
+[See Note.]
 
 ### History:
 
-1986 c 386 art 1 s 81 ; 1987 c 149 art 1 s 39 ; 1993 c 185 s 1 ; 1993 c 231 s 37 ; 1Sp2005 c 1 art 2 s 104 ; 2006 c 281 art 2 s 34
+1986 c 386 art 1 s 81 ; 1987 c 149 art 1 s 39 ; 1993 c 185 s 1 ; 1993 c 231 s 37 ; 1Sp2005 c 1 art 2 s 104 ; 2006 c 281 art 2 s 34 ; 2024 c 90 art 1 s 41 ; art 2 s 16
+
+NOTE: The amendment to subdivision 6 by Laws 2024, chapter 90, article 1, section 41, is effective upon full implementation of the replacement electronic license system. The commissioner of natural resources must notify the revisor of statutes when the replacement electronic license system is fully implemented. Laws 2024, chapter 90, article 1, section 52.
 
 97A.552 [Repealed, 2012 c 277 art 1 s 91 ]
 
 ## 97A.56 FERAL SWINE.
 
-### Subdivision 1. Definition.
+### Subdivision 1. Definitions.
 
-For purposes of this section, "feral swine" means a member of the genus and species Sus scrofa that lives in the wild.
+(a) The definitions in this subdivision apply to this section.
+
+(b) "Domestic hogs" means members of the subspecies Sus scrofa domesticus .
+
+(c) "Feral swine" means an animal of the family Suidae or Tayassuidae that lives in the wild or has lived in the wild during any part of the animal's lifetime. Feral swine includes released domestic hogs, unless the owner satisfies the notification requirements of section 17.457, subdivision 4 , and recovers the released domestic hogs within 72 hours of notification.
+
+(d) "Release" has the meaning given under section 17.457, subdivision 1 .
 
 ### Subd. 2. Prohibited actions; penalty.
 
-(a) A person may not possess or release feral swine or swine that were feral during any part of the swine's lifetime or allow feral swine to run at large.
+(a) Unless authorized by permit under section 17.457, subdivision 3 , a person may not possess or release feral swine or otherwise allow feral swine to run at large.
 
-(b) A person may not hunt or trap feral swine, except as authorized by the commissioner for feral swine control or eradication. It is not a violation of this section if a person shoots a feral swine and reports the taking to the commissioner within 24 hours. All swine taken in this manner must be surrendered to the commissioner.
+(b) A person may not hunt or trap feral swine, except as authorized by the commissioner for feral swine control or eradication. It is not a violation of this section if a person shoots a feral swine and reports the taking to the commissioner within 24 hours. All feral swine taken in this manner must be surrendered to the commissioner.
 
 (c) A person who violates this subdivision is guilty of a misdemeanor.
+
+(d) A person who violates this subdivision is liable for the actual costs incurred by the state for the possession or release of the feral swine.
+
+(e) A person who violates this subdivision is liable for the damages caused by the possession or release of the feral swine.
 
 ### Subd. 3. Authorized removal of feral swine.
 
 A person authorized under game and fish laws to take feral swine is not liable to the owner for the value of the animals.
 
+### Subd. 4. Domestic hogs and feral swine response protocols.
+
+The commissioner, in cooperation with the commissioner of agriculture and the Board of Animal Health, must develop protocols for responding to the release of domestic hogs and feral swine, including reporting requirements, interagency communications, and other actions necessary to resolve the release.
+
 ### History:
 
-1Sp2015 c 4 art 5 s 18
+1Sp2015 c 4 art 5 s 18 ; 2024 c 90 art 4 s 5 ; 2024 c 116 art 6 s 4 ,5
