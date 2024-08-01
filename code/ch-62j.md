@@ -140,6 +140,8 @@ DATA COLLECTION AND RESEARCH INITIATIVES
 
 62J.46 | MONITORING AND REPORTS.
 
+62J.461 | 340B COVERED ENTITY REPORT.
+
 62J.47 | [Repealed, 1999 c 86 art 1 s 83 ]
 
 CRITERIA FOR AMBULANCE SERVICES REIMBURSEMENT
@@ -252,6 +254,14 @@ PATIENT PROTECTION ACT
 
 62J.80 | RETALIATION.
 
+62J.805 | DEFINITIONS.
+
+62J.806 | POLICY FOR COLLECTION OF MEDICAL DEBT.
+
+62J.807 | DENIAL OF HEALTH TREATMENT OR SERVICES DUE TO OUTSTANDING MEDICAL DEBT.
+
+62J.808 | BILLING ERRORS; HEALTH TREATMENT OR SERVICES.
+
 PRICE TRANSPARENCY; INFORMATION REPORTING
 
 62J.81 | DISCLOSURE OF PAYMENTS FOR HEALTH CARE SERVICES.
@@ -305,6 +315,8 @@ PRICE TRANSPARENCY; INFORMATION REPORTING
 62J.94 | ERISA PLANS AND MEDICARE DRUG PLANS.
 
 62J.95 | SEVERABILITY.
+
+62J.96 | ACCESS TO 340B DRUGS.
 
 ## 62J.01 FINDINGS.
 
@@ -1260,33 +1272,9 @@ In carrying out the duties required by this section, the commissioner may contra
 
 (f) Any data submitted to the commissioner must retain their original classification under the Minnesota Data Practices Act under chapter 13.
 
-### Subd. 6. 340B covered entity report.
+### Subd. 6.
 
-(a) Beginning April 1, 2024, each 340B covered entity, as defined by section 340B(a)(4) of the Public Health Service Act, must report to the commissioner of health by April 1 of each year the following information related to its participation in the federal 340B program for the previous calendar year:
-
-(1) the National Provider Identification (NPI) number;
-
-(2) the name of the 340B covered entity;
-
-(3) the servicing address of the 340B covered entity;
-
-(4) the classification of the 340B covered entity;
-
-(5) the aggregated acquisition cost for prescription drugs obtained under the 340B program;
-
-(6) the aggregated payment amount received for drugs obtained under the 340B program and dispensed to patients;
-
-(7) the aggregated payment made to pharmacies under contract to dispense drugs obtained under the 340B program; and
-
-(8) the number of claims for prescription drugs described in clause (6).
-
-(b) The information required under paragraph (a) must be reported by payer type, including commercial insurance, medical assistance and MinnesotaCare, and Medicare, in the form and manner defined by the commissioner. For covered entities that are hospitals, the information required under paragraph (a), clauses (5) to (8), must also be reported at the national drug code level for the 50 most frequently dispensed drugs by the facility under the 340B program.
-
-(c) Data submitted under paragraph (a) must include prescription drugs dispensed by outpatient facilities that are identified as child facilities under the federal 340B program based on their inclusion on the hospital's Medicare cost report.
-
-(d) Data submitted to the commissioner under paragraph (a) must be classified as nonpublic data as defined in section 13.02, subdivision 9 .
-
-(e) Beginning November 15, 2024, and by November 15 of each year thereafter, the commissioner shall prepare a report that aggregates the data submitted under paragraph (a). The commissioner shall submit this report to the chairs and ranking minority members of the legislative committees with jurisdiction over health care finance and policy.
+MS 2023 Supp [Repealed, 2024 c 127 art 59 s 57 ]
 
 ### History:
 
@@ -1472,6 +1460,80 @@ The commissioner shall monitor the extent to which reimbursement rates for gover
 
 1993 c 345 art 3 s 16 ; 2001 c 161 s 13
 
+## 62J.461 340B COVERED ENTITY REPORT.
+
+### Subdivision 1. Definitions.
+
+(a) For purposes of this section, the following definitions apply.
+
+(b) "340B covered entity" or "covered entity" means a covered entity as defined in United States Code, title 42, section 256b(a)(4), with a service address in Minnesota as of January 1 of the reporting year. 340B covered entity includes all entity types and grantees. All facilities that are identified as child sites or grantee associated sites under the federal 340B Drug Pricing Program are considered part of the 340B covered entity.
+
+(c) "340B Drug Pricing Program" or "340B program" means the drug discount program established under United States Code, title 42, section 256b.
+
+(d) "340B entity type" is the designation of the 340B covered entity according to the entity types specified in United States Code, title 42, section 256b(a)(4).
+
+(e) "340B ID" is the unique identification number provided by the Health Resources and Services Administration to identify a 340B-eligible entity in the 340B Office of Pharmacy Affairs Information System.
+
+(f) "Contract pharmacy" means a pharmacy with which a 340B covered entity has an arrangement to dispense drugs purchased under the 340B Drug Pricing Program.
+
+(g) "Pricing unit" means the smallest dispensable amount of a prescription drug product that can be dispensed or administered.
+
+### Subd. 2. Current registration.
+
+Beginning April 1, 2024, each 340B covered entity must maintain a current registration with the commissioner in a form and manner prescribed by the commissioner. The registration must include the following information:
+
+(1) the name of the 340B covered entity;
+
+(2) the 340B ID of the 340B covered entity;
+
+(3) the servicing address of the 340B covered entity; and
+
+(4) the 340B entity type of the 340B covered entity.
+
+### Subd. 3. Reporting by covered entities to the commissioner.
+
+(a) Each 340B covered entity shall report to the commissioner by April 1 of each year the following information for transactions conducted by the 340B covered entity or on its behalf, and related to its participation in the federal 340B program for the previous calendar year:
+
+(1) the aggregated acquisition cost for prescription drugs obtained under the 340B program;
+
+(2) the aggregated payment amount received for drugs obtained under the 340B program and dispensed or administered to patients;
+
+(3) the number of pricing units dispensed or administered for prescription drugs described in clause (2); and
+
+(4) the aggregated payments made:
+
+(i) to contract pharmacies to dispense drugs obtained under the 340B program;
+
+(ii) to any other entity that is not the covered entity and is not a contract pharmacy for managing any aspect of the covered entity's 340B program; and
+
+(iii) for all other expenses related to administering the 340B program.
+
+The information under clauses (2) and (3) must be reported by payer type, including but not limited to commercial insurance, medical assistance, MinnesotaCare, and Medicare, in the form and manner prescribed by the commissioner.
+
+(b) For covered entities that are hospitals, the information required under paragraph (a), clauses (1) to (3), must also be reported at the national drug code level for the 50 most frequently dispensed or administered drugs by the facility under the 340B program.
+
+(c) Data submitted to the commissioner under paragraphs (a) and (b) are classified as nonpublic data, as defined in section 13.02, subdivision 9 .
+
+### Subd. 4. Enforcement and exceptions.
+
+(a) Any health care entity subject to reporting under this section that fails to provide data in the form and manner prescribed by the commissioner is subject to a fine paid to the commissioner of up to $500 for each day the data are past due. Any fine levied against the entity under this subdivision is subject to the contested case and judicial review provisions of sections 14.57 and 14.69 .
+
+(b) The commissioner may grant an entity an extension of or exemption from the reporting obligations under this subdivision, upon a showing of good cause by the entity.
+
+### Subd. 5. Reports to the legislature.
+
+By November 15, 2024, and by November 15 of each year thereafter, the commissioner shall submit to the chairs and ranking minority members of the legislative committees with jurisdiction over health care finance and policy, a report that aggregates the data submitted under subdivision 3, paragraphs (a) and (b). The following information must be included in the report for all 340B entities whose net 340B revenue constitutes a significant share, as determined by the commissioner, of all net 340B revenue across all 340B covered entities in Minnesota:
+
+(1) the information submitted under subdivision 2; and
+
+(2) for each 340B entity identified in subdivision 2, that entity's 340B net revenue as calculated using the data submitted under subdivision 3, paragraph (a), with net revenue being subdivision 3, paragraph (a), clause (2), less the sum of subdivision 3, paragraph (a), clauses (1) and (4).
+
+For all other entities, the data in the report must be aggregated to the entity type or groupings of entity types in a manner that prevents the identification of an individual entity and any entity's specific data value reported for an individual data element.
+
+### History:
+
+2024 c 127 art 59 s 2
+
 62J.47 [Repealed, 1999 c 86 art 1 s 83 ]
 
 ## CRITERIA FOR AMBULANCE SERVICES REIMBURSEMENT
@@ -1494,15 +1556,15 @@ All ambulance services licensed under section 144E.10 are eligible for reimburse
 
 ### Subdivision 1. Establishment.
 
-The Emergency Medical Services Regulatory Board established under chapter 144 shall establish a financial data collection system for all ambulance services licensed in this state. To establish the financial database, the Emergency Medical Services Regulatory Board may contract with an entity that has experience in ambulance service financial data collection.
+The director of the Office of Emergency Medical Services established under chapter 144E shall establish a financial data collection system for all ambulance services licensed in this state. To establish the financial database, the director may contract with an entity that has experience in ambulance service financial data collection.
 
 ### Subd. 2. Data classification.
 
-All financial data collected by the Emergency Medical Services Regulatory Board shall be classified as nonpublic data under section 13.02, subdivision 9 .
+All financial data collected by the director of the Office of Emergency Medical Services shall be classified as nonpublic data under section 13.02, subdivision 9 .
 
 ### History:
 
-1997 c 203 art 2 s 1
+1997 c 203 art 2 s 1 ; 2024 c 122 art 1 s 24; art 2 s 3; 2024 c 127 art 63 s 22; art 64 s 3
 
 ## HEALTH INFORMATION TECHNOLOGY
 
@@ -2914,13 +2976,13 @@ The commissioner shall not adopt any rules requiring patients to provide their S
 
 The commissioner shall seek comments from the Ethics and Confidentiality Committee of the Minnesota Health Data Institute and the Department of Administration, Public Information Policy Analysis Division, before adopting or publishing final rules relating to issues of patient privacy and medical records.
 
-### Subd. 5. Biennial review of rulemaking procedures and rules.
+### Subd. 5. Opportunity for comment.
 
-The commissioner shall biennially seek comments from affected parties about the effectiveness of and continued need for the rulemaking procedures set out in subdivision 2 and about the quality and effectiveness of rules adopted using these procedures. The commissioner shall seek comments by holding a meeting and by publishing a notice in the State Register that contains the date, time, and location of the meeting and a statement that invites oral or written comments. The notice must be published at least 30 days before the meeting date. The commissioner shall write a report summarizing the comments and shall submit the report to the Minnesota Health Data Institute and to the Minnesota Administrative Uniformity Committee by January 15 of every even-numbered year.
+The commissioner shall maintain an email address for submission of comments from interested parties to provide input about the effectiveness of and continued need for the rulemaking procedures set out in subdivision 2 and about the quality and effectiveness of rules adopted using these procedures. The commissioner may seek additional input and provide additional opportunities for input as needed.
 
 ### History:
 
-1994 c 625 art 9 s 12 ; 1997 c 187 art 4 s 3 ; 1998 c 254 art 1 s 14 ; 2014 c 192 art 1 s 17
+1994 c 625 art 9 s 12 ; 1997 c 187 art 4 s 3 ; 1998 c 254 art 1 s 14 ; 2014 c 192 art 1 s 17 ; 2024 c 127 art 59 s 3
 
 ## 62J.62 ELECTRONIC BILLING ASSISTANCE.
 
@@ -3301,6 +3363,126 @@ A health plan company or health care provider shall not retaliate or take advers
 ### History:
 
 1998 c 407 art 2 s 18
+
+## 62J.805 DEFINITIONS.
+
+### Subdivision 1. Application.
+
+For purposes of sections 62J.805 to 62J.808 , the following terms have the meanings given.
+
+### Subd. 2. Billing error.
+
+"Billing error" means an error in a bill from a health care provider to a patient for health treatment or services that affects the amount owed by the patient according to that bill. Billing error includes but is not limited to (1) miscoding a health treatment or service, (2) an error in determining whether a health treatment or service is covered under the patient's health plan, or (3) an error in determining the cost-sharing owed by the patient.
+
+### Subd. 3. Group practice.
+
+"Group practice" has the meaning given to health care provider group practice in section 145D.01, subdivision 1 .
+
+### Subd. 4. Health care provider.
+
+"Health care provider" means:
+
+(1) a health professional who is licensed or registered by the state to provide health treatment and services within the professional's scope of practice and in accordance with state law;
+
+(2) a group practice; or
+
+(3) a hospital.
+
+### Subd. 5. Health plan.
+
+"Health plan" has the meaning given in section 62A.011 , subdivision 3.
+
+### Subd. 6. Hospital.
+
+"Hospital" means a health care facility licensed as a hospital under sections 144.50 to 144.56 .
+
+### Subd. 7. Medically necessary.
+
+"Medically necessary" means:
+
+(1) safe and effective;
+
+(2) not experimental or investigational, except as provided in Code of Federal Regulations, title 42, section 411.15 (o);
+
+(3) furnished in accordance with acceptable medical standards of medical practice to diagnose or treat the patient's condition, or to improve the function of a malformed body member;
+
+(4) furnished in a setting appropriate to the patient's medical need and condition;
+
+(5) ordered and furnished by qualified personnel;
+
+(6) meets, but does not exceed, the patient's medical need; and
+
+(7) is at least as beneficial as an existing and available medically appropriate alternative.
+
+### Subd. 8. Payment.
+
+"Payment" includes co-payments and coinsurance and deductible payments made by a patient.
+
+### History:
+
+2024 c 114 art 3 s 25
+
+## 62J.806 POLICY FOR COLLECTION OF MEDICAL DEBT.
+
+### Subdivision 1. Requirement.
+
+A health care provider must make available to the public the health care provider's policy for collecting medical debt from patients. The policy must be made available by:
+
+(1) clearly posting the policy on the health care provider's website or, for health professionals, on the website of the health clinic, group practice, or hospital at which the health professional is employed or under contract; and
+
+(2) providing a copy of the policy to any individual who requests the policy.
+
+### Subd. 2. Content.
+
+A policy made available under this section must at least specify the procedures followed by the health care provider to:
+
+(1) communicate with patients about the medical debt owed and collecting medical debt;
+
+(2) refer medical debt to a collection agency or law firm for collection; and
+
+(3) identify medical debt as uncollectible or satisfied, and ending collection activities.
+
+### History:
+
+2024 c 114 art 3 s 26
+
+## 62J.807 DENIAL OF HEALTH TREATMENT OR SERVICES DUE TO OUTSTANDING MEDICAL DEBT.
+
+(a) A health care provider must not deny medically necessary health treatment or services to a patient or any member of the patient's family or household because of current or previous outstanding medical debt owed by the patient or any member of the patient's family or household to the health care provider, regardless of whether the health treatment or service may be available from another health care provider.
+
+(b) As a condition of providing medically necessary health treatment or services in the circumstances described in paragraph (a), a health care provider may require the patient to enroll in a payment plan for the outstanding medical debt owed to the health care provider. The payment plan must be reasonable and must take into account any information disclosed by the patient regarding the patient's ability to pay. Before entering into the payment plan, a health care provider must notify the patient that if the patient is unable to make all or part of the agreed-upon installment payments, the patient must communicate the patient's situation to the health care provider and must pay an amount the patient can afford.
+
+### History:
+
+2024 c 114 art 3 s 27
+
+## 62J.808 BILLING ERRORS; HEALTH TREATMENT OR SERVICES.
+
+### Subdivision 1. Billing and acceptance of payment.
+
+(a) If a health care provider or health plan company determines or receives notice from a patient or other person that a bill from the health care provider to a patient for health treatment or services may contain one or more billing errors, the health care provider or health plan company must review the bill and correct any billing errors found. While the review is being conducted, the health care provider must not bill the patient for any health treatment or service subject to review for potential billing errors. A health care provider may bill the patient for the health treatment and services that were reviewed for potential billing errors under this subdivision only after the review is complete, any billing errors are corrected, and a notice of completed review required under subdivision 3 is transmitted to the patient.
+
+(b) If, after completing the review under paragraph (a) and correcting any billing errors, a health care provider or health plan company determines the patient overpaid the health care provider under the bill, the health care provider must, within 30 days after completing the review, refund to the patient the amount the patient overpaid under the bill.
+
+### Subd. 2. Notice to patient of potential billing error.
+
+(a) If a health care provider or health plan company determines or receives notice from a patient or other person that a bill from the health care provider to a patient for health treatment or services may contain one or more billing errors, the health care provider or health plan company must notify the patient:
+
+(1) of the potential billing error;
+
+(2) that the health care provider or health plan company must review the bill and correct any billing errors found; and
+
+(3) that while the review is being conducted, the health care provider must not bill the patient for any health treatment or service subject to review for potential billing errors.
+
+(b) The notice required under this subdivision must be transmitted to the patient within 30 days after the date the health care provider or health plan company determines or receives notice that the patient's bill may contain one or more billing errors.
+
+### Subd. 3. Notice to patient of completed review.
+
+When a health care provider or health plan company completes a review of a bill for potential billing errors, the health care provider or health plan company must (1) notify the patient that the review is complete, (2) explain in detail how any identified billing errors were corrected or explain in detail why the health care provider or health plan company did not modify the bill as requested by the patient or other person, and (3) include applicable coding guidelines, references to health records, and other relevant information. This notice must be transmitted to the patient within 30 days after the date the health care provider or health plan company completes the review.
+
+### History:
+
+2024 c 114 art 3 s 28
 
 ## PRICE TRANSPARENCY; INFORMATION REPORTING
 
@@ -3794,6 +3976,8 @@ MS 2022 [Repealed, 2023 c 70 art 2 s 43 ]
 
 (c) The commissioner must not designate more than 500 prescription drugs as having a substantial public interest in any one notice.
 
+(d) Notwithstanding subdivision 16, the commissioner is exempt from chapter 14, including section 14.386 , in implementing this subdivision.
+
 ### Subd. 11. Manufacturer prescription drug substantial public interest reporting.
 
 (a) Beginning January 1, 2024, a manufacturer must submit to the commissioner the information described in paragraph (b) for any prescription drug:
@@ -3980,7 +4164,7 @@ For the purposes of this section, the commissioner may use the expedited rulemak
 
 ### History:
 
-2020 c 78 s 1 ; 2021 c 30 art 3 s 5 -9; 2023 c 70 art 2 s 8 -21
+2020 c 78 s 1 ; 2021 c 30 art 3 s 5 -9; 2023 c 70 art 2 s 8 -21; 2024 c 127 art 59 s 4
 
 ## 62J.841 DEFINITIONS.
 
@@ -4501,3 +4685,27 @@ If any provision of sections 62J.85 to 62J.94 or the application thereof to any 
 ### History:
 
 2023 c 57 art 2 s 38
+
+## 62J.96 ACCESS TO 340B DRUGS.
+
+### Subdivision 1. Manufacturers.
+
+A manufacturer must not directly or indirectly restrict, prohibit, or otherwise interfere with the delivery of a covered outpatient drug to a pharmacy that is under contract with a 340B covered entity to receive and dispense covered outpatient drugs on behalf of the covered entity, unless the delivery of the drug to the pharmacy is prohibited under the 340B Drug Pricing Program.
+
+### Subd. 2. Definitions.
+
+(a) For purposes of this section, the following definitions apply.
+
+(b) "340B covered entity" has the meaning provided in section 340B(a)(4) of the Public Health Service Act.
+
+(c) "Covered outpatient drug" has the meaning provided in section 1927(k) of the Social Security Act.
+
+(d) "Manufacturer" has the meaning provided in section 151.01, subdivision 14a .
+
+### Subd. 3. Expiration.
+
+This section expires July 1, 2027.
+
+### History:
+
+2024 c 121 art 4 s 3
