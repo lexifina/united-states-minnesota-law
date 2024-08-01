@@ -1022,7 +1022,7 @@ The solicitation process described in this chapter is not required for acquisiti
 
 (4) goods and services from rehabilitation facilities and extended employment providers that are certified by the commissioner of employment and economic development, and day services licensed under chapter 245D;
 
-(5) goods and services for use by a community-based facility operated by the commissioner of human services;
+(5) goods and services for use by a community-based facility operated by the Direct Care and Treatment executive board;
 
 (6) goods purchased at auction or when submitting a sealed bid at auction provided that before authorizing such an action, the commissioner consult with the requesting agency to determine a fair and reasonable value for the goods considering factors including, but not limited to, costs associated with submitting a bid, travel, transportation, and storage. This fair and reasonable value must represent the limit of the state's bid;
 
@@ -1044,7 +1044,7 @@ A competitive solicitation process described in this chapter is not required for
 
 ### History:
 
-1998 c 386 art 1 s 11 ; 1999 c 245 art 5 s 1 ; 2000 c 420 s 2 ; 1Sp2003 c 1 art 2 s 56 ; 1Sp2003 c 8 art 1 s 8 ; art 2 s 14; 2004 c 206 s 52 ; 2005 c 9 s 1 ; 2005 c 156 art 2 s 22 ; 2007 c 148 art 2 s 42 ; 2009 c 111 s 2 ; 2013 c 108 art 9 s 1 ; 2013 c 142 art 3 s 19 ; 2014 c 196 art 2 s 9 ; 2016 c 189 art 12 s 3 ; 2023 c 62 art 2 s 76
+1998 c 386 art 1 s 11 ; 1999 c 245 art 5 s 1 ; 2000 c 420 s 2 ; 1Sp2003 c 1 art 2 s 56 ; 1Sp2003 c 8 art 1 s 8 ; art 2 s 14; 2004 c 206 s 52 ; 2005 c 9 s 1 ; 2005 c 156 art 2 s 22 ; 2007 c 148 art 2 s 42 ; 2009 c 111 s 2 ; 2013 c 108 art 9 s 1 ; 2013 c 142 art 3 s 19 ; 2014 c 196 art 2 s 9 ; 2016 c 189 art 12 s 3 ; 2023 c 62 art 2 s 76 ; 2024 c 79 art 10 s 3
 
 ## 16C.105 COOPERATIVES AUTHORIZED.
 
