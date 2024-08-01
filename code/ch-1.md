@@ -348,71 +348,29 @@ This section prescribes the design and states the historical symbolism of the Gr
 
 The seal described in subdivision 3a is the "Great Seal of the State of Minnesota." When the seal, the impression of the seal, the scene within the seal, or its likeness is reproduced at state expense, it must conform to subdivision 3 and section 4.04 . A seal, impression, scene, or likeness which does not conform to these provisions is not official.
 
-[See Note.]
+### Subd. 3.
 
-### Subd. 3. Design.
-
-The design of the seal is as described in this subdivision.
-
-(a) The seal is composed of two concentric borders. The outside forms the border of the seal and the inside forms the border for the illustrations within the seal. The area between the two borders contains lettering.
-
-(b) The seal is two inches in diameter. The outside border has a radius of one inch and resembles the serrated edge of a coin. The width of the border is 1/16 of an inch.
-
-(c) The inside border has a radius of three-fourths of an inch and is composed of a series of closely spaced dots measuring 1/32 of an inch in diameter.
-
-(d) Within the area between the borders "The Great Seal of the State of Minnesota" is printed in capital letters. Under that is the date "1858" with two dagger symbols separating the date and the letters. The lettering is 14-point century bold.
-
-(e) In the area within the inside border is the portrayal of an 1858 Minnesota scene made up of various illustrations that serve to depict a settler plowing the ground near the Falls of St. Anthony while he watches an Indian on horseback riding in the distance.
-
-(f) For the purposes of description, when the area within the inside border is divided into quadrants, the following illustrations should be clearly visible in the area described.
-
-(1) In the upper parts of quadrants one and two, the inscription "L'Etoile du Nord" is found on the likeness of a scroll whose length is equal to twice the length of the inscription, but whose ends are twice folded underneath and serve to enhance the inscription. The lettering is 7-point century bold.
-
-(2) In quadrant two is found a likeness of a sun whose ambient rays form a background for a male Indian in loincloth and plume riding on horseback at a gallop. The Indian is sitting erect and is holding a spear in his left hand at an upward 60-degree angle to himself and is looking toward the settler in quadrant four.
-
-(3) In quadrant one, three pine trees form a background for a picturesque resemblance of St. Anthony Falls in 1858.
-
-(4) In quadrants three and four, cultivated ground is found across the lower half of the seal, which provides a background for the scenes in quadrants three and four.
-
-(5) In quadrant three, a tree stump is found with an ax embedded in the stump and a period muzzleloader resting on it. A powder flask is hanging towards the end of the barrel.
-
-(6) In quadrant four, a white barefoot male pioneer wearing clothing and a hat of that period is plowing the earth, using an animal-drawn implement from that period. The animal is not visible. The torso of the man continues into quadrant two, and he has his legs spread apart to simulate movement. He is looking at the Indian.
-
-[See Note.]
+MS 2022 [Repealed, 2023 c 62 art 2 s 133 ]
 
 ### Subd. 3a. Official seal; May 11, 2024, and thereafter.
 
 The Great Seal of the State of Minnesota is the design as certified in the report of the State Emblems Redesign Commission, as established by Laws 2023, chapter 62, article 2, section 118.
 
-[See Note.]
-
 ### Subd. 4. Additional effects; size.
 
 Every effort shall be made to reproduce the seal with justification to the 12 o'clock position. This section does not prohibit the enlargement, proportioned reduction, or embossment of the seal for its use in unofficial acts.
 
-[See Note.]
+### Subd. 5.
 
-### Subd. 5. Historical symbolism of seal.
-
-The sun, visible on the western horizon, signifies summer in the northern hemisphere. The horizon's visibility signifies the flat plains covering much of Minnesota. The Indian on horseback is riding due south and represents the great Indian heritage of Minnesota. The Indian's horse and spear and the Pioneer's ax, rifle, and plow represent tools that were used for hunting and labor. The stump symbolizes the importance of the lumber industry in Minnesota's history. The Mississippi River and St. Anthony Falls are depicted to note the importance of these resources in transportation and industry. The cultivated ground and the plow symbolize the importance of agriculture in Minnesota. Beyond the falls three pine trees represent the state tree and the three great pine regions of Minnesota; the St. Croix, Mississippi, and Lake Superior.
-
-[See Note.]
+MS 2022 [Repealed, 2023 c 62 art 2 s 133 ]
 
 ### Subd. 6. State's duties.
 
 State agencies and departments using the seal, its impression, or its likeness shall make every effort to bring any seal, impression, or likeness currently fixed to a permanent object into accordance with this section and section 4.04 . Expendable material to which the seal in effect prior to May 11, 2024, or any impression, scene, or likeness of that seal is currently affixed may be used until the supply is exhausted or until January 1, 2025, whichever occurs first. All unused dies and engravings of the Great Seal shall be given to the Minnesota Historical Society, along with all historical information available about the seal, to be retained in the society's permanent collection.
 
-[See Note.]
-
 ### History:
 
 1983 c 119 s 1 ; 1987 c 384 art 1 s 1 ; 2023 c 62 art 2 s 1 -4
-
-NOTE: The amendments to subdivisions 2, 4, and 6 by Laws 2023, chapter 62, article 2, sections 1, 3, and 4, are effective May 11, 2024. Laws 2023, chapter 62, article 2, sections 1, 3, and 4, the effective dates.
-
-NOTE: Subdivisions 3 and 5 are repealed by Laws 2023, chapter 62, article 2, section 133, effective May 11, 2024. Laws 2023, chapter 62, article 2, section 133, the effective date.
-
-NOTE: Subdivision 3a, as added by Laws 2023, chapter 62, article 2, section 2, is effective May 11, 2024. Laws 2023, chapter 62, article 2, section 2, the effective date.
 
 1.14 [Repealed, 1961 c 561 s 17 ]
 
@@ -422,35 +380,25 @@ NOTE: Subdivision 3a, as added by Laws 2023, chapter 62, article 2, section 2, i
 
 The design of the state flag as certified in the report of the State Emblems Redesign Commission, as established by Laws 2023, chapter 62, article 2, section 118, is adopted as the official state flag.
 
-[See Note.]
-
 ### Subd. 2. Photograph.
 
 The secretary of state shall file a photograph of the state flag. The secretary shall also retain custodial control over the sample design flag of the commission for use by the public for copies.
 
-### Subd. 3. Description.
+### Subd. 3.
 
-The design of the flag shall conform substantially to the following description: The staff is surmounted by a bronze eagle with outspread wings; the flag is rectangular in shape and is on a medium blue background with a narrow gold border and a golden fringe. A circular emblem is contained in the center of the blue field. The circular emblem is on a general white background with a yellow border. The word MINNESOTA is inscribed in red lettering on the lower part of the white field. The white emblem background surrounding a center design contains 19 five pointed stars arranged symmetrically in four groups of four stars each and one group of three stars. The latter group is in the upper part of the center circular white emblem. The group of stars at the top in the white emblem consists of three stars of which the uppermost star is the largest and represents the North Star. A center design is contained on the white emblem and is made up of the scenes from the Great Seal of the State of Minnesota, surrounded by a border of intertwining Cypripedium reginae , the state flower, on a blue field of the same color as the general flag background. The flower border design contains the figures 1819, 1858, 1893.
+MS 2022 [Repealed, 2023 c 62 art 2 s 133 ]
 
-The coloring is the same on both sides of the flag, but the lettering and the figures appear reversed on one side.
+### Subd. 4.
 
-[See Note.]
-
-### Subd. 4. Official flag.
-
-The flag described above is the official flag of the state of Minnesota.
-
-[See Note.]
+MS 2022 [Repealed, 2023 c 62 art 2 s 133 ]
 
 ### Subd. 5. Hours of flying.
 
 The official state flag shall be flown on the State Capitol grounds at all times between sunrise and sunset.
 
-### Subd. 6. Folding of state flag for presentation or display.
+### Subd. 6.
 
-The following procedures constitute the proper way to fold the Minnesota State Flag for presentation or display. Fold the flag four times lengthwise so that one section displays the three stars of the state crest and the text "L'Etoile du Nord." Fold each side behind the displayed section at a 90-degree angle so that the display section forms a triangle. Take the section ending with the hoist and fold it at a 90-degree angle across the bottom of the display section and then fold the hoist back over so it is aligned with the middle of the display section. Fold the other protruding section directly upwards so that its edge is flush with the display section and then fold it upwards along a 45-degree angle so that a mirror of the display section triangle is formed. Fold the mirror section in half from the point upwards, then fold the remaining portion upwards, tucking it between the display section and the remainder of the flag.
-
-[See Note.]
+MS 2022 [Repealed, 2023 c 62 art 2 s 133 ]
 
 ### Subd. 7. Folding of state flag for storage.
 
@@ -459,10 +407,6 @@ When folding the Minnesota State Flag for storage, the proper procedure is to fo
 ### History:
 
 1957 c 155 s 1 -4; 1959 c 371 s 1 ; 1984 c 628 art 1 s 1 ; 1986 c 444 ; 2010 c 333 art 2 s 1 ,2; 2023 c 62 art 2 s 5
-
-NOTE: The amendment to subdivision 1 by Laws 2023, chapter 62, article 2, section 5, is effective May 11, 2024. Laws 2023, chapter 62, article 2, section 5, the effective date.
-
-NOTE: Subdivisions 3, 4, and 6 are repealed by Laws 2023, chapter 62, article 2, section 133, effective May 11, 2024. Laws 2023, chapter 62, article 2, section 133, the effective date.
 
 ## 1.142 STATE FLOWER.
 
