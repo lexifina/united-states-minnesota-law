@@ -136,7 +136,7 @@ The definitions in this subdivision apply to this section.
 
 ### Subd. 2. Data match system established.
 
-The commissioner of human services shall establish a process for the comparison of account information data held by financial institutions with the public authority's database of child support obligors. The commissioner shall inform the financial industry of the requirements of this section and the means by which financial institutions can comply. The commissioner may contract for services to carry out this section.
+The commissioner of children, youth, and families shall establish a process for the comparison of account information data held by financial institutions with the public authority's database of child support obligors. The commissioner shall inform the financial industry of the requirements of this section and the means by which financial institutions can comply. The commissioner may contract for services to carry out this section.
 
 ### Subd. 3. Duty to provide data.
 
@@ -154,11 +154,11 @@ A financial institution shall elect either method in writing upon written reques
 
 ### Subd. 5. Means to provide data.
 
-A financial institution may provide the required data by submitting electronic media in a compatible format, delivering, mailing, or telefaxing a copy of the data, or by other means authorized by the commissioner of human services that will result in timely reporting.
+A financial institution may provide the required data by submitting electronic media in a compatible format, delivering, mailing, or telefaxing a copy of the data, or by other means authorized by the commissioner of children, youth, and families that will result in timely reporting.
 
 ### Subd. 6. Access to data.
 
-(a) With regard to account information on all account holders provided by a financial institution under subdivision 4, clause (1), the commissioner of human services shall retain the reported information only until the account information is compared against the public authority's obligor database. Notwithstanding section 138.17 , all account information that does not pertain to an obligor listed in the public authority's database must be immediately discarded, and no retention or publication may be made of that data by the public authority. All account information that does pertain to an obligor listed in the public authority's database must be incorporated into the public authority's database. Access to that data is governed by chapter 13. Notwithstanding section 16D.06 , data collected pursuant to this chapter is available for the collection of child support debt only and is not available for other debt collection activities undertaken by the state under chapter 16D.
+(a) With regard to account information on all account holders provided by a financial institution under subdivision 4, clause (1), the commissioner of children, youth, and families shall retain the reported information only until the account information is compared against the public authority's obligor database. Notwithstanding section 138.17 , all account information that does not pertain to an obligor listed in the public authority's database must be immediately discarded, and no retention or publication may be made of that data by the public authority. All account information that does pertain to an obligor listed in the public authority's database must be incorporated into the public authority's database. Access to that data is governed by chapter 13. Notwithstanding section 16D.06 , data collected pursuant to this chapter is available for the collection of child support debt only and is not available for other debt collection activities undertaken by the state under chapter 16D.
 
 (b) With regard to data on obligors provided by the public authority to a financial institution under subdivision 4, clause (2), the financial institution shall retain the reported information only until the financial institution's database is compared against the public authority's database. Data that do not pertain to an account holder at the financial institution must be immediately discarded, and no retention or publication may be made of that data by the financial institution.
 
@@ -192,7 +192,7 @@ A financial institution that provides or reasonably attempts to provide informat
 
 ### History:
 
-1997 c 203 art 6 s 3 ; 1997 c 245 art 3 s 1 -4; 1999 c 196 art 2 s 1 ; 2000 c 458 s 1 ; 1Sp2001 c 9 art 12 s 1 ; 2002 c 379 art 1 s 113 ; 2013 c 125 art 1 s 3 ,4
+1997 c 203 art 6 s 3 ; 1997 c 245 art 3 s 1 -4; 1999 c 196 art 2 s 1 ; 2000 c 458 s 1 ; 1Sp2001 c 9 art 12 s 1 ; 2002 c 379 art 1 s 113 ; 2013 c 125 art 1 s 3 ,4; 2024 c 80 art 8 s 70
 
 ## 13B.07 TAX DEBTOR DATA MATCHES.
 
