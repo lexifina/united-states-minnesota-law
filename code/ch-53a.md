@@ -184,11 +184,11 @@ A currency exchange may not accept money or currency for deposit, or act as bail
 
 ### Subd. 2. Gambling establishments.
 
-A currency exchange located on the premises of a gambling establishment as defined in section 256.9831, subdivision 1 , may not cash a warrant that bears a restrictive endorsement under section 256.9831, subdivision 3 .
+A currency exchange located on the premises of a gambling establishment as defined in section 142A.13, subdivision 14 , may not cash a warrant that bears a restrictive endorsement under section 256.9831, subdivision 3 .
 
 ### History:
 
-1989 c 247 s 9 ; 1996 c 465 art 3 s 1
+1989 c 247 s 9 ; 1996 c 465 art 3 s 1 ; 2024 c 80 art 1 s 96 ; 2024 c 115 art 16 s 34
 
 ## 53A.10 VIOLATIONS.
 
