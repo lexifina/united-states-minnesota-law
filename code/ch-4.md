@@ -170,8 +170,6 @@ The Children's Cabinet shall consist of the commissioners of education; human se
 
 1993 c 224 art 4 s 6 ; 1994 c 483 s 1 ; 1Sp1995 c 3 art 16 s 13 ; 2003 c 130 s 12 ; 2004 c 206 s 52 ; 2009 c 101 art 2 s 109 ; 2023 c 62 art 2 s 27 ; 2023 c 70 art 12 s 1
 
-NOTE: The amendment to this section by Laws 2023, chapter 70, article 12, section 1, is effective July 1, 2024. Laws 2023, chapter 70, article 12, section 1, the effective date.
-
 ## 4.046 OPIOIDS, SUBSTANCE USE, AND ADDICTION SUBCABINET.
 
 ### Subdivision 1. Subcabinet established; purposes.
@@ -414,65 +412,71 @@ For purposes of this section, "advisory council" means the Advisory Council on T
 
 (2) two vice chairs, which must be filled by the two designees who are not currently serving as chair of the advisory council under clause (1);
 
-(3) the statewide Toward Zero Deaths coordinator;
+(3) the statewide Toward Zero Deaths communications coordinator;
 
-(4) a regional coordinator from the Toward Zero Deaths program;
+(4) the statewide Toward Zero Deaths program and operations coordinator;
 
-(5) the chief of the State Patrol or a designee;
+(5) a regional coordinator from the Toward Zero Deaths program;
 
-(6) the state traffic safety engineer in the Department of Transportation or a designee;
+(6) the chief of the State Patrol or a designee;
 
-(7) a law enforcement liaison from the Department of Public Safety;
+(7) the state traffic safety engineer in the Department of Transportation or a designee;
 
-(8) a representative from the Department of Human Services;
+(8) a law enforcement liaison from the Department of Public Safety;
 
-(9) a representative from the Department of Education;
+(9) a representative from the Department of Human Services;
 
-(10) a representative from the Council on Disability;
+(10) a representative from the Department of Education;
 
-(11) a representative for Tribal governments;
+(11) a representative from the Council on Disability;
 
-(12) a representative from the Center for Transportation Studies at the University of Minnesota;
+(12) a representative for Tribal governments;
 
-(13) a representative from the Minnesota Chiefs of Police Association;
+(13) a representative from the Center for Transportation Studies at the University of Minnesota;
 
-(14) a representative from the Minnesota Sheriffs' Association;
+(14) a representative from the Minnesota Chiefs of Police Association;
 
-(15) a representative from the Minnesota Safety Council;
+(15) a representative from the Minnesota Sheriffs' Association;
 
-(16) a representative from AAA Minnesota;
+(16) a representative from the Minnesota Safety Council;
 
-(17) a representative from the Minnesota Trucking Association;
+(17) a representative from AAA Minnesota;
 
-(18) a representative from the Insurance Federation of Minnesota;
+(18) a representative from the Minnesota Trucking Association;
 
-(19) a representative from the Association of Minnesota Counties;
+(19) a representative from the Insurance Federation of Minnesota;
 
-(20) a representative from the League of Minnesota Cities;
+(20) a representative from the Association of Minnesota Counties;
 
-(21) the American Bar Association State Judicial Outreach Liaison;
+(21) a representative from the League of Minnesota Cities;
 
-(22) a representative from the City Engineers Association of Minnesota;
+(22) the American Bar Association State Judicial Outreach Liaison;
 
-(23) a representative from the Minnesota County Engineers Association;
+(23) a representative from the City Engineers Association of Minnesota;
 
-(24) a representative from the Bicycle Alliance of Minnesota;
+(24) a representative from the Minnesota County Engineers Association;
 
-(25) two individuals representing vulnerable road users, including pedestrians, bicyclists, and other operators of a personal conveyance;
+(25) a representative from the Bicycle Alliance of Minnesota;
 
-(26) a representative from Minnesota Operation Lifesaver;
+(26) two individuals representing vulnerable road users, including pedestrians, bicyclists, and other operators of a personal conveyance;
 
-(27) a representative from the Minnesota Driver and Traffic Safety Education Association;
+(27) a representative from Minnesota Operation Lifesaver;
 
-(28) a representative from the Minnesota Association for Pupil Transportation;
+(28) a representative from the Minnesota Driver and Traffic Safety Education Association;
 
-(29) a representative from the State Trauma Advisory Council;
+(29) a representative from the Minnesota Association for Pupil Transportation;
 
-(30) a person representing metropolitan planning organizations; and
+(30) a representative from the State Trauma Advisory Council;
 
-(31) a person representing contractors engaged in construction and maintenance of highways and other infrastructure.
+(31) a person representing metropolitan planning organizations;
 
-(b) The commissioners of public safety and transportation must jointly appoint the advisory council members under paragraph (a), clauses (11), (25), (30), and (31).
+(32) a person representing contractors engaged in construction and maintenance of highways and other infrastructure;
+
+(33) the director of the Minnesota Emergency Medical Services Regulatory Board or successor organization; and
+
+(34) a person representing a victims advocacy organization.
+
+(b) The commissioners of public safety and transportation must jointly appoint the advisory council members under paragraph (a), clauses (12), (26), (31), (32), and (34).
 
 ### Subd. 4. Duties.
 
@@ -504,7 +508,7 @@ The advisory council must:
 
 ### History:
 
-2023 c 68 art 4 s 2
+2023 c 68 art 4 s 2 ; 2024 c 104 art 1 s 1
 
 ## 4.077 ST. PAUL LANDMARK AUTHORITY.
 
