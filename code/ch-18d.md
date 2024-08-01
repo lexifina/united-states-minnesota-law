@@ -346,7 +346,7 @@ After a refusal or an anticipated refusal based on a prior refusal to allow entr
 
 (a) The commissioner shall enforce this chapter and chapters 18B, 18C, and 18F.
 
-(b) Violations of chapter 18B, 18C, or 18F or rules adopted under chapter 18B, 18C, or 18F are a violation of this chapter.
+(b) Violations of chapter 18B, 18C, or 18F or rules adopted under chapter 18B, 18C, or 18F, or section 103H.275, subdivision 2 , are a violation of this chapter.
 
 (c) Upon the request of the commissioner, county attorneys, sheriffs, and other officers having authority in the enforcement of the general criminal laws shall take action to the extent of their authority necessary or proper for the enforcement of this chapter or special orders, standards, stipulations, and agreements of the commissioner.
 
@@ -378,7 +378,7 @@ All nonresident commercial and structural pest control applicator licensees lice
 
 ### History:
 
-1989 c 326 art 7 s 8 ; 1991 c 250 s 21 ,22
+1989 c 326 art 7 s 8 ; 1991 c 250 s 21 ,22; 2024 c 126 art 2 s 44 ; 2024 c 127 art 38 s 44
 
 ## 18D.302 FALSE STATEMENT OR RECORD.
 
