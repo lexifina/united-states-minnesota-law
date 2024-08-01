@@ -148,6 +148,10 @@ The definitions in this section apply to this chapter.
 
 "Ammonia" and "anhydrous ammonia" are used interchangeably and mean a compound formed by the chemical combinations of the elements nitrogen and hydrogen in the molar proportion of one part nitrogen to three parts hydrogen. This relationship is shown by the chemical formula, NH 3 . On a weight basis, the ratio is 14 parts nitrogen to three parts hydrogen or approximately 82 percent nitrogen to 18 percent hydrogen. Ammonia may exist in either a gaseous or a liquid state. Ammonia or anhydrous ammonia does not include aqua ammonia or ammonium hydroxide, which are solutions of ammonia in water and are sometimes called ammonia.
 
+### Subd. 1c. Beneficial substance.
+
+"Beneficial substance" means any substance or compound other than a primary, secondary, and micro plant nutrient, and excluding pesticides, that can be demonstrated by scientific research to be beneficial to one or more species of plants, soil, or media.
+
 ### Subd. 2. Best management practices.
 
 "Best management practices" means practices, techniques, and measures developed under section 103H.151, subdivision 2 .
@@ -340,7 +344,7 @@ The definitions in this section apply to this chapter.
 
 ### Subd. 33. Soil amendment.
 
-"Soil amendment" means a substance intended to improve the structural, physical, or biological characteristics of the soil or modify organic matter at or near the soil surface, except fertilizers, agricultural liming materials, pesticides, and other materials exempted by the commissioner's rules.
+"Soil amendment" means a substance intended to improve the structural, physical, chemical, biochemical, or biological characteristics of the soil or modify organic matter at or near the soil surface, except fertilizers, agricultural liming materials, pesticides, and other materials exempted by the commissioner's rules.
 
 ### Subd. 34. Specialty fertilizer.
 
@@ -376,7 +380,7 @@ The definitions in this section apply to this chapter.
 
 ### History:
 
-1989 c 326 art 6 s 2 ; 1991 c 250 s 11 -16; 1993 c 367 s 11 ,12; 1996 c 330 s 8 -14; 2000 c 477 s 9 -12; 2002 c 345 s 1 ; 2011 c 14 s 8 ; 2023 c 43 art 2 s 31 -35
+1989 c 326 art 6 s 2 ; 1991 c 250 s 11 -16; 1993 c 367 s 11 ,12; 1996 c 330 s 8 -14; 2000 c 477 s 9 -12; 2002 c 345 s 1 ; 2011 c 14 s 8 ; 2023 c 43 art 2 s 31 -35; 2024 c 126 art 2 s 31 ,32; 2024 c 127 art 38 s 31 ,32
 
 ## GENERAL PROVISIONS
 
@@ -438,11 +442,11 @@ It is the policy of this state to achieve and maintain uniformity as much as pos
 
 ### Subd. 2. Adoption of national standards.
 
-Applicable national standards contained in the 1996 official publication, number 49, of the Association of American Plant Food Control Officials including the rules and regulations, statements of uniform interpretation and policy, and the official fertilizer terms and definitions, and not otherwise adopted by the commissioner, may be adopted as fertilizer rules of this state.
+Applicable national standards contained in the most recently published version of the official publication of the Association of American Plant Food Control Officials including the rules and regulations, statements of uniform interpretation and policy, and the official fertilizer terms and definitions, and not otherwise adopted by the commissioner, may be adopted as fertilizer rules of this state.
 
 ### History:
 
-1989 c 326 art 6 s 5 ; 1993 c 367 s 13 ; 1996 c 330 s 15
+1989 c 326 art 6 s 5 ; 1993 c 367 s 13 ; 1996 c 330 s 15 ; 2024 c 126 art 2 s 33 ; 2024 c 127 art 38 s 33
 
 ## 18C.121 RULES.
 
@@ -688,7 +692,7 @@ The guaranteed analysis of a soil amendment or plant amendment must be an accura
 
 (a) A person may not sell or distribute specialty fertilizer in bags or other containers in this state unless a label is placed on or affixed to the bag or container stating in a clear, legible, and conspicuous form the following information:
 
-(1) the net weight;
+(1) the net weight and volume, if applicable;
 
 (2) the brand and grade, except the grade is not required if primary nutrients are not claimed;
 
@@ -758,7 +762,7 @@ Fertilizer in bulk storage must be identified with a label attached to the stora
 
 ### History:
 
-1989 c 326 art 6 s 13 ; 1993 c 367 s 15 ; 1996 c 330 s 16 ,17; 2000 c 477 s 15 -17
+1989 c 326 art 6 s 13 ; 1993 c 367 s 15 ; 1996 c 330 s 16 ,17; 2000 c 477 s 15 -17; 2024 c 126 art 2 s 34 ; 2024 c 127 art 38 s 34
 
 ## 18C.221 FERTILIZER PLANT FOOD CONTENT.
 
@@ -772,13 +776,13 @@ Fertilizer in bulk storage must be identified with a label attached to the stora
 
 (c) A deficiency in an official sample of mixed fertilizer resulting from nonuniformity is not distinguishable from a deficiency due to actual plant nutrient shortage and is properly subject to official action.
 
-(d) For the purpose of determining the commercial index value to be applied, the commissioner shall determine at least annually the values per unit of nitrogen, available phosphoric acid, and soluble potash in fertilizers in this state.
+(d) For the purpose of determining the commercial index value to be applied, the commissioner shall determine at least annually the values per unit of nitrogen, available phosphate, and soluble potash in fertilizers in this state.
 
 (e) If a fertilizer in the possession of the consumer is found by the commissioner to be short in weight, the registrant or licensee of the fertilizer must submit a penalty payment of two times the value of the actual shortage to the consumer within 30 days after official notice from the commissioner.
 
 ### History:
 
-1989 c 326 art 6 s 14
+1989 c 326 art 6 s 14 ; 2024 c 126 art 2 s 35 ; 2024 c 127 art 38 s 35
 
 ## 18C.225 MISBRANDED PRODUCTS.
 
@@ -1152,7 +1156,7 @@ If an application for renewal of a registration under section 18C.411 or a licen
 
 (b) The person licensed under section 18C.415 who distributes a fertilizer to a person not required to be so licensed shall pay the inspection fee to the commissioner, except as exempted under section 18C.421, subdivision 1 , paragraph (b).
 
-(c) The person responsible for payment of the inspection fees for fertilizers, soil amendments, or plant amendments sold and used in this state must pay the inspection fee set under paragraph (e), and until June 30, 2024, an additional 40 cents per ton, of fertilizer, soil amendment, and plant amendment sold or distributed in this state, with a minimum of $10 on all tonnage reports. Notwithstanding section 18C.131 , the commissioner must deposit all revenue from the additional 40 cents per ton fee in the agricultural fertilizer research and education account in section 18C.80 . Products sold or distributed to manufacturers or exchanged between them are exempt from the inspection fee imposed by this subdivision if the products are used exclusively for manufacturing purposes.
+(c) The person responsible for payment of the inspection fees for fertilizers, soil amendments, or plant amendments sold and used in this state must pay the inspection fee set under paragraph (e), and until June 30, 2029, an additional 40 cents per ton, of fertilizer, soil amendment, and plant amendment sold or distributed in this state, with a minimum of $10 on all tonnage reports. Notwithstanding section 18C.131 , the commissioner must deposit all revenue from the additional 40 cents per ton fee in the agricultural fertilizer research and education account in section 18C.80 . Products sold or distributed to manufacturers or exchanged between them are exempt from the inspection fee imposed by this subdivision if the products are used exclusively for manufacturing purposes.
 
 (d) A registrant or licensee must retain invoices showing proof of fertilizer, plant amendment, or soil amendment distribution amounts and inspection fees paid for a period of three years.
 
@@ -1160,7 +1164,7 @@ If an application for renewal of a registration under section 18C.411 or a licen
 
 ### History:
 
-1989 c 326 art 6 s 25 ; 1991 c 250 s 18 ; 1997 c 216 s 29 -32; 1Sp2005 c 1 art 1 s 26 ; 2009 c 94 art 1 s 64 ,65; 1Sp2015 c 4 art 2 s 9 ; 1Sp2019 c 1 art 2 s 4 ; 2023 c 43 art 2 s 40
+1989 c 326 art 6 s 25 ; 1991 c 250 s 18 ; 1997 c 216 s 29 -32; 1Sp2005 c 1 art 1 s 26 ; 2009 c 94 art 1 s 64 ,65; 1Sp2015 c 4 art 2 s 9 ; 1Sp2019 c 1 art 2 s 4 ; 2023 c 43 art 2 s 40 ; 2024 c 126 art 2 s 36 ; 2024 c 127 art 38 s 36
 
 ## COMMERCIAL ANIMAL WASTE TECHNICIAN; MANURE APPLICATOR
 
@@ -1638,9 +1642,9 @@ Sections 18C.60 and 18C.61 are enforced by local units of government under their
 
 ### Subdivision 1. Establishment; membership.
 
-(a) The Minnesota Agricultural Fertilizer Research and Education Council is established. The council is composed of 12 voting members as follows:
+(a) The Minnesota Agricultural Fertilizer Research and Education Council is established. The council is composed of 15 voting members as follows:
 
-(1) two members of the Minnesota Crop Production Retailers;
+(1) one member of the Minnesota Crop Production Retailers;
 
 (2) one member of the Minnesota Corn Growers Association;
 
@@ -1658,11 +1662,19 @@ Sections 18C.60 and 18C.61 are enforced by local units of government under their
 
 (9) one member from the Minnesota Irrigators Association;
 
-(10) one member of the Minnesota Grain and Feed Association; and
+(10) one member of the Minnesota Grain and Feed Association;
 
-(11) one member of the Minnesota Independent Crop Consultant Association or the Minnesota certified crop advisor program.
+(11) one member of the Minnesota Independent Crop Consultant Association or the Minnesota certified crop advisor program;
 
-(b) Council members shall serve three-year terms. After the initial council is appointed, subsequent appointments must be staggered so that one-third of council membership is replaced each year. Council members must be nominated by their organizations and appointed by the commissioner. The council may add ex officio members at its discretion. The council must meet at least once per year, with all related expenses reimbursed by members' sponsoring organizations or by the members themselves.
+(12) one member representing the Minnesota Institute for Sustainable Agriculture;
+
+(13) one member of the Minnesota Soil Health Coalition;
+
+(14) one member who is an expert in public health; and
+
+(15) one member who is an expert in water quality and has performed scientific research on water issues.
+
+(b) Council members shall serve three-year terms. After the initial council is appointed, subsequent appointments must be staggered so that one-third of council membership is replaced each year. Council members must be appointed by the commissioner and, except for the members specified under paragraph (a), clauses (14) and (15), nominated by their organizations. The council may add ex officio members at its discretion. The council must meet at least once per year, with all related expenses reimbursed by members' sponsoring organizations or by the members themselves.
 
 ### Subd. 2. Powers and duties.
 
@@ -1678,21 +1690,29 @@ The commissioner's duties under this section and section 18C.71 are not subject 
 
 ### Subd. 5. Expiration.
 
-This section expires June 30, 2025.
+This section expires June 30, 2030.
 
 ### History:
 
-2007 c 45 art 1 s 29 ; 1Sp2015 c 4 art 2 s 10 ; 2017 c 88 art 2 s 21 ; 1Sp2019 c 1 art 2 s 5
+2007 c 45 art 1 s 29 ; 1Sp2015 c 4 art 2 s 10 ; 2017 c 88 art 2 s 21 ; 1Sp2019 c 1 art 2 s 5 ; 2024 c 126 art 2 s 37 ,38; 2024 c 127 art 38 s 37 ,38
 
 ## 18C.71 MINNESOTA AGRICULTURAL FERTILIZER RESEARCH AND EDUCATION PROGRAM.
 
 ### Subdivision 1. Eligible projects.
 
-Eligible project activities include research, education, and technology transfer related to the production and application of fertilizer, soil amendments, and other plant amendments. Chosen projects must contain a component of outreach that achieves a timely dissemination of findings and their applicability to the production agricultural community or metropolitan fertilizer users.
+Eligible project activities include research, education, and technology transfer related to the production and application of fertilizer, soil amendments, and other plant amendments, regenerative agriculture, and the protection of clean water. Chosen projects must contain a component of outreach that achieves a timely dissemination of findings and their applicability to the production agricultural community or metropolitan fertilizer users.
+
+### Subd. 1a. Priorities and guidance.
+
+The council must develop or update research priorities and request guidance related to:
+
+(1) the availability of nitrogen by manure type and livestock species based on management; and
+
+(2) manure management and fertilizer best management practices for areas where surface water or groundwater are vulnerable to nitrate losses, including the adjustment of practices based on vulnerability such as coarse textured soils, soils with shallow bedrock, and karst geology.
 
 ### Subd. 2. Awarding grants.
 
-Applications for program grants must be submitted in the form prescribed by the Minnesota Agricultural Fertilizer Research and Education Council. Applications must be submitted on or before the deadline prescribed by the council. All applications are subject to a thorough in-state review by a peer committee established and approved by the council. Each project meeting the basic qualifications is subject to a yes or no vote by each council member. Projects chosen to receive funding must achieve an affirmative vote from at least eight of the 12 council members or two-thirds of voting members present. Projects awarded program funds must submit an annual progress report in the form prescribed by the council.
+Applications for program grants must be submitted in the form prescribed by the Minnesota Agricultural Fertilizer Research and Education Council. Applications must be submitted on or before the deadline prescribed by the council. All applications are subject to a thorough in-state review by a peer committee established and approved by the council. Each project meeting the basic qualifications is subject to a yes or no vote by each council member. Projects chosen to receive funding must achieve an affirmative vote from at least ten of the 15 council members or two-thirds of voting members present. Projects awarded program funds must submit an annual progress report in the form prescribed by the council.
 
 ### Subd. 3. Annual audit.
 
@@ -1700,11 +1720,11 @@ The program must have an annual audit of financial activities, which the council
 
 ### Subd. 4. Expiration.
 
-This section expires June 30, 2025.
+This section expires June 30, 2030.
 
 ### History:
 
-2007 c 45 art 1 s 30 ; 2017 c 88 art 2 s 22 ; 1Sp2019 c 1 art 2 s 6 ,7
+2007 c 45 art 1 s 30 ; 2017 c 88 art 2 s 22 ; 1Sp2019 c 1 art 2 s 6 ,7; 2024 c 126 art 2 s 39 -42; 2024 c 127 art 38 s 39 -42
 
 ## 18C.80 AGRICULTURAL FERTILIZER RESEARCH AND EDUCATION ACCOUNT.
 
@@ -1714,8 +1734,8 @@ An agricultural fertilizer research and education account is established in the 
 
 ### Subd. 2. Expiration.
 
-This section expires June 30, 2025.
+This section expires June 30, 2030.
 
 ### History:
 
-1Sp2015 c 4 art 2 s 11 ; 1Sp2019 c 1 art 2 s 8
+1Sp2015 c 4 art 2 s 11 ; 1Sp2019 c 1 art 2 s 8 ; 2024 c 126 art 2 s 43 ; 2024 c 127 art 38 s 43
