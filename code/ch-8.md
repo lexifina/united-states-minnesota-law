@@ -50,7 +50,7 @@ Section | Headnote
 
 8.31 | ADDITIONAL DUTIES OF ATTORNEY GENERAL.
 
-8.315 | CONSUMER LITIGATION FUND.
+8.315 | CONSUMER LITIGATION ACCOUNT.
 
 8.32 | CONSUMER AFFAIRS.
 
@@ -370,7 +370,7 @@ The courts of this state are vested with jurisdiction to appoint an administrato
 
 1947 c 587 s 8 ; 1957 c 821 s 10 ; 1965 c 51 s 70 ; 1967 c 302 s 1 ; 1969 c 6 s 41 ; 1973 c 35 s 50 ; 1973 c 155 s 1 -5; 1974 c 524 s 2 -8; 1980 c 509 s 125 ; 1985 c 248 s 2 ; 1986 c 444 ; 1987 c 366 s 1 -4; 1987 c 384 art 2 s 2 ; 1989 c 304 s 129 ; 1989 c 335 art 4 s 5 ,6; 1992 c 377 s 1 ; 1992 c 504 s 1 ; 1996 c 305 art 1 s 139
 
-## 8.315 CONSUMER LITIGATION FUND.
+## 8.315 CONSUMER LITIGATION ACCOUNT.
 
 ### Subdivision 1. Establishment.
 
@@ -484,10 +484,10 @@ The head of every agency that employs prosecuting attorneys shall maintain recor
 
 ## 8.35 PUBLIC EDUCATION CAMPAIGN.
 
-The attorney general, in consultation with the commissioner of human services, may establish a public service campaign designed to educate the public about the necessity of the payment of child support to the well-being of the state's children and taxpayers. The commissioner shall enter into a contract with the attorney general pursuant to Laws 1994, chapter 630, article 11, section 24, subdivision 2, for implementation of the campaign. The campaign may include public service announcements for broadcast through television, radio, and billboard media.
+The attorney general, in consultation with the commissioner of children, youth, and families, may establish a public service campaign designed to educate the public about the necessity of the payment of child support to the well-being of the state's children and taxpayers. The commissioner shall enter into a contract with the attorney general pursuant to Laws 1994, chapter 630, article 11, section 24, subdivision 2, for implementation of the campaign. The campaign may include public service announcements for broadcast through television, radio, and billboard media.
 
 ### History:
 
-1994 c 630 art 11 s 1
+1994 c 630 art 11 s 1 ; 2024 c 80 art 8 s 70
 
 8.36 [Repealed, 1995 c 226 art 3 s 64 ]
