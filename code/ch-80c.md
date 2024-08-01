@@ -326,7 +326,7 @@ The commissioner shall have power to place such conditions, limitations, and res
 
 ### Subd. 3. Escrow or impoundment of fees and other funds by commissioner.
 
-If the commissioner finds that the applicant has failed to demonstrate that adequate financial arrangements have been made to fulfill obligations to provide real estate, improvements, equipment, inventory, training or other items included in the offering, the commissioner may by rule or order require the escrow or impoundment of franchise fees and other funds paid by the franchisee or subfranchisor until no later than the time of opening of the franchise business.
+If the commissioner finds that the applicant has failed to demonstrate that adequate financial arrangements have been made to fulfill obligations to provide real estate, improvements, equipment, inventory, training or other items included in the offering, the commissioner may by rule or order require the escrow, impoundment, or deferral of franchise fees and other funds paid by the franchisee or subfranchisor until no later than the time of opening of the franchise business.
 
 ### Subd. 4. Withdrawal due to inactivity.
 
@@ -334,7 +334,7 @@ If no activity occurs with respect to an application for registration for a peri
 
 ### History:
 
-1973 c 612 s 5 ; 1996 c 439 art 2 s 17 ; 2000 c 483 s 42 ; 2022 c 93 art 2 s 35
+1973 c 612 s 5 ; 1996 c 439 art 2 s 17 ; 2000 c 483 s 42 ; 2022 c 93 art 2 s 35 ; 2024 c 114 art 2 s 42
 
 ## 80C.06 PUBLIC OFFERING STATEMENT.
 
