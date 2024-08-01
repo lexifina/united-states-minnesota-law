@@ -90,6 +90,8 @@ HOMEOWNER'S INSURANCE
 
 65A.302 | FLOOD INSURANCE COVERAGE; DISCLOSURE OF NONCOVERAGE.
 
+65A.3025 | CONDOMINIUM AND TOWNHOUSE POLICIES; COORDINATION OF BENEFITS FOR LOSS ASSESSMENT.
+
 65A.303 | HOMEOWNER'S LIABILITY INSURANCE; DOGS.
 
 MINNESOTA FAIR PLAN ACT
@@ -740,6 +742,24 @@ The rules adopted under this subdivision may provide for imposition of a monetar
 
 (b) In addition to any rules adopted under this subdivision, an insured may appeal any nonrenewal under this section to the commissioner of commerce. If the commissioner finds that the nonrenewal is unjustified, arbitrary, or capricious, the commissioner shall order the insurer to reinstate the insured's policy. The commissioner's order may be appealed pursuant to chapter 14. The insured's policy shall continue in force pending the conclusion of the appeal to the commissioner. The insurer must notify the insured of the insured's right to appeal the nonrenewal to the commissioner in the notice of nonrenewal required under subdivision 7.
 
+### Subd. 8a. Losses resulting from lightning, wind, rain, or hail.
+
+(a) An insurer may refuse to renew a policy of homeowner's insurance if the insured had three or more covered losses each over $10,000 resulting from lightning, wind, rain, or hail during the five-year period immediately preceding the refusal to renew.
+
+(b) If an insurer elects to not renew a policy of homeowner's insurance under paragraph (a), the insurer must provide the insured 60 days' advance notice of the insurer's intention to make the election. The notice must specify the reason for the refusal to renew and must inform the insured of the possibility of coverage through the Minnesota FAIR plan under sections 65A.31 to 65A.42 .
+
+(c) An insurer writing homeowner's insurance for property located in Minnesota must annually report to the commissioner the number of policies not renewed under paragraph (a).
+
+(d) An insurer may, at the end of a homeowner's insurance policy period, offer to reduce the policy's coverage by revising the policy's deductible to a percentage-based deductible solely for losses resulting from lightning, wind, rain, or hail without complying with the nonrenewal rules in Minnesota Rules, chapter 2880 , provided:
+
+(1) the percentage-based deductible only obligates the insured to pay that percentage of the cost, at the time any loss or damage occurs, to actually repair, rebuild, or replace the insured property;
+
+(2) the insurer provides the insured at least 60 days' advance notice of the insurer's offer to revise the deductible in a manner consistent with this section;
+
+(3) the 60 days' notice the insurer provides to the insured clearly and fully discloses in plain language all details pertaining to the revised deductible, including an example of how the deductible works in the event of an insured loss resulting from lightning, wind, rain, or hail with the percentage the consumer is obligated to pay when applied to the cost of repair; and
+
+(4) the insurer offers the insured at least one reasonable flat-dollar deductible option that does not exceed the highest percentage deductible policy in lieu of the percentage-based deductible. The offer under this clause must be included in the 60 days' notice the insurer provides to the insured. The 60 days' notice must also clearly and conspicuously disclose that if the insured fails to elect the percentage-based deductible but renews the policy, the policy's deductible is the flat-dollar deductible.
+
 ### Subd. 9. Notice of right to complain.
 
 A named insured who believes a nonrenewal, reduction in the limits of coverage, elimination of coverage, or cancellation under section 65A.01, subdivision 3a , is in violation of the law or the rules may, within 30 days after receipt of the notice, file in writing an objection to the action with the commissioner.
@@ -770,7 +790,7 @@ Any nonrenewal of a homeowner's insurance policy must, at a minimum, comply with
 
 ### History:
 
-1979 c 207 s 4 ; 1983 c 94 s 1 ; 1984 c 602 s 2 -4; 1986 c 444 ; 1987 c 337 s 92 ; 1989 c 260 s 9 -11; 1992 c 564 art 4 s 13 ; 1994 c 485 s 52 ; 1996 c 337 s 1 ; 1999 c 177 s 65 ; 2001 c 215 s 28 ; 2003 c 40 s 4 ; 2005 c 132 s 18 ; 2009 c 178 art 1 s 34 ; 2010 c 384 s 28
+1979 c 207 s 4 ; 1983 c 94 s 1 ; 1984 c 602 s 2 -4; 1986 c 444 ; 1987 c 337 s 92 ; 1989 c 260 s 9 -11; 1992 c 564 art 4 s 13 ; 1994 c 485 s 52 ; 1996 c 337 s 1 ; 1999 c 177 s 65 ; 2001 c 215 s 28 ; 2003 c 40 s 4 ; 2005 c 132 s 18 ; 2009 c 178 art 1 s 34 ; 2010 c 384 s 28 ; 2024 c 114 art 1 s 9
 
 ## 65A.295 HOMEOWNER'S INSURANCE COVERAGE.
 
@@ -1028,6 +1048,40 @@ The disclosure may also inform the policyholders that the insurer offers flood i
 
 2008 c 293 s 1
 
+## 65A.3025 CONDOMINIUM AND TOWNHOUSE POLICIES; COORDINATION OF BENEFITS FOR LOSS ASSESSMENT.
+
+### Subdivision 1. Definitions.
+
+(a) For purposes of this section, the following terms have the meanings given.
+
+(b) "Assessable loss" means a covered loss under the terms of a policy governed by subdivision 2, paragraph (a) or (b).
+
+(c) "Association" has the meaning given in section 515B.1-103 , clause (4).
+
+(d) "Unit owner" has the meaning given in section 515B.1-103 , clause (37).
+
+### Subd. 2. Loss assessment.
+
+(a) If a loss assessment is charged by an association to an individual unit owner, the insurance policy in force at the time of the assessable loss must pay the loss assessment, subject to the limits provided in the policy, notwithstanding any policy provisions regarding when loss assessment coverage accrues, and subject to any other terms, conditions, and exclusions in the policy, if the following conditions are met:
+
+(1) the unit owner at the time of the assessable loss is the owner of the property listed on the policy at the time the loss assessment is charged;
+
+(2) the insurance policy in force at the time of the assessable loss provides loss assessment coverage; and
+
+(3) a loss assessment and the event or occurrence which triggers a loss assessment shall be considered a single loss for underwriting and rating purposes.
+
+(b) If a loss assessment is charged by an association to an individual unit owner, the insurance policy in force at the time the loss assessment is charged must pay the assessment, subject to the limits provided in the policy, notwithstanding any policy provisions regarding when loss assessment coverage accrues, and subject to any other terms, conditions, and exclusions in the policy, if the following conditions are met:
+
+(1) the unit owner at the time of the loss assessment is charged is different than the unit owner at the time of the assessable loss; and
+
+(2) the insurance policy in force at the time the loss assessment is charged provides loss assessment coverage.
+
+(c) For a loss assessment under paragraph (b), an insurer may require evidence documenting that the transfer of ownership occurred prior to the assessment before the insurer affords coverage.
+
+### History:
+
+2024 c 114 art 1 s 10
+
 ## 65A.303 HOMEOWNER'S LIABILITY INSURANCE; DOGS.
 
 ### Subdivision 1. Discrimination prohibited.
@@ -1043,8 +1097,6 @@ An insurer writing homeowner's insurance for property is prohibited from (1) ref
 ### History:
 
 2023 c 57 art 2 s 57
-
-NOTE: This section, as added by Laws 2023, chapter 57, article 2, section 57, is effective April 1, 2024. Laws 2023, chapter 57, article 2, section 57, the effective date.
 
 ## MINNESOTA FAIR PLAN ACT
 
