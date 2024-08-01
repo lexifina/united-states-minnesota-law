@@ -634,8 +634,6 @@ For the purposes of the Minnesota Constitution, article IV, section 12, a legisl
 
 1973 c 1 s 2 ; 1988 c 469 art 1 s 1 ; 2023 c 62 art 2 s 8
 
-NOTE: The amendment to this section by Laws 2023, chapter 62, article 2, section 8, is effective January 13, 2025, and applies to sessions of the legislature convening on or after that date. Laws 2023, chapter 62, article 2, section 8, the effective date.
-
 ## 3.02 EVIDENCE OF MEMBERSHIP.
 
 For all purposes of organization of either house of the legislature, a certificate of election to it, duly executed by the secretary of state, is prima facie evidence of the right to membership of the person named in it.
@@ -1175,8 +1173,6 @@ The chief information officer is not authorized to manage or direct compliance o
 ### History:
 
 1Sp2019 c 10 art 5 s 1 ; 2021 c 31 art 2 s 16
-
-NOTE: This section, as added by Laws 2019, First Special Session chapter 10, article 5, section 1, is effective October 1, 2024. Laws 2019, First Special Session chapter 10, article 5, section 1, the effective date.
 
 ## AMENDMENTS TO CONSTITUTION
 
@@ -2096,13 +2092,59 @@ The commissioner must submit a report to the chairs and ranking minority members
 
 Notwithstanding section 3.736, subdivision 3 , paragraph (e), or any other law, a person who owns an agricultural crop or pasture shall be compensated by the commissioner of agriculture for an agricultural crop, or fence surrounding the crop or pasture, that is damaged or destroyed by elk as provided in this section.
 
-### Subd. 2. Claim form.
+### Subd. 1a. Definitions.
 
-The owner must prepare a claim on forms provided by the commissioner and available on the Department of Agriculture's website or by request from the commissioner. The claim form must be filed with the commissioner.
+(a) For purposes of this section, the following terms have the meanings given.
+
+(b) "Approved agent" means a person authorized by the Department of Agriculture to determine if crop or fence damage was caused by elk and to assign a monetary value to the crop or fence damage.
+
+(c) "Commissioner" means the commissioner of agriculture or the commissioner's authorized representative.
+
+(d) "Estimated value" means the current value of crops or fencing as determined by an approved agent.
+
+(e) "Owner" means an individual, firm, corporation, copartnership, or association with an interest in crops or fencing damaged by elk.
+
+### Subd. 2. Claim form and reporting.
+
+(a) The owner must prepare a claim on forms provided by the commissioner and available on the Department of Agriculture website or by request from the commissioner.
+
+(b) After discovering crop or fence damage suspected to be caused by elk, an owner must promptly notify an approved agent of the damage. To submit a claim for crop or fence damage caused by elk, an owner must complete the required portions of the claim form provided by the commissioner. An owner who has submitted a claim must provide an approved agent with all information required to investigate the crop or fence damage.
+
+### Subd. 2a. Investigation and crop valuation.
+
+(a) Upon receiving notification of crop or fence damage suspected to be caused by elk, an approved agent must promptly investigate the damage in a timely manner. An approved agent must make written findings on the claim form regarding whether the crop or fence was destroyed or damaged by elk. The approved agent's findings must be based on physical and circumstantial evidence, including:
+
+(1) the condition of the crop or fence;
+
+(2) the presence of elk tracks;
+
+(3) the geographic area of the state where the crop or fence damage occurred;
+
+(4) any sightings of elk in the area; and
+
+(5) any other circumstances that the approved agent considers to be relevant.
+
+(b) The absence of affirmative evidence may be grounds for denial of a claim.
+
+(c) On a claim form, an approved agent must make written findings of the extent of crop or fence damage and, if applicable, the amount of crop destroyed.
+
+(d) For damage to standing crops, an owner may choose to have the approved agent use the method in clause (1) or (2) to complete the claim form and determine the amount of crop loss:
+
+(1) to submit a claim form to the commissioner at the time that the suspected elk damage is discovered, the approved agent must record on the claim form: (i) the field's potential yield per acre; (ii) the field's average yield per acre that is expected on the damaged acres; (iii) the estimated value of the crop; and (iv) the total amount of loss. Upon completing the claim form, the approved agent must submit the form to the commissioner; or
+
+(2) to submit a claim form to the commissioner at the time that the crop is harvested, the approved agent must record on the claim form at the time of the investigation: (i) the percent of crop loss from damage; (ii) the actual yield of the damaged field when the crop is harvested; (iii) the estimated value of the crop; and (iv) the total amount of loss. Upon completing the claim form, the approved agent must submit the form to the commissioner.
+
+(e) For damage to stored crops, an approved agent must record on the claim form: (1) the type and volume of destroyed stored crops; (2) the estimated value of the crop; and (3) the total amount of loss.
+
+(f) For damage to fencing, an approved agent must record on the claim form: (1) the type of materials damaged; (2) the linear feet of the damage; (3) the value of the materials per unit according to National Resource Conservation Service specifications; and (4) the calculated total damage to the fence.
+
+### Subd. 2b. Claim form.
+
+A completed claim form must be signed by the owner and an approved agent. An approved agent must submit the claim form to the commissioner for the commissioner's review and payment. The commissioner must return an incomplete claim form to the approved agent. When returning an incomplete claim form to an approved agent, the commissioner must indicate which information is missing from the claim form.
 
 ### Subd. 3. Compensation.
 
-(a) The crop owner is entitled to the target price or the market price, whichever is greater, of the damaged or destroyed crop plus adjustments for yield loss determined according to agricultural stabilization and conservation service programs for individual farms, adjusted annually, as determined by the commissioner, upon recommendation of the commissioner's approved agent for the owner's county. Verification of fence damage or destruction by elk may be provided by submitting photographs or other evidence and documentation together with a statement from an independent witness using forms prescribed by the commissioner. The commissioner, upon recommendation of the commissioner's approved agent, shall determine whether the crop damage or destruction or damage to or destruction of a fence surrounding a crop or pasture is caused by elk and, if so, the amount of the crop or fence that is damaged or destroyed. In any fiscal year, an owner may not be compensated for a damaged or destroyed crop or fence surrounding a crop or pasture that is less than $100 in value and may be compensated up to $20,000, as determined under this section, if normal harvest procedures for the area are followed.
+(a) An owner is entitled to the estimated value of the damaged or destroyed crop or fence. Verification of crop or fence damage by elk may be provided by submitting photographs or other evidence and documentation using forms prescribed by the commissioner. The commissioner, upon recommendation of the commissioner's approved agent, shall determine whether the crop damage or destruction or damage to or destruction of a fence surrounding a crop or pasture is caused by elk and, if so, the amount of the crop or fence that is damaged or destroyed. In any fiscal year, an owner may not be compensated for a damaged or destroyed crop or fence surrounding a crop or pasture that is less than $100 in value and may be compensated up to $20,000, as determined under this section. An owner may not be compensated more than $1,800 per fiscal year for damage to fencing surrounding a crop or pasture.
 
 (b) In any fiscal year, the commissioner may provide compensation for claims filed under this section up to the amount expressly appropriated for this purpose.
 
@@ -2120,19 +2162,9 @@ If the commissioner finds that the owner has shown that the damage or destructio
 
 (b) A decision denying compensation claimed under this section is not subject to the contested case review procedures of chapter 14, but an owner may have the claim reviewed in a trial de novo in a court in the county where the loss occurred. The decision of the court may be appealed as in other civil cases. Review in court may be obtained by filing a petition for review with the administrator of the court within 60 days following receipt of a decision under this section. Upon the filing of a petition, the administrator shall mail a copy to the commissioner and set a time for hearing within 90 days after the filing.
 
-### Subd. 7. Rules.
+### Subd. 7.
 
-The commissioner shall adopt rules and may amend rules to carry out this section. The commissioner may use the expedited rulemaking process in section 14.389 to adopt and amend rules authorized in this section. The rules must include:
-
-(1) methods of valuation of crops damaged or destroyed;
-
-(2) criteria for determination of the cause of the crop damage or destruction;
-
-(3) notice requirements by the owner of the damaged or destroyed crop;
-
-(4) compensation rates for fence damage or destruction that must not exceed $1,800 per claimant per fiscal year; and
-
-(5) any other matters determined necessary by the commissioner to carry out this section.
+MS 2022 [Repealed, 2024 c 126 art 2 s 73 ; 2024 c 127 art 38 s 73 ]
 
 ### Subd. 8. Report.
 
@@ -2140,13 +2172,13 @@ The commissioner must submit a report to the chairs of the house of representati
 
 ### History:
 
-1987 c 373 s 2 ; 1988 c 469 art 1 s 1 ; 1995 c 33 s 1 ; 2007 c 45 art 1 s 7 ; 2009 c 94 art 1 s 7 ; 1Sp2011 c 2 art 5 s 1 ; 2016 c 184 s 1 ; 2017 c 88 art 2 s 1
+1987 c 373 s 2 ; 1988 c 469 art 1 s 1 ; 1995 c 33 s 1 ; 2007 c 45 art 1 s 7 ; 2009 c 94 art 1 s 7 ; 1Sp2011 c 2 art 5 s 1 ; 2016 c 184 s 1 ; 2017 c 88 art 2 s 1 ; 2024 c 126 art 2 s 1 -5; 2024 c 127 art 38 s 1 -5
 
 ## 3.738 INJURY OR DEATH OF PATIENT OR INMATE.
 
 ### Subdivision 1. Legislative authority.
 
-Claims and demands arising out of injury to or death of a patient of a state institution under the control of the commissioner of human services or the commissioner of veterans affairs or an inmate of a state correctional facility while performing assigned duties shall be presented to, heard, and determined by the legislature.
+Claims and demands arising out of injury to or death of a patient of a state institution under the control of the Direct Care and Treatment executive board or the commissioner of veterans affairs or an inmate of a state correctional facility while performing assigned duties shall be presented to, heard, and determined by the legislature.
 
 ### Subd. 2. Evaluation of claims.
 
@@ -2158,11 +2190,11 @@ The procedure established by this section is exclusive of all other legal, equit
 
 ### History:
 
-1977 c 450 s 6 ; 1979 c 260 s 1 ; 1984 c 654 art 5 s 58 ; 1988 c 469 art 1 s 1 ; 1993 c 155 s 1 ; 1999 c 169 s 6 ; 2008 c 297 art 2 s 29
+1977 c 450 s 6 ; 1979 c 260 s 1 ; 1984 c 654 art 5 s 58 ; 1988 c 469 art 1 s 1 ; 1993 c 155 s 1 ; 1999 c 169 s 6 ; 2008 c 297 art 2 s 29 ; 2024 c 79 art 10 s 3
 
 ## 3.7381 LOSS, DAMAGE, OR DESTRUCTION OF PROPERTY; STATE INSTITUTIONS; CORRECTIONAL FACILITIES.
 
-(a) The commissioners of human services, veterans affairs, or corrections, as appropriate, shall determine, adjust, and settle, at any time, claims and demands of $7,000 or less arising from negligent loss, damage, or destruction of property of a patient of a state institution under the control of the commissioner of human services or the commissioner of veterans affairs or an inmate of a state correctional facility.
+(a) The commissioners of human services, veterans affairs, or corrections, as appropriate, shall determine, adjust, and settle, at any time, claims and demands of $7,000 or less arising from negligent loss, damage, or destruction of property of a patient of a state institution under the control of the Direct Care and Treatment executive board or the commissioner of veterans affairs or an inmate of a state correctional facility.
 
 (b) A claim of more than $7,000, or a claim that was not paid by the appropriate department may be presented to, heard, and determined by the appropriate committees of the senate and the house of representatives and, if approved, shall be paid pursuant to legislative claims procedure.
 
@@ -2170,7 +2202,7 @@ The procedure established by this section is exclusive of all other legal, equit
 
 ### History:
 
-2016 c 148 art 3 s 2
+2016 c 148 art 3 s 2 ; 2024 c 79 art 10 s 3
 
 ## 3.739 INJURY OR DEATH OF CERTAIN INMATES OR PERSONS.
 
@@ -2544,11 +2576,11 @@ All state departments and agencies including the Board of Trustees of the Minnes
 
 ## 3.755 DAMAGE BY ESCAPING INMATES.
 
-The Department of Corrections and the Department of Human Services shall pay all claims involving property damage, not covered by insurance, resulting from actions of escaping inmates or runaway patients occurring while making their escape. The departments must verify the reasonableness of the amounts claimed. Upon the approval of the commissioner of human services or the commissioner of corrections as to the institutions under their respective control, the superintendent or chief executive officer of an institution may pay out of the current expense appropriation of the institution to an employee of the institution the amount of any property damage sustained by the employee, not in excess of $500, because of action of a patient or inmate of the institution.
+The Department of Corrections and Direct Care and Treatment shall pay all claims involving property damage, not covered by insurance, resulting from actions of escaping inmates or runaway patients occurring while making their escape. The department or agency must verify the reasonableness of the amounts claimed. Upon the approval of the Direct Care and Treatment executive board or the commissioner of corrections as to the institutions under their respective control, the superintendent or chief executive officer of an institution may pay out of the current expense appropriation of the institution to an employee of the institution the amount of any property damage sustained by the employee, not in excess of $500, because of action of a patient or inmate of the institution.
 
 ### History:
 
-1974 c 557 s 12 ; 1976 c 163 s 1 ; 1979 c 102 s 13 ; 1984 c 654 art 5 s 58 ; 1988 c 469 art 1 s 1 ; 2005 c 128 s 2
+1974 c 557 s 12 ; 1976 c 163 s 1 ; 1979 c 102 s 13 ; 1984 c 654 art 5 s 58 ; 1988 c 469 art 1 s 1 ; 2005 c 128 s 2 ; 2024 c 79 art 10 s 3; 2024 c 125 art 5 s 42 ; 2024 c 127 art 50 s 42
 
 ## 3.756 MISDEMEANOR.
 
@@ -2734,7 +2766,7 @@ The commission may employ professional and technical assistants as it deems nece
 
 ### Subd. 6. Assistance of other agencies.
 
-The commission may request information from any state officer or agency or public pension fund or plan as defined in section 356.63, paragraph (b) , including a volunteer firefighters' relief association to which sections 424A.091 to 424A.096 apply, to assist it to carry out the terms of this section. The officer, agency, or public pension fund or plan shall promptly furnish any data requested.
+The commission may request information from any state officer or agency or public pension fund or plan as defined in section 356.63, paragraph (b) , including a firefighters relief association to which sections 424A.091 to 424A.096 apply, to assist it to carry out the terms of this section. The officer, agency, or public pension fund or plan shall promptly furnish any data requested.
 
 ### Subd. 7.
 
@@ -2762,7 +2794,7 @@ The commission shall adopt standards prescribing specific detailed methods to ca
 
 ### History:
 
-1967 c 549 s 1 -6; 1969 c 399 s 1 ; 1971 c 818 s 1 ,2; 1974 c 406 s 53 ; 1975 c 271 s 6 ; 1981 c 224 s 1 ; 1984 c 564 s 1 ,2; 1Sp1985 c 7 s 1 ,2,35; 1Sp1985 c 13 s 65 ; 1986 c 359 s 1 ; 1986 c 444 ; 1987 c 259 s 1 ; 1987 c 404 s 62 ; 1988 c 469 art 1 s 1 ; 1991 c 269 art 3 s 1 ; 1995 c 248 art 2 s 3 ; 1995 c 254 art 1 s 36 ; 1997 c 202 art 2 s 5 ; 1997 c 233 art 1 s 1 ,2; 1998 c 390 art 8 s 1 ; 1999 c 222 art 2 s 1 ,2; art 4 s 1; art 20 s 1; 2000 c 461 art 1 s 1 ; 2001 c 7 s 1 ; 1Sp2001 c 10 art 2 s 8 ; 2003 c 2 art 1 s 1 ; 2007 c 134 art 11 s 1 ; 1Sp2011 c 10 art 3 s 1 ; 2013 c 111 art 2 s 1 ; art 5 s 80; 2013 c 142 art 3 s 3 ,4; 1Sp2019 c 8 art 8 s 1
+1967 c 549 s 1 -6; 1969 c 399 s 1 ; 1971 c 818 s 1 ,2; 1974 c 406 s 53 ; 1975 c 271 s 6 ; 1981 c 224 s 1 ; 1984 c 564 s 1 ,2; 1Sp1985 c 7 s 1 ,2,35; 1Sp1985 c 13 s 65 ; 1986 c 359 s 1 ; 1986 c 444 ; 1987 c 259 s 1 ; 1987 c 404 s 62 ; 1988 c 469 art 1 s 1 ; 1991 c 269 art 3 s 1 ; 1995 c 248 art 2 s 3 ; 1995 c 254 art 1 s 36 ; 1997 c 202 art 2 s 5 ; 1997 c 233 art 1 s 1 ,2; 1998 c 390 art 8 s 1 ; 1999 c 222 art 2 s 1 ,2; art 4 s 1; art 20 s 1; 2000 c 461 art 1 s 1 ; 2001 c 7 s 1 ; 1Sp2001 c 10 art 2 s 8 ; 2003 c 2 art 1 s 1 ; 2007 c 134 art 11 s 1 ; 1Sp2011 c 10 art 3 s 1 ; 2013 c 111 art 2 s 1 ; art 5 s 80; 2013 c 142 art 3 s 3 ,4; 1Sp2019 c 8 art 8 s 1 ; 2024 c 102 art 2 s 31
 
 ## EMPLOYEE RELATIONS
 
@@ -2776,27 +2808,15 @@ The commission shall adopt standards prescribing specific detailed methods to ca
 
 "Commission" means the Legislative Coordinating Commission or a legislative commission established by the coordinating commission, as provided in section 3.305, subdivision 6 , to exercise the powers and discharge the duties of the coordinating commission under this section or other law requiring action by the coordinating commission on matters of public employment or compensation.
 
-### Subd. 2. Unrepresented state employee compensation.
+### Subd. 2. State employee compensation.
 
-(a) The commissioner of management and budget shall submit to the chair of the commission any compensation plans or salaries prepared under section 43A.18, subdivisions 2 , 3, 3b, and 4. The chancellor of the Minnesota State Colleges and Universities shall submit any compensation plan under section 43A.18, subdivision 3a . If the commission disapproves a compensation plan or salary, the commission shall specify in writing to the parties those portions with which it disagrees and its reasons. If the commission approves a compensation plan or salary, it shall submit the matter to the legislature to be accepted or rejected under this section.
+(a) The commissioner of management and budget shall submit to the chair of the commission any compensation plans or salaries prepared under section 43A.18, subdivisions 2 , 3, 3b, and 4. The chancellor of the Minnesota State Colleges and Universities shall submit any compensation plan under section 43A.18, subdivision 3a .
 
-(b) When the legislature is not in session, the commission may give interim approval to a salary or compensation plan. The commission shall submit the salaries and compensation plans for which it has provided approval to the entire legislature for ratification at a special legislative session called to consider them or at its next regular legislative session as provided in this section. Approval or disapproval by the commission is not binding on the legislature.
+(b) The proposed salary or compensation plan must be implemented upon its submission to the commission.
 
-(c) When the legislature is not in session, the proposed salary or compensation plan must be implemented upon its approval by the commission, and state employees covered by the proposed plan or salary do not have the right to strike while the interim approval is in effect.
+### Subd. 3. Other salary and compensation plan.
 
-### Subd. 3. Other salaries and compensation plans.
-
-The commission shall:
-
-(1) review and approve or reject a plan for compensation and terms and conditions of employment prepared and submitted by the commissioner of management and budget under section 43A.18, subdivision 2 , covering all state employees who are not represented by an exclusive bargaining representative and whose compensation is not provided for by chapter 43A or other law;
-
-(2) review and approve or reject a plan for total compensation and terms and conditions of employment for employees in positions identified as being managerial under section 43A.18, subdivision 3 , whose salaries and benefits are not otherwise provided for in law or other plans established under chapter 43A;
-
-(3) review and approve or reject recommendations for salary range of officials of higher education systems under section 15A.081 , subdivision 7c;
-
-(4) review and approve or reject plans for compensation, terms, and conditions of employment proposed under section 43A.18 , subdivisions 3a, 3b, and 4; and
-
-(5) review and approve or reject the plan for compensation, terms, and conditions of employment of classified employees in the office of the legislative auditor under section 3.971, subdivision 2 .
+The commission shall review and approve or reject the plan for compensation, terms, and conditions of employment of classified employees in the office of the legislative auditor under section 3.971, subdivision 2 .
 
 ### Subd. 4. Other duties.
 
@@ -2810,33 +2830,25 @@ The commission shall:
 
 (4) perform other related functions delegated to it by the legislature.
 
-### Subd. 5. Information required.
+### Subd. 5.
 
-The commissioner of management and budget must submit to the Legislative Coordinating Commission the following information with the submission of a compensation plan under subdivision 2:
-
-(1) for each agency and for each proposed plan, a comparison of biennial compensation costs under the current plan to the projected biennial compensation costs under the proposed plan, paid with funds appropriated from the general fund;
-
-(2) for each agency and for each proposed plan, a comparison of biennial compensation costs under the current plan to the projected biennial compensation costs under the proposed plan, paid with funds appropriated from each fund other than the general fund;
-
-(3) for each agency and for each proposed plan, an identification of the amount of the additional biennial compensation costs that are attributable to salary and wages and to the cost of nonsalary and nonwage benefits; and
-
-(4) for each agency, for clauses (1) to (3), the impact of the aggregate of all plans being submitted to the commission.
+MS 2023 Supp [Repealed, 2024 c 127 art 72 s 8 ]
 
 ### Subd. 6. Information required; collective bargaining agreements, memoranda of understanding, and interest arbitration awards.
 
-Within 14 days after the implementation of a collective bargaining agreement, memorandum of understanding, or receipt of an interest arbitration award, the commissioner of management and budget must submit to the Legislative Coordinating Commission the following:
+Within 14 days after the implementation of a collective bargaining agreement, memorandum of understanding, compensation plan, or receipt of an interest arbitration award, the commissioner of management and budget must submit to the Legislative Coordinating Commission the following:
 
-(1) a copy of the collective bargaining agreement showing changes from previous agreements and a copy of the executed agreement;
+(1) a copy of the collective bargaining agreement or compensation plan showing changes from previous agreements and a copy of the executed agreement;
 
 (2) a copy of any memorandum of understanding that has a fiscal impact or interest arbitration award;
 
-(3) a comparison of biennial compensation costs under the current agreement to the projected biennial compensation costs under the new agreement, memorandum of understanding, or interest arbitration award; and
+(3) a comparison of biennial compensation costs under the current agreement or plan to the projected biennial compensation costs under the new agreement, memorandum of understanding, or interest arbitration award; and
 
-(4) a comparison of biennial compensation costs under the current agreement to the projected biennial compensation costs for the following biennium under the new agreement, memorandum of understanding, or interest arbitration award.
+(4) a comparison of biennial compensation costs under the current agreement or plan to the projected biennial compensation costs for the following biennium under the new agreement, memorandum of understanding, or interest arbitration award.
 
 ### History:
 
-1979 c 332 art 1 s 2 ; 1980 c 617 s 1 ; 1981 c 314 s 1 ; 1982 c 560 s 1 ; 1983 c 299 s 2 ; 1984 c 462 s 27 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1993 c 4 s 3 ; 1994 c 560 art 2 s 1 -3; 1995 c 239 s 1 ; 1995 c 248 art 2 s 4 ; 1996 c 425 s 1 ; 1997 c 156 s 1 ; 2Sp1997 c 3 s 1 ; 1Sp2001 c 10 art 2 s 9 ; 2008 c 194 s 1 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109 ; 2013 c 142 art 6 s 1 ; 2015 c 3 s 1 ; 2016 c 158 art 1 s 1 ; 1Sp2019 c 10 art 2 s 1 ; 2023 c 62 art 2 s 13 -16; 2023 c 69 s 7
+1979 c 332 art 1 s 2 ; 1980 c 617 s 1 ; 1981 c 314 s 1 ; 1982 c 560 s 1 ; 1983 c 299 s 2 ; 1984 c 462 s 27 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1993 c 4 s 3 ; 1994 c 560 art 2 s 1 -3; 1995 c 239 s 1 ; 1995 c 248 art 2 s 4 ; 1996 c 425 s 1 ; 1997 c 156 s 1 ; 2Sp1997 c 3 s 1 ; 1Sp2001 c 10 art 2 s 9 ; 2008 c 194 s 1 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109 ; 2013 c 142 art 6 s 1 ; 2015 c 3 s 1 ; 2016 c 158 art 1 s 1 ; 1Sp2019 c 10 art 2 s 1 ; 2023 c 62 art 2 s 13 -16; 2023 c 69 s 7 ; 2024 c 127 art 72 s 1 -3
 
 3.86 [Repealed, 1983 c 301 s 235 ]
 
@@ -3798,7 +3810,7 @@ The primary duties of the council are to:
 
 (9) develop educational programs, community organization programs, leadership development programs, motivational programs, and business development programs for Indian persons who have been, are, or may be subject to prejudice and discrimination;
 
-(10) review data provided by the commissioner of human services under section 260C.215, subdivision 5 , and present recommendations to elected tribal leaders on the out-of-home placement of Indian children; and
+(10) review data provided by the commissioner of children, youth, and families under section 260C.215, subdivision 5 , and present recommendations to elected tribal leaders on the out-of-home placement of Indian children; and
 
 (11) prepare a proposed agenda for the annual summit of elected tribal leaders, legislative leaders, and the governor.
 
@@ -3824,7 +3836,7 @@ The council shall prepare and submit a report to the governor and legislature by
 
 ### History:
 
-1963 c 888 s 2 subd 2-4,6-8; 1965 c 888 s 7 subd 1,3; 1967 c 299 s 9 ; Ex1967 c 55 s 1 ,2; 1969 c 540 s 3 ; 1969 c 975 s 17 ; 1969 c 1005 s 1 ,2; 1969 c 1129 art 3 s 1 ; 1974 c 539 s 1 ; 1975 c 54 s 1 ; 1975 c 271 s 6 ; 1976 c 314 s 1 ; 1980 c 374 s 1 ; 1981 c 356 s 68 ; 1983 c 260 s 1 ; 1983 c 289 s 115 subd 1; 1983 c 299 s 3 ; 1983 c 301 s 59 ; 1984 c 654 art 5 s 58 ; 1986 c 344 s 1 ; 1986 c 444 ; 1987 c 186 s 15 ; 1987 c 312 art 1 s 26 subd 2; 1987 c 375 s 1 ; 1988 c 469 art 1 s 1 ; 1988 c 629 s 1 ,2; 1988 c 689 art 2 s 1 ; 1991 c 292 art 3 s 1 ,2; 1Sp1995 c 3 art 16 s 13 ; 1996 c 420 s 1 ,2; 1998 c 386 art 2 s 4 ; 1999 c 139 art 4 s 2 ; 2001 c 88 s 1 ; 1Sp2001 c 4 art 2 s 1 ; 2003 c 130 s 12 ; 1Sp2003 c 4 s 1 ; 2004 c 206 s 1 ; 2006 c 234 s 1 ; 2007 c 130 s 1 ; 2009 c 101 art 2 s 109 ; 2012 c 278 art 2 s 1 ; 2014 c 286 art 8 s 1
+1963 c 888 s 2 subd 2-4,6-8; 1965 c 888 s 7 subd 1,3; 1967 c 299 s 9 ; Ex1967 c 55 s 1 ,2; 1969 c 540 s 3 ; 1969 c 975 s 17 ; 1969 c 1005 s 1 ,2; 1969 c 1129 art 3 s 1 ; 1974 c 539 s 1 ; 1975 c 54 s 1 ; 1975 c 271 s 6 ; 1976 c 314 s 1 ; 1980 c 374 s 1 ; 1981 c 356 s 68 ; 1983 c 260 s 1 ; 1983 c 289 s 115 subd 1; 1983 c 299 s 3 ; 1983 c 301 s 59 ; 1984 c 654 art 5 s 58 ; 1986 c 344 s 1 ; 1986 c 444 ; 1987 c 186 s 15 ; 1987 c 312 art 1 s 26 subd 2; 1987 c 375 s 1 ; 1988 c 469 art 1 s 1 ; 1988 c 629 s 1 ,2; 1988 c 689 art 2 s 1 ; 1991 c 292 art 3 s 1 ,2; 1Sp1995 c 3 art 16 s 13 ; 1996 c 420 s 1 ,2; 1998 c 386 art 2 s 4 ; 1999 c 139 art 4 s 2 ; 2001 c 88 s 1 ; 1Sp2001 c 4 art 2 s 1 ; 2003 c 130 s 12 ; 1Sp2003 c 4 s 1 ; 2004 c 206 s 1 ; 2006 c 234 s 1 ; 2007 c 130 s 1 ; 2009 c 101 art 2 s 109 ; 2012 c 278 art 2 s 1 ; 2014 c 286 art 8 s 1 ; 2024 c 80 art 8 s 70
 
 ## 3.9221 INDIAN TRIBES; COMPACTS TO BE NEGOTIATED.
 
@@ -3874,7 +3886,7 @@ The governor, the attorney general, and the governor's designated representative
 
 (d) "Medical cannabis product" means a cannabis product approved for sale under the medical cannabis law of a Minnesota Tribal government or under a compact entered into under this section.
 
-(e) "Medical cannabis business" means a medical cannabis cultivator, processor, or retailer.
+(e) "Medical cannabis business" means a cannabis business with a medical cannabis endorsement.
 
 (f) "Medical cannabis industry" means every item, product, person, process, action, business, or other thing or activity related to medical cannabis flower or medical cannabis products and subject to regulation under the law of a Minnesota Tribal government or under a compact entered into under this section.
 
@@ -3976,7 +3988,7 @@ The governor shall post any compact entered into under this section on a publicl
 
 ### History:
 
-2023 c 63 art 6 s 1
+2023 c 63 art 6 s 1 ; 2024 c 121 art 2 s 1
 
 3.9225 [Repealed, 2015 c 77 art 2 s 88 ]
 
