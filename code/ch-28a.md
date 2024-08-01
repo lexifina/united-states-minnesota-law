@@ -498,11 +498,11 @@ A vending machine inspection account is established in the agricultural fund. Fe
 
 ## 28A.10 POSTING OF LICENSE; RULES.
 
-All such licenses shall be issued for a period of one year and shall be posted or displayed in a conspicuous place at the place of business so licensed. Except as provided in sections 29.22, subdivision 4 and 31.39 , all such license fees and penalties collected by the commissioner shall be deposited into the state treasury and credited to the general fund. The commissioner may adopt such rules in conformity with law as the commissioner deems necessary to effectively and efficiently carry out the provisions of sections 28A.01 to 28A.16 .
+All such licenses shall be issued for a period of one year and shall be posted or displayed in a conspicuous place at the place of business so licensed. The commissioner may adopt such rules in conformity with law as the commissioner deems necessary to effectively and efficiently carry out the provisions of sections 28A.01 to 28A.16 .
 
 ### History:
 
-1971 c 339 s 10 ; 1985 c 248 s 70 ; 1986 c 444
+1971 c 339 s 10 ; 1985 c 248 s 70 ; 1986 c 444; 2024 c 126 art 2 s 46 ; 2024 c 127 art 38 s 46
 
 ## 28A.11 ADJUSTMENTS.
 
@@ -576,19 +576,27 @@ A licensed pharmacy selling only food additives, food supplements, canned or pre
 
 (a) For purposes of this section, the following terms have the meanings given them.
 
-(b) "Farmers' market" means an association of three or more persons who assemble at a defined location that is open to the public for the purpose of selling directly to the consumer the products of a farm or garden occupied and cultivated by the person selling the product.
+(b) "Farmers' market" means an association of three or more persons who assemble at a defined location that is open to the public for the purpose of selling products of a farm or garden occupied and cultivated by the person selling the product.
 
-(c) "Food product sampling" means distributing to individuals at a farmers' market or community event, for promotional or educational purposes, small portions of a food item that include as a main ingredient a product sold by the vendor at the farmers' market or community event. For purposes of this subdivision, "small portion" means a portion that is no more than three ounces of food or beverage.
+(c) "Food product sampling" means distributing to individuals at a farmers' market or community event, for promotional or educational purposes, small portions of a food item that include as a main ingredient a product sold by the vendor. For purposes of this subdivision, "small portion" means a portion that is no more than three ounces of food or beverage.
 
 (d) "Food product demonstration" means cooking or preparing food products to distribute to individuals at a farmers' market or community event for promotional or educational purposes.
 
 ### Subd. 2. Food sampling and demonstration.
 
-The licensing provisions of sections 28A.01 to 28A.16 shall not apply to persons engaged in food product sampling or food product demonstrations.
+(a) Food used in sampling and demonstration must be obtained from sources that comply with Minnesota Food Law.
+
+(b) Raw animal, raw poultry, and raw fish products must not be served as samples.
+
+(c) Food product sampling or food product demonstrations, including cooked animal, poultry, or fish products, must be prepared on site at the event.
+
+(d) Animal or poultry products used for food product sampling or food product demonstrations must be from animals slaughtered under continuous inspection, either by the USDA or through Minnesota's "Equal-to" inspection program.
+
+(e) The licensing provisions of sections 28A.01 to 28A.16 shall not apply to persons engaged in food product sampling or food product demonstrations.
 
 ### Subd. 3. Food required to be provided at no cost.
 
-Food provided through food product sampling or food product demonstrations must be provided at no cost to the individual.
+Food provided through food product sampling or food product demonstrations must be provided at no cost to the individual recipient of a sample.
 
 ### Subd. 4. Regulatory authority oversight.
 
@@ -612,15 +620,21 @@ Any person conducting food product sampling or food product demonstrations shall
 
 ### Subd. 5. Food safety and equipment standards.
 
-Any person conducting food product sampling or food product demonstrations shall meet the same food safety and equipment standards that are required of a special event food stand in Minnesota Rules, parts 4626.1855 , items B to O, Q, and R; and 4626.0330 .
+(a) Any person conducting food product sampling or food product demonstrations shall meet the same food safety and equipment standards that are required of a special event food stand in Minnesota Rules, parts 4626.1855 , items B to O, Q, and R; and 4626.0330 .
+
+(b) Notwithstanding paragraph (a), a handwashing device is not required when only prepackaged food samples are offered.
 
 ### Subd. 6. Definition exception.
 
 The definition of farmers' market in subdivision 1, paragraph (b), does not prohibit a farmers' market association from establishing a definition of farmers' market that applies to its membership that is more restrictive than the definition in subdivision 1, paragraph (b).
 
+### Subd. 7. Signage.
+
+A food product provided through food product sampling or food product demonstrations must be accompanied by a legible sign or placard that lists the product's ingredients and major food allergens.
+
 ### History:
 
-2014 c 163 s 1 ; 2018 c 182 art 1 s 4 ; 2019 c 50 art 1 s 14
+2014 c 163 s 1 ; 2018 c 182 art 1 s 4 ; 2019 c 50 art 1 s 14 ; 2024 c 126 art 2 s 47 -51; 2024 c 127 art 38 s 47 -51
 
 ## 28A.152 COTTAGE FOODS EXEMPTION.
 
@@ -812,8 +826,8 @@ The task force shall:
 
 ### Subd. 6. Expiration.
 
-This section expires June 30, 2027.
+This section expires June 30, 2037.
 
 ### History:
 
-2007 c 45 art 1 s 39 ; 2009 c 94 art 1 s 78 ; 2012 c 244 art 2 s 7 ; 2014 c 286 art 8 s 4 ; 2017 c 88 art 2 s 54 ; 2022 c 95 art 2 s 15
+2007 c 45 art 1 s 39 ; 2009 c 94 art 1 s 78 ; 2012 c 244 art 2 s 7 ; 2014 c 286 art 8 s 4 ; 2017 c 88 art 2 s 54 ; 2022 c 95 art 2 s 15 ; 2024 c 126 art 2 s 52 ; 2024 c 127 art 38 s 52
