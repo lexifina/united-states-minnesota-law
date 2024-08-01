@@ -434,17 +434,13 @@ Copies of the written report of the state auditor on the financial condition and
 
 (b) The commissioner of revenue shall prescribe the content, format, and manner of the financial compliance reports required by paragraph (a), pursuant to section 270C.30 .
 
-[See Note.]
-
 ### History:
 
 1986 c 359 s 2 ; 2013 c 111 art 5 s 1 ,2,80; 1Sp2019 c 6 art 22 s 1 ; 2023 c 64 art 17 s 1
 
-NOTE: The amendment to subdivision 3 by Laws 2023, chapter 64, article 17, section 1, is effective for aids payable in calendar year 2024 and thereafter. Laws 2023, chapter 64, article 17, section 1, the effective date.
-
 ## 6.496 VOLUNTEER FIREFIGHTER RELIEF ASSOCIATIONS; STATE BOARD OF INVESTMENT OPTIONS.
 
-(a) Annually, on or before March 1, the state auditor shall provide all volunteer firefighter relief associations with recent and historic investment performance results of the various accounts of the Minnesota supplemental investment fund and information on the process and procedures for a volunteer firefighter relief association to utilize the Minnesota supplemental investment fund as an investment option.
+(a) Annually, on or before March 1, the state auditor shall provide all volunteer firefighter relief associations with recent and historic investment performance results of the various accounts of the Minnesota supplemental investment fund and information on the process and procedures for a firefighters relief association to utilize the Minnesota supplemental investment fund as an investment option.
 
 (b) Annually, on or before March 1, the state auditor shall provide all volunteer firefighter relief associations with basic information on the statewide lump-sum volunteer firefighter plan, that a fire department has the option annually to join the retirement plan, and that, if the fire department joins the retirement plan, future asset investments would be the responsibility of the State Board of Investment.
 
@@ -452,7 +448,7 @@ NOTE: The amendment to subdivision 3 by Laws 2023, chapter 64, article 17, secti
 
 ### History:
 
-2013 c 111 art 8 s 1 ; 2020 c 108 art 7 s 9
+2013 c 111 art 8 s 1 ; 2020 c 108 art 7 s 9 ; 2024 c 102 art 2 s 31
 
 ## 6.50 CITIES OF SECOND, THIRD, OR FOURTH CLASS.
 
