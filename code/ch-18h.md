@@ -132,8 +132,6 @@ MS 2022 [Repealed, 2023 c 43 art 2 s 142 ]
 
 (3) operates a business in Minnesota selling nursery stock with or without taking ownership or handling the nursery stock.
 
-[See Note.]
-
 ### Subd. 16. Mark.
 
 "Mark" means an official indicator affixed by the commissioner for purposes of identification or separation to, on, around, or near plants or plant material known or suspected to be infested or infected with a plant pest or to otherwise distinguish the plants or plant material from other plants or materials. This includes, but is not limited to, paint, markers, tags, seals, stickers, tape, ribbons, signs, or placards.
@@ -172,23 +170,17 @@ MS 2022 [Repealed, 2023 c 43 art 2 s 142 ]
 
 (7) Christmas trees.
 
-### Subd. 21. Nursery stock broker.
+### Subd. 21.
 
-"Nursery stock broker" means a nursery stock dealer engaged in the business of selling or reselling certified nursery stock as a business transaction without taking ownership or handling the nursery stock.
+MS 2022 [Repealed, 2023 c 43 art 2 s 142 ]
 
-[See Note.]
+### Subd. 22.
 
-### Subd. 22. Nursery stock dealer.
+MS 2022 [Repealed, 2023 c 43 art 2 s 142 ]
 
-"Nursery stock dealer" means a person involved in the acquisition and further distribution of certified nursery stock; the utilization of certified nursery stock for landscaping or purchase of certified nursery stock for other persons; or the distribution of certified nursery stock with a mechanical digger, commonly known as a tree spade, or by any other means. A person who purchases more than half of the certified nursery stock offered for sale at a sales location during the current certificate year is considered a nursery stock dealer rather than a nursery stock grower for the purposes of determining a proper fee schedule. Nursery stock brokers, landscapers, and tree spade operators are considered nursery stock dealers for purposes of determining proper certification.
+### Subd. 23.
 
-[See Note.]
-
-### Subd. 23. Nursery stock grower.
-
-"Nursery stock grower" includes, but is not limited to, a person who raises, grows, or propagates nursery stock, outdoors or indoors. A person who grows more than half of the certified nursery stock offered for sale at a sales location during the current certificate year is considered a nursery stock grower for the purpose of determining a proper fee schedule.
-
-[See Note.]
+MS 2022 [Repealed, 2023 c 43 art 2 s 142 ]
 
 ### Subd. 24. Owner.
 
@@ -254,10 +246,6 @@ MS 2022 [Repealed, 2023 c 43 art 2 s 142 ]
 
 2003 c 128 art 5 s 1 ; 1Sp2005 c 1 art 1 s 41 -46; 2009 c 94 art 1 s 69 -72; 2012 c 244 art 1 s 11 ,12; 2014 c 299 s 1 ; 1Sp2015 c 4 art 2 s 15 -17; 2023 c 43 art 2 s 68 -87
 
-NOTE: Subdivision 15b, as added by Laws 2023, chapter 43, article 2, section 77, is effective January 1, 2025. Laws 2023, chapter 43, article 2, section 77, the effective date.
-
-NOTE: Subdivisions 21, 22, and 23, are repealed by Laws 2023, chapter 43, article 2, section 142, subdivision 3, effective January 1, 2025. Laws 2023, chapter 43, article 2, section 142, the effective date.
-
 ## 18H.03 POWERS AND DUTIES OF COMMISSIONER.
 
 ### Subdivision 1. Employees.
@@ -292,8 +280,6 @@ The commissioner may, by written agreements, delegate specific inspection, enfor
 
 The commissioner may disseminate information among live plant dealers regarding the treatment of nursery stock to prevent or eliminate the attack of plant pests and diseases.
 
-[See Note.]
-
 ### Subd. 7. Other duties of service.
 
 The commissioner may carry out other duties or responsibilities that are of service to the industry or that may be necessary for the protection of the industry.
@@ -301,8 +287,6 @@ The commissioner may carry out other duties or responsibilities that are of serv
 ### History:
 
 2003 c 128 art 5 s 2 ; 2023 c 43 art 2 s 88 ,89
-
-NOTE: The amendment to subdivision 6 by Laws 2023, chapter 43, article 2, section 88, is effective January 1, 2025. Laws 2023, chapter 43, article 2, section 88, the effective date.
 
 ## 18H.04 ADOPTION OF RULES.
 
@@ -356,8 +340,6 @@ The commissioner may adopt rules to carry out the purposes of this chapter. The 
 
 2003 c 128 art 5 s 4 ; 1Sp2005 c 1 art 1 s 47 ; 2023 c 43 art 2 s 91 ,92
 
-NOTE: The amendment to this section by Laws 2023, chapter 43, article 2, section 91, is effective January 1, 2025. Laws 2023, chapter 43, article 2, section 91, the effective date.
-
 ## 18H.06 EXEMPT NURSERY SALES.
 
 ### Subdivision 1.
@@ -388,59 +370,13 @@ MS 2022 [Repealed, 2023 c 43 art 2 s 142 ]
 
 The commissioner shall establish fees sufficient to allow for the administration and enforcement of this chapter and rules adopted under this chapter, including the portion of general support costs and statewide indirect costs of the agency attributable to that function, with a reserve sufficient for up to six months. The commissioner shall review the fee schedule annually in consultation with the Minnesota Nursery and Landscape Advisory Committee. For the certificate year beginning January 1, 2006, the fees are as described in this section.
 
-### Subd. 2. Nursery stock grower certificate.
+### Subd. 2.
 
-(a) A nursery stock grower must pay an annual fee based on the area of all acreage on which nursery stock is grown as follows:
+MS 2022 [Repealed, 2023 c 43 art 2 s 142 ]
 
-(1) less than one-half acre, $150;
+### Subd. 3.
 
-(2) from one-half acre to two acres, $200;
-
-(3) over two acres up to five acres, $300;
-
-(4) over five acres up to ten acres, $350;
-
-(5) over ten acres up to 20 acres, $500;
-
-(6) over 20 acres up to 40 acres, $650;
-
-(7) over 40 acres up to 50 acres, $800;
-
-(8) over 50 acres up to 200 acres, $1,100;
-
-(9) over 200 acres up to 500 acres, $1,500; and
-
-(10) over 500 acres, $1,500 plus $2 for each additional acre.
-
-(b) In addition to the fees in paragraph (a), a penalty of ten percent of the fee due must be charged for each month, or portion thereof, that the fee is delinquent up to a maximum of 30 percent for any application for renewal not postmarked or electronically date stamped by December 31 of the current year.
-
-(c) A nursery stock grower found operating without a valid nursery stock grower certificate cannot offer for sale or sell nursery stock until: (1) payment is received by the commissioner for (i) the certificate fee due, and (ii) a penalty equal to the certificate fee owed; and (2) a new certificate is issued to the nursery stock grower by the commissioner.
-
-[See Note.]
-
-### Subd. 3. Nursery stock dealer certificate.
-
-(a) A nursery stock dealer must pay an annual fee based on the dealer's gross sales of certified nursery stock per location during the most recent certificate year. A certificate applicant operating for the first time must pay the minimum fee. The fees per sales location are:
-
-(1) gross sales up to $5,000, $150;
-
-(2) gross sales over $5,000 up to $20,000, $175;
-
-(3) gross sales over $20,000 up to $50,000, $300;
-
-(4) gross sales over $50,000 up to $75,000, $425;
-
-(5) gross sales over $75,000 up to $100,000, $550;
-
-(6) gross sales over $100,000 up to $200,000, $675; and
-
-(7) gross sales over $200,000, $800.
-
-(b) In addition to the fees in paragraph (a), a penalty of ten percent of the fee due must be charged for each month, or portion thereof, that the fee is delinquent up to a maximum of 30 percent for any application for renewal not postmarked or electronically date stamped by December 31 of the current year.
-
-(c) A nursery stock dealer found operating without a valid nursery stock dealer certificate cannot offer for sale or sell nursery stock until: (1) payment is received by the commissioner for (i) the certificate fee due, and (ii) a penalty equal to the certificate fee owed; and (2) a new certificate is issued to the nursery stock dealer by the commissioner.
-
-[See Note.]
+MS 2022 [Repealed, 2023 c 43 art 2 s 142 ]
 
 ### Subd. 3a. Waiver of fees.
 
@@ -469,8 +405,6 @@ An entity that was not distributing certified nursery stock for the past two ful
 (1) $50 fee for a live plant dealer certificate that allows for one retail sales location. A $50 certificate is required for each additional retail sales location; and
 
 (2) a live plant dealer growing nursery stock requires an inspection for certification of that nursery stock prior to sale of the nursery stock and must be assessed an additional charge of $100 plus $10 per acre up to 200 acres. Acreage to be certified should be rounded to the nearest one acre. For the basis of fee determination, "growing nursery stock" means the purchase of seeds, seedlings, or small plants and the cultivation of the plants in fields or containers in Minnesota for eventual sale, including cutting, splitting, and propagating plants.
-
-[See Note.]
 
 ### Subd. 3c. Live plant dealer renewal certificate.
 
@@ -524,8 +458,6 @@ $3,000,001 or more |  | .0005 x annual purchases; and
 
 (c) A live plant dealer operating without a valid certificate must not offer nursery stock for sale or sell nursery stock until a certificate is issued to the live plant dealer by the commissioner and the live plant dealer has paid any applicable fees and penalties in full.
 
-[See Note.]
-
 ### Subd. 4. Reinspection; additional or optional inspection fees.
 
 If an irregular inspection is required or an additional inspection is needed or requested, a fee may be assessed based on mileage and inspection time as follows:
@@ -538,10 +470,6 @@ If an irregular inspection is required or an additional inspection is needed or 
 
 2003 c 128 art 5 s 6 ; 1Sp2005 c 1 art 1 s 49 -51; 2009 c 94 art 1 s 73 ,74; 1Sp2015 c 4 art 2 s 19 ; 2017 c 88 art 2 s 24 ,25; 2023 c 43 art 2 s 94 -97
 
-NOTE: Subdivisions 2 and 3 are repealed by Laws 2023, chapter 43, article 2, section 142, subdivision 3, effective January 1, 2025. Laws 2023, chapter 43, article 2, section 142, the effective date.
-
-NOTE: Subdivisions 3b and 3c, as added by Laws 2023, chapter 43, article 2, sections 95 and 96, are effective January 1, 2025. Laws 2023, chapter 43, article 2, sections 95 and 96, the effective dates.
-
 ## 18H.08 SMALL LOT INSPECTIONS; VIRUS DISEASE-FREE CERTIFICATION; OTHER SERVICES.
 
 ### Subdivision 1. Services and fees.
@@ -552,13 +480,9 @@ The commissioner may make small lot inspections or perform other necessary servi
 
 The commissioner may provide special services such as virus disease-free certification and other similar programs. Participation by live plant dealers is voluntary. Plants offered for sale as certified virus-free must be grown according to certain procedures in a manner defined by the commissioner for the purpose of eliminating viruses and other injurious disease or insect pests. The commissioner shall collect reasonable fees from participating live plant dealers for services and materials that are necessary to conduct this type of work.
 
-[See Note.]
-
 ### History:
 
 2003 c 128 art 5 s 7 ; 2023 c 43 art 2 s 98 ,99
-
-NOTE: The amendment to subdivision 2 by Laws 2023, chapter 43, article 2, section 99, is effective January 1, 2025. Laws 2023, chapter 43, article 2, section 99, the effective date.
 
 ## 18H.09 NURSERY STOCK CERTIFICATION REQUIREMENTS.
 
@@ -585,8 +509,6 @@ All nursery stock originating from out of state and offered for sale in Minnesot
 ### History:
 
 2003 c 128 art 5 s 8 ; 1Sp2005 c 1 art 1 s 52 ; 2009 c 94 art 1 s 75 ; 2023 c 43 art 2 s 100 ,101
-
-NOTE: The amendment to this section by Laws 2023, chapter 43, article 2, section 100, is effective January 1, 2025. Laws 2023, chapter 43, article 2, section 100, the effective date.
 
 ## 18H.10 STORAGE OF NURSERY STOCK.
 
@@ -644,8 +566,6 @@ An entity residing outside the state may distribute nursery stock in Minnesota i
 
 The commissioner may cooperate with and enter into reciprocal agreements with other states regarding licensing and movement of nursery stock. Reciprocal agreements with other states do not prevent the commissioner from prohibiting the distribution in Minnesota of any nursery stock that fails to meet minimum criteria for nursery stock of Minnesota certified live plant dealers. An official directory of certified nurseries and related nursery industry businesses from other states is acceptable in lieu of individual nursery certificates.
 
-[See Note.]
-
 ### Subd. 4. Foreign nursery stock.
 
 An entity receiving a shipment of nursery stock from a foreign country that has not been inspected and released by the United States Department of Agriculture at the port of entry must notify the commissioner of the arrival of the shipment, its contents, and the name of the consignor. The entity must hold the shipment unopened until inspected or released by the commissioner.
@@ -657,8 +577,6 @@ An entity who acts as the representative of a transportation company, private ca
 ### History:
 
 2003 c 128 art 5 s 12 ; 1Sp2005 c 1 art 1 s 53 ; 2023 c 43 art 2 s 104 ,105
-
-NOTE: The amendment to subdivision 3 by Laws 2023, chapter 43, article 2, section 105, is effective January 1, 2025. Laws 2023, chapter 43, article 2, section 105, the effective date.
 
 ## 18H.14 LABELING AND ADVERTISING OF NURSERY STOCK.
 
@@ -739,8 +657,6 @@ The commissioner shall enforce this paragraph as provided in chapter 18J.
 ### History:
 
 2003 c 128 art 5 s 14 ; 1Sp2005 c 1 art 1 s 54 ; 2023 c 43 art 2 s 107 ,108
-
-NOTE: The amendment to this section by Laws 2023, chapter 43, article 2, section 107, is effective January 1, 2025. Laws 2023, chapter 43, article 2, section 107, the effective date.
 
 ## 18H.16 POLITICAL SUBDIVISION ORDINANCES.
 
