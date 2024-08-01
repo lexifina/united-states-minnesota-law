@@ -16,6 +16,8 @@ GENERAL PROVISIONS
 
 86B.106 | BARRING VEHICLES FROM UNSAFE ICE.
 
+86B.1065 | COUNTY SHERIFF COSTS FOR UNSAFE ICE SEARCH AND RESCUE.
+
 86B.107 | REMOVING SUBMERGED VEHICLES FROM STATE WATERS.
 
 86B.111 | NAVIGATION MARKERS AND BUOYS.
@@ -66,7 +68,7 @@ WATERCRAFT OPERATION
 
 86B.331 | Subdivisions renumbered, repealed, or no longer in effect
 
-86B.335 | TESTING FOR ALCOHOL AND CONTROLLED SUBSTANCES.
+86B.335 | CORONER REPORTS.
 
 86B.337 | [Repealed, 1Sp1997 c 2 s 69 ]
 
@@ -375,6 +377,14 @@ NOTE: This section is repealed by Laws 2023, chapter 60, article 4, section 112,
 ### History:
 
 1992 c 584 s 1 ; 1Sp2001 c 2 s 90
+
+## 86B.1065 COUNTY SHERIFF COSTS FOR UNSAFE ICE SEARCH AND RESCUE.
+
+A county sheriff may be reimbursed for costs that are over and above the county sheriff's regular operating budget and that are incurred from search and rescue operations due to recreational activities on unsafe ice. Reimbursement may include reimbursements made by the commissioner of natural resources with available appropriations or other available federal, state, and local funds. Reimbursement under this section is limited to 50 percent of the reimbursable costs subject to a maximum state payment of $5,000 per agency for each search and rescue operation.
+
+### History:
+
+2024 c 116 art 3 s 15
 
 ## 86B.107 REMOVING SUBMERGED VEHICLES FROM STATE WATERS.
 
@@ -1136,7 +1146,7 @@ MS 2020 [Repealed, 1Sp2021 c 6 art 3 s 13 ]
 
 [Repealed, 1Sp1997 c 2 s 69 ]
 
-## 86B.335 TESTING FOR ALCOHOL AND CONTROLLED SUBSTANCES.
+## 86B.335 CORONER REPORTS.
 
 ### Subdivision 1.
 
@@ -1416,7 +1426,7 @@ The commissioner of natural resources, in agreement with the commissioner of pub
 
 ### Subd. 11. Refunds.
 
-The commissioner may issue a refund on a license or title, not including any issuing fees paid under subdivision 8 or section 84.027, subdivision 15 , paragraph (a), clause (3), or 86B.870, subdivision 1 , paragraph (b), if the refund request is received within 60 days of the original license or title, the license or title is not used or transferred, and:
+The commissioner may issue a refund on a license or title, not including any issuing fees paid under subdivision 8 or section 84.027, subdivision 15 , paragraph (a), clause (2), or 86B.870, subdivision 1 , paragraph (b), if the refund request is received within 60 days of the original license or title, the license or title is not used or transferred, and:
 
 (1) the watercraft was licensed or titled incorrectly;
 
@@ -1424,9 +1434,13 @@ The commissioner may issue a refund on a license or title, not including any iss
 
 (3) the watercraft was licensed or titled twice, once by the dealer and once by the customer.
 
+[See Note.]
+
 ### History:
 
-1990 c 391 art 9 s 24 ; 1991 c 199 art 1 s 12 ; 1991 c 254 art 2 s 19 ; 1992 c 594 s 10 ; 1993 c 235 s 3 ; 1995 c 220 s 73 ,74; 1998 c 401 s 28 ,29; 1999 c 231 s 112 ; 2003 c 128 art 1 s 47 ; 2004 c 243 s 37 ; 1Sp2005 c 1 art 2 s 58 -64; 2009 c 176 art 2 s 9 ; 2012 c 277 art 1 s 13 -15; 1Sp2019 c 4 art 3 s 34 ; 2023 c 60 art 4 s 29-34 ; 2023 c 69 s 5
+1990 c 391 art 9 s 24 ; 1991 c 199 art 1 s 12 ; 1991 c 254 art 2 s 19 ; 1992 c 594 s 10 ; 1993 c 235 s 3 ; 1995 c 220 s 73 ,74; 1998 c 401 s 28 ,29; 1999 c 231 s 112 ; 2003 c 128 art 1 s 47 ; 2004 c 243 s 37 ; 1Sp2005 c 1 art 2 s 58 -64; 2009 c 176 art 2 s 9 ; 2012 c 277 art 1 s 13 -15; 1Sp2019 c 4 art 3 s 34 ; 2023 c 60 art 4 s 29-34 ; 2023 c 69 s 5 ; 2024 c 90 art 1 s 18
+
+NOTE: The amendment to subdivision 11 by Laws 2024, chapter 90, article 1, section 18, is effective upon full implementation of the replacement electronic license system. The commissioner of natural resources must notify the revisor of statutes when the replacement electronic license system is fully implemented. Laws 2024, chapter 90, article 1, section 52.
 
 ## 86B.421 LICENSING BY POLITICAL SUBDIVISIONS.
 
