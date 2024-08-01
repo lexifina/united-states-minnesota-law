@@ -26,9 +26,9 @@ FISHING HABITAT
 
 97C.035 | ENDANGERED FISH POPULATIONS.
 
-97C.041 | COMMISSIONER MAY REMOVE ROUGH FISH.
+97C.041 | COMMISSIONER MAY REMOVE NATIVE ROUGH FISH, COMMON CARP, AND RAINBOW SMELT.
 
-97C.045 | REMOVING ROUGH FISH FROM BOUNDARY WATERS.
+97C.045 | REMOVING COMMON CARP AND NATIVE ROUGH FISH FROM BOUNDARY WATERS.
 
 97C.051 | SPECIAL PERMITS TO USE PISCICIDES.
 
@@ -48,11 +48,13 @@ FISHING HABITAT
 
 97C.085 | PERMIT REQUIRED FOR TAGGING FISH.
 
-97C.087 | SPECIAL FISH MANAGEMENT TAGS.
+97C.087 | SPECIAL FISH MANAGEMENT REGISTRATION.
 
 PROPAGATION
 
 97C.201 | STATE FISH STOCKING PROHIBITED WITHOUT PUBLIC ACCESS.
+
+97C.202 | WATER-QUALITY MONITORING AT STATE FISH HATCHERIES.
 
 97C.203 | EXCHANGING FISH OR WILDLIFE RESOURCES; DISPOSAL OF STATE HATCHERY PRODUCTS.
 
@@ -110,11 +112,11 @@ FISHING METHODS
 
 97C.371 | SPEARING FISH.
 
-97C.375 | TAKING ROUGH FISH BY SPEARING.
+97C.375 | TAKING NATIVE ROUGH FISH AND COMMON CARP BY SPEARING.
 
 97C.376 | BOW FISHING.
 
-97C.381 | HARPOONING ROUGH FISH.
+97C.381 | HARPOONING NATIVE ROUGH FISH.
 
 97C.385 | COMMISSIONER'S AUTHORITY TO REGULATE WINTER FISHING.
 
@@ -178,7 +180,7 @@ MUSSELS AND CLAMS
 
 NETTING AND COMMERCIAL FISHING
 
-97C.801 | TAKING ROUGH FISH ON MISSISSIPPI RIVER.
+97C.801 | TAKING NATIVE ROUGH FISH ON MISSISSIPPI RIVER.
 
 97C.805 | NETTING LAKE WHITEFISH AND CISCOES.
 
@@ -226,17 +228,27 @@ NETTING AND COMMERCIAL FISHING
 
 (c) Designation of experimental waters under this section is not subject to chapter 14.
 
-### Subd. 2. Public notice and meeting.
+### Subd. 2. Public notice and comment.
 
-(a) Before the commissioner designates, or vacates or extends the designation of, experimental waters, a public meeting must be held in the county where the largest portion of the waters is located.
+(a) Before the commissioner designates, or vacates or extends the designation of, experimental waters, notice of the proposed change must be provided in the county where the largest portion of the waters is located, a virtual or in-person meeting must be held, and opportunity to submit public comment must be offered.
 
-(b) At least 90 days before the public meeting and during the open angling season for fish the taking of which is, or is proposed to be, regulated under subdivision 3 on the waters under consideration, notice of the proposed designation, vacation, or extension must be posted at publicly maintained access points on the water.
+(b) Before the year that the designation is to become effective, the commissioner must give notice of the proposed designation, vacation, or extension. The notice must summarize the proposed action and invite public comment. Public comments must be accepted at least through September 30, and the commissioner must consider any public comments received in making a final decision. Notice must include:
 
-(c) Before the public meeting, notice of the meeting must be published in a news release issued by the commissioner and in a newspaper of general circulation in the area where the proposed experimental waters are located. The notice must be published at least once between 30 and 60 days before the meeting, and at least once between seven and 30 days before the meeting.
+(1) signs of the proposed changes and instructions for submitting comments posted at publicly maintained access points on the water by June 1;
+
+(2) a list of proposed changes posted on the department's website by June 1, summarizing the proposed actions and inviting public comment; and
+
+(3) a news release issued by the commissioner by July 1, a notice published in a newspaper of general circulation in the area where the waters are located by August 20, and at least one more digital media communication published by August 31.
+
+(c) A virtual or in-person meeting must be held before September 20 where public comment must be accepted. An in-person meeting, where public comment must be accepted, must be held in the county where the largest portion of the waters is located if:
+
+(1) a water or connected waters to be designated is over 5,000 acres or a stream or river reach is over ten miles; or
+
+(2) a request for an in-person meeting is submitted to the commissioner by August 20 before the year that the designation is to become effective.
 
 (d) The notices required in this subdivision must summarize the proposed action, invite public comment, and specify a deadline for the receipt of public comments. The commissioner shall mail a copy of each required notice to persons who have registered their names with the commissioner for this purpose. The commissioner shall consider any public comments received in making a final decision.
 
-(e) If a water to be designated is a lake with a water area of more than 1,500 acres, or is a stream or river with a reach of more than six miles, a public meeting must also be held in the seven-county metropolitan area.
+(e) If a water to be designated is a lake with a water area of more than 1,500 acres, or is a stream or river with a reach of more than six miles, a public meeting must also be held in the seven-county metropolitan area unless a virtual meeting is held and notice of the meeting is published in a newspaper of general circulation in the seven-county metropolitan area.
 
 ### Subd. 3. Seasons, limits, and other requirements.
 
@@ -244,7 +256,7 @@ The commissioner may, in accordance with the procedures in subdivision 2 or by r
 
 ### History:
 
-1985 c 248 s 70 ; 1986 c 386 art 3 s 1 ; 1992 c 462 s 15 ; 2000 c 473 s 12
+1985 c 248 s 70 ; 1986 c 386 art 3 s 1 ; 1992 c 462 s 15 ; 2000 c 473 s 12 ; 2024 c 116 art 3 s 41
 
 97C.003 [Repealed, 2002 c 351 s 34 ]
 
@@ -262,17 +274,29 @@ The commissioner may, in accordance with the procedures in subdivision 2 or by r
 
 (c) Designation of special management waters under this section is not subject to chapter 14.
 
-### Subd. 2. Public notice and meeting.
+### Subd. 2. Public notice and comment.
 
-(a) Before the commissioner designates special management waters, public comment must be received and, for waters other than those proposed to be designated as trout streams or trout lakes, a public meeting must be held in the county where the largest portion of the waters is located.
+(a) Before the commissioner designates special management waters, notice of the proposed designation must be given, a virtual or in-person meeting must be held, and opportunity to submit public comment must be offered.
 
-(b) For waters previously designated as experimental waters, a proposed change in status to special management waters must be announced before the public meeting by notice published in a news release issued by the commissioner and in a newspaper of general circulation in the area where the waters are located. The notice must be published at least once between 30 and 60 days before the public meeting, and at least once between seven and 30 days before the meeting. If a water proposed to be designated is a lake with a water area of more than 1,500 acres, or is a stream or river with a reach of more than six miles, a public meeting must also be held in the seven-county metropolitan area.
+(b) If a water proposed to be designated is a lake with a water area of more than 1,500 acres, or is a stream or river with a reach of more than six miles, a public meeting must also be held in the seven-county metropolitan area unless a virtual meeting is held and notice of the meeting is published in a newspaper of general circulation in the seven-county metropolitan area.
 
-(c) For proposed special management waters, other than designated trout lakes and designated trout streams, that were not previously designated as experimental waters, notice of the proposed designation must be given as provided in this paragraph. The notice must be posted at publicly maintained access points at least 90 days before the public meeting and during the open angling season for fish the taking of which on the waters is proposed to be regulated under subdivision 3. Before the public meeting, notice of the meeting must be published in a news release issued by the commissioner and in a newspaper of general circulation in the area where the proposed special management waters are located. The notice must be published at least once between 30 and 60 days before the meeting, and at least once between seven and 30 days before the meeting. If a water to be designated is a lake with a water area of more than 1,500 acres, or is a stream or river with a reach of more than six miles, a public meeting must also be held in the seven-county metropolitan area.
+(c) For proposed special management waters other than designated trout lakes and designated trout streams, before the year that the designation is to become effective, the commissioner must give notice of the proposed designation. The notice must summarize the proposed action and invite public comment. Public comments must be accepted at least through September 30, and the commissioner must consider any public comments received in making a final decision. Notice must include:
 
-(d) For waters proposed to be designated as trout streams or trout lakes, notice of the proposed designation must be published at least 90 days before the effective date of the designation in a news release issued by the commissioner and in a newspaper of general circulation in the area where the waters are located. In addition, all riparian owners along the waters must be notified at least 90 days before the effective date of the designation.
+(1) signs of the proposed designation and instructions for submitting comments posted at publicly maintained access points on the water by June 1;
 
-(e) The notices required in this subdivision must summarize the proposed action, invite public comment, and specify a deadline for the receipt of public comments. The commissioner shall mail a copy of each required notice to persons who have registered their names with the commissioner for this purpose. The commissioner shall consider any public comments received in making a final decision.
+(2) a list of proposed designations posted on the department's website by June 1, summarizing the proposed action and inviting public comment; and
+
+(3) a news release issued by the commissioner by July 1, a notice published in a newspaper of general circulation in the area where the waters are located by August 15, and at least one more digital media communication published by August 31.
+
+(d) A virtual or in-person meeting must be held before September 20 where public comment must be accepted. An in-person meeting, where public comment must be accepted, must be held in the county where the largest portion of the waters is located if:
+
+(1) a water to be designated is a lake over 5,000 acres or is a stream or river reach over ten miles; or
+
+(2) a request for an in-person meeting is submitted to the commissioner by August 20 before the year that the designation is to become effective.
+
+(e) For waters proposed to be designated as trout streams or trout lakes, notice of the proposed designation must be published at least 90 days before the effective date of the designation in a news release issued by the commissioner and in a newspaper of general circulation in the area where the waters are located. In addition, all riparian owners along the waters must be notified at least 90 days before the effective date of the designation.
+
+(f) The notices required in this subdivision must summarize the proposed action, invite public comment, and specify a deadline for the receipt of public comments. The commissioner shall mail a copy of each required notice to persons who have registered their names with the commissioner for this purpose. The commissioner shall consider any public comments received in making a final decision.
 
 ### Subd. 3. Seasons, limits, and other rules.
 
@@ -280,7 +304,7 @@ The commissioner may, in accordance with the procedures in subdivision 2, paragr
 
 ### History:
 
-1986 c 386 art 3 s 2 ; 1992 c 462 s 16 ; 1Sp2011 c 2 art 5 s 54 ; 1Sp2021 c 6 art 2 s 70
+1986 c 386 art 3 s 2 ; 1992 c 462 s 16 ; 1Sp2011 c 2 art 5 s 54 ; 1Sp2021 c 6 art 2 s 70 ; 2024 c 116 art 3 s 42
 
 ## 97C.007 NORTHERN PIKE EXPERIMENTAL AND SPECIAL MANAGEMENT WATERS.
 
@@ -324,9 +348,9 @@ An area may be posted under this paragraph if necessary to prevent excessive dep
 
 (b) The commissioner will consider the following criteria in determining if waters licensed under a private fish hatchery or aquatic farm should be posted under paragraph (a):
 
-(1) the waters contain game fish brood stock that are vital to the private fish hatchery or aquatic farm operation;
+(1) the waters contain game fish brood stock or native rough fish brood stock and the brood stock is vital to the private fish hatchery or aquatic farm operation;
 
-(2) game fish are present in the licensed waters only as a result of aquaculture activities by the licensee; and
+(2) game fish or native rough fish are present in the licensed waters only as a result of aquaculture activities by the licensee; and
 
 (3) no public access to the waters existed when the waters were first licensed.
 
@@ -342,7 +366,7 @@ An area may be posted under this paragraph if necessary to prevent excessive dep
 
 ### History:
 
-1986 c 386 art 3 s 6 ; 1993 c 231 s 47 ; 1Sp1995 c 1 s 32 ; 2002 c 351 s 21 ; 2006 c 281 art 2 s 42
+1986 c 386 art 3 s 6 ; 1993 c 231 s 47 ; 1Sp1995 c 1 s 32 ; 2002 c 351 s 21 ; 2006 c 281 art 2 s 42 ; 2024 c 90 art 2 s 20
 
 97C.031 [Repealed, 2012 c 277 art 1 s 91 ]
 
@@ -364,37 +388,37 @@ If the commissioner rescues fish endangered by lack of oxygen in the winter, the
 
 (2) in any manner, except by use of seines, hoop nets, fyke nets, and explosives; and
 
-(3) for personal use only, except rough fish may be sold.
+(3) for personal use only, except common carp may be sold.
 
 (b) The commissioner may authorize the taking of fish by posting notice conspicuously along the shore of the waters and publishing a news release in a newspaper of general circulation in the area where the waters are located.
 
 ### History:
 
-1986 c 386 art 3 s 8 ; 1991 c 259 s 23 ; 1996 c 410 s 41 ; 1997 c 226 s 36
+1986 c 386 art 3 s 8 ; 1991 c 259 s 23 ; 1996 c 410 s 41 ; 1997 c 226 s 36 ; 2024 c 90 art 2 s 21
 
-## 97C.041 COMMISSIONER MAY REMOVE ROUGH FISH.
+## 97C.041 COMMISSIONER MAY REMOVE NATIVE ROUGH FISH, COMMON CARP, AND RAINBOW SMELT.
 
-The commissioner may take rough fish and rainbow smelt with seines, nets, and other devices. The commissioner may hire or contract persons, or issue permits, to take the fish. The commissioner shall prescribe the manner of taking and disposal. The commissioner may award a contract under this section without competitive bidding. Before establishing the contractor's compensation, the commissioner must consider the qualifications of the contractor, including the contractor's equipment, knowledge of the waters, and ability to perform the work.
+The commissioner may take native rough fish, common carp, and rainbow smelt with seines, nets, and other devices. The commissioner may hire or contract persons, or issue permits, to take the fish. The commissioner shall prescribe the manner of taking and disposal. The commissioner may award a contract under this section without competitive bidding. Before establishing the contractor's compensation, the commissioner must consider the qualifications of the contractor, including the contractor's equipment, knowledge of the waters, and ability to perform the work.
 
 ### History:
 
-1986 c 386 art 3 s 9 ; 2000 c 495 s 41 ; 2023 c 60 art 4 s 62
+1986 c 386 art 3 s 9 ; 2000 c 495 s 41 ; 2023 c 60 art 4 s 62 ; 2024 c 90 art 2 s 22
 
-## 97C.045 REMOVING ROUGH FISH FROM BOUNDARY WATERS.
+## 97C.045 REMOVING COMMON CARP AND NATIVE ROUGH FISH FROM BOUNDARY WATERS.
 
-The commissioner may enter into agreements with North Dakota, South Dakota, Wisconsin, and Iowa, relating to the removal of rough fish in boundary waters. The agreements may include:
+The commissioner may enter into agreements with North Dakota, South Dakota, Wisconsin, and Iowa, relating to the removal of common carp and native rough fish in boundary waters. The agreements may include:
 
-(1) contracting to remove rough fish;
+(1) contracting to remove common carp and native rough fish;
 
 (2) inspection of the work;
 
 (3) the division of proceeds; and
 
-(4) regulating the taking of rough fish.
+(4) regulating the taking of common carp and native rough fish.
 
 ### History:
 
-1986 c 386 art 3 s 10
+1986 c 386 art 3 s 10 ; 2024 c 90 art 2 s 23
 
 ## 97C.051 SPECIAL PERMITS TO USE PISCICIDES.
 
@@ -514,7 +538,7 @@ A person may conduct a fishing contest without a permit from the commissioner if
 
 (1) the contest is not limited to specifically named waters;
 
-(2) the contest is limited to rough fish and participants are required to fish with a hook and line; or
+(2) the contest is limited to common carp and participants are required to fish with a hook and line; or
 
 (3) the total prize value is $500 or less.
 
@@ -630,7 +654,7 @@ For purposes of this section, the following terms have the meanings given:
 
 ### History:
 
-1986 c 386 art 3 s 17 ; 1991 c 259 s 23 ; 1993 c 231 s 49 -51; 1993 c 269 s 25 ; 1Sp1995 c 1 s 33 ; 2000 c 473 s 13 -19; 2002 c 351 s 22 ; 2006 c 281 art 2 s 43 -46; 2007 c 57 art 1 s 101 ; 2009 c 176 art 2 s 51 -55; 2011 c 107 s 51 ; 1Sp2011 c 2 art 5 s 56 ,57; 2017 c 93 art 2 s 99 ; 2020 c 83 art 1 s 14 ; 1Sp2021 c 6 art 2 s 71 ,72
+1986 c 386 art 3 s 17 ; 1991 c 259 s 23 ; 1993 c 231 s 49 -51; 1993 c 269 s 25 ; 1Sp1995 c 1 s 33 ; 2000 c 473 s 13 -19; 2002 c 351 s 22 ; 2006 c 281 art 2 s 43 -46; 2007 c 57 art 1 s 101 ; 2009 c 176 art 2 s 51 -55; 2011 c 107 s 51 ; 1Sp2011 c 2 art 5 s 56 ,57; 2017 c 93 art 2 s 99 ; 2020 c 83 art 1 s 14 ; 1Sp2021 c 6 art 2 s 71 ,72; 2024 c 90 art 2 s 24
 
 ## 97C.085 PERMIT REQUIRED FOR TAGGING FISH.
 
@@ -640,19 +664,21 @@ A person may not tag or otherwise mark a live fish for identification without a 
 
 1993 c 231 s 52 ; 1Sp2005 c 1 art 2 s 114
 
-## 97C.087 SPECIAL FISH MANAGEMENT TAGS.
+## 97C.087 SPECIAL FISH MANAGEMENT REGISTRATION.
 
-### Subdivision 1. Tags to be issued.
+### Subdivision 1. Registration.
 
-If the commissioner determines it is necessary to require that a species of fish be tagged with a special fish management tag, the commissioner shall prescribe, by rule, the species to be tagged, tagging procedures, and eligibility requirements.
+If the commissioner determines it is necessary to require that a species of fish be registered, the commissioner shall prescribe, by rule, the species to be registered, registration procedures, and endorsement eligibility requirements.
 
-### Subd. 2. Application for tag.
+### Subd. 2. Application for endorsement.
 
-Application for special fish management tags must be accompanied by a $5, nonrefundable application fee for each tag. A person may not make more than one tag application each calendar year. If a person makes more than one application, the person is ineligible for a special fish management tag for that calendar year after determination by the commissioner, without a hearing.
+Application for a special fish management endorsement must be accompanied by a $5, nonrefundable application fee for each endorsement. A person may not make more than one endorsement application each calendar year. If a person makes more than one application, the person is ineligible for a special fish management endorsement for that calendar year after determination by the commissioner, without a hearing.
 
 ### History:
 
-1Sp2005 c 1 art 2 s 115 ; 1Sp2011 c 2 art 5 s 58
+1Sp2005 c 1 art 2 s 115 ; 1Sp2011 c 2 art 5 s 58 ; 2024 c 90 art 1 s 47
+
+NOTE: The amendments to this section by Laws 2024, chapter 90, article 1, section 47, are effective upon full implementation of the replacement electronic license system. The commissioner of natural resources must notify the revisor of statutes when the replacement electronic license system is fully implemented. Laws 2024, chapter 90, article 1, section 52.
 
 ## PROPAGATION
 
@@ -663,6 +689,16 @@ The commissioner and state agencies may only stock fish in waters where there is
 ### History:
 
 1986 c 386 art 3 s 18 ; 1986 c 424 s 2
+
+## 97C.202 WATER-QUALITY MONITORING AT STATE FISH HATCHERIES.
+
+(a) The commissioner, in conjunction with the commissioners of health, agriculture, and the Pollution Control Agency, must test the source water at the state fish hatcheries located in the cities of Altura, Lanesboro, and Peterson monthly for nitrates and pesticides, including neonicotinoids. By February 15 each year, the commissioner must report the results of the previous calendar year's testing to the chairs and ranking minority members of the legislative committees and divisions with jurisdiction over environment and natural resources policy and finance and health policy and finance.
+
+(b) Once construction of the state fish hatchery in the city of Waterville is completed, the commissioner must test the groundwater source water monthly and report the results as required for other hatcheries under paragraph (a).
+
+### History:
+
+2024 c 116 art 3 s 43
 
 ## 97C.203 EXCHANGING FISH OR WILDLIFE RESOURCES; DISPOSAL OF STATE HATCHERY PRODUCTS.
 
@@ -758,7 +794,7 @@ A person may not take sucker eggs from public waters for a private fish hatchery
 
 ### Subd. 5. Price of game fish fry and eggs.
 
-The commissioner may sell or barter game fish fry or eggs for not less than the cost associated with the production of eggs or fry.
+The commissioner may sell or barter game fish or native rough fish fry or eggs for not less than the cost associated with the production of eggs or fry.
 
 ### Subd. 6. Nonpublic records.
 
@@ -766,7 +802,7 @@ Information on production, harvest, and sales of aquatic life by a private fish 
 
 ### History:
 
-1986 c 386 art 3 s 20 ; 1987 c 318 s 5 -7; 1987 c 404 s 134 ; 1988 c 588 s 11 ,12; 1997 c 226 s 37 ,38; 1Sp2011 c 2 art 5 s 60
+1986 c 386 art 3 s 20 ; 1987 c 318 s 5 -7; 1987 c 404 s 134 ; 1988 c 588 s 11 ,12; 1997 c 226 s 37 ,38; 1Sp2011 c 2 art 5 s 60 ; 2024 c 90 art 2 s 25
 
 ## 97C.215 SPECIAL PERMITS FOR UNITED STATES AGENTS.
 
@@ -792,11 +828,13 @@ A person may not take fish without an angling license.
 
 (a) A nonresident license to take fish issued under section 97A.475, subdivision 7 , includes aquatic invasive species affirmation as provided in section 84D.106 .
 
-(b) The aquatic invasive species affirmation portion of the license must be displayed with the signed nonresident license to take fish issued under section 97A.475, subdivision 7 . The aquatic invasive species affirmation will be provided at the time of purchase of a new or duplicate nonresident license.
+(b) The aquatic invasive species affirmation portion of the license must be displayed with the nonresident license to take fish issued under section 97A.475, subdivision 7 . The aquatic invasive species affirmation will be provided at the time of purchase of a new or duplicate nonresident license.
 
 (c) If a license is purchased online, the aquatic invasive species affirmation may be completed electronically as part of the online sales process, and the electronic record of the license sale is sufficient for documenting the affirmation.
 
 (d) Failure to complete the aquatic invasive species affirmation in this subdivision is subject to the penalty prescribed in section 84D.13, subdivision 5 .
+
+[See Note.]
 
 ### Subd. 3. Spearing.
 
@@ -812,7 +850,9 @@ An aquatic farm licensee may take aquatic life under the aquatic farm license an
 
 ### History:
 
-1986 c 386 art 3 s 22 ; 1992 c 566 s 19 ; 1Sp2015 c 4 art 4 s 71
+1986 c 386 art 3 s 22 ; 1992 c 566 s 19 ; 1Sp2015 c 4 art 4 s 71 ; 2024 c 90 art 1 s 48
+
+NOTE: The amendment to subdivision 2a by Laws 2024, chapter 90, article 1, section 48, is effective upon full implementation of the replacement electronic license system. The commissioner of natural resources must notify the revisor of statutes when the replacement electronic license system is fully implemented. Laws 2024, chapter 90, article 1, section 52.
 
 ## 97C.303 CONSERVATION ANGLING LICENSE.
 
@@ -1174,13 +1214,15 @@ All shelters on the ice of state waters, except portable shelters under subdivis
 
 ### Subd. 2. License required.
 
-(a) A person may not place a dark house, fish house, or shelter, except a portable shelter, on the ice unless the house or shelter:
+(a) A person may not place a dark house, fish house, or shelter, except a portable shelter, on the ice unless:
 
-(1) is licensed; and
+(1) the house or shelter is licensed by the shelter owner; and
 
-(2) has the license tag attached to the exterior in a readily visible location, except as provided in this subdivision.
+(2) the owners' information is displayed according to subdivision 1.
 
-(b) The commissioner must issue a tag with a dark house, fish house, or shelter license, marked with a number to correspond with the license and the year of issue. A dark house, fish house, or shelter license is not required of a resident on boundary waters where the adjacent state does not charge a fee for the same activity.
+(b) A dark house, fish house, or shelter license is not required of a resident on boundary waters where the adjacent state does not charge a fee for the same activity.
+
+[See Note.]
 
 ### Subd. 2a. Portable shelters.
 
@@ -1234,7 +1276,9 @@ A person using a fish house, dark house, or other shelter on the ice of state wa
 
 ### History:
 
-1986 c 386 art 3 s 33 ; 1989 c 199 s 1 ; 1991 c 84 s 1 ; 1991 c 259 s 23 ; 1993 c 172 s 57 ; 1995 c 65 s 1 ; 1Sp1995 c 1 s 39 ,40; 1996 c 403 s 1 ; 1998 c 252 s 2 ; 2001 c 185 s 31 ,32; 2003 c 28 art 1 s 15 ,16; 2004 c 215 s 28 ; 2006 c 281 art 2 s 49 ; 2007 c 57 art 1 s 102 ; 2007 c 131 art 1 s 49 ; 2008 c 368 art 2 s 61 -65; 2009 c 176 art 2 s 59 ; 2012 c 277 art 1 s 73 ,74; 2017 c 93 art 2 s 100 ,101; 2018 c 182 art 1 s 9 ; 2023 c 60 art 4 s 65
+1986 c 386 art 3 s 33 ; 1989 c 199 s 1 ; 1991 c 84 s 1 ; 1991 c 259 s 23 ; 1993 c 172 s 57 ; 1995 c 65 s 1 ; 1Sp1995 c 1 s 39 ,40; 1996 c 403 s 1 ; 1998 c 252 s 2 ; 2001 c 185 s 31 ,32; 2003 c 28 art 1 s 15 ,16; 2004 c 215 s 28 ; 2006 c 281 art 2 s 49 ; 2007 c 57 art 1 s 102 ; 2007 c 131 art 1 s 49 ; 2008 c 368 art 2 s 61 -65; 2009 c 176 art 2 s 59 ; 2012 c 277 art 1 s 73 ,74; 2017 c 93 art 2 s 100 ,101; 2018 c 182 art 1 s 9 ; 2023 c 60 art 4 s 65 ; 2024 c 90 art 1 s 49
+
+NOTE: The amendment to subdivision 2 by Laws 2024, chapter 90, article 1, section 49, is effective upon full implementation of the replacement electronic license system. The commissioner of natural resources must notify the revisor of statutes when the replacement electronic license system is fully implemented. Laws 2024, chapter 90, article 1, section 52.
 
 ## 97C.361 RESTRICTIONS ON FISH HOUSES AND DARK HOUSES IN BOUNDARY WATERS CANOE AREA.
 
@@ -1272,11 +1316,11 @@ A violation of this section is a petty misdemeanor, and a person who violates th
 
 ### Subdivision 1. Species allowed.
 
-Only rough fish, catfish, lake whitefish, cisco (tulibee), and northern pike may be taken by spearing.
+Only common carp, native rough fish, catfish, lake whitefish, cisco (tullibee), and northern pike may be taken by spearing.
 
 ### Subd. 2. Dark houses required for certain species.
 
-Catfish, lake whitefish, cisco (tulibee), and northern pike may be speared only from dark houses.
+Catfish, lake whitefish, cisco (tullibee), and northern pike may be speared only from dark houses.
 
 ### Subd. 3. Restrictions while spearing from dark house.
 
@@ -1292,25 +1336,25 @@ Nonresidents may spear from a fish house or dark house.
 
 ### History:
 
-1986 c 386 art 3 s 36 ; 1Sp1995 c 1 s 41 ; 2006 c 281 art 2 s 50 ,51; 2008 c 368 art 2 s 66 ; 2009 c 176 art 2 s 60 ; 2023 c 60 art 4 s 67 -69
+1986 c 386 art 3 s 36 ; 1Sp1995 c 1 s 41 ; 2006 c 281 art 2 s 50 ,51; 2008 c 368 art 2 s 66 ; 2009 c 176 art 2 s 60 ; 2023 c 60 art 4 s 67 -69; 2024 c 90 art 2 s 26
 
-## 97C.375 TAKING ROUGH FISH BY SPEARING.
+## 97C.375 TAKING NATIVE ROUGH FISH AND COMMON CARP BY SPEARING.
 
-(a) A resident or nonresident may take rough fish by spearing according to paragraph (b) and during the times, in waters, and in the manner prescribed by the commissioner.
+(a) A resident or nonresident may take native rough fish and common carp by spearing according to paragraph (b) and during the times, in waters, and in the manner prescribed by the commissioner.
 
-(b) Suckers may be taken by spearing from the last Saturday in April through the last Sunday in February.
+(b) Suckers may be taken by spearing from May 1 through the last day in February.
 
 ### History:
 
-1986 c 386 art 3 s 37 ; 1993 c 269 s 26 ; 2009 c 176 art 2 s 61 ; 2013 c 121 s 49
+1986 c 386 art 3 s 37 ; 1993 c 269 s 26 ; 2009 c 176 art 2 s 61 ; 2013 c 121 s 49 ; 2024 c 90 art 2 s 27
 
 ## 97C.376 BOW FISHING.
 
 ### Subdivision 1. Season.
 
-(a) The regular bow-fishing season for residents and nonresidents is from the last Saturday in April to the last Sunday in February at any time of the day.
+(a) The regular bow-fishing season for residents and nonresidents is from May 1 through the last day in February at any time of the day.
 
-(b) The early bow-fishing season for residents and nonresidents is open only south of State Highway 210 from the Monday after the last Sunday in February to the Friday before the last Saturday in April at any time of the day. During the early season, a person may bow fish:
+(b) The early bow-fishing season for residents and nonresidents is open only south of State Highway 210 from March 1 through the last day in April at any time of the day. During the early season, a person may bow fish:
 
 (1) only from a boat; and
 
@@ -1334,39 +1378,39 @@ A person may possess bows and arrows for the purposes of bow fishing on or withi
 
 A person shall not discharge an arrow while bow fishing within 150 feet of an occupied structure or within 300 feet of a campsite from sunset to sunrise.
 
-### Subd. 5. Returning rough fish to waters.
+### Subd. 5. Returning native rough fish and common carp to waters.
 
-Rough fish taken by bow fishing shall not be returned to the water, and rough fish may not be left on the banks of any water of the state.
-
-### History:
-
-2009 c 176 art 2 s 62 ; 2013 c 121 s 50 -52
-
-## 97C.381 HARPOONING ROUGH FISH.
-
-A resident or nonresident may use a rubber powered gun, spring gun, or compressed air gun to take rough fish by harpooning. The harpoon must be fastened to a line not more than 20 feet long. The commissioner may prescribe the times, the waters, and the manner for harpooning rough fish.
+Native rough fish and common carp taken by bow fishing must not be returned to the water, and native rough fish and common carp may not be left on the banks of any water of the state.
 
 ### History:
 
-1986 c 386 art 3 s 38 ; 1994 c 467 s 1
+2009 c 176 art 2 s 62 ; 2013 c 121 s 50 -52; 2024 c 90 art 2 s 28 ,29
+
+## 97C.381 HARPOONING NATIVE ROUGH FISH.
+
+A resident or nonresident may use a rubber powered gun, spring gun, or compressed air gun to take native rough fish and common carp by harpooning. The harpoon must be fastened to a line not more than 20 feet long. The commissioner may prescribe the times, the waters, and the manner for harpooning native rough fish and common carp.
+
+### History:
+
+1986 c 386 art 3 s 38 ; 1994 c 467 s 1 ; 2024 c 90 art 2 s 30
 
 ## 97C.385 COMMISSIONER'S AUTHORITY TO REGULATE WINTER FISHING.
 
 ### Subdivision 1. Effect on summer angling season.
 
-If the commissioner closes the statutory open season for the spearing of a game fish species in any waters, the commissioner must, in the same rule, close the following statutory open season for angling for the same species in the waters in the same proportion.
+If the commissioner closes the statutory open season for spearing a game fish or native rough fish species in any waters, the commissioner must, in the same rule, close the following statutory open season for angling for the same species in the waters in the same proportion.
 
 ### Subd. 2. Effect on summer angling limits.
 
-If the commissioner reduces the limit of a species of game fish taken by spearing in any waters under section 97A.045, subdivision 2 , the commissioner must reduce the limit for taking of the species by angling in the waters during the following open season for angling.
+If the commissioner reduces the limit of a species of game fish or native rough fish taken by spearing in any waters under section 97A.045, subdivision 2 , the commissioner must reduce the limit for taking the species by angling in the waters during the following open season for angling.
 
 ### Subd. 3. Limiting closures by county.
 
-The commissioner may not close the open season for taking game fish through the ice on more than 50 percent of the named lakes or streams of a county under section 97A.045, subdivision 2 .
+The commissioner may not close the open season for taking game fish or native rough fish through the ice on more than 50 percent of the named lakes or streams of a county under section 97A.045, subdivision 2 .
 
 ### History:
 
-1986 c 386 art 3 s 39 ; 1991 c 259 s 23
+1986 c 386 art 3 s 39 ; 1991 c 259 s 23 ; 2024 c 90 art 2 s 31
 
 ## 97C.391 BUYING AND SELLING FISH.
 
@@ -1376,7 +1420,7 @@ A person may not buy or sell fish taken from the waters of this state, except:
 
 (1) minnows;
 
-(2) rough fish;
+(2) common carp;
 
 (3) smelt taken from Lake Superior and rivers and streams that flow into Lake Superior;
 
@@ -1396,7 +1440,7 @@ The commissioner may by rule establish reasonable conditions on the buying and s
 
 ### History:
 
-1986 c 386 art 3 s 40 ; 1987 c 318 s 8 ; 1992 c 566 s 21 ; 1993 c 231 s 59 ; 2008 c 307 s 15 ; 1Sp2019 c 4 art 3 s 72
+1986 c 386 art 3 s 40 ; 1987 c 318 s 8 ; 1992 c 566 s 21 ; 1993 c 231 s 59 ; 2008 c 307 s 15 ; 1Sp2019 c 4 art 3 s 72 ; 2024 c 90 art 2 s 32
 
 97C.392 [Never effective, 2004 c 215 s 29 ; 2004 c 255 s 51 ]
 
@@ -1408,25 +1452,19 @@ The commissioner may by rule establish reasonable conditions on the buying and s
 
 (1) for walleye, sauger, northern pike, muskellunge, largemouth bass, and smallmouth bass, the Saturday two weeks prior to the Saturday of Memorial Day weekend through the last Sunday in February;
 
-(2) for lake trout, from January 1 through October 31;
+(2) for brown trout, brook trout, lake trout, rainbow trout, and splake, between January 1 through October 31 as prescribed by the commissioner by rule except as provided in section 97C.415, subdivision 2 ; and
 
-(3) for the winter season for lake trout, brown trout, brook trout, rainbow trout, and splake on all lakes located outside or partially within the Boundary Waters Canoe Area, from January 15 through March 31;
-
-(4) for the winter season for lake trout, brown trout, brook trout, rainbow trout, and splake on all lakes located entirely within the Boundary Waters Canoe Area, from January 1 through March 31;
-
-(5) for brown trout, brook trout, rainbow trout, and splake, between January 1 through October 31 as prescribed by the commissioner by rule except as provided in section 97C.415, subdivision 2 ; and
-
-(6) for salmon, as prescribed by the commissioner by rule.
+(3) for salmon, as prescribed by the commissioner by rule.
 
 (b) The commissioner shall close the season in areas of the state where fish are spawning and closing the season will protect the resource.
 
 ### Subd. 2. Continuous season for certain species.
 
-For sunfish, white crappie, black crappie, yellow perch, catfish, rock bass, white bass, yellow bass, burbot, cisco (tullibee), lake whitefish, and rough fish, the open season is continuous.
+For sunfish, white crappie, black crappie, yellow perch, channel catfish, rock bass, white bass, yellow bass, burbot, cisco (tullibee), lake whitefish, common carp, and native rough fish, the open season is continuous.
 
 ### History:
 
-1986 c 386 art 3 s 41 ; 1989 c 242 s 2 ; 1991 c 259 s 23 ; 1Sp1995 c 1 s 42 ; 2005 c 146 s 46 ; 2008 c 368 art 2 s 67 ; 2009 c 176 art 2 s 63 ; 2012 c 277 art 1 s 75 ; 1Sp2019 c 4 art 3 s 73 ; 2023 c 60 art 4 s 70
+1986 c 386 art 3 s 41 ; 1989 c 242 s 2 ; 1991 c 259 s 23 ; 1Sp1995 c 1 s 42 ; 2005 c 146 s 46 ; 2008 c 368 art 2 s 67 ; 2009 c 176 art 2 s 63 ; 2012 c 277 art 1 s 75 ; 1Sp2019 c 4 art 3 s 73 ; 2023 c 60 art 4 s 70 ; 2024 c 90 art 2 s 33 ; 2024 c 116 art 3 s 44
 
 ## 97C.401 LIMITS.
 
@@ -1454,11 +1492,11 @@ The commissioner must annually establish daily and possession limits for gar und
 
 ## 97C.411 STURGEON AND PADDLEFISH.
 
-Lake sturgeon, shovelnose sturgeon, and paddlefish may not be taken, bought, sold, transported or possessed except as provided by rule of the commissioner. The commissioner may only allow the taking of these fish in waters that the state boundary passes through and in tributaries to the St. Croix River.
+Lake sturgeon, shovelnose sturgeon, and paddlefish may not be taken, bought, sold, transported or possessed except as provided by rule of the commissioner.
 
 ### History:
 
-1986 c 386 art 3 s 44 ; 1991 c 259 s 23 ; 1996 c 410 s 45
+1986 c 386 art 3 s 44 ; 1991 c 259 s 23 ; 1996 c 410 s 45 ; 2024 c 116 art 3 s 45
 
 ## 97C.415 TROUT AND SALMON.
 
@@ -1586,11 +1624,11 @@ A person may not knowingly damage, disturb, or interfere with legal commercial m
 
 ### Subd. 8. Possession for minnow dealers.
 
-When nets and traps are lawfully set and tended, minnows and incidentally taken game fish under four inches in length are not considered to be in possession until the minnows or game fish are placed on a motor vehicle or trailer for transport on land.
+When nets and traps are lawfully set and tended, minnows, incidentally taken game fish under four inches in length, and incidentally taken native rough fish that are not classified as minnows are not considered to be in possession until the minnows, native rough fish, or game fish are placed on a motor vehicle or trailer for transport on land.
 
 ### History:
 
-1986 c 386 art 3 s 47 ; 1992 c 566 s 22 ; 1993 c 231 s 61 ; 1997 c 226 s 40 ; 2002 c 270 s 8 ; 2008 c 307 s 16 ; 2019 c 50 art 1 s 23
+1986 c 386 art 3 s 47 ; 1992 c 566 s 22 ; 1993 c 231 s 61 ; 1997 c 226 s 40 ; 2002 c 270 s 8 ; 2008 c 307 s 16 ; 2019 c 50 art 1 s 23 ; 2024 c 90 art 2 s 34
 
 ## 97C.511 MINNOW SEINES.
 
@@ -1754,19 +1792,13 @@ The commissioner may issue permits for importing, raising, and selling frogs for
 
 MS 2022 [Repealed, 2023 c 60 art 4 s 112 ]
 
-[See Note.]
-
 ### Subd. 2a.
 
 MS 2022 [Repealed, 2023 c 60 art 4 s 112 ]
 
-[See Note.]
-
 ### Subd. 2b.
 
 MS 2022 [Repealed, 2023 c 60 art 4 s 112 ]
-
-[See Note.]
 
 ### Subd. 2c. License exemptions.
 
@@ -1810,8 +1842,6 @@ A person may not take turtles by using:
 
 MS 2022 [Repealed, 2023 c 60 art 4 s 112 ]
 
-[See Note.]
-
 ### Subd. 6. Rules.
 
 The commissioner may adopt rules for taking turtles. The commissioner may prescribe seasons, limits, closed areas, and other restrictions and requirements the commissioner deems necessary for the conservation of turtles.
@@ -1819,8 +1849,6 @@ The commissioner may adopt rules for taking turtles. The commissioner may prescr
 ### History:
 
 1986 c 386 art 3 s 53 ; 1989 c 266 s 2 ,3; 1Sp1995 c 1 s 43 ; 2000 c 495 s 44 ,45; 2002 c 351 s 23 ; 2003 c 107 s 28 ; 2004 c 215 s 30 ,31; 1Sp2021 c 6 art 2 s 75 ; 2023 c 60 art 4 s 72 -74
-
-NOTE: The repeal of subdivisions 2, 2a, 2b, and 5 is effective January 1, 2024. The text may be viewed at MS 2022 in the statutes archives.
 
 ## 97C.611 TURTLE SPECIES; LIMITS.
 
@@ -1902,7 +1930,7 @@ Live mussels may not be harvested. A person possessing a valid resident or nonre
 
 ## NETTING AND COMMERCIAL FISHING
 
-## 97C.801 TAKING ROUGH FISH ON MISSISSIPPI RIVER.
+## 97C.801 TAKING NATIVE ROUGH FISH ON MISSISSIPPI RIVER.
 
 ### Subdivision 1.
 
@@ -1910,9 +1938,9 @@ Live mussels may not be harvested. A person possessing a valid resident or nonre
 
 ### Subd. 2. Commercial fish netting on Mississippi River.
 
-(a) A license is required to commercially take rough fish with seines in the Mississippi River from the St. Croix River junction to St. Anthony Falls.
+(a) A license is required to commercially take native rough fish with seines in the Mississippi River from the St. Croix River junction to St. Anthony Falls.
 
-(b) A person may take rough fish in the Mississippi River, from the St. Croix River junction to St. Anthony Falls, only with the following equipment and methods:
+(b) A person may take native rough fish in the Mississippi River, from the St. Croix River junction to St. Anthony Falls, only with the following equipment and methods:
 
 (1) operations shall be conducted only in the flowing waters of the river and in tributary backwaters prescribed by the commissioner;
 
@@ -1926,7 +1954,7 @@ Live mussels may not be harvested. A person possessing a valid resident or nonre
 
 ### History:
 
-1986 c 386 art 3 s 60 ; 1997 c 216 s 90 ; 1997 c 226 s 41
+1986 c 386 art 3 s 60 ; 1997 c 216 s 90 ; 1997 c 226 s 41 ; 2024 c 90 art 2 s 35
 
 ## 97C.805 NETTING LAKE WHITEFISH AND CISCOES.
 
@@ -1934,7 +1962,7 @@ Live mussels may not be harvested. A person possessing a valid resident or nonre
 
 (a) The commissioner shall, by rule, prescribe the open season and open state waters for netting lake whitefish and ciscoes. The commissioner may open specific lakes and waters that are otherwise closed if the commissioner posts notice of the date and time in appropriate public places at least 48 hours before the open season begins.
 
-(b) The commissioner may close specific lakes and waters that are otherwise open under this subdivision if the commissioner posts notice of the closing at a minimum of three sites on the shore of the waters, including all public water-access sites. Before closing waters under this paragraph, the commissioner shall determine that the closure is necessary to protect game fish populations.
+(b) The commissioner may close specific lakes and waters that are otherwise open under this subdivision if the commissioner posts notice of the closing at a minimum of three sites on the shore of the waters, including all public water-access sites. Before closing waters under this paragraph, the commissioner shall determine that the closure is necessary to protect game fish or native rough fish populations.
 
 ### Subd. 2. Restrictions.
 
@@ -1966,13 +1994,13 @@ Live mussels may not be harvested. A person possessing a valid resident or nonre
 
 Notwithstanding section 97C.391, subdivision 1 , lake whitefish and ciscoes taken under this section may not be bought or sold.
 
-### Subd. 4. No limit on rough fish netted.
+### Subd. 4. No limit on native rough fish netted.
 
-Lake whitefish and ciscoes taken under this section may be taken and possessed without limit. Rough fish caught while netting may be retained. All other fish taken while netting must be returned to the water immediately.
+Lake whitefish and ciscoes taken under this section may be taken and possessed without limit. Native rough fish caught while netting may be retained. All other fish taken while netting must be returned to the water immediately.
 
 ### History:
 
-1986 c 386 art 3 s 61 ; 1988 c 588 s 14 ; 1991 c 259 s 22 ; 1993 c 231 s 63 -65; 1Sp2021 c 6 art 2 s 77
+1986 c 386 art 3 s 61 ; 1988 c 588 s 14 ; 1991 c 259 s 22 ; 1993 c 231 s 63 -65; 1Sp2021 c 6 art 2 s 77 ; 2024 c 90 art 2 s 36 ,37
 
 ## 97C.811 COMMERCIAL FISHING IN INLAND WATERS.
 
@@ -1982,7 +2010,7 @@ For the purposes of this section and section 97A.475, subdivision 30 , "inland w
 
 ### Subd. 2. Commercial fish defined.
 
-For purposes of this section and section 97A.475, subdivision 30 , "commercial fish" are carp; bowfin; burbot; cisco; goldeye; rainbow smelt; black bullhead, brown bullhead, and yellow bullhead; lake whitefish; members of the sucker family, Catostomidae, including white sucker, redhorse, bigmouth buffalo, and smallmouth buffalo; members of the drum family, Sciaenidae, including sheepshead; and members of the gar family, Lepisosteidae.
+For purposes of this section and section 97A.475, subdivision 30 , "commercial fish" are common carp and native rough fish, except for bowfin.
 
 ### Subd. 3. Regulation.
 
@@ -2024,7 +2052,7 @@ A licensed inland commercial fishing operator shall submit a report on the licen
 
 ### History:
 
-1986 c 386 art 3 s 62 ; 1991 c 259 s 23 ; 1996 c 410 s 46
+1986 c 386 art 3 s 62 ; 1991 c 259 s 23 ; 1996 c 410 s 46 ; 2024 c 90 art 2 s 38
 
 ## 97C.815 COMMERCIAL FISHING AREAS.
 
@@ -2132,9 +2160,9 @@ The commissioner may require a person licensed to take fish for commercial purpo
 
 ## 97C.831 NAMAKAN AND SAND POINT LAKES; COMMERCIAL FISHING.
 
-### Subdivision 1. Lake whitefish and rough fish.
+### Subdivision 1. Lake whitefish, common carp, and native rough fish.
 
-Lake whitefish and rough fish may be taken by licensed commercial fishing operators unless otherwise changed by rule of the commissioner, under section 97C.805, subdivision 1 , from Namakan Lake and Sand Point Lake.
+Lake whitefish, common carp, and native rough fish may be taken by licensed commercial fishing operators unless otherwise changed by rule of the commissioner, under section 97C.805, subdivision 1 , from Namakan Lake and Sand Point Lake.
 
 ### Subd. 2. Gill nets prohibited on Sand Point Lake.
 
@@ -2150,7 +2178,7 @@ The maximum amount of nets that may be licensed in Namakan Lake shall be (1) 7,0
 
 ### History:
 
-1986 c 386 art 3 s 66 ; 1991 c 259 s 23
+1986 c 386 art 3 s 66 ; 1991 c 259 s 23 ; 2024 c 90 art 2 s 39
 
 ## 97C.835 LAKE SUPERIOR COMMERCIAL FISHING.
 
@@ -2168,11 +2196,11 @@ The maximum amount of nets that may be licensed in Namakan Lake shall be (1) 7,0
 
 ### Subd. 2. Types of fish permitted.
 
-Lake trout, ciscoes, chubs, alewives, lake whitefish, round whitefish, pygmy whitefish, rainbow smelt, and rough fish may be taken by licensed commercial fishing operators from Lake Superior, in accordance with this section.
+Lake trout, ciscoes, chubs, alewives, lake whitefish, round whitefish, pygmy whitefish, rainbow smelt, common carp, and native rough fish may be taken by licensed commercial fishing operators from Lake Superior, in accordance with this section.
 
 ### Subd. 3. Pound nets and trap nets.
 
-Pound or trap nets may be used to take lake whitefish, round whitefish, pygmy whitefish, ciscoes, chubs, alewives, rainbow smelt, and rough fish in Lake Superior, including St. Louis Bay east of the U.S. Highway 53 bridge, under the rules prescribed by the commissioner.
+Pound or trap nets may be used to take lake whitefish, round whitefish, pygmy whitefish, ciscoes, chubs, alewives, rainbow smelt, common carp, and native rough fish in Lake Superior, including St. Louis Bay east of the U.S. Highway 53 bridge, under the rules prescribed by the commissioner.
 
 ### Subd. 4. Gill nets; lake trout and lake whitefish.
 
@@ -2196,7 +2224,7 @@ The commissioner may issue special permits to duly licensed commercial fishing o
 
 ### History:
 
-1986 c 386 art 3 s 67 ; 1996 c 410 s 48 ,49; 2007 c 131 art 1 s 51 -53
+1986 c 386 art 3 s 67 ; 1996 c 410 s 48 ,49; 2007 c 131 art 1 s 51 -53; 2024 c 90 art 2 s 40 ,41
 
 ## 97C.836 LAKE SUPERIOR LAKE TROUT; EXPANDED ASSESSMENT HARVEST.
 
@@ -2278,7 +2306,7 @@ A person may not sell fish with the use of a motor vehicle without a fish vendor
 
 ### Subdivision 1. License required; records.
 
-(a) A person engaged in a business providing services to a person taking fish may not prepare dressed game fish for shipment without a fish packer's license. The fish packer must maintain a permanent record of:
+(a) A person engaged in a business providing services to a person taking fish may not prepare dressed game fish or dressed native rough fish for shipment without a fish packer's license. The fish packer must maintain a permanent record of:
 
 (1) the name, address, and license number of the shipper;
 
@@ -2294,7 +2322,7 @@ The commissioner may adopt rules establishing requirements for labeling and pack
 
 ### History:
 
-1986 c 386 art 3 s 73 ; 1993 c 231 s 66 ; 2008 c 368 art 2 s 69
+1986 c 386 art 3 s 73 ; 1993 c 231 s 66 ; 2008 c 368 art 2 s 69 ; 2024 c 90 art 2 s 42
 
 ## 97C.871 CRAYFISH.
 
