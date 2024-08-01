@@ -316,6 +316,8 @@ DISABILITY INCOME COVERAGE
 
 60A.42 | DISABILITY INCOME COVERAGE; PROHIBITED PROVISION.
 
+60A.43 | DISABILITY INCOME COVERAGE; DISCLOSURE.
+
 RISK-BASED CAPITAL FOR HEALTH ORGANIZATIONS
 
 60A.50 | DEFINITIONS.
@@ -684,7 +686,7 @@ The term "leasehold estate" means an estate in land which includes the ground le
 
 "Group insurance" means that form of insurance coverage sponsored by:
 
-(1) an employer covering not less than two employees and which may include the employees' dependents, consisting of husband, wife, children, and actual dependents residing in the household, written under a master policy issued to any employer, or group of employers who have joined into an arrangement for the purposes of providing the employees insurance for their individual benefit. Employees' dependents, consisting of husband, wife, children, and actual dependents residing in the same household, are not employees for purposes of this definition except for a spouse employed on a regular full-time basis by the same employer. This clause does not apply to chapter 62L;
+(1) an employer covering not less than two employees and which may include the employees' dependents, consisting of spouses, children, and actual dependents residing in the household, written under a master policy issued to any employer, or group of employers who have joined into an arrangement for the purposes of providing the employees insurance for their individual benefit. Employees' dependents, consisting of spouses, children, and actual dependents residing in the same household, are not employees for purposes of this definition except for a spouse employed on a regular full-time basis by the same employer. This clause does not apply to chapter 62L;
 
 (2) an association to provide insurance to its members; or
 
@@ -696,7 +698,7 @@ The term "leasehold estate" means an estate in land which includes the ground le
 
 ### History:
 
-1967 c 395 art 1 s 2 ; 1969 c 494 s 1 ,2; 1971 c 24 s 9 ; 1980 c 529 s 1 ,2; 1981 c 307 s 1 ; 1983 c 289 s 114 subd 1; 1983 c 328 s 1 ; 1984 c 655 art 1 s 92 ; 1Sp1985 c 10 s 49 ; 1986 c 444 ; 1989 c 260 s 1 ; 1991 c 325 art 1 s 1 -9; art 10 s 1; 1992 c 564 art 1 s 13 ; art 3 s 1; 1994 c 485 s 4 ; 1994 c 587 art 1 s 1 ; 1994 c 625 art 8 s 1 ; 1995 c 234 art 7 s 1 ; 1999 c 177 s 1 ,2; 2001 c 117 art 2 s 3
+1967 c 395 art 1 s 2 ; 1969 c 494 s 1 ,2; 1971 c 24 s 9 ; 1980 c 529 s 1 ,2; 1981 c 307 s 1 ; 1983 c 289 s 114 subd 1; 1983 c 328 s 1 ; 1984 c 655 art 1 s 92 ; 1Sp1985 c 10 s 49 ; 1986 c 444 ; 1989 c 260 s 1 ; 1991 c 325 art 1 s 1 -9; art 10 s 1; 1992 c 564 art 1 s 13 ; art 3 s 1; 1994 c 485 s 4 ; 1994 c 587 art 1 s 1 ; 1994 c 625 art 8 s 1 ; 1995 c 234 art 7 s 1 ; 1999 c 177 s 1 ,2; 2001 c 117 art 2 s 3 ; 2024 c 101 art 3 s 2
 
 ## 60A.03 COMMISSIONER OF COMMERCE.
 
@@ -5254,9 +5256,13 @@ A surplus lines broker is not required to make a diligent search to determine wh
 
 (2) the exempt commercial purchaser has subsequently requested in writing for the broker to procure or place the insurance from a nonadmitted insurer.
 
+### Subd. 6. Coverage deemed unavailable.
+
+Coverage for a risk that was referred to a surplus lines broker by a Minnesota licensed insurance producer who is not affiliated with the surplus lines broker is deemed unavailable from a licensed insurer.
+
 ### History:
 
-1981 c 221 s 6 ; 1992 c 564 art 1 s 21 ; 2009 c 178 art 1 s 9 ; 2011 c 108 s 14
+1981 c 221 s 6 ; 1992 c 564 art 1 s 21 ; 2009 c 178 art 1 s 9 ; 2011 c 108 s 14 ; 2024 c 114 art 1 s 1
 
 ## 60A.202 EVIDENCE OF PLACEMENT OF INSURANCE BY BROKER.
 
@@ -6275,6 +6281,20 @@ No policy, contract, certificate, or agreement offered or issued in this state p
 ### History:
 
 2015 c 59 s 1
+
+## 60A.43 DISABILITY INCOME COVERAGE; DISCLOSURE.
+
+(a) No contract or policy of long-term disability insurance that limits the duration of coverage for mental health or substance use disorders shall be offered in this state without a disclosure, provided at the time of application, that includes the following:
+
+(1) a notification that the long-term disability coverage selected by the potential policyholder or plan sponsor limits the duration of coverage for mental health or substance use disorders; and
+
+(2) that the potential policyholder or plan sponsor has the right to request more information about the limitation and other coverage options that include an unlimited duration, if available.
+
+(b) Receipt of the disclosure described in paragraph (a) must be acknowledged by the potential policyholder or plan sponsor and evidence of the disclosure and acknowledgment must be retained by the insurance company offering the coverage for a period of no less than two years.
+
+### History:
+
+2024 c 114 art 1 s 2
 
 ## RISK-BASED CAPITAL FOR HEALTH ORGANIZATIONS
 
