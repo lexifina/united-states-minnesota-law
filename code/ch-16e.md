@@ -14,13 +14,13 @@ Section | Headnote
 
 16E.031 | USER ACCEPTANCE TESTING.
 
-16E.035 | TECHNOLOGY INVENTORY.
+16E.035 | MS 2022 [Repealed, 2024 c 123 art 17 s 31 ]
 
 16E.036 | ADVISORY COUNCIL.
 
 16E.04 | INFORMATION AND TELECOMMUNICATIONS TECHNOLOGY POLICY.
 
-16E.0465 | TECHNOLOGY APPROVAL.
+16E.0465 | Subdivisions renumbered, repealed, or no longer in effect
 
 16E.0466 | Subdivisions renumbered, repealed, or no longer in effect
 
@@ -28,11 +28,11 @@ Section | Headnote
 
 16E.05 | GOVERNMENT INFORMATION ACCESS.
 
-16E.055 | ELECTRONIC GOVERNMENT SERVICES.
+16E.055 | MS 2022 [Repealed, 2024 c 123 art 17 s 31 ]
 
 16E.06 | DATA PRIVACY.
 
-16E.07 | NORTH STAR.
+16E.07 | ONLINE GOVERNMENT INFORMATION SERVICES.
 
 16E.071 | MS 2020 [Repealed, 2021 c 31 art 2 s 17 ]
 
@@ -60,7 +60,7 @@ Section | Headnote
 
 16E.19 | ADMINISTRATION OF STATE COMPUTER FACILITIES.
 
-16E.20 | ELECTRONIC CONDUCT OF STATE BUSINESS.
+16E.20 | MS 2022 [Repealed, 2024 c 123 art 17 s 31 ]
 
 16E.21 | INFORMATION AND TELECOMMUNICATIONS ACCOUNT.
 
@@ -69,6 +69,8 @@ Section | Headnote
 16E.30 | GEOSPATIAL INFORMATION OFFICE.
 
 16E.35 | COUNTY AND LOCAL CYBERSECURITY GRANTS.
+
+16E.36 | CYBERSECURITY INCIDENTS.
 
 ## 16E.01 DEPARTMENT OF INFORMATION TECHNOLOGY SERVICES.
 
@@ -100,7 +102,7 @@ The department may:
 
 (6) review the technology infrastructure of regions of the state and cooperate with and make recommendations to the governor, legislature, state agencies, local governments, local technology development agencies, the federal government, private businesses, and individuals for the realization of information and communications technology infrastructure development potential;
 
-(7) sponsor, support, and facilitate innovative and collaborative economic and community development and government services projects, including technology initiatives related to culture and the arts, with public and private organizations; and
+(7) sponsor, support, and facilitate innovative and collaborative economic and community development and government services projects or initiatives, including technology initiatives related to culture and the arts, with public and private organizations; and
 
 (8) review and recommend alternative sourcing strategies for state information and communications systems.
 
@@ -110,21 +112,21 @@ The department may:
 
 (1) manage the efficient and effective use of available federal, state, local, and public-private resources to develop statewide information and telecommunications technology systems and services and its infrastructure;
 
-(2) approve state agency and intergovernmental information and telecommunications technology systems and services development efforts involving state or intergovernmental funding, including federal funding, provide information to the legislature regarding projects reviewed, and recommend projects for inclusion in the governor's budget under section 16A.11 ;
+(2) approve state agency and intergovernmental information and telecommunications technology systems and services development efforts involving state or intergovernmental funding, including federal funding, provide information to the legislature regarding projects and initiatives reviewed, and recommend projects and initiatives for inclusion in the governor's budget under section 16A.11 ;
 
 (3) promote cooperation and collaboration among state and local governments in developing intergovernmental information and telecommunications technology systems and services;
 
 (4) cooperate and collaborate with the legislative and judicial branches in the development of information and communications systems in those branches, as requested;
 
-(5) promote and coordinate public information access and network initiatives, consistent with chapter 13, to connect Minnesota's citizens and communities to each other, to their governments, and to the world;
+(5) continue to collaborate on the development of MN.gov, the state's official comprehensive online service and information initiative;
 
 (6) manage and promote the regular and periodic reinvestment in the information and telecommunications technology systems and services infrastructure so that state and local government agencies can effectively and efficiently serve their customers;
 
-(7) facilitate the cooperative development of and ensure compliance with standards and policies for information and telecommunications technology systems and services and electronic data practices and privacy within the executive branch;
+(7) facilitate the cooperative development of and ensure compliance with standards and policies for information and telecommunications technology systems and services and electronic data practices and security within the executive branch;
 
 (8) eliminate unnecessary duplication of existing information and telecommunications technology systems and services provided by state agencies;
 
-(9) identify, sponsor, develop, and execute shared information and telecommunications technology projects and ongoing operations;
+(9) identify, sponsor, develop, and execute shared information and telecommunications technology projects and initiatives, and ongoing operations;
 
 (10) ensure overall security of the state's information and technology systems and services; and
 
@@ -132,29 +134,17 @@ The department may:
 
 (b) The chief information officer, in consultation with the commissioner of management and budget, must determine when it is cost-effective for agencies to develop and use shared information technology systems, platforms, and services for the delivery of digital government services. The chief information officer may require agencies to use shared information and telecommunications technology systems and services. The chief information officer shall establish reimbursement rates in cooperation with the commissioner of management and budget to be billed to agencies and other governmental entities sufficient to cover the actual development, operating, maintenance, and administrative costs of the shared systems. The methodology for billing may include the use of interagency agreements, or other means as allowed by law.
 
-(c) A state agency that has an information and telecommunications technology project, whether funded as part of the biennial budget or by any other means, shall register with the department by submitting basic project startup documentation as specified by the chief information officer in both format and content. State agency project leaders, in accordance with policies and standards set forth by the chief information officer, must demonstrate that the project will be properly managed, provide updates to the project documentation as changes are proposed, and regularly report on the current status of the project on a schedule agreed to with the chief information officer. The chief information officer has the authority to define a project for the purposes of this chapter.
+(c) A state agency that has an information and telecommunications technology project or initiative, whether funded as part of the biennial budget or by any other means, shall register with the department by submitting basic project or initiative startup documentation as specified by the chief information officer in both format and content. State agency business and technology project leaders, in accordance with policies and standards set forth by the chief information officer, must demonstrate that the project or initiative will be properly managed, ensure alignment with enterprise technology strategic direction, provide updates to the project or initiative documentation as changes are proposed, and regularly report on the current status of the project or initiative on a schedule agreed to with the chief information officer. The chief information officer has the authority to define a project or initiative for the purposes of this chapter.
 
-(d) The chief information officer shall monitor progress on any active information and telecommunications technology project with a total expected project cost of more than $5,000,000 and report on the performance of the project in comparison with the plans for the project in terms of time, scope, and budget. The chief information officer may conduct an independent project audit of the project. The audit analysis and evaluation of the projects subject to paragraph (c) must be presented to agency executive sponsors, the project governance bodies, and the chief information officer. All reports and responses must become part of the project record.
+(d) The chief information officer shall monitor progress on active information and telecommunications technology projects and initiatives and report on the performance of the projects or initiatives in comparison with plans in terms of time, scope, and budget. The chief information officer may conduct an independent audit of the project or initiative. If an independent audit is conducted, the audit analysis and evaluation of the project or initiative must be presented to agency executive sponsors, the project governance bodies, and the chief information officer. All reports and responses must become part of the project or initiative record.
 
-(e) For any active information and telecommunications technology project with a total expected project cost of more than $10,000,000, the state agency must perform an annual independent audit that conforms to published project audit principles adopted by the department.
+(e) For any active information and telecommunications technology project or initiative, with a total expected cost of more than $10,000,000, an annual independent audit that conforms to published audit principles adopted by the department must be conducted.
 
-(f) The chief information officer shall report by January 15 of each year to the chairs and ranking minority members of the legislative committees and divisions with jurisdiction over the department regarding projects the department has reviewed under paragraph (a), clause (10). The report must include:
-
-(1) each project in the IT portfolio whose status is either active or on hold;
-
-(2) each project presented to the office for consultation in the time since the last report;
-
-(3) the information technology cost associated with the project;
-
-(4) the current status of the information technology project;
-
-(5) the date the information technology project is expected to be completed; and
-
-(6) the projected costs for ongoing support and maintenance after the project is complete.
+(f) The chief information officer shall report by January 15 of each year to the chairs and ranking minority members of the legislative committees and divisions with jurisdiction over the department on the status of the state's comprehensive project and initiatives portfolio. The report must include descriptions of each project and its current status, information technology costs associated with the project, and estimated date on when the information technology project is expected to be completed.
 
 ### History:
 
-1997 c 202 art 3 s 7 ; 1998 c 366 s 41 ; 1999 c 250 art 1 s 68 ; 1Sp2003 c 1 art 2 s 58 ; 2005 c 156 art 5 s 6 ,7; 2008 c 318 art 1 s 8 ; 2009 c 101 art 2 s 109 ; 2009 c 131 s 4 ,5; 2013 c 134 s 21 ,30; 2013 c 142 art 3 s 36 ; 2014 c 271 art 4 s 1 ; 2021 c 31 art 2 s 2 ; 2023 c 62 art 6 s 6 -8
+1997 c 202 art 3 s 7 ; 1998 c 366 s 41 ; 1999 c 250 art 1 s 68 ; 1Sp2003 c 1 art 2 s 58 ; 2005 c 156 art 5 s 6 ,7; 2008 c 318 art 1 s 8 ; 2009 c 101 art 2 s 109 ; 2009 c 131 s 4 ,5; 2013 c 134 s 21 ,30; 2013 c 142 art 3 s 36 ; 2014 c 271 art 4 s 1 ; 2021 c 31 art 2 s 2 ; 2023 c 62 art 6 s 6 -8; 2024 c 123 art 17 s 14 ,15
 
 ## 16E.015 DEFINITIONS.
 
@@ -268,7 +258,7 @@ The chief information officer shall:
 
 (1) design a strategic plan for information and telecommunications technology systems and services in the state and shall report on the plan to the governor and legislature at the beginning of each regular session;
 
-(2) coordinate, review, and approve all information and telecommunications technology projects and oversee the state's information and telecommunications technology systems and services;
+(2) develop and implement processes for review, approval, and monitoring and oversee the state's information and telecommunications technology systems and services;
 
 (3) establish and enforce compliance with standards for information and telecommunications technology systems and services that are cost-effective and support open systems environments and that are compatible with state, national, and international standards, including accessibility standards;
 
@@ -280,11 +270,11 @@ The chief information officer shall:
 
 ### Subd. 3. Evaluation and approval.
 
-A state agency may not undertake an information and telecommunications technology project until it has been evaluated according to the procedures developed under subdivision 4. The chief information officer or delegate shall give written approval of the proposed project.
+A state agency may not undertake an information and telecommunications technology project or initiative until it has been evaluated according to the procedures developed under subdivision 4. The chief information officer or delegate shall record project approval as a part of the project.
 
 ### Subd. 4. Evaluation procedure.
 
-The chief information officer shall establish and, as necessary, update and modify procedures to evaluate information and communications projects proposed by state agencies. The evaluation procedure must assess the necessity, design and plan for development, ability to meet user requirements, accessibility, feasibility, and flexibility of the proposed data processing device or system, its relationship to other state data processing devices or systems, and its costs and benefits when considered by itself and when compared with other options.
+The chief information officer shall establish and, as necessary, update and modify procedures to evaluate information and communications projects or initiatives proposed by state agencies. The evaluation procedure must assess the necessity, design and plan for development, ability to meet user requirements, accessibility, feasibility, cost, and benefits of the project or initiative.
 
 ### Subd. 4a. Cloud computing services.
 
@@ -292,7 +282,7 @@ The project evaluation procedure required by subdivision 4 must include a review
 
 ### Subd. 5. Report to legislature.
 
-The chief information officer shall submit to the legislature, at the same time as the governor's budget required by section 16A.11 , a concise narrative explanation of any information and communication technology project that involves collaboration between state agencies and an explanation of how the budget requests of the several agencies collaborating on the project relate to each other.
+The chief information officer shall submit to the legislature, at the same time as the governor's budget required by section 16A.11 , a concise narrative explanation of any information and communication technology project or initiative being proposed as part of the governor's budget that involves collaboration between state agencies and an explanation of how the budget requests of the several agencies collaborating on the project or initiative relate to each other.
 
 ### Subd. 5a. Cloud computing progress report.
 
@@ -310,7 +300,9 @@ The chief information officer shall establish and, as necessary, update and modi
 
 ### Subd. 7. Cyber security systems.
 
-In consultation with the attorney general and appropriate agency heads, the chief information officer shall develop cyber security policies, guidelines, and standards, and shall install and administer state data security systems on the state's computer facilities consistent with these policies, guidelines, standards, and state law to ensure the integrity of computer-based and other data and to ensure applicable limitations on access to data, consistent with the public's right to know as defined in chapter 13. The chief information officer is responsible for overall security of state agency networks connected to the Internet. Each department or agency head is responsible for the security of the department's or agency's data within the guidelines of established enterprise policy.
+(a) In consultation with the attorney general and appropriate agency heads, the chief information officer shall develop cyber security policies, guidelines, and standards, and shall advise, implement, and administer state data security solutions and practices on the state's information technology services, systems, and applications consistent with these policies, guidelines, standards, and state law to ensure the integrity, confidentiality, and availability of information technology systems and services, and data and to ensure applicable limitations on access to data, consistent with the public's right to know as defined in chapter 13. The chief information officer is responsible for overall security of state agency networks connected to the Internet. Each department or agency head is responsible for the security of the department's or agency's data within the guidelines of established enterprise policy.
+
+(b) The state chief information officer, or state chief information security officer, may advise and consult on security strategy and programs for state entities and political subdivisions not subject to section 16E.016 .
 
 ### Subd. 8.
 
@@ -344,7 +336,7 @@ The chief information officer must provide these services at no cost to the legi
 
 ### History:
 
-1997 c 202 art 3 s 9 ; 1997 c 212 s 3 ,4; 1998 c 359 s 15 ; 1998 c 366 s 42 -45; 1999 c 250 art 1 s 114 ; 2005 c 107 art 2 s 60 ; 2005 c 156 art 5 s 9 -12,23; 2008 c 318 art 1 s 9 ; 2009 c 101 art 2 s 109 ; 2009 c 131 s 8 -11; 2014 c 271 art 4 s 2 ; 2019 c 50 art 1 s 11 ,12; 1Sp2019 c 10 art 5 s 2 -4; 2021 c 31 art 2 s 5 -8; 2023 c 62 art 6 s 10 -12
+1997 c 202 art 3 s 9 ; 1997 c 212 s 3 ,4; 1998 c 359 s 15 ; 1998 c 366 s 42 -45; 1999 c 250 art 1 s 114 ; 2005 c 107 art 2 s 60 ; 2005 c 156 art 5 s 9 -12,23; 2008 c 318 art 1 s 9 ; 2009 c 101 art 2 s 109 ; 2009 c 131 s 8 -11; 2014 c 271 art 4 s 2 ; 2019 c 50 art 1 s 11 ,12; 1Sp2019 c 10 art 5 s 2 -4; 2021 c 31 art 2 s 5 -8; 2023 c 62 art 6 s 10 -12; 2024 c 123 art 17 s 16 -20
 
 ## 16E.031 USER ACCEPTANCE TESTING.
 
@@ -366,13 +358,7 @@ As used in this section:
 
 2019 c 62 s 1
 
-## 16E.035 TECHNOLOGY INVENTORY.
-
-The chief information officer must prepare a financial inventory of technology owned or leased by the Department of Information Technology Services. The inventory must include: (1) information on how the technology fits into the state's information technology architecture; and (2) a projected replacement schedule. The chief information officer must report the inventory to the legislative committees with primary jurisdiction over state technology issues by July 1 of each even-numbered year.
-
-### History:
-
-1Sp2001 c 10 art 2 s 44 ; 2005 c 156 art 5 s 23 ; 2014 c 271 art 4 s 3 ; 2021 c 31 art 2 s 16
+16E.035 MS 2022 [Repealed, 2024 c 123 art 17 s 31 ]
 
 ## 16E.036 ADVISORY COUNCIL.
 
@@ -422,7 +408,7 @@ The office shall develop, establish, and enforce policies and standards for stat
 
 ### Subd. 2. Responsibilities.
 
-(a) The office shall develop and establish a state information architecture to ensure:
+(a) The office may develop and establish a state information architecture to ensure:
 
 (1) that state agency information and communications systems, equipment, and services do not needlessly duplicate or conflict with the systems of other agencies; and
 
@@ -432,7 +418,7 @@ When state agencies have need for the same or similar public data, the chief inf
 
 (b) The office shall review and approve agency requests for funding for the development or purchase of information systems equipment or software before the requests may be included in the governor's budget.
 
-(c) The office shall review and approve agency requests for grant funding that have an information and technology component.
+(c) The office may review and approve agency requests for grant funding that have an information and technology component.
 
 (d) The office shall review major purchases of information systems equipment to:
 
@@ -446,45 +432,27 @@ When state agencies have need for the same or similar public data, the chief inf
 
 ### Subd. 3. Risk assessment and mitigation.
 
-(a) A risk assessment and risk mitigation plan are required for all information systems development projects undertaken by a state agency in the executive or judicial branch or by a constitutional officer. The chief information officer must contract with an entity outside of state government to conduct the initial assessment and prepare the mitigation plan for a project estimated to cost more than $5,000,000. The outside entity conducting the risk assessment and preparing the mitigation plan must not have any other direct or indirect financial interest in the project. The risk assessment and risk mitigation plan must provide for periodic monitoring by the commissioner until the project is completed.
+(a) A risk assessment and risk mitigation plan are required for all information systems development projects or initiatives undertaken by a state agency in the executive or judicial branch or by a constitutional officer. The chief information officer must contract with an entity outside of state government to conduct the initial assessment and prepare the mitigation plan for a project or initiative estimated to cost more than $10,000,000. The outside entity conducting the risk assessment and preparing the mitigation plan must not have any other direct or indirect financial interest in the project or initiative. The risk assessment and risk mitigation plan must provide for periodic monitoring by the commissioner until the project or initiative is completed.
 
-(b) The risk assessment and risk mitigation plan must be paid for with money appropriated for the information and telecommunications technology project.
+(b) The risk assessment and risk mitigation plan must be paid for with money appropriated for the information and telecommunications technology project or initiative.
 
 ### History:
 
-1997 c 202 art 3 s 10 ; 1999 c 250 art 1 s 114 ; 2000 c 488 art 12 s 17 ; 2001 c 7 s 11 ; 1Sp2001 c 10 art 2 s 45 ; 2005 c 156 art 5 s 13 ; 2008 c 318 art 1 s 10 ; 2009 c 101 art 2 s 109 ; 2010 c 392 art 1 s 8 ; 1Sp2011 c 10 art 4 s 4 ; 2013 c 134 s 23 ; 2014 c 271 art 4 s 4 ; 2021 c 31 art 2 s 10
+1997 c 202 art 3 s 10 ; 1999 c 250 art 1 s 114 ; 2000 c 488 art 12 s 17 ; 2001 c 7 s 11 ; 1Sp2001 c 10 art 2 s 45 ; 2005 c 156 art 5 s 13 ; 2008 c 318 art 1 s 10 ; 2009 c 101 art 2 s 109 ; 2010 c 392 art 1 s 8 ; 1Sp2011 c 10 art 4 s 4 ; 2013 c 134 s 23 ; 2014 c 271 art 4 s 4 ; 2021 c 31 art 2 s 10 ; 2024 c 123 art 17 s 21 ,22
 
-## 16E.0465 TECHNOLOGY APPROVAL.
+## 16E.0465
 
-### Subdivision 1. Application.
+### Subdivision 1.
 
-This section applies to an appropriation of more than $1,000,000 of state or federal funds to a state agency for any information and telecommunications technology project or for any phase of such a project, device, or system. For purposes of this section, an appropriation of state or federal funds to a state agency includes an appropriation:
+MS 2022 [Repealed, 2024 c 123 art 17 s 31 ]
 
-(1) to a constitutional officer;
+### Subd. 2.
 
-(2) for a project that includes both a state agency and units of local government; and
-
-(3) to a state agency for grants to be made to other entities.
-
-### Subd. 2. Required review and approval.
-
-(a) A state agency receiving an appropriation for an information and telecommunications technology project subject to this section must divide the project into phases.
-
-(b) An encumbrance or expenditure may not be made for any phase of a state agency information and telecommunications technology project subject to this section unless the Department of Information Technology Services has reviewed each phase of the project and based on this review, the chief information officer has determined for each phase that:
-
-(1) the project is compatible with the state information architecture and other policies and standards established by the chief information officer;
-
-(2) the agency is able to accomplish the goals of the phase of the project with the funds appropriated; and
-
-(3) the project supports the enterprise information technology strategy.
+MS 2022 [Repealed, 2024 c 123 art 17 s 31 ]
 
 ### Subd. 3.
 
 [Repealed, 2005 c 156 art 5 s 24 ]
-
-### History:
-
-1Sp2001 c 10 art 2 s 46 ; 2005 c 156 art 5 s 14 ,15; 2009 c 101 art 2 s 109 ; 2013 c 134 s 30 ; 2013 c 142 art 3 s 36 ; 2021 c 31 art 2 s 11
 
 ## 16E.0466
 
@@ -526,13 +494,7 @@ The chief information officer, in consultation with the Information Policy Analy
 
 1997 c 202 art 3 s 11 ; 2010 c 392 art 1 s 9 ; 2014 c 271 art 4 s 5 ; 2021 c 31 art 2 s 12
 
-## 16E.055 ELECTRONIC GOVERNMENT SERVICES.
-
-A state agency that implements electronic government services for fees, licenses, sales, or other purposes must use the single entry site created by the chief information officer for all agencies to use for electronic government services.
-
-### History:
-
-1Sp2001 c 10 art 2 s 47 ; 2005 c 156 art 5 s 16
+16E.055 MS 2022 [Repealed, 2024 c 123 art 17 s 31 ]
 
 ## 16E.06 DATA PRIVACY.
 
@@ -542,39 +504,23 @@ The following data submitted to the office by businesses are private data on ind
 
 1997 c 202 art 3 s 12
 
-## 16E.07 NORTH STAR.
+## 16E.07 ONLINE GOVERNMENT INFORMATION SERVICES.
 
-### Subdivision 1. Definitions.
+### Subdivision 1. Definition.
 
-(a) The definitions in this subdivision apply to this section.
+(a) The definition in this subdivision applies to this section.
 
-(b) "Core services" means accessible information system applications required to provide secure information services and online applications and content to the public from government units. Online applications may include, but are not limited to:
-
-(1) standardized public directory services and standardized content services;
-
-(2) online search systems;
-
-(3) general technical services to support government unit online services;
-
-(4) electronic conferencing and communication services;
-
-(5) secure electronic transaction services;
-
-(6) digital audio, video, and multimedia services; and
-
-(7) government intranet content and service development.
-
-(c) "Government unit" means a state department, agency, commission, council, board, task force, or committee; a constitutional office; a court entity; the Minnesota State Colleges and Universities; a county, statutory or home rule charter city, or town; a school district; a special district; or any other board, commission, district, or authority created under law, local ordinance, or charter provision.
+(b) "Government unit" means a state department, agency, commission, council, board, task force, or committee; a constitutional office; a court entity; the Minnesota State Colleges and Universities; a county, statutory or home rule charter city, or town; a school district; a special district; or any other board, commission, district, or authority created under law, local ordinance, or charter provision.
 
 ### Subd. 2. Established.
 
-The office shall establish "North Star" as the state's comprehensive government online information service. North Star is the state's governmental framework for coordinating and collaborating in providing online government information and services. Government agencies that provide electronic access to government information are requested to make available to North Star their most frequently requested public data.
+The department shall collaborate with state agencies to maintain MN.gov and associated websites that provide online government information services.
 
 ### Subd. 3. Access to data.
 
 The legislature determines that the greatest possible access to certain government information and data is essential to allow citizens to participate fully in a democratic system of government. Certain information and data, including, but not limited to the following, must be provided free of charge or for a nominal cost associated with reproducing the information or data:
 
-(1) directories of government services and institutions, including an electronic version of the guidebook to state agency services published by the commissioner of administration;
+(1) directories of government services and institutions;
 
 (2) legislative and rulemaking information, including an electronic version of the State Register, public information newsletters, bill text and summaries, bill status information, rule status information, meeting schedules, and the text of statutes and rules;
 
@@ -592,21 +538,21 @@ The legislature determines that the greatest possible access to certain governme
 
 (9) the text of other government documents and publications that government agencies determine are important to public understanding of government activities.
 
-### Subd. 4. Staff.
+### Subd. 4.
 
-The chief information officer shall appoint the manager of the North Star online information service and hire staff to carry out the responsibilities of the service.
+MS 2022 [Repealed by amendment, 2024 c 123 art 17 s 23 ]
 
-### Subd. 5. Participation; consultation; guidelines.
+### Subd. 5.
 
-The North Star staff shall consult with governmental and nongovernmental organizations to establish rules for participation in the North Star service. Government units planning, developing, or providing publicly accessible online services shall provide access through and collaborate with North Star and formally register with the office. The University of Minnesota is requested to establish online connections and collaborate with North Star. Units of the legislature shall make their services available through North Star. Government units may be required to submit standardized directory and general content for core services but are not required to purchase core services from North Star. North Star shall promote broad public access to the sources of online information or services through multiple technologies.
+MS 2022 [Repealed by amendment, 2024 c 123 art 17 s 23 ]
 
 ### Subd. 6. Fees.
 
-The office shall establish fees for technical and transaction services for government units through North Star. Fees must be credited to the North Star account. The office may not charge a fee for viewing or inspecting data made available through North Star or linked facilities, unless specifically authorized by law.
+The office may establish fees for technical and transaction services for government units. The office may not charge a fee for viewing or inspecting data made available through MN.gov or linked facilities, unless specifically authorized by law.
 
-### Subd. 7. North Star account.
+### Subd. 7. Online government information service account.
 
-The North Star account is created in the special revenue fund. The account consists of:
+The online government information service account is created in the special revenue fund. The account consists of:
 
 (1) grants received from nonstate entities;
 
@@ -616,39 +562,39 @@ The North Star account is created in the special revenue fund. The account consi
 
 (4) other money credited to the account by law.
 
-Money in the account is appropriated to the office to be used to continue the development of the North Star project.
+Money in the account is appropriated to the office to be used to continue the development of online government information services.
 
 ### Subd. 8. Secure transaction system.
 
-The office shall plan and develop a secure transaction system to support delivery of government services electronically. A state agency that implements electronic government services for fees, licenses, sales, or other purposes must use the secure transaction system developed in accordance with this section.
+The office shall plan and develop secure transaction systems to support delivery of government services electronically. A state agency that implements electronic government services for fees, licenses, sales, or other purposes may be required to use secure transaction systems developed in accordance with this section.
 
 ### Subd. 9. Aggregation of service demand.
 
-The office shall identify opportunities to aggregate demand for technical services required by government units for online activities and may contract with governmental or nongovernmental entities to provide services. These contracts are not subject to the requirements of chapters 16B and 16C, except sections 16C.04 , 16C.08 , and 16C.09 .
+The office may identify opportunities to aggregate demand for technical services required by government units for online activities and may contract with governmental or nongovernmental entities to provide services. These contracts are not subject to the requirements of chapters 16B and 16C, except sections 16C.04 , 16C.08 , and 16C.09 .
 
 ### Subd. 10. Outreach.
 
-The office may promote the availability of government online information and services through public outreach and education. Public network expansion in communities through libraries, schools, colleges, local government, and other community access points must include access to North Star. North Star may make materials available to those public sites to promote awareness of the service.
+The office may promote the availability of government online information and services through public outreach and education.
 
-### Subd. 11. Advanced development collaboration.
+### Subd. 11.
 
-The office shall identify information technology services with broad public impact and advanced development requirements. Those services shall assist in the development of and utilization of core services to the greatest extent possible where appropriate, cost-effective, and technically feasible. This includes, but is not limited to, higher education, statewide online library, economic and community development, and K-12 educational technology services. North Star shall participate in electronic commerce research and development initiatives with the University of Minnesota and other partners. The statewide online library service shall consult, collaborate, and work with North Star to ensure development of proposals for advanced government information locator and electronic depository and archive systems.
+MS 2022 [Repealed by amendment, 2024 c 123 art 17 s 23 ]
 
 ### Subd. 12. Private entity services; fee authority.
 
-(a) The department may enter into a contract with a private entity to manage, maintain, support, and expand North Star and online government information services to citizens and businesses.
+(a) The department may enter into a contract with a private entity to manage, maintain, support, and expand online government information services to citizens and businesses.
 
 (b) A contract established under paragraph (a) may provide for compensation of the private entity through a fee established under paragraph (c).
 
-(c) The department, subject to the approval of the agency or department responsible for the data or services involved in the transaction, may charge and may authorize a private entity that enters into a contract under paragraph (a) to charge a convenience fee for users of North Star and online government information services up to a total of $2 per transaction, provided that no fee shall be charged for viewing or inspecting data. A fee established under this paragraph is in addition to any fees or surcharges authorized under other law.
+(c) The department, subject to the approval of the agency or department responsible for the data or services involved in the transaction, may charge and may authorize a private entity that enters into a contract under paragraph (a) to charge a convenience fee for users of online government information services up to a total of $2 per transaction, provided that no fee shall be charged for viewing or inspecting data. A fee established under this paragraph is in addition to any fees or surcharges authorized under other law.
 
-(d) Receipts from the convenience fee shall be deposited in the North Star account established in subdivision 7. Notwithstanding section 16A.1285, subdivision 2 , receipts credited to the account are appropriated to the department for payment to the contracted private entity under paragraph (a). In lieu of depositing the receipts in the North Star account, the department can directly transfer the receipts to the private entity or allow the private entity to retain the receipts pursuant to a contract established under this subdivision.
+(d) Receipts from the convenience fee shall be deposited in the online government information service account established in subdivision 7. Notwithstanding section 16A.1285, subdivision 2 , receipts credited to the account are appropriated to the department for payment to the contracted private entity under paragraph (a). In lieu of depositing the receipts in the online government information service account, the department can directly transfer the receipts to the private entity or allow the private entity to retain the receipts pursuant to a contract established under this subdivision.
 
-(e) The department shall report to the chairs and ranking minority members of the house of representatives and senate committees with jurisdiction over state government finance by January 15 of each odd-numbered year regarding the convenience fee receipts and the status of North Star projects and online government information services developed and supported by convenience fee receipts.
+(e) Information regarding any convenience fee receipts collected under paragraph (d) must be reported to the chairs and ranking minority members of the house of representatives and senate committees with jurisdiction over state government finance by January 15 of each odd-numbered year.
 
 ### History:
 
-1997 c 202 art 2 s 63 ; art 3 s 13; 1998 c 366 s 46 ; 1998 c 386 art 2 s 15 ; 1999 c 250 art 1 s 114 ; 1Sp2003 c 1 art 2 s 59 ; 2005 c 156 art 5 s 17 ,23; 2009 c 131 s 13 ; 2013 c 142 art 3 s 24 ; 2021 c 31 art 2 s 13
+1997 c 202 art 2 s 63 ; art 3 s 13; 1998 c 366 s 46 ; 1998 c 386 art 2 s 15 ; 1999 c 250 art 1 s 114 ; 1Sp2003 c 1 art 2 s 59 ; 2005 c 156 art 5 s 17 ,23; 2009 c 131 s 13 ; 2013 c 142 art 3 s 24 ; 2021 c 31 art 2 s 13 ; 2024 c 123 art 17 s 23
 
 16E.071 MS 2020 [Repealed, 2021 c 31 art 2 s 17 ]
 
@@ -818,17 +764,7 @@ The chief information officer may, within available funding, join with the feder
 
 1997 c 202 art 3 s 5 ; 2005 c 156 art 5 s 23
 
-## 16E.20 ELECTRONIC CONDUCT OF STATE BUSINESS.
-
-The chief information officer shall develop and implement a system under which:
-
-(1) state business can be conducted and permits or licenses obtained through electronic communication with the appropriate state agencies; and
-
-(2) applications for grants can be made electronically to state agencies when feasible.
-
-### History:
-
-1994 c 559 s 2 ; 1997 c 202 art 3 s 6 ; 2000 c 332 s 2 ; 2005 c 156 art 5 s 23
+16E.20 MS 2022 [Repealed, 2024 c 123 art 17 s 31 ]
 
 ## 16E.21 INFORMATION AND TELECOMMUNICATIONS ACCOUNT.
 
@@ -961,3 +897,85 @@ The department may set criteria for program priorities and standards of review.
 ### History:
 
 2023 c 62 art 6 s 16
+
+## 16E.36 CYBERSECURITY INCIDENTS.
+
+### Subdivision 1. Definitions.
+
+(a) For purposes of this section, the following terms have the meanings given.
+
+(b) "Bureau" means the Bureau of Criminal Apprehension.
+
+(c) "Cybersecurity incident" means an action taken through the use of an information system or network that results in an actual or potentially adverse effect on an information system, network, or the information residing therein.
+
+(d) "Cyber threat indicator" means information that is necessary to describe or identify:
+
+(1) malicious reconnaissance, including but not limited to anomalous patterns of communication that appear to be transmitted for the purpose of gathering technical information related to a cybersecurity threat or vulnerability;
+
+(2) a method of defeating a security control or exploitation of a security vulnerability;
+
+(3) a security vulnerability, including but not limited to anomalous activity that appears to indicate the existence of a security vulnerability;
+
+(4) a method of causing a user with legitimate access to an information system or information that is stored on, processed by, or transiting an information system to unwittingly enable the defeat of a security control or exploitation of a security vulnerability;
+
+(5) malicious cyber command and control;
+
+(6) the actual or potential harm caused by an incident, including but not limited to a description of the data exfiltrated as a result of a particular cyber threat; and
+
+(7) any other attribute of a cyber threat, if disclosure of such attribute is not otherwise prohibited by law.
+
+(e) "Defensive measure" means an action, device, procedure, signature, technique, or other measure applied to an information system or information that is stored on, processed by, or transiting an information system that detects, prevents, or mitigates a known or suspected cyber threat or security vulnerability, but does not include a measure that destroys, renders unusable, provides unauthorized access to, or substantially harms an information system or information stored on, processed by, or transiting an information system not owned by the entity operating the measure, or another entity that is authorized to provide consent and has provided consent to that private entity for operation of the measure.
+
+(f) "Government contractor" means an individual or entity that performs work for or on behalf of a public agency on a contract basis with access to or hosting of the public agency's network, systems, applications, or information.
+
+(g) "Information resource" means information and related resources, such as personnel, equipment, funds, and information technology.
+
+(h) "Information system" means a discrete set of information resources organized for collecting, processing, maintaining, using, sharing, disseminating, or disposing of information.
+
+(i) "Information technology" means any equipment or interconnected system or subsystem of equipment that is used in automatic acquisition, storage, manipulation, management, movement, control, display, switching, interchange, transmission, or reception of data or information used by a public agency or a government contractor under contract with a public agency which requires the use of the equipment or requires the use, to a significant extent, of the equipment in the performance of a service or the furnishing of a product. The term information technology also has the meaning given to information and telecommunications technology systems and services in section 16E.03, subdivision 1 , paragraph (b).
+
+(j) "Private entity" means any individual, corporation, company, partnership, firm, association, or other entity, but does not include a public agency, or a foreign government, or any component thereof.
+
+(k) "Public agency" means any public agency of the state or any political subdivision; school districts; charter schools; intermediate districts; cooperative units under section 123A.24, subdivision 2 ; and public postsecondary education institutions.
+
+(l) "Superintendent" means the superintendent of the Bureau of Criminal Apprehension.
+
+### Subd. 2. Report on cybersecurity incidents.
+
+(a) Beginning December 1, 2024, the head of or the decision-making body for a public agency must report a cybersecurity incident that impacts the public agency to the commissioner. A government contractor or vendor that provides goods or services to a public agency must report a cybersecurity incident to the public agency if the incident impacts the public agency.
+
+(b) The report must be made within 72 hours of when the public agency or government contractor reasonably identifies or believes that a cybersecurity incident has occurred.
+
+(c) The commissioner must coordinate with the superintendent to promptly share reported cybersecurity incidents.
+
+(d) By September 30, 2024, the commissioner, in coordination with the superintendent, must establish a cyber incident reporting system having capabilities to facilitate submission of timely, secure, and confidential cybersecurity incident notifications from public agencies, government contractors, and private entities to the office.
+
+(e) By September 30, 2024, the commissioner must develop, in coordination with the superintendent, and prominently post instructions for submitting cybersecurity incident reports on the department and bureau websites. The instructions must include, at a minimum, the types of cybersecurity incidents to be reported and a list of other information to be included in a report made through the cyber incident reporting system.
+
+(f) The cyber incident reporting system must permit the commissioner, in coordination with the superintendent, to:
+
+(1) securely accept a cybersecurity incident notification from any individual or private entity, regardless of whether the entity is a public agency or government contractor;
+
+(2) track and identify trends in cybersecurity incidents reported through the cyber incident reporting system; and
+
+(3) produce reports on the types of incidents, cyber threat, indicators, defensive measures, and entities reported through the cyber incident reporting system.
+
+(g) Any cybersecurity incident report submitted to the commissioner is security information pursuant to section 13.37 , is not discoverable in a civil or criminal action absent a court order or a search warrant, and is not subject to subpoena.
+
+(h) Notwithstanding the provisions of paragraph (g), the commissioner may anonymize and share cyber threat indicators and relevant defensive measures to help prevent attacks and share cybersecurity incident notifications with potentially impacted parties through cybersecurity threat bulletins or relevant law enforcement authorities.
+
+(i) Information submitted to the commissioner through the cyber incident reporting system is subject to privacy and protection procedures developed and implemented by the office, which shall be based on the comparable privacy protection procedures developed for information received and shared pursuant to the federal Cybersecurity Information Sharing Act of 2015, United States Code, title 6, section 1501, et seq.
+
+### Subd. 3. Annual report to the governor and legislature.
+
+Beginning January 31, 2026, and annually thereafter, the commissioner, in coordination with the superintendent, must submit a report on its cyber security incident report collection and resolution activities to the governor and to the legislative commission on cybersecurity. The report must include, at a minimum:
+
+(1) information on the number of notifications received and a description of the cybersecurity incident types during the one-year period preceding the publication of the report;
+
+(2) the categories of reporting entities that submitted cybersecurity reports; and
+
+(3) any other information required in the submission of a cybersecurity incident report, noting any changes from the report published in the previous year.
+
+### History:
+
+2024 c 123 art 17 s 24
