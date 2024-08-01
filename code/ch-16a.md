@@ -190,6 +190,10 @@ DEPOSITS; TRANSFERS; CARRYFORWARDS
 
 16A.285 | ALLOWED APPROPRIATION TRANSFERS.
 
+16A.286 | TRANSFER; DISASTER ASSISTANCE CONTINGENCY ACCOUNT.
+
+16A.287 | TRANSFER; HOUSING SUPPORT.
+
 16A.30 | [Repealed, 2005 c 156 art 2 s 52 ]
 
 16A.35 | [Repealed, 1993 c 192 s 110 ]
@@ -348,7 +352,7 @@ STATE BOND FINANCED PROPERTY
 
 16A.726 | SPORTS FACILITIES TRANSFERS; APPROPRIATIONS.
 
-16A.727 | BACKUP REVENUES; FOOTBALL STADIUM FUNDING.
+16A.727 | MS 2022 [Repealed, 2024 c 85 s 115 ]
 
 16A.73 | [Repealed, 1984 c 654 art 2 s 155 ]
 
@@ -656,9 +660,15 @@ The commissioner may make rules on the powers, duties, and responsibilities give
 
 (b) In addition to the duties in paragraph (a), the commissioner has the powers and duties given to the commissioner in chapter 43A.
 
-### Subd. 1a. Additional duties.
+### Subd. 1a. Program evaluation and organizational development services.
 
 The commissioner may assist state agencies by providing analytical, statistical, program evaluation using experimental or quasi-experimental design, and organizational development services to state agencies in order to assist the agency to achieve the agency's mission and to operate efficiently and effectively. For purposes of this section, "experimental design" means a method of evaluating the impact of a service that uses random assignment to assign participants into groups that respectively receive the studied service and those that receive service as usual, so that any difference in outcomes found at the end of the evaluation can be attributed to the studied service; and "quasi-experimental design" means a method of evaluating the impact of a service that uses strategies other than random assignment to establish statistically similar groups that respectively receive the service and those that receive service as usual, so that any difference in outcomes found at the end of the evaluation can be attributed to the studied service.
+
+### Subd. 1b. Consultation to develop performance measures for grants.
+
+(a) The commissioner must, in consultation with the commissioners of health, human services, and children, youth, and families, develop an ongoing consultation schedule to create, review, and revise, as necessary, performance measures, data collection, and program evaluation plans for all state-funded grants administered by the commissioners of health, human services, and children, youth, and families that distribute at least $1,000,000 annually.
+
+(b) Following the development of the ongoing consultation schedule under paragraph (a), the commissioner and the commissioner of the administering agency must conduct a grant program consultation in accordance with the ongoing consultation schedule. Each grant program consultation must include a review of performance measures, data collection, program evaluation plans, and reporting for each grant program. Following each consultation, the commissioner and the commissioner of the administering agency may revise evaluation metrics of a grant program. The commissioner may provide continuing support to the grant program in accordance with subdivision 1a.
 
 ### Subd. 2. Accounting system required.
 
@@ -700,7 +710,7 @@ The commissioner may apply for and receive grants from any source for the purpos
 
 ### History:
 
-( 80-2 ) 1939 c 431 art 3 s 1 ; 1955 c 863 s 15 ; 1973 c 492 s 3 ; 1976 c 231 s 3 ; 1979 c 314 s 1 ; 1984 c 628 art 2 s 1 ; 1Sp1985 c 13 s 95 ; 1989 c 351 s 14 ; 1993 c 192 s 47 ; 1995 c 248 art 11 s 1 ; 1996 c 457 s 2 ; 1998 c 366 s 20 ; 2000 c 461 art 1 s 2 ; 2006 c 271 art 3 s 47 ; 2008 c 204 s 4 ; 2008 c 349 art 10 s 1 ; 2009 c 101 art 2 s 41 ,42; 1Sp2019 c 9 art 2 s 6 ; 2023 c 62 art 2 s 50
+( 80-2 ) 1939 c 431 art 3 s 1 ; 1955 c 863 s 15 ; 1973 c 492 s 3 ; 1976 c 231 s 3 ; 1979 c 314 s 1 ; 1984 c 628 art 2 s 1 ; 1Sp1985 c 13 s 95 ; 1989 c 351 s 14 ; 1993 c 192 s 47 ; 1995 c 248 art 11 s 1 ; 1996 c 457 s 2 ; 1998 c 366 s 20 ; 2000 c 461 art 1 s 2 ; 2006 c 271 art 3 s 47 ; 2008 c 204 s 4 ; 2008 c 349 art 10 s 1 ; 2009 c 101 art 2 s 41 ,42; 1Sp2019 c 9 art 2 s 6 ; 2023 c 62 art 2 s 50 ; 2024 c 127 art 66 s 1 ,2
 
 ## 16A.056 WEBSITE WITH SEARCHABLE DATABASE ON STATE EXPENDITURES.
 
@@ -1106,6 +1116,10 @@ The commissioner shall report to the legislature within 14 days of a forecast un
 
 By October 15 of each odd-numbered year, the commissioner shall prepare a detailed fund balance analysis of the general fund for the previous biennium. The analysis shall include a comparison to the most recent publicly available fund balance analysis of the general fund. The commissioner shall provide this analysis to the chairs and ranking minority members of the house of representatives Ways and Means Committee and the senate Finance Committee, and shall post the analysis on the agency's website.
 
+### Subd. 1j. Federal reimbursement for administrative costs.
+
+In preparing the forecast of state revenues and expenditures under subdivision 1, the commissioner must include estimates of the amount of federal reimbursement for administrative costs for the Department of Human Services and the Department of Children, Youth, and Families in the forecast as an expenditure reduction. The amount included under this subdivision must conform with generally accepted accounting principles.
+
 ### Subd. 2. Local revenue.
 
 In February and November of each year, the commissioner of revenue shall prepare and deliver to the governor and the legislature forecasts of revenue to be received by school districts as a group, counties as a group, and the group of cities and towns that have a population of more than 2,500. The forecasts must assume the continuation of current laws, projections of valuation changes in real property, and reasonable estimates of projected growth in the national and state economies and affected populations. Revenue must be estimated for property taxes, state and federal aids, local sales taxes, if any, and a single projection for all other revenue for each group of affected local governmental units.
@@ -1120,7 +1134,7 @@ In February and November of each year, the commissioner of revenue shall prepare
 
 ### History:
 
-1994 c 587 art 7 s 2 ; 1997 c 202 art 2 s 13 ; 1998 c 366 s 22 ; 1999 c 250 art 1 s 46 ; 2000 c 488 art 12 s 9 ; 2002 c 220 art 13 s 1 ,2; 2005 c 156 art 2 s 13 ; 2007 c 148 art 2 s 12 ; 2008 c 154 art 16 s 5 ; 2009 c 101 art 2 s 109 ; 2016 c 189 art 13 s 18 ; 2023 c 10 s 1 ,2; 2023 c 62 art 2 s 52 -54
+1994 c 587 art 7 s 2 ; 1997 c 202 art 2 s 13 ; 1998 c 366 s 22 ; 1999 c 250 art 1 s 46 ; 2000 c 488 art 12 s 9 ; 2002 c 220 art 13 s 1 ,2; 2005 c 156 art 2 s 13 ; 2007 c 148 art 2 s 12 ; 2008 c 154 art 16 s 5 ; 2009 c 101 art 2 s 109 ; 2016 c 189 art 13 s 18 ; 2023 c 10 s 1 ,2; 2023 c 62 art 2 s 52 -54; 2024 c 115 art 20 s 1
 
 ## 16A.105 DEBT CAPACITY FORECAST.
 
@@ -1338,7 +1352,7 @@ Each state agency contract must require the prime contractor to pay any subcontr
 
 (b) The commissioner of management and budget shall credit the revenue from the forest trust fund lands to the forest suspense account. The account must specify the trust funds interested in the lands and the respective receipts of the lands.
 
-(c) After a fiscal year, the commissioner of management and budget shall certify the costs incurred for forestry during that year under appropriations for the improvement, administration, and management of state forest trust fund lands and construction and improvement of forest roads to enhance the forest value of the lands. The certificate must specify the trust funds interested in the lands. After presentation to the Legislative Permanent School Fund Commission, the commissioner of natural resources shall supply the commissioner of management and budget with the information needed for the certificate. The certificate shall include an analysis that compares costs certified under this section with costs incurred on other public and private lands with similar land assets.
+(c) After a fiscal year, the commissioner of management and budget shall certify the costs incurred for forestry during that year under appropriations for the improvement, administration, and management of state forest trust fund lands and construction and improvement of forest roads to enhance the forest value of the lands. The certificate must specify the trust funds interested in the lands. After presentation to the Legislative Permanent School Fund Commission or by June 30 each year, whichever is sooner, the commissioner of natural resources shall supply the commissioner of management and budget with the information needed for the certificate. The certificate shall include an analysis that compares costs certified under this section with costs incurred on other public and private lands with similar land assets.
 
 (d) After a fiscal year, the commissioner shall distribute the receipts credited to the suspense account during that fiscal year as follows:
 
@@ -1382,7 +1396,7 @@ The appropriation shall be spent according to law and remains available until sp
 
 ### History:
 
-( 53-18s ) 1939 c 431 art 2 s 20 ; 1953 c 741 s 60 ; 1955 c 714 s 1 ,2; 1957 c 140 s 1 ; 1957 c 852 s 1 -4; 1959 c 344 s 1 -4; 1959 c 667 s 1 ,2; 1961 c 571 s 1 ; 1965 c 901 s 57 subd 6; 1967 c 314 s 1 ; 1967 c 905 s 9 ; 1969 c 399 s 1 ; 1969 c 567 s 3 ; 1969 c 1129 art 3 s 1 ; 1971 c 24 s 2 ; 1973 c 254 s 3 ; 1973 c 492 s 14 ; 1973 c 507 s 45 ; 1974 c 10 s 1 ; 1974 c 224 s 1 ; 1976 c 239 s 10 ; 1982 c 511 s 31 ; 1983 c 301 s 88 ; 1984 c 628 art 2 s 1 ,4; art 6 s 1; 1984 c 654 art 2 s 55 ,56; 1989 c 335 art 4 s 7 ; 1994 c 465 art 3 s 4 ; 1995 c 220 s 26 ; 2003 c 112 art 2 s 50 ; 1Sp2005 c 1 art 2 s 12 ; 2009 c 101 art 2 s 109 ; 2012 c 249 s 3 ; 2012 c 298 s 7 ; 2014 c 312 art 13 s 2
+( 53-18s ) 1939 c 431 art 2 s 20 ; 1953 c 741 s 60 ; 1955 c 714 s 1 ,2; 1957 c 140 s 1 ; 1957 c 852 s 1 -4; 1959 c 344 s 1 -4; 1959 c 667 s 1 ,2; 1961 c 571 s 1 ; 1965 c 901 s 57 subd 6; 1967 c 314 s 1 ; 1967 c 905 s 9 ; 1969 c 399 s 1 ; 1969 c 567 s 3 ; 1969 c 1129 art 3 s 1 ; 1971 c 24 s 2 ; 1973 c 254 s 3 ; 1973 c 492 s 14 ; 1973 c 507 s 45 ; 1974 c 10 s 1 ; 1974 c 224 s 1 ; 1976 c 239 s 10 ; 1982 c 511 s 31 ; 1983 c 301 s 88 ; 1984 c 628 art 2 s 1 ,4; art 6 s 1; 1984 c 654 art 2 s 55 ,56; 1989 c 335 art 4 s 7 ; 1994 c 465 art 3 s 4 ; 1995 c 220 s 26 ; 2003 c 112 art 2 s 50 ; 1Sp2005 c 1 art 2 s 12 ; 2009 c 101 art 2 s 109 ; 2012 c 249 s 3 ; 2012 c 298 s 7 ; 2014 c 312 art 13 s 2 ; 2024 c 116 art 3 s 3
 
 ## STATE AGENCIES
 
@@ -1391,8 +1405,6 @@ The appropriation shall be spent according to law and remains available until sp
 ### Subdivision 1. Set rates.
 
 The commissioner shall approve the rates an agency must pay to a revolving fund for services. Funds subject to this subdivision include, but are not limited to, the revolving funds established in sections 14.46 ; 14.53 ; 16B.2975 , subdivision 4; 16B.48 ; 16B.54 ; 16B.58 ; 16B.85 ; 16E.14 ; 43A.55 ; and 176.591 ; the fund established in section 43A.30 ; and the account established in section 16A.1286 .
-
-[See Note.]
 
 ### Subd. 2. Immediate needs.
 
@@ -1405,8 +1417,6 @@ The commissioner shall make schedules for repayment to the general fund of the t
 ### History:
 
 1976 c 231 s 5 ; 1977 c 410 s 5 ; 1979 c 333 s 72 ; 1980 c 614 s 55 ; 1984 c 628 art 2 s 1 ; 1987 c 275 s 3 ; 1999 c 250 art 1 s 48 ; 2000 c 488 art 12 s 11 ; 2003 c 112 art 2 s 50 ; 2009 c 101 art 2 s 45 ,109; 2010 c 382 s 6 ; 2014 c 196 art 2 s 15 ; art 3 s 1; 2015 c 21 art 1 s 5 ; 2023 c 62 art 2 s 55
-
-NOTE: The amendment to subdivision 1 by Laws 2023, chapter 62, article 2, section 55, is effective July 1, 2024. Laws 2023, chapter 62, article 2, section 55, the effective date.
 
 ## 16A.127 INDIRECT COSTS.
 
@@ -2260,6 +2270,30 @@ The commissioner shall report the transfers to the chairs of the senate finance 
 
 1993 c 192 s 66 ; 1995 c 226 art 1 s 18
 
+## 16A.286 TRANSFER; DISASTER ASSISTANCE CONTINGENCY ACCOUNT.
+
+(a) If the balance in the disaster assistance contingency account under section 12.221 at the end of a biennium is less than $50,000,000, the commissioner of management and budget must make transfers according to this section.
+
+(b) If the final general fund closing balance for a biennium exceeds the closing balance projected for that biennium at the end of the previous regular legislative session by at least $50,000,000, the commissioner of management and budget must transfer the difference between $50,000,000 and the balance in the disaster assistance contingency account at the end of the biennium from the general fund to the disaster assistance contingency account.
+
+(c) If the final general fund closing balance for a biennium exceeds the closing balance projected for that biennium at the end of the previous legislative session by less than $50,000,000, the commissioner of management and budget must transfer the difference between $50,000,000 and the balance in the disaster assistance contingency account at the end of the biennium from the general fund to the disaster assistance contingency account. The amount transferred under this paragraph shall not exceed the difference between the final closing balance for the previous biennium and the closing balance projected for the general fund at the end of the previous regular legislative session.
+
+(d) For the purposes of this section, the term "regular legislative session" includes a special legislative session to enact the biennial budget.
+
+(e) If a transfer is required under this section, the transfer must be completed before October 15 following the end of the previous biennium.
+
+### History:
+
+2024 c 123 art 1 s 8
+
+## 16A.287 TRANSFER; HOUSING SUPPORT.
+
+In fiscal year 2025 and each year thereafter, the commissioner of management and budget must transfer $450,000 from the general fund to the housing support account, under section 462A.43 .
+
+### History:
+
+2024 c 127 art 70 s 1
+
 16A.30 [Repealed, 2005 c 156 art 2 s 52 ]
 
 16A.35 [Repealed, 1993 c 192 s 110 ]
@@ -2902,7 +2936,7 @@ This section applies to all state bonds issued after January 1, 1985, notwithsta
 
 ### Subdivision 1. Reports.
 
-(a) The commissioner of management and budget shall report to the chairs of the senate Committee on Finance and the house of representatives Committees on Ways and Means and Capital Investment by January 1 of each year on the following:
+(a) The commissioner of management and budget shall report to the chairs of the senate Committee on Finance and the house of representatives Committees on Ways and Means and Capital Investment by February 1 of each year on the following:
 
 (1) all laws authorizing the issuance of state bonds, bonds supported by a state appropriation, or appropriating general fund money for state or local government capital investment projects enacted more than four years before January 1 of that year; the projects authorized to be acquired and constructed for which less than 100 percent of the authorized total cost has been expended, encumbered, or otherwise obligated; the cost of contracts to be let in accordance with existing plans and specifications shall be considered expended for this report; and the amount of general fund money appropriated but not spent or otherwise obligated, and the amount of bonds not issued and bond proceeds held but not previously expended, encumbered, or otherwise obligated for these projects; and
 
@@ -2930,7 +2964,7 @@ All canceled general fund appropriations for capital improvement projects under 
 
 ### History:
 
-1Sp1995 c 2 art 1 s 16 ; 1997 c 202 art 2 s 20 ,21; 2000 c 492 art 1 s 29 ; 2003 c 112 art 1 s 13 ; 1Sp2003 c 1 art 2 s 38 ; 2009 c 101 art 2 s 109 ; 1Sp2011 c 12 s 27 ; 2014 c 294 art 2 s 2 ,3; 2018 c 214 art 2 s 3
+1Sp1995 c 2 art 1 s 16 ; 1997 c 202 art 2 s 20 ,21; 2000 c 492 art 1 s 29 ; 2003 c 112 art 1 s 13 ; 1Sp2003 c 1 art 2 s 38 ; 2009 c 101 art 2 s 109 ; 1Sp2011 c 12 s 27 ; 2014 c 294 art 2 s 2 ,3; 2018 c 214 art 2 s 3 ; 2024 c 88 art 4 s 1
 
 ## 16A.643 ASSESSMENTS IF AGENCY MUST PAY DEBT SERVICE.
 
@@ -3594,13 +3628,9 @@ The reimbursements collected under subdivision 1 are appropriated for payment of
 
 A health care access fund is created in the state treasury. The fund is a direct appropriated special revenue fund. The commissioner shall deposit to the credit of the fund money made available to the fund. Notwithstanding section 11A.20 , after June 30, 1997, all investment income and all investment losses attributable to the investment of the health care access fund not currently needed shall be credited to the health care access fund.
 
-### Subd. 2. Transfers.
+### Subd. 2.
 
-(a) Notwithstanding section 295.581 , to the extent available resources in the health care access fund exceed expenditures in that fund, effective for the biennium beginning July 1, 2007, the commissioner of management and budget shall transfer the excess funds from the health care access fund to the general fund on June 30 of each year, provided that the amount transferred in fiscal year 2016 shall not exceed $48,000,000, the amount in fiscal year 2017 shall not exceed $122,000,000, the amount in fiscal year 2024 shall not exceed $70,215,000, and the amount in any fiscal biennium thereafter shall not exceed $244,000,000. The purpose of this transfer is to meet the rate increase required under section 256B.04, subdivision 25 .
-
-(b) For fiscal years 2006 to 2011, MinnesotaCare shall be a forecasted program, and, if necessary, the commissioner shall reduce these transfers from the health care access fund to the general fund to meet annual MinnesotaCare expenditures or, if necessary, transfer sufficient funds from the general fund to the health care access fund to meet annual MinnesotaCare expenditures.
-
-[See Note.]
+MS 2022 [Repealed, 1Sp2021 c 7 art 1 s 40 ]
 
 ### Subd. 3. MinnesotaCare federal receipts.
 
@@ -3614,8 +3644,6 @@ The commissioner of human services may expend money appropriated from the health
 
 1992 c 549 art 9 s 1 ; 1995 c 234 art 9 s 1 ; 1Sp2005 c 4 art 8 s 1 ; 2007 c 147 art 4 s 1 ; art 5 s 1; art 19 s 11,12; 2009 c 101 art 2 s 109 ; 2013 c 108 art 1 s 1 ; art 12 s 1; 2014 c 312 art 24 s 1 ; 2015 c 71 art 8 s 1 ; 2016 c 189 art 19 s 1 ; 1Sp2019 c 9 art 7 s 2 ; 2022 c 44 s 1
 
-NOTE: Subdivision 2 is repealed by Laws 2021, First Special Session chapter 7, article 1, section 40, effective July 1, 2024. Laws 2021, First Special Session chapter 7, article 1, section 40, as amended by Laws 2022, chapter 44, section 6.
-
 16A.725 [Repealed, 2013 c 143 art 5 s 28 ]
 
 ## 16A.726 SPORTS FACILITIES TRANSFERS; APPROPRIATIONS.
@@ -3628,25 +3656,7 @@ NOTE: Subdivision 2 is repealed by Laws 2021, First Special Session chapter 7, a
 
 2012 c 299 art 1 s 5 ; 2023 c 64 art 13 s 1
 
-## 16A.727 BACKUP REVENUES; FOOTBALL STADIUM FUNDING.
-
-(a) If the commissioner of management and budget determines that the amount of revenues under section 297E.021, subdivision 2 , for the next fiscal year, plus $20,000,000, will be less than the amounts specified in section 297E.021, subdivision 3 , clause (1), items (i) to (iii), for that fiscal year, the commissioner may implement the revenue options authorized in Laws 2012, chapter 299, article 6; provided that this section does not constitute a pledge of tax revenues as security for the payment of principal and interest on appropriation bonds issued under section 16A.965 . If the commissioner determines to exercise the authority under this section for a fiscal year, the commissioner must implement the revenue options, as necessary, in the following order:
-
-(1) a sports-themed lottery game under section 349A.20 ; and
-
-(2) a tax on suites as provided under section 473J.14 .
-
-(b) Revenue raised under the authority granted by this section must be deposited in the general fund.
-
-(c) If the commissioner determines to implement one or more of the revenue options authorized by this section, each subsequent year the commissioner must determine if the revenue is needed and will be imposed and collected for the next fiscal year. If the commissioner determines that one or more revenue options implemented for a fiscal year are not needed for a subsequent fiscal year, the commissioner must terminate them in the reverse order they were required to be implemented by paragraph (a) with the last option implemented terminated first and so forth.
-
-(d) Before implementing a revenue source authorized under this section, the commissioner must report the intent to do so to the Legislative Commission on Planning and Fiscal Policy. The commissioner must inform the commission of determinations to continue or discontinue each revenue source for a subsequent fiscal year.
-
-(e) The provisions of this section no longer apply after the Minnesota Sports Facilities Authority certifies to the commissioner that it has determined that the revenues of the general fund under section 297A.994 , the increased revenues under chapter 297E, and other available resources of the authority provide adequate financial security for the state and the authority.
-
-### History:
-
-2012 c 299 art 6 s 1 ; 2013 c 125 art 1 s 10 ; 2013 c 143 art 13 s 1 ; 2015 c 21 art 1 s 109
+16A.727 MS 2022 [Repealed, 2024 c 85 s 115 ]
 
 16A.73 [Repealed, 1984 c 654 art 2 s 155 ]
 
@@ -4406,7 +4416,7 @@ The commissioner may sell and issue debt under section 16A.99 , but the net proc
 
 ### Subd. 4. Refunding bonds.
 
-The commissioner from time to time may issue appropriation bonds for the purpose of refunding any appropriation bonds or tobacco securitization bonds authorized under section 16A.98 then outstanding, including the payment of any redemption premiums on the bonds, any interest accrued or to accrue to the redemption date, and costs related to the issuance and sale of the refunding bonds. The proceeds of any refunding bonds may, in the discretion of the commissioner, be applied to the purchase or payment at maturity of the appropriation bonds to be refunded, to the redemption of the outstanding bonds on any redemption date, or to pay interest on the refunding bonds and may, pending application, be placed in escrow to be applied to the purchase, payment, retirement, or redemption. Any escrowed proceeds, pending such use, may be invested and reinvested in obligations that are authorized investments under section 11A.24 . The income earned or realized on the investment may also be applied to the payment of the bonds to be refunded or interest or premiums on the refunded bonds, or to pay interest on the refunding bonds. After the terms of the escrow have been fully satisfied, any balance of the proceeds and any investment income may be returned to the general fund or, if applicable, the appropriation bond proceeds account for use in any lawful manner. All refunding bonds issued under this subdivision must be prepared, executed, delivered, and secured by appropriations in the same manner as the bonds to be refunded.
+The commissioner from time to time may issue appropriation bonds for the purpose of refunding any appropriation bonds then outstanding, including the payment of any redemption premiums on the bonds, any interest accrued or to accrue to the redemption date, and costs related to the issuance and sale of the refunding bonds. The proceeds of any refunding bonds may, in the discretion of the commissioner, be applied to the purchase or payment at maturity of the appropriation bonds to be refunded, to the redemption of the outstanding bonds on any redemption date, or to pay interest on the refunding bonds and may, pending application, be placed in escrow to be applied to the purchase, payment, retirement, or redemption. Any escrowed proceeds, pending such use, may be invested and reinvested in obligations that are authorized investments under section 11A.24 . The income earned or realized on the investment may also be applied to the payment of the bonds to be refunded or interest or premiums on the refunded bonds, or to pay interest on the refunding bonds. After the terms of the escrow have been fully satisfied, any balance of the proceeds and any investment income may be returned to the general fund or, if applicable, the appropriation bond proceeds account for use in any lawful manner. All refunding bonds issued under this subdivision must be prepared, executed, delivered, and secured by appropriations in the same manner as the bonds to be refunded.
 
 ### Subd. 5. Appropriation bonds as legal investments.
 
@@ -4462,4 +4472,4 @@ The amount needed to pay principal and interest on appropriation bonds issued un
 
 ### History:
 
-1Sp2011 c 7 art 11 s 4
+1Sp2011 c 7 art 11 s 4 ; 2024 c 85 s 7
