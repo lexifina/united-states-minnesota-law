@@ -66,7 +66,7 @@ The definitions in this section apply to this chapter.
 
 ### Subd. 6. Local government.
 
-"Local government" has the meaning given in section 12.03, subdivision 5d .
+"Local government" has the meaning given in section 12.03, subdivision 5f.
 
 ### Subd. 7. Nonfederal share.
 
@@ -74,7 +74,7 @@ The definitions in this section apply to this chapter.
 
 ### History:
 
-2008 c 247 s 2 ; 2014 c 312 art 7 s 5 -7
+2008 c 247 s 2 ; 2014 c 312 art 7 s 5 -7; 2024 c 85 s 1
 
 ## 12A.03 STATE ASSISTANCE.
 
