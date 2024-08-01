@@ -468,7 +468,7 @@ The authority may establish, develop criteria, and implement a beginning farmer 
 
 ### Subd. 2. State participation.
 
-The state may participate in a new real estate loan with an eligible lender to a beginning farmer to the extent of 45 percent of the principal amount of the loan or $400,000, whichever is less. The interest rates and repayment terms of the authority's participation interest may be different than the interest rates and repayment terms of the lender's retained portion of the loan.
+The state may participate in a new real estate loan with an eligible lender to a beginning farmer to the extent of 45 percent of the principal amount of the loan or $500,000, whichever is less. The interest rates and repayment terms of the authority's participation interest may be different than the interest rates and repayment terms of the lender's retained portion of the loan.
 
 ### Subd. 3.
 
@@ -484,7 +484,7 @@ The state may participate in a new real estate loan with an eligible lender to a
 
 ### History:
 
-1987 c 396 art 1 s 17 ; 1988 c 688 art 10 s 4 -6; 1989 c 273 s 6 ; 1992 c 381 s 6 ; 1992 c 532 s 1 ; 1993 c 332 s 3 ; 2000 c 477 s 55 ; 2000 c 488 art 3 s 14 ; 2004 c 254 s 16 ; 2009 c 94 art 1 s 84 ; 2015 c 44 s 22
+1987 c 396 art 1 s 17 ; 1988 c 688 art 10 s 4 -6; 1989 c 273 s 6 ; 1992 c 381 s 6 ; 1992 c 532 s 1 ; 1993 c 332 s 3 ; 2000 c 477 s 55 ; 2000 c 488 art 3 s 14 ; 2004 c 254 s 16 ; 2009 c 94 art 1 s 84 ; 2015 c 44 s 22 ; 2024 c 126 art 2 s 56 ; 2024 c 127 art 38 s 56
 
 ## 41B.0391 BEGINNING FARMER PROGRAM; TAX CREDITS.
 
@@ -688,7 +688,7 @@ The authority shall exercise its best efforts to assure that the program provide
 
 ### Subd. 8. State participation.
 
-With respect to loans that are eligible for restructuring under sections 41B.01 to 41B.23 and upon acceptance by the authority, the authority shall enter into a participation agreement or other financial arrangement whereby it shall participate in a restructured loan to the extent of 45 percent of the primary principal or $525,000, whichever is less. The authority's portion of the loan must be protected during the authority's participation by the first mortgage held by the eligible lender to the extent of its participation in the loan.
+With respect to loans that are eligible for restructuring under sections 41B.01 to 41B.23 and upon acceptance by the authority, the authority shall enter into a participation agreement or other financial arrangement whereby it shall participate in a restructured loan to the extent of 45 percent of the primary principal or $625,000, whichever is less. The authority's portion of the loan must be protected during the authority's participation by the first mortgage held by the eligible lender to the extent of its participation in the loan.
 
 ### Subd. 9. Restructured loan agreement.
 
@@ -748,7 +748,7 @@ The authority may impose a reasonable nonrefundable application fee for each app
 
 ### History:
 
-1986 c 398 art 6 s 5 ; 1987 c 396 art 1 s 18 -23,31; 1993 c 342 s 9 ,10; 1994 c 514 s 1 ; 1995 c 220 s 51 ; 2Sp1997 c 2 s 15 ; 2000 c 477 s 56 ; 2000 c 488 art 3 s 15 ; 2004 c 254 s 17 ; 2009 c 94 art 1 s 85 ; 2013 c 114 art 2 s 51 ; 2015 c 44 s 23 ; 1Sp2015 c 4 art 2 s 64
+1986 c 398 art 6 s 5 ; 1987 c 396 art 1 s 18 -23,31; 1993 c 342 s 9 ,10; 1994 c 514 s 1 ; 1995 c 220 s 51 ; 2Sp1997 c 2 s 15 ; 2000 c 477 s 56 ; 2000 c 488 art 3 s 15 ; 2004 c 254 s 17 ; 2009 c 94 art 1 s 85 ; 2013 c 114 art 2 s 51 ; 2015 c 44 s 23 ; 1Sp2015 c 4 art 2 s 64 ; 2024 c 126 art 2 s 57 ; 2024 c 127 art 38 s 57
 
 ## 41B.042 SELLER-SPONSORED PROGRAM.
 
@@ -766,11 +766,11 @@ The authority may not participate in seller-sponsored loans if the buyer or sell
 
 ### Subd. 4. Participation limit; interest.
 
-The authority may participate in new seller-sponsored loans to the extent of 45 percent of the principal amount of the loan or $400,000, whichever is less. The interest rates and repayment terms of the authority's participation interest may be different than the interest rates and repayment terms of the seller's retained portion of the loan.
+The authority may participate in new seller-sponsored loans to the extent of 45 percent of the principal amount of the loan or $500,000, whichever is less. The interest rates and repayment terms of the authority's participation interest may be different than the interest rates and repayment terms of the seller's retained portion of the loan.
 
 ### History:
 
-1989 c 273 s 7 ; 1992 c 532 s 2 ; 1993 c 332 s 4 ; 2000 c 477 s 57 ; 2000 c 488 art 3 s 16 ; 2004 c 254 s 18 ; 2009 c 94 art 1 s 86 ; 2015 c 44 s 24
+1989 c 273 s 7 ; 1992 c 532 s 2 ; 1993 c 332 s 4 ; 2000 c 477 s 57 ; 2000 c 488 art 3 s 16 ; 2004 c 254 s 18 ; 2009 c 94 art 1 s 86 ; 2015 c 44 s 24 ; 2024 c 126 art 2 s 58 ; 2024 c 127 art 38 s 58
 
 ## 41B.043 AGRICULTURAL IMPROVEMENT LOAN PROGRAM.
 
@@ -784,7 +784,7 @@ The authority may establish, adopt rules for, and implement an agricultural impr
 
 ### Subd. 1b. Loan participation.
 
-The authority may participate in an agricultural improvement loan with an eligible lender to a farmer who meets the requirements of section 41B.03, subdivision 1 , clauses (1) and (2), and who is actively engaged in farming. Participation is limited to 45 percent of the principal amount of the loan or $400,000, whichever is less. The interest rates and repayment terms of the authority's participation interest may be different than the interest rates and repayment terms of the lender's retained portion of the loan.
+The authority may participate in an agricultural improvement loan with an eligible lender to a farmer who meets the requirements of section 41B.03, subdivision 1 , clauses (1) and (2), and who is actively engaged in farming. Participation is limited to 45 percent of the principal amount of the loan or $500,000, whichever is less. The interest rates and repayment terms of the authority's participation interest may be different than the interest rates and repayment terms of the lender's retained portion of the loan.
 
 ### Subd. 2. Specifications.
 
@@ -808,7 +808,7 @@ A prospective borrower for an agricultural improvement loan in which the authori
 
 ### History:
 
-1992 c 602 s 9 ; 1993 c 298 s 2 ; 1995 c 220 s 52 -54; 2Sp1997 c 2 s 16 ; 1998 c 383 s 31 ; 2000 c 477 s 58 ; 2000 c 488 art 3 s 17 ; 1Sp2001 c 2 s 69 ,70; 2004 c 254 s 19 ,20; 2007 c 45 art 1 s 49 -51; 2009 c 94 art 1 s 87 ; 2015 c 44 s 25 ; 1Sp2015 c 4 art 2 s 65 ; 2017 c 88 art 2 s 62
+1992 c 602 s 9 ; 1993 c 298 s 2 ; 1995 c 220 s 52 -54; 2Sp1997 c 2 s 16 ; 1998 c 383 s 31 ; 2000 c 477 s 58 ; 2000 c 488 art 3 s 17 ; 1Sp2001 c 2 s 69 ,70; 2004 c 254 s 19 ,20; 2007 c 45 art 1 s 49 -51; 2009 c 94 art 1 s 87 ; 2015 c 44 s 25 ; 1Sp2015 c 4 art 2 s 65 ; 2017 c 88 art 2 s 62 ; 2024 c 126 art 2 s 59 ; 2024 c 127 art 38 s 59
 
 ## 41B.044 ETHANOL DEVELOPMENT PROGRAM.
 
@@ -850,7 +850,7 @@ The authority may establish, adopt rules for, and implement a loan program to fi
 
 The authority may participate in a livestock expansion and modernization loan with an eligible lender to a livestock farmer who meets the requirements of section 41B.03, subdivision 1 , clauses (1) and (2), and who are actively engaged in a livestock operation. A prospective borrower must have a total net worth, including assets and liabilities of the borrower's spouse and dependents, of less than $1,700,000 in 2017 and an amount in subsequent years which is adjusted for inflation by multiplying that amount by the cumulative inflation rate as determined by the United States All-Items Consumer Price Index.
 
-Participation is limited to 45 percent of the principal amount of the loan or $525,000, whichever is less. The interest rates and repayment terms of the authority's participation interest may be different from the interest rates and repayment terms of the lender's retained portion of the loan.
+Participation is limited to 45 percent of the principal amount of the loan or $625,000, whichever is less. The interest rates and repayment terms of the authority's participation interest may be different from the interest rates and repayment terms of the lender's retained portion of the loan.
 
 ### Subd. 3. Specifications.
 
@@ -866,7 +866,7 @@ The interest rate per annum on the livestock expansion and modernization loan pa
 
 ### History:
 
-1994 c 619 s 7 ; 1995 c 220 s 55 ; 2000 c 477 s 59 ; 2000 c 488 art 3 s 18 ; 2002 c 379 art 1 s 15 ; 2004 c 254 s 21 ; 2009 c 94 art 1 s 88 ; 2015 c 44 s 26 ; 1Sp2015 c 4 art 2 s 66 ,67; 2017 c 88 art 2 s 63 ; 1Sp2019 c 1 art 2 s 14
+1994 c 619 s 7 ; 1995 c 220 s 55 ; 2000 c 477 s 59 ; 2000 c 488 art 3 s 18 ; 2002 c 379 art 1 s 15 ; 2004 c 254 s 21 ; 2009 c 94 art 1 s 88 ; 2015 c 44 s 26 ; 1Sp2015 c 4 art 2 s 66 ,67; 2017 c 88 art 2 s 63 ; 1Sp2019 c 1 art 2 s 14 ; 2024 c 126 art 2 s 60 ; 2024 c 127 art 38 s 60
 
 ## 41B.046 VALUE-ADDED AGRICULTURAL PRODUCT LOAN PROGRAM.
 
@@ -954,7 +954,7 @@ The authority shall establish and implement a disaster recovery loan program to 
 
 (1) clean up, repair, or replace farm structures and septic and water systems, as well as replace seed, other crop inputs, feed, and livestock;
 
-(2) purchase watering systems, irrigation systems, and other drought mitigation systems and practices when drought is the cause of the purchase;
+(2) purchase watering systems, irrigation systems, other drought mitigation systems and practices, and feed when drought is the cause of the purchase;
 
 (3) restore farmland;
 
@@ -994,7 +994,7 @@ To be eligible for this program, a borrower must:
 
 ### History:
 
-1998 c 383 s 32 ; 2002 c 379 art 1 s 17 ; 2007 c 45 art 1 s 52 ; 2015 c 44 s 27 -29; 1Sp2015 c 4 art 2 s 69 -71; 2019 c 4 s 1 ,2; 2020 c 71 art 2 s 1 ,2; 2022 c 95 art 3 s 1
+1998 c 383 s 32 ; 2002 c 379 art 1 s 17 ; 2007 c 45 art 1 s 52 ; 2015 c 44 s 27 -29; 1Sp2015 c 4 art 2 s 69 -71; 2019 c 4 s 1 ,2; 2020 c 71 art 2 s 1 ,2; 2022 c 95 art 3 s 1 ; 2024 c 126 art 2 s 61 ; 2024 c 127 art 38 s 61
 
 ## 41B.048 AGROFORESTRY LOAN PROGRAM.
 
