@@ -192,7 +192,7 @@ MS 2018 [Repealed, 1Sp2019 c 7 art 10 s 15 ]
 
 ### Subd. 26. Standards of professional practice.
 
-"Standards of professional practice" means the uniform standards of professional appraisal practice of the Appraisers Standards Board of the Appraisal Foundation in effect as of January 1, 1991, or other version of these standards the commissioner may by order designate.
+"Standards of professional practice" means the version of the uniform standards of professional appraisal practice of the Appraisal Standards Board of the Appraisal Foundation in effect on the date the appraiser signs the appraisal report.
 
 ### Subd. 27. Trainee real property appraiser.
 
@@ -218,7 +218,7 @@ MS 2018 [Repealed, 1Sp2019 c 7 art 10 s 15 ]
 
 ### History:
 
-2009 c 63 s 61 ; 2011 c 15 s 5 ; 1Sp2019 c 7 art 10 s 3 ,4; 2021 c 16 s 6 ,7; 1Sp2021 c 4 art 3 s 25
+2009 c 63 s 61 ; 2011 c 15 s 5 ; 1Sp2019 c 7 art 10 s 3 ,4; 2021 c 16 s 6 ,7; 1Sp2021 c 4 art 3 s 25 ; 2024 c 114 art 2 s 43
 
 ## 82B.03 PROHIBITIONS.
 
@@ -610,13 +610,17 @@ MS 2018 [Repealed, 1Sp2019 c 7 art 10 s 15 ]
 
 ### Subd. 3. Conformance to Appraisal Qualifications Board criteria.
 
-(a) The requirements to obtain a trainee real property appraiser, licensed real property appraiser, certified residential real property appraiser, or certified general real property appraiser license are the education, examination, and experience requirements established by the Appraiser Qualifications Board of the Appraisal Foundation and published in the most recent version of the Real Property Appraiser Qualification Criteria.
+(a) The requirements to obtain and maintain a trainee real property appraiser, licensed real property appraiser, certified residential real property appraiser, or certified general real property appraiser license are the education, examination, and experience requirements established by the Appraiser Qualifications Board of the Appraisal Foundation and published in the most recent version of the Real Property Appraiser Qualification Criteria.
 
 (b) An applicant must complete the applicable education and experience requirements before taking the required examination.
 
+[See Note.]
+
 ### History:
 
-2005 c 100 s 9 ; 2006 c 235 s 1 ; 2013 c 135 art 3 s 11 ; 1Sp2019 c 7 art 10 s 7
+2005 c 100 s 9 ; 2006 c 235 s 1 ; 2013 c 135 art 3 s 11 ; 1Sp2019 c 7 art 10 s 7 ; 2024 c 114 art 2 s 44
+
+NOTE: The amendment to subdivision 3 by Laws 2024, chapter 114, article 2, section 44, is effective January 1, 2026. Laws 2024, chapter 114, article 2, section 44, the effective date.
 
 ## 82B.10
 
@@ -826,11 +830,9 @@ No license may be issued under this chapter to a corporation, partnership, firm,
 
 ### Subdivision 1. License renewals.
 
-(a) The commissioner must determine that a licensed real estate appraiser has met the continuing education requirements of this chapter before the commissioner renews a license. This determination must be based on, for a resident appraiser, course completion records uploaded electronically in a manner prescribed by the commissioner and, for a nonresident appraiser, course completion records presented by electronic transmission or uploaded electronically in a manner prescribed by the commissioner.
+The commissioner must determine that a licensed real estate appraiser has met the continuing education requirements of this chapter before the commissioner renews a license. This determination must be based on, for a resident appraiser, course completion records uploaded electronically in a manner prescribed by the commissioner and, for a nonresident appraiser, course completion records presented by electronic transmission or uploaded electronically in a manner prescribed by the commissioner.
 
-The basic continuing education requirement for renewal of a license is the completion by the applicant either as a student or as an instructor, during the immediately preceding term of licensing, of at least 30 classroom hours of instruction in courses or seminars that have received the approval of the commissioner. Classroom hour credit must not be accepted for courses of less than two hours. As part of the continuing education requirements of this section, the commissioner must require that all real estate appraisers successfully complete the seven-hour national USPAP update course every two years. If the applicant's immediately preceding term of licensing consisted of six or more months, but fewer than 24 months, the applicant must provide evidence of completion of 15 hours of instruction during the license period. The credit hours required under this section may be credited to a person for distance education courses that meet Appraiser Qualifications Board criteria. An approved prelicense education course may be taken for continuing education credit.
-
-(b) The 15-hour USPAP course cannot be used to satisfy the requirement to complete the seven-hour national USPAP update course every two years.
+[See Note.]
 
 ### Subd. 1a. Deferral.
 
@@ -878,7 +880,9 @@ The commissioner is authorized to establish a procedure for renewal of course ac
 
 ### History:
 
-1989 c 341 art 1 s 19 ; 1991 c 97 s 12 ; 1992 c 363 art 1 s 5 ; 1993 c 309 s 27 ; 1994 c 632 art 4 s 42 ; 1996 c 439 art 3 s 11 ; 1997 c 222 s 41 ; 2002 c 387 s 10 ; 2005 c 100 s 17 ; 2009 c 63 s 73 ,74; 2014 c 198 art 1 s 7 -9; 2022 c 87 s 2
+1989 c 341 art 1 s 19 ; 1991 c 97 s 12 ; 1992 c 363 art 1 s 5 ; 1993 c 309 s 27 ; 1994 c 632 art 4 s 42 ; 1996 c 439 art 3 s 11 ; 1997 c 222 s 41 ; 2002 c 387 s 10 ; 2005 c 100 s 17 ; 2009 c 63 s 73 ,74; 2014 c 198 art 1 s 7 -9; 2022 c 87 s 2 ; 2024 c 114 art 2 s 45
+
+NOTE: The amendment to subdivision 1 by Laws 2024, chapter 114, article 2, section 45, is effective January 1, 2026. Laws 2024, chapter 114, article 2, section 45, the effective date.
 
 ## 82B.195 STANDARDS OF CONDUCT.
 
@@ -1134,4 +1138,6 @@ A real property appraiser shall provide to the commissioner evidence of satisfac
 
 ### History:
 
-2021 c 16 s 10 ; 2022 c 87 s 3
+2021 c 16 s 10 ; 2022 c 87 s 3 ; 2024 c 114 art 3 s 104
+
+NOTE: This section is repealed by Laws 2024, chapter 114, article 3, section 104, effective January 1, 2026. Laws 2024, chapter 114, article 3, section 104, the effective date.
