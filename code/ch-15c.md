@@ -28,7 +28,7 @@ Section | Headnote
 
 15C.13 | DISTRIBUTION TO PRIVATE PLAINTIFF IN CERTAIN ACTIONS.
 
-15C.14 | [Repealed, 2013 c 16 s 8 ]
+15C.14 | MS 2012 [Repealed, 2013 c 16 s 8 ]
 
 15C.145 | RELIEF FROM RETALIATORY ACTIONS.
 
@@ -274,7 +274,7 @@ If the prosecuting attorney intervenes at the outset in an action brought by a p
 
 2009 c 101 art 2 s 36 ; 2010 c 310 art 14 s 1 ; 2013 c 16 s 6
 
-15C.14 [Repealed, 2013 c 16 s 8 ]
+15C.14 MS 2012 [Repealed, 2013 c 16 s 8 ]
 
 ## 15C.145 RELIEF FROM RETALIATORY ACTIONS.
 
