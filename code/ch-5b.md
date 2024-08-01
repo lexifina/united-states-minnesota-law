@@ -46,17 +46,17 @@ The legislature finds that individuals attempting to escape from actual or threa
 
 (d) "Domestic violence" means an act as defined in section 518B.01, subdivision 2, paragraph (a), and includes a threat of such acts committed against an individual in a domestic situation, regardless of whether these acts or threats have been reported to law enforcement officers.
 
-(e) "Eligible person" means an adult, a minor, or an incapacitated person, as defined in section 524.5-102 for whom there is good reason to believe (1) that the eligible person is a victim of domestic violence, sexual assault, or harassment or stalking, or (2) that the eligible person fears for the person's safety, the safety of another person who resides in the same household, or the safety of persons on whose behalf the application is made. An individual must reside in Minnesota in order to be an eligible person. A person registered or required to register as a predatory offender under section 243.166 or 243.167 , or the law of another jurisdiction, is not an eligible person.
+(e) "Eligible person" means an adult, a minor, or an incapacitated person, as defined in section 524.5-102 for whom there is good reason to believe (1) that the eligible person is a victim of domestic violence, sexual assault, or harassment or stalking, or (2) that the eligible person fears for the person's safety, the safety of another person who resides in the same household, or the safety of persons on whose behalf the application is made. In order to be an eligible person, an individual must reside in Minnesota or must certify that the individual intends to reside in Minnesota within 60 days. A person registered or required to register as a predatory offender under section 243.166 or 243.167 , or the law of another jurisdiction, is not an eligible person.
 
 (f) "Mail" means first class letters and flats delivered via the United States Postal Service, including priority, express, and certified mail, and excluding (1) periodicals and catalogues, and (2) packages and parcels unless they are clearly identifiable as nonrefrigerated pharmaceuticals or clearly indicate that they are sent by the federal government or a state or county government agency of the continental United States, Hawaii, District of Columbia, or United States territories.
 
-(g) "Program participant" means an individual certified as a program participant under section 5B.03.
+(g) "Program participant" means an individual certified as a program participant under section 5B.03 .
 
 (h) "Harassment" or "stalking" means acts criminalized under section 609.749 and includes a threat of such acts committed against an individual, regardless of whether these acts or threats have been reported to law enforcement officers.
 
 ### History:
 
-2006 c 242 s 2 ; 2008 c 227 s 1 ; 2009 c 105 s 1 ; 2013 c 76 s 1 ; 2018 c 109 s 1 ; 2018 c 213 s 8 ; 1Sp2019 c 5 art 2 s 29 ; 2022 c 83 s 1
+2006 c 242 s 2 ; 2008 c 227 s 1 ; 2009 c 105 s 1 ; 2013 c 76 s 1 ; 2018 c 109 s 1 ; 2018 c 213 s 8 ; 1Sp2019 c 5 art 2 s 29 ; 2022 c 83 s 1 ; 2024 c 123 art 15 s 1
 
 ## 5B.03 ADDRESS CONFIDENTIALITY PROGRAM.
 
@@ -90,7 +90,7 @@ Applications must be filed with the secretary of state and are subject to the pr
 
 ### Subd. 3. Certification.
 
-(a) Upon filing a completed application, the secretary of state shall certify the eligible person as a program participant. Program participants shall be certified for four years following the date of filing unless the certification is canceled, withdrawn or invalidated before that date. The secretary of state shall by rule establish a renewal procedure.
+(a) Upon filing a completed application, the secretary of state shall certify the eligible person as a program participant. Unless the program participant is not a Minnesota resident, program participants must be certified for four years following the date of filing unless the certification is canceled, withdrawn or invalidated before that date. Applicants from outside of Minnesota must be certified for 60 days. Upon receiving notice that the participant has moved to Minnesota, the participant must be certified for four years following the date of filing unless the certification is canceled, withdrawn, or invalidated before that date. The secretary of state shall by rule establish a renewal procedure.
 
 (b) Certification under this subdivision is for the purpose of participation in the confidentiality program established under this chapter only. Certification must not be used as evidence or be considered for any purpose in any civil, criminal, or administrative proceeding related to the behavior or actions giving rise to the application under subdivision 1.
 
@@ -108,7 +108,7 @@ An individual who became a program participant as a minor assumes responsibility
 
 ### History:
 
-2006 c 242 s 3 ; 2008 c 227 s 2 ; 2013 c 76 s 2 ; 2018 c 109 s 2 ; 2018 c 213 s 8 ; 1Sp2019 c 5 art 2 s 29
+2006 c 242 s 3 ; 2008 c 227 s 2 ; 2013 c 76 s 2 ; 2018 c 109 s 2 ; 2018 c 213 s 8 ; 1Sp2019 c 5 art 2 s 29 ; 2024 c 123 art 15 s 2
 
 ## 5B.04 CERTIFICATION CANCELLATION.
 
@@ -122,23 +122,25 @@ An individual who became a program participant as a minor assumes responsibility
 
 (e) The secretary of state shall cancel certification of a program participant who applies using false information.
 
+(f) The secretary of state shall cancel certification of a program participant who does not reside in Minnesota within 60 days of Safe at Home certification.
+
 ### History:
 
-2006 c 242 s 4 ; 2013 c 76 s 3
+2006 c 242 s 4 ; 2013 c 76 s 3 ; 2024 c 123 art 15 s 3
 
 ## 5B.05 USE OF DESIGNATED ADDRESS.
 
-(a) When a program participant presents the address designated by the secretary of state to any person or entity, that address must be accepted as the address of the program participant. The person may not require the program participant to submit any address that could be used to physically locate the participant either as a substitute or in addition to the designated address, or as a condition of receiving a service or benefit, unless the service or benefit would be impossible to provide without knowledge of the program participant's physical location. Notwithstanding a person's or entity's knowledge of a program participant's physical location, the person or entity must use the program participant's designated address for all mail correspondence with the program participant.
+(a) When a program participant presents the address designated by the secretary of state to any person or entity, that address must be accepted as the address of the program participant. The person or entity must not require the program participant to submit any address that could be used to physically locate the participant either as a substitute or in addition to the designated address, or as a condition of receiving a service or benefit, unless the service or benefit would be impossible to provide without knowledge of the program participant's physical location. Notwithstanding a person's or entity's knowledge of a program participant's physical location, the person or entity must use the program participant's designated address for all mail correspondence with the program participant, unless the participant owns real property through a limited liability company or trust. A person or entity may only mail to an alternative address if the participant owns real property through a trust or a limited liability company and the participant has requested that the person or entity mail correspondence regarding that ownership to an alternate address.
 
 (b) A program participant may use the address designated by the secretary of state as the program participant's work address.
 
 (c) The Office of the Secretary of State shall forward all mail sent to the designated address to the proper program participants.
 
-(d) If a program participant has notified a person in writing, on a form prescribed by the program, that the individual is a program participant and of the requirements of this section, the person must not knowingly disclose the participant's name or address identified by the participant on the notice. If identified on the notice, the individual receiving the notice must not knowingly disclose the program participant's name, home address, work address, or school address, unless the person to whom the address is disclosed also lives, works, or goes to school at the address disclosed, or the participant has provided written consent to disclosure of the participant's name, home address, work address, or school address for the purpose for which the disclosure will be made. This paragraph applies to the actions and reports of guardians ad litem, except that guardians ad litem may disclose the program participant's name. This paragraph does not apply to records of the judicial branch governed by rules adopted by the supreme court or government entities governed by section 13.045 .
+(d) If a program participant has notified a person or entity in writing, on a form prescribed by the program, that the individual is a program participant and of the requirements of this section, the person or entity must not knowingly disclose the participant's name or address identified by the participant on the notice. If identified on the notice, the person or entity receiving the notice must not knowingly disclose the program participant's name, home address, work address, or school address, unless the person to whom the address is disclosed also lives, works, or goes to school at the address disclosed, or the participant has provided written consent to disclosure of the participant's name, home address, work address, or school address for the purpose for which the disclosure will be made. This paragraph applies to the actions and reports of guardians ad litem, except that guardians ad litem may disclose the program participant's name. This paragraph does not apply to records of the judicial branch governed by rules adopted by the supreme court or government entities governed by section 13.045 .
 
 ### History:
 
-2006 c 242 s 5 ; 2013 c 76 s 4 ; 2014 c 173 s 1 ; 2018 c 109 s 3 ; 2018 c 213 s 8 ; 2022 c 83 s 2
+2006 c 242 s 5 ; 2013 c 76 s 4 ; 2014 c 173 s 1 ; 2018 c 109 s 3 ; 2018 c 213 s 8 ; 2022 c 83 s 2 ; 2024 c 123 art 15 s 4
 
 ## 5B.06 VOTING BY PROGRAM PARTICIPANT; ABSENTEE BALLOT.
 
