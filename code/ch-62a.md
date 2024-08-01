@@ -170,6 +170,8 @@ POLICIES, RATES, AND COVERAGES
 
 62A.3097 | PEDIATRIC AUTOIMMUNE NEUROPSYCHIATRIC DISORDERS ASSOCIATED WITH STREPTOCOCCAL INFECTIONS (PANDAS) AND PEDIATRIC ACUTE-ONSET NEUROPSYCHIATRIC SYNDROME (PANS) TREATMENT; COVERAGE.
 
+62A.3098 | RAPID WHOLE GENOME SEQUENCING; COVERAGE.
+
 MEDICARE SUPPLEMENT INSURANCE
 
 62A.3099 | DEFINITIONS.
@@ -283,6 +285,8 @@ LONG-TERM CARE POLICIES
 62A.54 | PROHIBITED PRACTICES.
 
 62A.56 | RULEMAKING.
+
+62A.59 | COVERAGE OF SERVICE; PRIOR AUTHORIZATION.
 
 DENIAL OF EXPENSES
 
@@ -626,13 +630,11 @@ No policy of individual accident and sickness insurance may be delivered or issu
 
 (3) One person. It purports to insure only one person, except that a policy may insure, originally or by subsequent amendment, upon the application of an adult member of a family deemed the policyholder, any two or more eligible members of that family, including:
 
-(a) husband,
+(a) spouses,
 
-(b) wife,
+(b) dependent children as described in sections 62A.302 and 62A.3021 , or
 
-(c) dependent children as described in sections 62A.302 and 62A.3021 , or
-
-(d) any other person dependent upon the policyholder.
+(c) any other person dependent upon the policyholder.
 
 (4) Appearance. The style, arrangement, and overall appearance of the policy give no undue prominence to any portion of the text and every printed portion of the text of the policy and of any endorsements or attached papers is plainly printed in light-face type of a style in general use. The type size must be uniform and not less than ten point with a lowercase unspaced alphabet length not less than 120 point. The "text" includes all printed matter except the name and address of the insurer, name or title of the policy, the brief description, if any, the reference to renewal or cancellation by a separate statement, if any, and the captions and subcaptions.
 
@@ -654,7 +656,7 @@ If any policy is issued by an insurer domiciled in this state for delivery to a 
 
 ### History:
 
-1967 c 395 art 3 s 3 ; 1969 c 985 s 1 ; 1974 c 30 s 1 ; 1983 c 221 s 1 ; 2013 c 84 art 1 s 13 ; 2016 c 119 s 7
+1967 c 395 art 3 s 3 ; 1969 c 985 s 1 ; 1974 c 30 s 1 ; 1983 c 221 s 1 ; 2013 c 84 art 1 s 13 ; 2016 c 119 s 7 ; 2024 c 101 art 3 s 2
 
 ## 62A.04 STANDARD PROVISIONS.
 
@@ -866,11 +868,9 @@ Each individual policy of accident and health insurance and each individual heal
 
 Each group policy of accident and health insurance, except for policies which only provide coverage for specified diseases, or each group subscriber contract of accident and health insurance or health maintenance contract, issued or renewed after August 1, 1987, shall include maternity benefits in the same manner as any other illness covered under the policy or contract.
 
-### Subd. 3. Abortion.
+### Subd. 3.
 
-For the purposes of this section, the term "maternity benefits" shall not include elective, induced abortion whether performed in a hospital, other abortion facility, or the office of a physician.
-
-This section applies to policies and contracts issued, delivered, or renewed after August 1, 1985, that cover Minnesota residents.
+MS 2022 [Repealed, 2024 c 127 art 57 s 71 ]
 
 ### History:
 
@@ -878,15 +878,31 @@ This section applies to policies and contracts issued, delivered, or renewed aft
 
 ## 62A.0411 MATERNITY CARE.
 
-Every health plan as defined in section 62Q.01, subdivision 3 , that provides maternity benefits must, consistent with other coinsurance, co-payment, deductible, and related contract terms, provide coverage of a minimum of 48 hours of inpatient care following a vaginal delivery and a minimum of 96 hours of inpatient care following a caesarean section for a mother and her newborn. The health plan shall not provide any compensation or other nonmedical remuneration to encourage a mother and newborn to leave inpatient care before the duration minimums specified in this section.
+### Subdivision 1. Minimum inpatient care.
 
-The health plan must also provide coverage for postdelivery care to a mother and her newborn if the duration of inpatient care is less than the minimums provided in this section.
+Every health plan must provide coverage of a minimum of 48 hours of inpatient care following a vaginal delivery and a minimum of 96 hours of inpatient care following a caesarean section for a mother and her newborn. The health plan shall not provide any compensation or other nonmedical remuneration to encourage a mother and newborn to leave inpatient care before the duration minimums specified in this section.
 
-Postdelivery care consists of a minimum of one home visit by a registered nurse. Services provided by the registered nurse include, but are not limited to, parent education, assistance and training in breast and bottle feeding, and conducting any necessary and appropriate clinical tests. The home visit must be conducted within four days following the discharge of the mother and her child.
+### Subd. 2. Medical facility transfer.
+
+(a) If a health care provider acting within the provider's scope of practice recommends that either the mother or newborn be transferred to a different medical facility, every health plan must provide the coverage required under subdivision 1 for the mother, newborn, and newborn siblings at both medical facilities. The coverage required under this subdivision includes but is not limited to expenses related to transferring all individuals from one medical facility to a different medical facility.
+
+(b) The coverage required under this subdivision must be provided without cost sharing, including but not limited to deductible, co-pay, or coinsurance. The coverage required under this paragraph must be provided without any limitation that is not generally applicable to other coverages under the plan.
+
+(c) Notwithstanding paragraph (b), a health plan that is a high-deductible health plan in conjunction with a health savings account must include cost-sharing for the coverage required under this subdivision at the minimum level necessary to preserve the enrollee's ability to make tax-exempt contributions and withdrawals from the health savings account as provided in section 223 of the Internal Revenue Code of 1986.
+
+### Subd. 3. Minimum postdelivery outpatient care.
+
+(a) The health plan must also provide coverage for postdelivery outpatient care to a mother and her newborn if the duration of inpatient care is less than the minimums provided in this section.
+
+(b) Postdelivery care consists of a minimum of one home visit by a registered nurse. Services provided by the registered nurse include, but are not limited to, parent education, assistance and training in breast and bottle feeding, and conducting any necessary and appropriate clinical tests. The home visit must be conducted within four days following the discharge of the mother and her child.
+
+### Subd. 4. Health plan defined.
+
+For purposes of this section, "health plan" has the meaning given in section 62Q.01, subdivision 3 , and county-based purchasing plans.
 
 ### History:
 
-1996 c 335 s 1
+1996 c 335 s 1 ; 2024 c 127 art 57 s 2
 
 ## 62A.042 FAMILY COVERAGE; COVERAGE OF NEWBORN INFANTS.
 
@@ -1166,7 +1182,7 @@ A person covered by a health carrier who makes a claim against a collateral sour
 
 ### Subdivision 1. Requirements.
 
-Group accident and health insurance may be issued to cover groups of not less than two employees nor less than ten members, and which may include the employee's or member's dependents, consisting of husband, wife, children, and actual dependents residing in the household. The master policy may be issued to any governmental corporation, unit, agency, or department thereof, or to any corporation, copartnership, individual, employer, to a purchasing pool as described in section 62Q.17 , to any association as defined by section 60A.02, subdivision 1a , or to a multiple employer trust, or to the trustee of a fund, established or adopted by two or more employers or maintained for the benefit of members of an association, where officers, members, employees, or classes or divisions thereof, may be insured for their individual benefit.
+Group accident and health insurance may be issued to cover groups of not less than two employees nor less than ten members, and which may include the employee's or member's dependents, consisting of spouses, children, and actual dependents residing in the household. The master policy may be issued to any governmental corporation, unit, agency, or department thereof, or to any corporation, copartnership, individual, employer, to a purchasing pool as described in section 62Q.17 , to any association as defined by section 60A.02, subdivision 1a , or to a multiple employer trust, or to the trustee of a fund, established or adopted by two or more employers or maintained for the benefit of members of an association, where officers, members, employees, or classes or divisions thereof, may be insured for their individual benefit.
 
 ### Subd. 2. Group accidental death and group disability income policies.
 
@@ -1184,13 +1200,13 @@ No policy or certificate of group accident and health insurance may be issued or
 
 (2) Master policy-certificates. A provision that the insurer will issue a master policy to the creditor, employer, trustee, or to the executive officer or trustee of the association; and the insurer shall also issue to the creditor, the employer, trustee, or to the executive officer or trustee of the association, for delivery to the debtor, employee, or member, who is insured under the policy, an individual certificate setting forth a statement as to the insurance protection to which the debtor, employee, or member is entitled and to whom payable, together with a statement as to when and where the master policy, or a copy thereof, may be seen for inspection by the individual insured. The individual certificate may contain the names of, and insure the dependents of, the employee, or member, as provided for herein;
 
-(3) New insureds. A provision that to the group or class thereof originally insured may be added, from time to time, all new employees of the employer, members of the association, or debtors of the creditor eligible to and applying for insurance in that group or class and covered or to be covered by the master policy.
+(3) New insureds. A provision that to the group or class thereof originally insured may be added, from time to time, all new employees of the employer, members of the association, or debtors of the creditor eligible to and applying for insurance in that group or class and covered or to be covered by the master policy;
 
 (4) Conversion privilege. In the case of accidental death insurance and disability income insurance issued to debtors of a creditor, the policy must contain a conversion privilege permitting an insured debtor to convert, without evidence of insurability, to an individual policy within 30 days of the date the insured debtor's group coverage is terminated, and not replaced with other group coverage, for any reason other than nonpayment of premiums. The individual policy must provide the same amount of insurance and be subject to the same terms and conditions as the group policy and the initial premium for the individual policy must be the same premium the insured debtor was paying under the group policy. This provision does not apply to a group policy which provides that the certificate holder may, upon termination of coverage under the group policy for any reason other than nonpayment of premium, retain coverage provided under the group policy by paying premiums directly to the insurer.
 
 ### History:
 
-1967 c 395 art 3 s 10 ; 1973 c 303 s 2 ; 1986 c 444 ; 1992 c 564 art 1 s 30 ; 1995 c 234 art 7 s 2 ,3; 1995 c 258 s 23
+1967 c 395 art 3 s 10 ; 1973 c 303 s 2 ; 1986 c 444 ; 1992 c 564 art 1 s 30 ; 1995 c 234 art 7 s 2 ,3; 1995 c 258 s 23 ; 2024 c 101 art 3 s 2
 
 ## 62A.105 COVERAGES; TRANSFERS TO SUBSTANTIALLY SIMILAR PRODUCTS.
 
@@ -1472,9 +1488,13 @@ This subdivision is not intended to change or add to the benefits provided for i
 
 All benefits provided by a policy or contract referred to in subdivision 1, relating to expenses incurred for medical treatment or services of a licensed physician, must include services provided by a physician assistant licensed under chapter 147A. This subdivision is intended to provide payment of benefits for treatment and services by a physician assistant and is not intended to add to the benefits provided for in these policies or contracts.
 
+### Subd. 3d. Pharmacist.
+
+All benefits provided by a policy or contract referred to in subdivision 1 relating to expenses incurred for medical treatment or services provided by a licensed physician must include services provided by a licensed pharmacist, according to the requirements of section 151.01 , to the extent a licensed pharmacist's services are within the pharmacist's scope of practice.
+
 ### Subd. 4. Denial of benefits.
 
-(a) No carrier referred to in subdivision 1 may, in the payment of claims to employees in this state, deny benefits payable for services covered by the policy or contract if the services are lawfully performed by a licensed chiropractor, a licensed optometrist, a registered nurse meeting the requirements of subdivision 3a, a licensed physician assistant, or a licensed acupuncture practitioner.
+(a) No carrier referred to in subdivision 1 may, in the payment of claims to employees in this state, deny benefits payable for services covered by the policy or contract if the services are lawfully performed by a licensed chiropractor, a licensed optometrist, a registered nurse meeting the requirements of subdivision 3a, a licensed physician assistant, a licensed acupuncture practitioner, or a licensed pharmacist.
 
 (b) When carriers referred to in subdivision 1 make claim determinations concerning the appropriateness, quality, or utilization of chiropractic health care for Minnesotans, any of these determinations that are made by health care professionals must be made by, or under the direction of, or subject to the review of licensed doctors of chiropractic.
 
@@ -1482,7 +1502,7 @@ All benefits provided by a policy or contract referred to in subdivision 1, rela
 
 ### History:
 
-1973 c 252 s 1 ; 1976 c 192 s 1 ,2; 1976 c 242 s 1 ; 1983 c 221 s 2 ; 1988 c 441 s 1 ; 1988 c 642 s 2 -4; 1989 c 330 s 13 ,14; 1999 c 172 s 1 ,18; 2009 c 45 s 1 ,2; 2022 c 58 s 2 ,3
+1973 c 252 s 1 ; 1976 c 192 s 1 ,2; 1976 c 242 s 1 ; 1983 c 221 s 2 ; 1988 c 441 s 1 ; 1988 c 642 s 2 -4; 1989 c 330 s 13 ,14; 1999 c 172 s 1 ,18; 2009 c 45 s 1 ,2; 2022 c 58 s 2 ,3; 2024 c 127 art 57 s 3 ,4
 
 ## 62A.151 HEALTH INSURANCE BENEFITS FOR EMOTIONALLY DISABLED CHILDREN.
 
@@ -1515,8 +1535,6 @@ This subdivision is intended to provide payment of benefits for mental or nervou
 1975 c 89 s 1 ; 1981 c 265 s 1 ; 1Sp1981 c 4 art 1 s 49 ; 1983 c 354 s 1 ; 1984 c 654 art 5 s 58 ; 1987 c 337 s 49 ; 1987 c 384 art 2 s 1 ; 1988 c 689 art 2 s 7 ; 1989 c 330 s 15 ,16; 1991 c 255 s 1 ,2; 1993 c 81 s 1 ,2; 2008 c 344 s 10 ; 2021 c 30 art 17 s 1 ; 2023 c 57 art 2 s 6
 
 NOTE: The amendment to subdivision 3 by Laws 2021, chapter 30, article 17, section 1, is effective upon federal approval. The commissioner of human services shall notify the revisor of statutes when federal approval is obtained. Laws 2021, chapter 30, article 17, section 114.
-
-NOTE: The amendment to subdivision 3 by Laws 2023, chapter 57, article 2, section 6, is effective January 1, 2025. Laws 2023, chapter 57, article 2, section 6, the effective date.
 
 ## 62A.153 OUTPATIENT MEDICAL AND SURGICAL SERVICES.
 
@@ -1838,13 +1856,17 @@ This section applies to all policies of accident and health insurance, health ma
 
 ### Subd. 2. Required coverage.
 
-Every policy, plan, certificate, or contract referred to in subdivision 1 issued or renewed after August 1, 1987, must provide coverage for scalp hair prostheses worn for hair loss suffered as a result of alopecia areata.
+(a) Every policy, plan, certificate, or contract referred to in subdivision 1 must provide coverage for scalp hair prostheses, including all equipment and accessories necessary for regular use of scalp hair prostheses, worn for hair loss suffered as a result of a health condition, including but not limited to alopecia areata or the treatment for cancer, unless there is a clinical basis for limitation.
 
-The coverage required by this section is subject to the co-payment, coinsurance, deductible, and other enrollee cost-sharing requirements that apply to similar types of items under the policy, plan, certificate, or contract and may be limited to one prosthesis per benefit year.
+(b) The coverage required by this section is subject to the co-payment, coinsurance, deductible, and other enrollee cost-sharing requirements that apply to similar types of items under the policy, plan, certificate, or contract and may be limited to one prosthesis per benefit year.
+
+(c) The coverage required by this section for scalp hair prostheses is limited to $1,000 per benefit year.
+
+(d) A scalp hair prosthesis must be prescribed by a doctor to be covered under this section.
 
 ### History:
 
-1987 c 202 s 1 ; 1992 c 564 art 1 s 54 ; 2004 c 288 art 7 s 1 ; 2013 c 84 art 1 s 22
+1987 c 202 s 1 ; 1992 c 564 art 1 s 54 ; 2004 c 288 art 7 s 1 ; 2013 c 84 art 1 s 22 ; 2024 c 127 art 57 s 5
 
 ## 62A.285 PROHIBITED UNDERWRITING; BREAST IMPLANTS.
 
@@ -2344,6 +2366,90 @@ The commissioner of commerce shall reimburse health carriers for coverage under 
 
 1Sp2019 c 9 art 8 s 2
 
+## 62A.3098 RAPID WHOLE GENOME SEQUENCING; COVERAGE.
+
+### Subdivision 1. Definition.
+
+For purposes of this section, "rapid whole genome sequencing" or "rWGS" means an investigation of the entire human genome, including coding and noncoding regions and mitochondrial deoxyribonucleic acid, to identify disease-causing genetic changes that returns the final results in 14 days. Rapid whole genome sequencing includes patient-only whole genome sequencing and duo and trio whole genome sequencing of the patient and the patient's biological parent or parents.
+
+### Subd. 2. Required coverage.
+
+A health plan that provides coverage to Minnesota residents must cover rWGS testing if the enrollee:
+
+(1) is 21 years of age or younger;
+
+(2) has a complex or acute illness of unknown etiology that is not confirmed to have been caused by an environmental exposure, toxic ingestion, an infection with a normal response to therapy, or trauma; and
+
+(3) is receiving inpatient hospital services in an intensive care unit or a neonatal or high acuity pediatric care unit.
+
+### Subd. 3. Coverage criteria.
+
+Coverage may be based on the following medical necessity criteria:
+
+(1) the enrollee has symptoms that suggest a broad differential diagnosis that would require an evaluation by multiple genetic tests if rWGS testing is not performed;
+
+(2) timely identification of a molecular diagnosis is necessary in order to guide clinical decision making, and the rWGS testing may aid in guiding the treatment or management of the enrollee's condition; and
+
+(3) the enrollee's complex or acute illness of unknown etiology includes at least one of the following conditions:
+
+(i) congenital anomalies involving at least two organ systems, or complex or multiple congenital anomalies in one organ system;
+
+(ii) specific organ malformations that are highly suggestive of a genetic etiology;
+
+(iii) abnormal laboratory tests or abnormal chemistry profiles suggesting the presence of a genetic disease, complex metabolic disorder, or inborn error of metabolism;
+
+(iv) refractory or severe hypoglycemia or hyperglycemia;
+
+(v) abnormal response to therapy related to an underlying medical condition affecting vital organs or bodily systems;
+
+(vi) severe muscle weakness, rigidity, or spasticity;
+
+(vii) refractory seizures;
+
+(viii) a high-risk stratification on evaluation for a brief resolved unexplained event with any of the following features:
+
+(A) a recurrent event without respiratory infection;
+
+(B) a recurrent seizure-like event; or
+
+(C) a recurrent cardiopulmonary resuscitation;
+
+(ix) abnormal cardiac diagnostic testing results that are suggestive of possible channelopathies, arrhythmias, cardiomyopathies, myocarditis, or structural heart disease;
+
+(x) abnormal diagnostic imaging studies that are suggestive of underlying genetic condition;
+
+(xi) abnormal physiologic function studies that are suggestive of an underlying genetic etiology; or
+
+(xii) family genetic history related to the patient's condition.
+
+### Subd. 4. Cost sharing.
+
+Coverage provided in this section is subject to the enrollee's health plan cost-sharing requirements, including any deductibles, co-payments, or coinsurance requirements that apply to diagnostic testing services.
+
+### Subd. 5. Payment for services provided.
+
+If the enrollee's health plan uses a capitated or bundled payment arrangement to reimburse a provider for services provided in an inpatient setting, reimbursement for services covered under this section must be paid separately and in addition to any reimbursement otherwise payable to the provider under the capitated or bundled payment arrangement, unless the health carrier and the provider have negotiated an increased capitated or bundled payment rate that includes the services covered under this section.
+
+### Subd. 6. Genetic data.
+
+Genetic data generated as a result of performing rWGS and covered under this section: (1) must be used for the primary purpose of assisting the ordering provider and treating care team to diagnose and treat the patient; (2) is protected health information as set forth under the Health Insurance Portability and Accountability Act (HIPAA), the Health Information Technology for Economic and Clinical Health Act, and any promulgated regulations, including but not limited to Code of Federal Regulations, title 45, parts 160 and 164, subparts A and E; and (3) is a protected health record under sections 144.291 to 144.298 .
+
+### Subd. 7. Reimbursement.
+
+(a) The commissioner of commerce must reimburse health carriers for coverage under this section. Reimbursement is available only for coverage that would not have been provided by the health plan without the requirements of this section. Treatments and services covered by the health plan as of January 1, 2024, are ineligible for payments under this subdivision by the commissioner of commerce.
+
+(b) Health carriers must report to the commissioner of commerce quantified costs attributable to the additional benefit under this section in a format developed by the commissioner. A health plan's coverage as of January 1, 2024, must be used by the health carrier as the basis for determining whether coverage would not have been provided by the health plan for purposes of this subdivision.
+
+(c) The commissioner of commerce must evaluate submissions and make payments to health carriers as provided in Code of Federal Regulations, title 45, section 155.170 .
+
+### Subd. 8. Appropriation.
+
+Each fiscal year, an amount necessary to make payments to health carriers to defray the cost of providing coverage under this section is appropriated to the commissioner of commerce.
+
+### History:
+
+2024 c 127 art 57 s 6
+
 ## MEDICARE SUPPLEMENT INSURANCE
 
 ## 62A.3099 DEFINITIONS.
@@ -2490,7 +2596,7 @@ The definition may be further modified to exclude sicknesses or diseases for whi
 
 1981 c 318 s 1 ; 1983 c 263 s 10 ; 1986 c 397 s 2 ; 1987 c 337 s 55 ; 1989 c 258 s 3 ,4; 1990 c 403 s 3 ; 1990 c 415 s 3 ; 1991 c 43 s 1 ; 1991 c 129 s 1 ; 1992 c 549 art 3 s 11 ; 1992 c 554 art 1 s 1 -3; 1993 c 1 s 1 ; 1993 c 330 s 1 -3,12; 1994 c 465 art 1 s 2 ; 1994 c 625 art 10 s 6 ; 1995 c 258 s 29 ,30; 1996 c 446 art 1 s 27 -31; 1997 c 71 art 2 s 4 ; 1999 c 90 s 1 -3; 2001 c 215 s 13 -15; 2002 c 277 s 32 ; 2002 c 330 s 11 ; 1Sp2003 c 14 art 7 s 2 -4; 2005 c 17 art 1 s 1 -9,14; 2005 c 132 s 10 ; 2009 c 178 art 1 s 23 ; 2010 c 384 s 18 ,19; 2019 c 26 art 5 s 1 ,13; 2023 c 57 art 2 s 7
 
-NOTE: Subdivision 18b, as added by Laws 2023, chapter 57, article 2, section 7, is effective August 1, 2025. Laws 2023, chapter 57, article 2, section 7, the effective date.
+NOTE: Subdivision 18b, as added by Laws 2023, chapter 57, article 2, section 7, is effective August 1, 2026. Laws 2023, chapter 57, article 2, section 7, the effective date, as amended by Laws 2024, chapter 114, article 6, section 1.
 
 ## 62A.31 MEDICARE SUPPLEMENT BENEFITS; MINIMUM STANDARDS.
 
@@ -2894,11 +3000,11 @@ This subdivision applies to all policies with policy years beginning on or after
 
 1981 c 318 s 1 ; 1983 c 263 s 10 ; 1986 c 397 s 2 ; 1987 c 337 s 55 ; 1989 c 258 s 3 ,4; 1990 c 403 s 3 ; 1990 c 415 s 3 ; 1991 c 43 s 1 ; 1991 c 129 s 1 ; 1992 c 549 art 3 s 11 ; 1992 c 554 art 1 s 1 -3; 1993 c 1 s 1 ; 1993 c 330 s 1 -3,12; 1994 c 465 art 1 s 2 ; 1994 c 625 art 10 s 6 ; 1995 c 258 s 29 ,30; 1996 c 446 art 1 s 27 -31; 1997 c 71 art 2 s 4 ; 1999 c 90 s 1 -3; 2001 c 215 s 13 -15; 2002 c 277 s 32 ; 2002 c 330 s 11 ; 1Sp2003 c 14 art 7 s 2 -4; 2005 c 17 art 1 s 1 -9,14; 2005 c 132 s 10 ; 2009 c 178 art 1 s 24 ,25; 2019 c 26 art 5 s 2 ,3,13; 2023 c 57 art 2 s 8 -14
 
-NOTE: The amendments to subdivisions 1, 1f, 1h, 1p, 1u, and 4 by Laws 2023, chapter 57, article 2, sections 8 to 12 and 14, are effective August 1, 2025. Laws 2023, chapter 57, article 2, sections 8 to 12 and 14, the effective dates.
+NOTE: The amendments to subdivisions 1, 1f, 1h, 1p, 1u, and 4 by Laws 2023, chapter 57, article 2, sections 8 to 12 and 14, are effective August 1, 2026. Laws 2023, chapter 57, article 2, sections 8 to 12 and 14, the effective dates, as amended by Laws 2024, chapter 114, article 6, sections 2 to 6 and 8.
 
-NOTE: Subdivisions 1b and 1i are repealed effective August 1, 2025. Laws 2023, chapter 57, article 2, section 66, the effective date.
+NOTE: Subdivisions 1b and 1i are repealed effective August 1, 2026. Laws 2023, chapter 57, article 2, section 66, the effective date, as amended by Laws 2024, chapter 114, article 6, section 7.
 
-NOTE: Subdivision 1w, as added by Laws 2023, chapter 57, article 2, section 13, is effective August 1, 2025. Laws 2023, chapter 57, article 2, section 13, the effective date.
+NOTE: Subdivision 1w, as added by Laws 2023, chapter 57, article 2, section 13, is effective August 1, 2026. Laws 2023, chapter 57, article 2, section 13, the effective date, as amended by Laws 2024, chapter 114, article 6, section 7.
 
 ## 62A.315 EXTENDED BASIC MEDICARE SUPPLEMENT PLAN; COVERAGE.
 
@@ -3696,7 +3802,7 @@ Do not cancel your present policy or certificate until you have received your ne
 
 1983 c 263 s 14 ; 1992 c 554 art 1 s 13 ; 1993 c 13 art 1 s 18 ; 1993 c 330 s 10 ; 1996 c 446 art 1 s 35 ; 2008 c 344 s 12 ; 2023 c 57 art 2 s 15
 
-NOTE: The amendment to subdivision 2 by Laws 2023, chapter 57, article 2, section 15, is effective August 1, 2025. Laws 2023, chapter 57, article 2, section 15, the effective date.
+NOTE: The amendment to subdivision 2 by Laws 2023, chapter 57, article 2, section 15, is effective August 1, 2026. Laws 2023, chapter 57, article 2, section 15, the effective date, as amended by Laws 2024, chapter 114, article 6, section 9.
 
 62A.45 [Renumbered 62A.3093 ]
 
@@ -4321,6 +4427,22 @@ The commissioner shall adopt rules under chapter 14 establishing general standar
 ### History:
 
 1986 c 397 s 8 ; 1990 c 551 s 8
+
+## 62A.59 COVERAGE OF SERVICE; PRIOR AUTHORIZATION.
+
+### Subdivision 1. Service for which prior authorization not required.
+
+A health carrier must not retrospectively deny or limit coverage of a health care service for which prior authorization was not required by the health carrier, unless there is evidence that the health care service was provided based on fraud or misinformation.
+
+### Subd. 2. Service for which prior authorization required but not obtained.
+
+A health carrier must not deny or limit coverage of a health care service which the enrollee has already received solely on the basis of lack of prior authorization if the service would otherwise have been covered had the prior authorization been obtained.
+
+### History:
+
+2024 c 127 art 57 s 7
+
+NOTE: This section, as added by Laws 2024, chapter 127, article 57, section 7, is effective January 1, 2026, and applies to health plans offered, sold, issued, or renewed on or after that date. Laws 2024, chapter 127, article 57, section 7, the effective date.
 
 ## DENIAL OF EXPENSES
 
