@@ -56,13 +56,11 @@ The definitions in this section apply to this chapter.
 
 ### Subd. 4. Marijuana.
 
-"Marijuana" has the meaning given in section 152.01 , subdivision 9.
+"Marijuana" has the meaning given in section 152.01, subdivision 9 .
 
 ### Subd. 5. Processing.
 
 "Processing" means rendering by refinement hemp plants or hemp plant parts from their natural or original state after harvest. Processing includes but is not limited to decortication, devitalization, chopping, crushing, extraction, and packaging. Processing does not include typical farm operations such as sorting, grading, baling, and harvesting. Processing does not include the production of artificially derived cannabinoids as defined in section 342.01, subdivision 6 .
-
-[See Note.]
 
 ### Subd. 6. Processing location.
 
@@ -76,8 +74,6 @@ The definitions in this section apply to this chapter.
 
 1Sp2015 c 4 art 2 s 39 ; 1Sp2019 c 1 art 2 s 10 ; 2020 c 89 art 4 s 7 -12; 2023 c 63 art 6 s 5
 
-NOTE: The amendment to subdivision 5 by Laws 2023, chapter 63, article 6, section 5, is effective July 1, 2024. Laws 2023, chapter 63, article 6, section 5, the effective date.
-
 ## 18K.03 AGRICULTURAL CROP; POSSESSION AUTHORIZED.
 
 ### Subdivision 1. Industrial hemp.
@@ -88,9 +84,15 @@ Industrial hemp is an agricultural crop in this state. A person may possess, tra
 
 A licensee under this chapter may sell hemp products derived from industrial hemp grown in this state to medical cannabis manufacturers as authorized under sections 152.22 to 152.37 .
 
+### Subd. 3. Sale to cannabis and hemp businesses.
+
+(a) An industrial hemp grower licensed under this chapter may sell hemp plant parts and propagules to a cannabis business or hemp business licensed under chapter 342.
+
+(b) An industrial hemp processor licensed under this chapter may sell hemp concentrate to a cannabis business or hemp business licensed under chapter 342.
+
 ### History:
 
-1Sp2015 c 4 art 2 s 40 ; 1Sp2019 c 1 art 2 s 11 ; 1Sp2019 c 9 art 11 s 1
+1Sp2015 c 4 art 2 s 40 ; 1Sp2019 c 1 art 2 s 11 ; 1Sp2019 c 9 art 11 s 1 ; 2024 c 121 art 2 s 3
 
 ## 18K.04 LICENSING.
 
@@ -144,7 +146,7 @@ The applicant must demonstrate to the satisfaction of the commissioner that the 
 
 ## 18K.06 RULEMAKING.
 
-(a) The commissioner shall adopt rules governing the production, testing, processing, and licensing of industrial hemp. Notwithstanding the two-year limitation for exempt rules under section 14.388, subdivision 1 , Minnesota Rules, chapter 1565, published in the State Register on August 16, 2021, is effective until August 16, 2025, or until permanent rules implementing chapter 18K are adopted, whichever occurs first.
+(a) The commissioner may adopt or amend rules governing the production, testing, processing, and licensing of industrial hemp using the procedure in section 14.386 , paragraph (a). Section 14.386 , paragraph (b), does not apply to rules adopted or amended under this section.
 
 (b) Rules adopted under paragraph (a) must include but not be limited to provisions governing:
 
@@ -160,7 +162,7 @@ The applicant must demonstrate to the satisfaction of the commissioner that the 
 
 ### History:
 
-1Sp2015 c 4 art 2 s 43 ; 2020 c 89 art 4 s 17 ; 2023 c 43 art 2 s 113
+1Sp2015 c 4 art 2 s 43 ; 2020 c 89 art 4 s 17 ; 2023 c 43 art 2 s 113 ; 2024 c 126 art 2 s 45 ; 2024 c 127 art 38 s 45
 
 ## 18K.07 FEES.
 
