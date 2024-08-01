@@ -220,9 +220,7 @@ A majority of the members of the board constitutes a quorum, and the affirmative
 
 ### Subd. 12. Compensation.
 
-(a) The board members shall be paid a salary not to exceed the salary limits established under section 15A.0815, subdivision 4 . The salary for board members shall be set in accordance with this subdivision and section 15A.0815 , subdivision 5. This paragraph expires December 31, 2015.
-
-(b) Beginning January 1, 2016, the board members may be compensated in accordance with section 15.0575 .
+Beginning January 1, 2016, the board members may be compensated in accordance with section 15.0575 .
 
 ### Subd. 13. Advisory committees.
 
@@ -236,7 +234,7 @@ A majority of the members of the board constitutes a quorum, and the affirmative
 
 ### History:
 
-2013 c 9 s 6 ; 2013 c 108 art 1 s 67
+2013 c 9 s 6 ; 2013 c 108 art 1 s 67 ; 2024 c 85 s 10
 
 ## 62V.05 RESPONSIBILITIES AND POWERS OF MNSURE.
 
@@ -382,7 +380,7 @@ For purposes of this paragraph, "solicitation" means any contact by a producer, 
 
 (8) other criteria that the board determines appropriate.
 
-(e) For qualified health plans offered through MNsure on or after January 1, 2015, the board shall establish policies and procedures under paragraphs (c) and (d) for selection of health plans to be offered as qualified health plans through MNsure by February 1 of each year, beginning February 1, 2014. The board shall consistently and uniformly apply all policies and procedures and any requirements, standards, or criteria to all health carriers and health plans. For any policies, procedures, requirements, standards, or criteria that are defined as rules under section 14.02, subdivision 4 , the board may use the process described in subdivision 9.
+(e) For qualified health plans offered through MNsure on or after January 1, 2015, the board shall establish policies and procedures under paragraphs (c) and (d) for selection of health plans to be offered as qualified health plans through MNsure by February 1 of each year, beginning February 1, 2014. The board shall consistently and uniformly apply all policies and procedures and any requirements, standards, or criteria to all health carriers and health plans. For any policies, procedures, requirements, standards, or criteria that are defined as rules under section 14.02, subdivision 4 , the board may use the process described in subdivision 8.
 
 (f) For 2014, the board shall not have the power to select health carriers and health plans for participation in MNsure. The board shall permit all health plans that meet the certification requirements under section 1311(c)(1) of the Affordable Care Act, Public Law 111-148, to be offered through MNsure.
 
@@ -450,17 +448,11 @@ MNsure is prohibited from certifying, selecting, or offering products and polici
 
 ### Subd. 12. Reports on interagency agreements and intra-agency transfers.
 
-The MNsure Board shall provide quarterly reports to the chairs and ranking minority members of the legislative committees with jurisdiction over health and human services policy and finance on:
-
-(1) interagency agreements or service-level agreements and any renewals or extensions of existing interagency or service-level agreements with a state department under section 15.01 , state agency under section 15.012 , or the Department of Information Technology Services, with a value of more than $100,000, or related agreements with the same department or agency with a cumulative value of more than $100,000; and
-
-(2) transfers of appropriations of more than $100,000 between accounts within or between agencies.
-
-The report must include the statutory citation authorizing the agreement, transfer or dollar amount, purpose, and effective date of the agreement, the duration of the agreement, and a copy of the agreement.
+The MNsure Board shall provide legislative reports on interagency agreements and intra-agency transfers according to section 15.0395 .
 
 ### History:
 
-2013 c 9 s 7 ; 2013 c 108 art 1 s 67 ; 2013 c 134 s 30 ; 2013 c 142 art 3 s 36 ; 2015 c 71 art 12 s 3 -6; 2016 c 189 art 19 s 2 ; 2021 c 31 art 2 s 16 ; 1Sp2021 c 7 art 2 s 1 ; 2023 c 70 art 17 s 1
+2013 c 9 s 7 ; 2013 c 108 art 1 s 67 ; 2013 c 134 s 30 ; 2013 c 142 art 3 s 36 ; 2015 c 71 art 12 s 3 -6; 2016 c 189 art 19 s 2 ; 2021 c 31 art 2 s 16 ; 1Sp2021 c 7 art 2 s 1 ; 2023 c 70 art 17 s 1 ; 2024 c 85 s 11 ; 2024 c 127 art 56 s 1
 
 ## 62V.051 MNSURE; CONSUMER RETROACTIVE APPOINTMENT OF A NAVIGATOR OR PRODUCER PERMITTED.
 
@@ -634,13 +626,13 @@ MNsure shall not collect information that indicates whether or not an individual
 
 ## 62V.08 REPORTS.
 
-(a) MNsure shall submit a report to the legislature by January 15, 2015, and each January 15 thereafter, on: (1) the performance of MNsure operations; (2) meeting MNsure responsibilities; (3) an accounting of MNsure budget activities; (4) practices and procedures that have been implemented to ensure compliance with data practices laws, and a description of any violations of data practices laws or procedures; and (5) the effectiveness of the outreach and implementation activities of MNsure in reducing the rate of uninsurance.
+(a) MNsure shall submit a report to the legislature by March 31, 2025, and each March 31 thereafter, on: (1) the performance of MNsure operations; (2) meeting MNsure responsibilities; (3) an accounting of MNsure budget activities; (4) practices and procedures that have been implemented to ensure compliance with data practices laws, and a description of any violations of data practices laws or procedures; and (5) the effectiveness of the outreach and implementation activities of MNsure in reducing the rate of uninsurance.
 
 (b) MNsure must publish its administrative and operational costs on a website to educate consumers on those costs. The information published must include: (1) the amount of premiums and federal premium subsidies collected; (2) the amount and source of revenue received under section 62V.05, subdivision 1, paragraph (b), clause (3); (3) the amount and source of any other fees collected for purposes of supporting operations; and (4) any misuse of funds as identified in accordance with section 3.975 . The website must be updated at least annually.
 
 ### History:
 
-2013 c 9 s 10 ; 2013 c 108 art 1 s 67
+2013 c 9 s 10 ; 2013 c 108 art 1 s 67 ; 2024 c 127 art 56 s 2
 
 ## 62V.09 EXPIRATION AND SUNSET EXCLUSION.
 
@@ -682,7 +674,7 @@ Nothing in this chapter infringes on the right of a Minnesota citizen not to par
 
 ### Subd. 4. Review of costs.
 
-The board shall submit for review the annual budget of MNsure for the next fiscal year by March 15 of each year, beginning March 15, 2014.
+The board shall submit for review the annual budget of MNsure for the next fiscal year by March 31 of each year, beginning March 31, 2025.
 
 ### Subd. 5. Review of Minnesota eligibility system funding and expenditures.
 
@@ -690,7 +682,7 @@ The committee shall review quarterly reports submitted by the Minnesota Eligibil
 
 ### History:
 
-2013 c 9 s 13 ; 2013 c 108 art 1 s 67 ; 2016 c 163 art 4 s 3
+2013 c 9 s 13 ; 2013 c 108 art 1 s 67 ; 2016 c 163 art 4 s 3 ; 2024 c 127 art 56 s 3
 
 ## 62V.13 EASY ENROLLMENT HEALTH INSURANCE OUTREACH PROGRAM.
 
