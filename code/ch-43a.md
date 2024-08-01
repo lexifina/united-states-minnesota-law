@@ -602,7 +602,7 @@ The commissioner shall have the authority to review and comment upon all request
 
 ### Subd. 3. Commissioner's plan.
 
-The commissioner shall periodically develop and establish pursuant to this chapter a commissioner's plan. The commissioner shall submit the plan, before becoming effective, to the Legislative Coordinating Commission for approval.
+The commissioner shall periodically develop and establish pursuant to this chapter a commissioner's plan. The commissioner shall submit the plan to the Legislative Coordinating Commission.
 
 ### Subd. 4. Time off in emergencies.
 
@@ -624,7 +624,7 @@ The commissioner of human rights or any state court may use as evidence the resu
 
 ### History:
 
-1981 c 210 s 5 ; 1982 c 560 s 12 ; 1982 c 634 s 6 ,8; 1983 c 301 s 100 ; 1984 c 462 s 27 ; 1989 c 223 s 1 ; 1994 c 560 art 2 s 10 ; 1995 c 248 art 2 s 7 ; 1996 c 398 s 22 ; 1997 c 79 s 11 ,12; 2004 c 207 s 11 ; 2008 c 204 s 11 ,12
+1981 c 210 s 5 ; 1982 c 560 s 12 ; 1982 c 634 s 6 ,8; 1983 c 301 s 100 ; 1984 c 462 s 27 ; 1989 c 223 s 1 ; 1994 c 560 art 2 s 10 ; 1995 c 248 art 2 s 7 ; 1996 c 398 s 22 ; 1997 c 79 s 11 ,12; 2004 c 207 s 11 ; 2008 c 204 s 11 ,12; 2024 c 127 art 72 s 4
 
 ## 43A.06 POWERS AND RESPONSIBILITIES; LABOR RELATIONS.
 
@@ -752,11 +752,11 @@ Unclassified positions are held by employees who are:
 
 (19) the administrators and the deputy administrators at the State Academies for the Deaf and the Blind; and
 
-(20) chief executive officers in the Department of Human Services.
+(20) the chief executive officer of Direct Care and Treatment.
 
 ### Subd. 1a. Additional unclassified positions.
 
-Appointing authorities for the following agencies may designate additional unclassified positions according to this subdivision: the Departments of Administration; Agriculture; Children, Youth, and Families; Commerce; Corrections; Direct Care and Treatment; Education; Employment and Economic Development; Explore Minnesota Tourism; Management and Budget; Health; Human Rights; Human Services; Labor and Industry; Natural Resources; Public Safety; Revenue; Transportation; and Veterans Affairs; the Housing Finance and Pollution Control Agencies; the State Lottery; the State Board of Investment; the Office of Administrative Hearings; the Department of Information Technology Services; the Offices of the Attorney General, Secretary of State, and State Auditor; the Minnesota State Colleges and Universities; the Minnesota Office of Higher Education; the Perpich Center for Arts Education; and the Minnesota Zoological Board.
+Appointing authorities for the following agencies may designate additional unclassified positions according to this subdivision: the Departments of Administration; Agriculture; Children, Youth, and Families; Commerce; Corrections; Education; Employment and Economic Development; Explore Minnesota Tourism; Management and Budget; Health; Human Rights; Human Services; Labor and Industry; Natural Resources; Public Safety; Revenue; Transportation; and Veterans Affairs; the Housing Finance and Pollution Control Agencies; the State Lottery; the State Board of Investment; the Office of Administrative Hearings; the Department of Information Technology Services; the Offices of the Attorney General, Secretary of State, and State Auditor; the Minnesota State Colleges and Universities; the Minnesota Office of Higher Education; the Perpich Center for Arts Education; Direct Care and Treatment; the Minnesota Zoological Board; and the Office of Emergency Medical Services.
 
 A position designated by an appointing authority according to this subdivision must meet the following standards and criteria:
 
@@ -773,8 +773,6 @@ A position designated by an appointing authority according to this subdivision m
 (6) the position would be at the level of division or bureau director or assistant to the agency head; and
 
 (7) the commissioner has approved the designation as being consistent with the standards and criteria in this subdivision.
-
-[See Note.]
 
 ### Subd. 1b. Exception.
 
@@ -802,11 +800,7 @@ A person may not be employed as a student worker in the unclassified service und
 
 ### History:
 
-1981 c 37 s 2 ; 1981 c 210 s 8 ; 1982 c 560 s 13 -16; 1982 c 634 s 9 ; 1983 c 258 s 11 ; 1983 c 289 s 10 ; 1984 c 462 s 27 ; 1984 c 544 s 79 ; 1984 c 640 s 29 ; 1Sp1985 c 13 s 166 ; 1Sp1985 c 14 art 9 s 75 ; 1986 c 444 ; 1987 c 186 s 3 ; 1987 c 312 art 1 s 13 ; 1987 c 398 art 10 s 5 ,6; 1988 c 667 s 5 ; 1988 c 686 art 1 s 49 ; 1989 c 269 s 38 ; 1989 c 326 art 5 s 51 ; 1989 c 329 art 12 s 1 ; 1989 c 335 art 1 s 269 ; 1990 c 375 s 3 ; 1990 c 571 s 9 ; 1990 c 589 art 1 s 1 ; 1991 c 233 s 109 ; 1991 c 238 art 1 s 2 -4; 1992 c 567 art 3 s 3 ,4; 1994 c 483 s 1 ; 1994 c 532 art 4 s 2 ; 1994 c 560 art 2 s 11 ,12; 1995 c 212 art 3 s 59 ; art 4 s 64; 1995 c 247 art 2 s 54 ; 1995 c 248 art 10 s 3 ; 1Sp1995 c 3 art 16 s 13 ; 1996 c 395 s 18 ; 1996 c 412 art 9 s 19 ; 1996 c 425 s 3 ; 1997 c 79 s 13 ,14; 1999 c 241 art 10 s 8 ; 2001 c 70 s 3 ; 1Sp2001 c 4 art 6 s 13 ; 2003 c 112 art 2 s 50 ; 2003 c 130 s 12 ; 1Sp2003 c 4 s 1 ; 2005 c 107 art 2 s 60 ; 1Sp2005 c 1 art 2 s 161 ; 2006 c 260 art 4 s 1 ; 2006 c 281 art 4 s 1 ; 2008 c 204 s 15,42 ; 2009 c 101 art 2 s 109 ; 2013 c 134 s 25 ; 2021 c 31 art 2 s 16 ; 2023 c 61 art 8 s 3 ; 2023 c 62 art 2 s 86 ; 2023 c 70 art 12 s 6
-
-NOTE: The amendment to subdivision 1a by Laws 2023, chapter 61, article 8, section 3, is effective January 1, 2025. Laws 2023, chapter 61, article 8, section 3, the effective date.
-
-NOTE: The amendment to subdivision 1a by Laws 2023, chapter 70, article 12, section 6, is effective July 1, 2024. Laws 2023, chapter 70, article 12, section 6, the effective date.
+1981 c 37 s 2 ; 1981 c 210 s 8 ; 1982 c 560 s 13 -16; 1982 c 634 s 9 ; 1983 c 258 s 11 ; 1983 c 289 s 10 ; 1984 c 462 s 27 ; 1984 c 544 s 79 ; 1984 c 640 s 29 ; 1Sp1985 c 13 s 166 ; 1Sp1985 c 14 art 9 s 75 ; 1986 c 444 ; 1987 c 186 s 3 ; 1987 c 312 art 1 s 13 ; 1987 c 398 art 10 s 5 ,6; 1988 c 667 s 5 ; 1988 c 686 art 1 s 49 ; 1989 c 269 s 38 ; 1989 c 326 art 5 s 51 ; 1989 c 329 art 12 s 1 ; 1989 c 335 art 1 s 269 ; 1990 c 375 s 3 ; 1990 c 571 s 9 ; 1990 c 589 art 1 s 1 ; 1991 c 233 s 109 ; 1991 c 238 art 1 s 2 -4; 1992 c 567 art 3 s 3 ,4; 1994 c 483 s 1 ; 1994 c 532 art 4 s 2 ; 1994 c 560 art 2 s 11 ,12; 1995 c 212 art 3 s 59 ; art 4 s 64; 1995 c 247 art 2 s 54 ; 1995 c 248 art 10 s 3 ; 1Sp1995 c 3 art 16 s 13 ; 1996 c 395 s 18 ; 1996 c 412 art 9 s 19 ; 1996 c 425 s 3 ; 1997 c 79 s 13 ,14; 1999 c 241 art 10 s 8 ; 2001 c 70 s 3 ; 1Sp2001 c 4 art 6 s 13 ; 2003 c 112 art 2 s 50 ; 2003 c 130 s 12 ; 1Sp2003 c 4 s 1 ; 2005 c 107 art 2 s 60 ; 1Sp2005 c 1 art 2 s 161 ; 2006 c 260 art 4 s 1 ; 2006 c 281 art 4 s 1 ; 2008 c 204 s 15,42 ; 2009 c 101 art 2 s 109 ; 2013 c 134 s 25 ; 2021 c 31 art 2 s 16 ; 2023 c 61 art 8 s 3 ; 2023 c 62 art 2 s 86 ; 2023 c 70 art 12 s 6 ; 2024 c 122 art 2 s 2 ; 2024 c 125 art 5 s 11 ,12; 2024 c 127 art 50 s 11 ,12; art 64 s 2
 
 ## 43A.081
 
@@ -1254,9 +1248,19 @@ The compensation plan for an elected official of a statutory or home rule charte
 
 [Repealed, 1999 c 221 s 9 ]
 
+### Subd. 13. Compensation for law enforcement officers.
+
+(a) For purposes of this subdivision, the term "law enforcement officers" means all licensed peace officers employed by the state who are included in the state units under section 179A.10, subdivision 2 , including without limitation: Minnesota State Patrol troopers, Bureau of Criminal Apprehension agents, and Alcohol and Gambling Enforcement agents, in the Department of Public Safety; Department of Natural Resources conservation officers; Department of Corrections Fugitive Apprehension Unit members; and Commerce Fraud Bureau agents in the Department of Commerce.
+
+(b) When the commissioner of management and budget negotiates a collective bargaining agreement establishing compensation for law enforcement officers, the commissioner must use compensation and benefit data from the most recent salary and benefits survey conducted pursuant to section 299D.03, subdivision 2a , to compare salaries to ensure appropriate increases are made to law enforcement officer salaries and benefits.
+
+[See Note.]
+
 ### History:
 
-1981 c 210 s 17 ; 1982 c 560 s 26 ; 1983 c 299 s 12 -14; 1984 c 462 s 27 ; 1Sp1985 c 17 s 7 ; 1986 c 444 ; 1988 c 667 s 7 ,8; 1990 c 571 s 20 ,21; 1992 c 505 s 1 ; 1992 c 549 art 5 s 2 ; 1993 c 315 s 5 ,6; 1993 c 345 art 5 s 2 ; 1995 c 248 art 2 s 7 ; 1996 c 425 s 4 ; 1997 c 202 art 2 s 33 ; 2Sp1997 c 3 s 9 ,10; 1998 c 351 s 2 ; 1998 c 366 s 49 ; 1998 c 398 art 5 s 1 ,2; 1999 c 182 s 11 ; 1999 c 221 s 3 ; 1Sp2003 c 1 art 2 s 60 ; 2005 c 169 s 1 ; 2006 c 282 art 16 s 1 ; 2008 c 204 s 16 ; 2010 c 359 art 12 s 4 ; 2013 c 142 art 6 s 9 ,10; 2016 c 119 s 7 ; 1Sp2017 c 4 art 2 s 25
+1981 c 210 s 17 ; 1982 c 560 s 26 ; 1983 c 299 s 12 -14; 1984 c 462 s 27 ; 1Sp1985 c 17 s 7 ; 1986 c 444 ; 1988 c 667 s 7 ,8; 1990 c 571 s 20 ,21; 1992 c 505 s 1 ; 1992 c 549 art 5 s 2 ; 1993 c 315 s 5 ,6; 1993 c 345 art 5 s 2 ; 1995 c 248 art 2 s 7 ; 1996 c 425 s 4 ; 1997 c 202 art 2 s 33 ; 2Sp1997 c 3 s 9 ,10; 1998 c 351 s 2 ; 1998 c 366 s 49 ; 1998 c 398 art 5 s 1 ,2; 1999 c 182 s 11 ; 1999 c 221 s 3 ; 1Sp2003 c 1 art 2 s 60 ; 2005 c 169 s 1 ; 2006 c 282 art 16 s 1 ; 2008 c 204 s 16 ; 2010 c 359 art 12 s 4 ; 2013 c 142 art 6 s 9 ,10; 2016 c 119 s 7 ; 1Sp2017 c 4 art 2 s 25 ; 2024 c 104 art 1 s 2
+
+NOTE: Subdivision 13, as added by Laws 2024, chapter 104, article 1, section 2, is effective May 16, 2024, and expires January 1, 2032, and applies to contracts entered into on or after May 16, 2024, but before January 1, 2032. Laws 2024, chapter 104, article 1, section 1, the effective date.
 
 ## 43A.18 TOTAL COMPENSATION; COLLECTIVE BARGAINING AGREEMENTS; PLANS.
 
@@ -1266,13 +1270,13 @@ Except as provided in section 43A.01 and to the extent they are covered by a col
 
 ### Subd. 2. Commissioner's plan.
 
-Except as provided in section 43A.01 , the compensation, terms and conditions of employment for all classified and unclassified employees, except unclassified employees in the legislative and judicial branches, who are not covered by a collective bargaining agreement and not otherwise provided for in chapter 43A or other law are governed solely by a plan developed by the commissioner. The Legislative Coordinating Commission shall review and approve, reject, or modify the plan under section 3.855, subdivision 2 . The plan need not be adopted in accordance with the rulemaking provisions of chapter 14.
+Except as provided in section 43A.01 , the compensation, terms and conditions of employment for all classified and unclassified employees, except unclassified employees in the legislative and judicial branches, who are not covered by a collective bargaining agreement and not otherwise provided for in chapter 43A or other law are governed solely by a plan developed by the commissioner. The Legislative Coordinating Commission shall review the plan under section 3.855, subdivision 2 . The plan need not be adopted in accordance with the rulemaking provisions of chapter 14.
 
 ### Subd. 3. Managerial plan.
 
 (a) The commissioner shall identify individual positions or groups of positions in the classified and unclassified service in the executive branch as being managerial. The list must not include positions listed in subdivision 4.
 
-(b) The commissioner shall periodically prepare a plan for total compensation and terms and conditions of employment for employees of those positions identified as being managerial and whose salaries and benefits are not otherwise provided for in law or other plans established under this chapter. Before becoming effective those portions of the plan establishing compensation and terms and conditions of employment must be reviewed and approved or modified by the Legislative Coordinating Commission and the legislature under section 3.855 , subdivisions 2 and 3.
+(b) The commissioner shall periodically prepare a plan for total compensation and terms and conditions of employment for employees of those positions identified as being managerial and whose salaries and benefits are not otherwise provided for in law or other plans established under this chapter. Before becoming effective those portions of the plan establishing compensation and terms and conditions of employment must be submitted to the Legislative Coordinating Commission under section 3.855 , subdivisions 2 and 3.
 
 (c) Incumbents of managerial positions as identified under this subdivision must be excluded from any bargaining units under chapter 179A.
 
@@ -1326,11 +1330,11 @@ In preparing management negotiating positions for compensation which is establis
 
 ### Subd. 9. Summary information on website.
 
-Before the commissioner submits a proposed collective bargaining agreement, arbitration award, or compensation plan to the Legislative Coordinating Commission for review under section 3.855 , the commissioner must post on a state website a summary of the proposed agreement, award, or plan. The summary must include the amount of and nature of proposed changes in employee compensation, the estimated cost to the state of proposed changes in employee compensation, and a description of proposed significant changes in policy. After approval of an agreement, award, or plan by the Legislative Coordinating Commission, the commissioner must provide a link from the commissioner's summary to the full text of the agreement, award, or plan. The summary must remain on the website at least until the full legislature has approved the agreement, award, or plan. This section also applies to agreements, awards, and plans covering employees of the Minnesota State Colleges and Universities and to compensation plans that must be submitted to the Legislative Coordinating Commission by other executive appointing authorities. The Minnesota State Colleges and Universities and other executive appointing authorities must submit information to the commissioner, at a time and in a manner specified by the commissioner, so the commissioner can post information relating to these appointing authorities on the web as required by this section.
+Before the commissioner submits a proposed collective bargaining agreement, arbitration award, or compensation plan to the Legislative Coordinating Commission for review under section 3.855 , the commissioner must post on a state website a summary covering employees of the Minnesota State Colleges and Universities and to compensation plans that must be submitted to the Legislative Coordinating Commission by other executive appointing authorities. The Minnesota State Colleges and Universities and other executive appointing authorities must submit information to the commissioner, at a time and in a manner specified by the commissioner, so the commissioner can post information relating to these appointing authorities on the web as required by this section.
 
 ### History:
 
-1981 c 210 s 18 ; 1982 c 424 s 130 ; 1982 c 560 s 27 ,28; 1982 c 634 s 7 ; 1983 c 216 art 1 s 12 ; 1983 c 258 s 12 ; 1983 c 299 s 15 -17; 1984 c 462 s 27 ; 1984 c 640 s 32 ; 1Sp1985 c 10 s 48 ; 1Sp1985 c 13 s 170 ; 1986 c 444 ; 1987 c 186 s 6 ; 1988 c 667 s 9 ; 1990 c 375 s 3 ; 1990 c 571 s 22 -24; 1991 c 238 art 1 s 5 ; 1993 c 122 s 2 ; 1994 c 532 art 4 s 3 ,4; 1994 c 560 art 2 s 13 -16; 1995 c 212 art 3 s 59 ; art 4 s 64; 1995 c 248 art 2 s 7 ; 1996 c 425 s 5 ; 2Sp1997 c 3 s 11 ,12,18; 1999 c 86 art 1 s 79 ; 1999 c 182 s 12 ; 2000 c 260 s 10 ; 2003 c 112 art 2 s 50 ; 2005 c 55 s 4 ; 2005 c 107 art 2 s 60 ; 2008 c 204 s 42 ; 2008 c 290 s 2 ; 2009 c 101 art 2 s 109 ; 2010 c 323 s 2 ; 2022 c 65 art 6 s 5 ; 2023 c 62 art 2 s 87
+1981 c 210 s 18 ; 1982 c 424 s 130 ; 1982 c 560 s 27 ,28; 1982 c 634 s 7 ; 1983 c 216 art 1 s 12 ; 1983 c 258 s 12 ; 1983 c 299 s 15 -17; 1984 c 462 s 27 ; 1984 c 640 s 32 ; 1Sp1985 c 10 s 48 ; 1Sp1985 c 13 s 170 ; 1986 c 444 ; 1987 c 186 s 6 ; 1988 c 667 s 9 ; 1990 c 375 s 3 ; 1990 c 571 s 22 -24; 1991 c 238 art 1 s 5 ; 1993 c 122 s 2 ; 1994 c 532 art 4 s 3 ,4; 1994 c 560 art 2 s 13 -16; 1995 c 212 art 3 s 59 ; art 4 s 64; 1995 c 248 art 2 s 7 ; 1996 c 425 s 5 ; 2Sp1997 c 3 s 11 ,12,18; 1999 c 86 art 1 s 79 ; 1999 c 182 s 12 ; 2000 c 260 s 10 ; 2003 c 112 art 2 s 50 ; 2005 c 55 s 4 ; 2005 c 107 art 2 s 60 ; 2008 c 204 s 42 ; 2008 c 290 s 2 ; 2009 c 101 art 2 s 109 ; 2010 c 323 s 2 ; 2022 c 65 art 6 s 5 ; 2023 c 62 art 2 s 87 ; 2024 c 127 art 72 s 5 -7
 
 ## 43A.181 UNREIMBURSED MEDICAL COSTS VACATION DONATION PROGRAM.
 
@@ -1858,15 +1862,19 @@ The following persons are eligible for state paid life insurance and hospital, m
 
 [Repealed, 1993 c 122 s 7 ]
 
+### Subd. 4. For-profit health maintenance organizations prohibited.
+
+The commissioner must ensure that state paid hospital, medical, and dental benefits are not provided to eligible employees by a health maintenance organization which is not a nonprofit corporation organized under chapter 317A or a local governmental unit, as defined in section 62D.02 .
+
 ### History:
 
-1981 c 37 s 2 ; 1981 c 210 s 24 ; 1982 c 522 s 1 ; 1983 c 247 s 20 ; 1986 c 444 ; 1987 c 186 s 8 ; 1988 c 605 s 1 ; 1989 c 81 s 2 ,3; 1989 c 335 art 3 s 3 ; 1990 c 594 art 2 s 2 ; 1993 c 146 art 2 s 10 ; 1995 c 189 s 8 ; 1995 c 248 art 10 s 11 ; 1996 c 277 s 1 ; 1996 c 305 art 1 s 12 ; 1999 c 216 art 7 s 2 ; 2000 c 457 s 5 ; 2003 c 128 art 15 s 2 ; 1Sp2003 c 14 art 7 s 88 ; 2008 c 204 s 42 ; 2008 c 290 s 2 ; 2009 c 101 art 2 s 109 ; 2014 c 174 s 2 ; 1Sp2017 c 4 art 2 s 26
+1981 c 37 s 2 ; 1981 c 210 s 24 ; 1982 c 522 s 1 ; 1983 c 247 s 20 ; 1986 c 444 ; 1987 c 186 s 8 ; 1988 c 605 s 1 ; 1989 c 81 s 2 ,3; 1989 c 335 art 3 s 3 ; 1990 c 594 art 2 s 2 ; 1993 c 146 art 2 s 10 ; 1995 c 189 s 8 ; 1995 c 248 art 10 s 11 ; 1996 c 277 s 1 ; 1996 c 305 art 1 s 12 ; 1999 c 216 art 7 s 2 ; 2000 c 457 s 5 ; 2003 c 128 art 15 s 2 ; 1Sp2003 c 14 art 7 s 88 ; 2008 c 204 s 42 ; 2008 c 290 s 2 ; 2009 c 101 art 2 s 109 ; 2014 c 174 s 2 ; 1Sp2017 c 4 art 2 s 26 ; 2024 c 127 art 57 s 1
 
 ## 43A.241 INSURANCE CONTRIBUTIONS; FORMER EMPLOYEES.
 
 (a) This section applies to a person who:
 
-(1) was employed by the commissioner of the Department of Corrections or by the Department of Human Services;
+(1) was employed by the commissioner of corrections, the commissioner of human services, or the Direct Care and Treatment executive board;
 
 (2) was covered by the correctional employee retirement plan under section 352.91 or the general state employees retirement plan of the Minnesota State Retirement System as defined in section 352.021 ;
 
@@ -1874,15 +1882,15 @@ The following persons are eligible for state paid life insurance and hospital, m
 
 (i) a person under correctional supervision for a criminal offense; or
 
-(ii) a client or patient at the Minnesota Sex Offender Program, or at a state-operated forensic services program as defined in section 352.91, subdivision 3j , under the control of the commissioner of the Department of Human Services; and
+(ii) a client or patient at the Minnesota Sex Offender Program, or at a state-operated forensic services program as defined in section 352.91, subdivision 3j ; and
 
 (4) as a direct result of the assault under clause (3), was determined to be totally and permanently physically disabled under laws governing the Minnesota State Retirement System.
 
-(b) For a person to whom this section applies, the commissioner of the Department of Corrections or the commissioner of the Department of Human Services, using existing budget resources, must continue to make the employer contribution for medical and dental benefits under the State Employee Group Insurance Program after the person terminates state service. If the person had dependent coverage at the time of terminating state service, employer contributions for dependent coverage also must continue under this section. The employer contributions must be in the amount of the employer contribution for active state employees at the time each payment is made. The employer contributions must continue until the person reaches age 65, provided the person makes the required employee contributions, in the amount required of an active state employee, at the time and in the manner specified by the commissioner.
+(b) For a person to whom this section applies, the commissioner of corrections, the commissioner of human services, or the Direct Care and Treatment executive board, using existing budget resources, must continue to make the employer contribution for medical and dental benefits under the State Employee Group Insurance Program after the person terminates state service. If the person had dependent coverage at the time of terminating state service, employer contributions for dependent coverage also must continue under this section. The employer contributions must be in the amount of the employer contribution for active state employees at the time each payment is made. The employer contributions must continue until the person reaches age 65, provided the person makes the required employee contributions, in the amount required of an active state employee, at the time and in the manner specified by the commissioner or executive board.
 
 ### History:
 
-2014 c 158 s 1 ; 2015 c 65 art 5 s 1 ; 2015 c 71 art 4 s 1
+2014 c 158 s 1 ; 2015 c 65 art 5 s 1 ; 2015 c 71 art 4 s 1 ; 2024 c 79 art 9 s 3
 
 43A.25 [Repealed, 1989 c 81 s 4 ]
 
@@ -2118,7 +2126,7 @@ The commissioner shall be the administrator of the public employee insurance pro
 
 (c) Employees not represented by exclusive representatives may become members of the program upon a determination of an eligible employer to include these employees in the program. Either all or none of the employer's unrepresented employees must participate. The eligible employer shall give at least 30 days' notice to the commissioner before entering the program. Entry into the program is governed by a schedule established by the commissioner.
 
-(d) Participation in the program is for a two-year term. Participation is automatically renewed for an additional two-year term unless the exclusive representative, or the employer for unrepresented employees, gives the commissioner notice of withdrawal at least 30 days before expiration of the participation period. A group that withdraws must wait two years before rejoining. An exclusive representative, or employer for unrepresented employees, may also withdraw if premiums increase 50 percent or more from one insurance year to the next.
+(d) Participation in the program is for a four-year term. Participation is automatically renewed for an additional four-year term unless the exclusive representative, or the employer for unrepresented employees, gives the commissioner notice of withdrawal at least 30 days before expiration of the participation period. A group that withdraws must wait two years before rejoining. An exclusive representative, or employer for unrepresented employees, may also withdraw if premiums increase 20 percent or more from one insurance year to the next.
 
 (e) The exclusive representative shall give the employer notice of intent to withdraw to the commissioner at least 30 days before the expiration date of a collective bargaining agreement that includes the date on which the term of participation expires.
 
@@ -2160,7 +2168,7 @@ The insurance trust fund in the state treasury consists of deposits of the premi
 
 ### Subd. 10. Exemption.
 
-The public employee insurance program and, where applicable, the employers participating in it are exempt from chapters 60A, 62A, 62C, 62D, 62E, and 62H, section 471.617 , subdivisions 2 and 3, and the bidding requirements of section 471.6161 . The public employee insurance program must follow the requirements of section 471.6161, subdivision 8 .
+The public employee insurance program and, where applicable, the employers participating in it are exempt from chapters 60A, 62A, 62C, 62D, 62E, and 62H; section 471.617 , subdivisions 2 and 3; and the bidding requirements of section 471.6161 . The public employee insurance program must follow the requirements of section 471.6161, subdivision 8 .
 
 ### Subd. 11. Proposal from school district; response required.
 
@@ -2168,7 +2176,7 @@ Upon receipt of a request for a proposal from a school district pursuant to sect
 
 ### History:
 
-1987 c 404 s 89 ; 1988 c 605 s 2 ; 1988 c 629 s 13 ; 1988 c 667 s 16 -19; 1989 c 90 s 1 ; 1989 c 319 art 6 s 1 ; 1990 c 571 s 30 -36; 1990 c 589 art 2 s 1 ; 1991 c 128 s 4 ; 1991 c 291 art 9 s 1 ; 1992 c 488 s 2 ; 1992 c 491 s 1 -4; 1994 c 632 art 3 s 46 ; 1995 c 248 art 10 s 13 ; 1Sp1995 c 3 art 13 s 1 ; 1996 c 412 art 13 s 1 ; 1998 c 271 s 1 ; 1998 c 397 art 11 s 3 ; 2000 c 394 art 2 s 2 ; 2001 c 161 s 11 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109 ; 2010 c 359 art 12 s 5 ; 1Sp2011 c 8 art 8 s 3 ,14; 2014 c 279 s 1 ,2; 2014 c 286 art 1 s 1 -3; 2017 c 40 art 1 s 6
+1987 c 404 s 89 ; 1988 c 605 s 2 ; 1988 c 629 s 13 ; 1988 c 667 s 16 -19; 1989 c 90 s 1 ; 1989 c 319 art 6 s 1 ; 1990 c 571 s 30 -36; 1990 c 589 art 2 s 1 ; 1991 c 128 s 4 ; 1991 c 291 art 9 s 1 ; 1992 c 488 s 2 ; 1992 c 491 s 1 -4; 1994 c 632 art 3 s 46 ; 1995 c 248 art 10 s 13 ; 1Sp1995 c 3 art 13 s 1 ; 1996 c 412 art 13 s 1 ; 1998 c 271 s 1 ; 1998 c 397 art 11 s 3 ; 2000 c 394 art 2 s 2 ; 2001 c 161 s 11 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109 ; 2010 c 359 art 12 s 5 ; 1Sp2011 c 8 art 8 s 3 ,14; 2014 c 279 s 1 ,2; 2014 c 286 art 1 s 1 -3; 2017 c 40 art 1 s 6 ; 2024 c 95 s 1
 
 ## 43A.317 MINNESOTA EMPLOYEES INSURANCE PROGRAM.
 
