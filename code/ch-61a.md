@@ -8,6 +8,8 @@ GENERAL PROVISIONS
 
 61A.011 | INTEREST ON UNPAID BENEFITS.
 
+61A.012 | ANNUAL NOTICE REQUIRED.
+
 CONTRACTS
 
 61A.02 | FORMS OF POLICY.
@@ -266,6 +268,32 @@ Payments of accidental death benefits under an individual or group policy, wheth
 
 1977 c 353 s 1 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1989 c 330 s 4 ; 1992 c 520 s 1 ; 1992 c 564 art 1 s 29
 
+## 61A.012 ANNUAL NOTICE REQUIRED.
+
+### Subdivision 1. Annual notice required.
+
+For each policy of individual life insurance issued or delivered in Minnesota, a life insurance company must provide a written notice to the policyholder that contains the following information, as applicable:
+
+(1) the policyholder;
+
+(2) the policy number;
+
+(3) the insured life; and
+
+(4) the current contact information for the life insurance company.
+
+### Subd. 2. Notice requirements.
+
+The notice required under this section must be provided by the life insurance company to the policyholder at least once per calendar year, sent via United States mail to the policyholder's last known address or electronically to the policyholder's last known email address.
+
+### Subd. 3. Compliance with other law.
+
+This section's annual notice requirement is satisfied by an annual report provided by a life insurance company to a policyholder pursuant to and in compliance with section 61A.735 .
+
+### History:
+
+2024 c 114 art 1 s 3
+
 ## CONTRACTS
 
 ## 61A.02 FORMS OF POLICY.
@@ -466,13 +494,13 @@ The commissioner may adopt rules pursuant to chapter 14 to further implement and
 
 ## 61A.031 SUICIDE PROVISIONS.
 
-(a) The sanity or insanity of a person shall not be a factor in determining whether a person committed suicide within the terms of an individual or group life insurance policy regulating the payment of benefits in the event of the insured's suicide. This paragraph shall not be construed to alter present law but is intended to clarify present law.
+(a) The mental competency of a person shall not be a factor in determining whether a person completed suicide within the terms of an individual or group life insurance policy regulating the payment of benefits in the event of the insured's suicide. This paragraph shall not be construed to alter present law but is intended to clarify present law.
 
 (b) A life insurance policy or certificate issued or delivered in this state may exclude or restrict liability for any death benefit in the event the insured dies as a result of suicide within one year from the date of the issue of the policy or certificate. Any exclusion or restriction shall be clearly stated in the policy or certificate. Any life insurance policy or certificate which contains any exclusion or restriction under this paragraph shall also provide that in the event any death benefit is denied because the insured dies as a result of suicide within one year from the date of issue of the policy or certificate, the insurer shall refund all premiums paid for coverage providing the denied death benefit on the insured.
 
 ### History:
 
-1981 c 286 s 1 ; 2023 c 57 art 2 s 4
+1981 c 286 s 1 ; 2023 c 57 art 2 s 4 ; 2024 c 114 art 1 s 4
 
 ## 61A.04 SPENDTHRIFT PROVISIONS.
 
