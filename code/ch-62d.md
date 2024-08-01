@@ -50,6 +50,8 @@ Section | Headnote
 
 62D.107 | EQUAL ACCESS TO ACUPUNCTURE SERVICES.
 
+62D.1071 | COVERAGE OF LICENSED PHARMACIST SERVICES.
+
 62D.108 | [Repealed, 2000 c 349 s 2 ]
 
 62D.109 | SERVICES ASSOCIATED WITH CLINICAL TRIALS.
@@ -95,6 +97,8 @@ Section | Headnote
 62D.211 | RENEWAL FEE.
 
 62D.22 | STATUTORY CONSTRUCTION AND RELATIONSHIP TO OTHER LAWS.
+
+62D.221 | OVERSIGHT OF TRANSACTIONS.
 
 62D.23 | FILINGS AND REPORTS AS PUBLIC DOCUMENTS.
 
@@ -160,7 +164,7 @@ For the purposes of sections 62D.01 to 62D.30 , unless the context clearly indic
 
 ### Subd. 7. Comprehensive health maintenance services.
 
-"Comprehensive health maintenance services" means a set of comprehensive health services which the enrollees might reasonably require to be maintained in good health including as a minimum, but not limited to, emergency care, emergency ground ambulance transportation services, inpatient hospital and physician care, outpatient health services and preventive health services. Elective, induced abortion, except as medically necessary to prevent the death of the mother, whether performed in a hospital, other abortion facility or the office of a physician, shall not be mandatory for any health maintenance organization.
+"Comprehensive health maintenance services" means a set of comprehensive health services which the enrollees might reasonably require to be maintained in good health including as a minimum, but not limited to, emergency care, emergency ground ambulance transportation services, inpatient hospital and physician care, outpatient health services and preventive health services.
 
 ### Subd. 8. Health maintenance contract.
 
@@ -220,7 +224,7 @@ For the purposes of sections 62D.01 to 62D.30 , unless the context clearly indic
 
 ### History:
 
-1973 c 670 s 2 ; 1974 c 284 s 1 ; 1977 c 305 s 45 ; 1981 c 122 s 1 ; 1983 c 205 s 1 ,2; 1983 c 289 s 114 subd 1; 1984 c 464 s 8 -11; 1984 c 655 art 1 s 92 ; 1986 c 444 ; 1987 c 384 art 2 s 1 ; 1988 c 612 s 1 ,2; 1989 c 304 s 137 ; 1990 c 538 s 12 ,13; 1993 c 50 s 1 ; 1994 c 625 art 8 s 5 ; 1995 c 234 art 7 s 6 ; 1995 c 258 s 39 ; 1996 c 305 art 1 s 18 ; 1997 c 205 s 1 ; 1997 c 225 art 2 s 6 ; 2002 c 387 s 2 ; 2017 c 2 art 2 s 4 ; 2019 c 50 art 1 s 17 ; 2023 c 57 art 2 s 16
+1973 c 670 s 2 ; 1974 c 284 s 1 ; 1977 c 305 s 45 ; 1981 c 122 s 1 ; 1983 c 205 s 1 ,2; 1983 c 289 s 114 subd 1; 1984 c 464 s 8 -11; 1984 c 655 art 1 s 92 ; 1986 c 444 ; 1987 c 384 art 2 s 1 ; 1988 c 612 s 1 ,2; 1989 c 304 s 137 ; 1990 c 538 s 12 ,13; 1993 c 50 s 1 ; 1994 c 625 art 8 s 5 ; 1995 c 234 art 7 s 6 ; 1995 c 258 s 39 ; 1996 c 305 art 1 s 18 ; 1997 c 205 s 1 ; 1997 c 225 art 2 s 6 ; 2002 c 387 s 2 ; 2017 c 2 art 2 s 4 ; 2019 c 50 art 1 s 17 ; 2023 c 57 art 2 s 16 ; 2024 c 127 art 57 s 9
 
 ## 62D.03 ESTABLISHMENT OF HEALTH MAINTENANCE ORGANIZATIONS.
 
@@ -348,11 +352,11 @@ Upon being granted a certificate of authority to operate as a health maintenance
 
 ### Subd. 5. Participation; government programs.
 
-Health maintenance organizations shall, as a condition of receiving and retaining a certificate of authority, participate in the medical assistance and MinnesotaCare programs. A health maintenance organization is required to submit proposals in good faith that meet the requirements of the request for proposal provided that the requirements can be reasonably met by a health maintenance organization to serve individuals eligible for the above programs in a geographic region of the state if, at the time of publication of a request for proposal, the percentage of recipients in the public programs in the region who are enrolled in the health maintenance organization is less than the health maintenance organization's percentage of the total number of individuals enrolled in health maintenance organizations in the same region. Geographic regions shall be defined by the commissioner of human services in the request for proposals.
+Health maintenance organizations that are a nonprofit corporation organized under chapter 317A or a local governmental unit shall, as a condition of receiving and retaining a certificate of authority, participate in the medical assistance and MinnesotaCare programs. A health maintenance organization governed by this subdivision is required to submit proposals in good faith that meet the requirements of the request for proposal provided that the requirements can be reasonably met by a health maintenance organization to serve individuals eligible for the above programs in a geographic region of the state if, at the time of publication of a request for proposal, the percentage of recipients in the public programs in the region who are enrolled in the health maintenance organization is less than the health maintenance organization's percentage of the total number of individuals enrolled in health maintenance organizations in the same region. Geographic regions shall be defined by the commissioner of human services in the request for proposals.
 
 ### History:
 
-1973 c 670 s 4 ; 1977 c 305 s 45 ; 1984 c 464 s 13 ; 1985 c 248 s 23 ; 1986 c 444 ; 1987 c 130 s 1 ; 1987 c 384 art 2 s 1 ; 1988 c 612 s 4 ; 1990 c 538 s 15 ; 1994 c 625 art 8 s 6 ; 1996 c 451 art 5 s 1 ; 1997 c 203 art 4 s 1 ; 1997 c 205 s 4 ; 2004 c 285 art 3 s 3 ; 2016 c 158 art 1 s 18 ; art 2 s 10; 2016 c 189 art 20 s 2
+1973 c 670 s 4 ; 1977 c 305 s 45 ; 1984 c 464 s 13 ; 1985 c 248 s 23 ; 1986 c 444 ; 1987 c 130 s 1 ; 1987 c 384 art 2 s 1 ; 1988 c 612 s 4 ; 1990 c 538 s 15 ; 1994 c 625 art 8 s 6 ; 1996 c 451 art 5 s 1 ; 1997 c 203 art 4 s 1 ; 1997 c 205 s 4 ; 2004 c 285 art 3 s 3 ; 2016 c 158 art 1 s 18 ; art 2 s 10; 2016 c 189 art 20 s 2 ; 2024 c 127 art 57 s 10
 
 ## 62D.041 PROTECTION IN THE EVENT OF INSOLVENCY.
 
@@ -1024,6 +1028,26 @@ This subdivision is not intended to change or add to the benefits provided for i
 
 2009 c 45 s 3
 
+## 62D.1071 COVERAGE OF LICENSED PHARMACIST SERVICES.
+
+### Subdivision 1. Pharmacist.
+
+All benefits provided by a health maintenance contract relating to expenses incurred for medical treatment or services provided by a licensed physician must include services provided by a licensed pharmacist to the extent a licensed pharmacist's services are within the pharmacist's scope of practice.
+
+### Subd. 2. Denial of benefits.
+
+When paying claims for enrollees in Minnesota, a health maintenance organization must not deny payment for medical services covered by an enrollee's health maintenance contract if the services are lawfully performed by a licensed pharmacist.
+
+### Subd. 3. Exemptions.
+
+(a) This section does not apply to or affect the coverage or reimbursement for medication therapy management services under section 62Q.676 or 256B.0625, subdivisions 5 , 13h, and 28a.
+
+(b) This section does not apply to managed care organizations or county-based purchasing plans when the plan provides coverage to public health care program enrollees under chapter 256B or 256L.
+
+### History:
+
+2024 c 127 art 57 s 11
+
 62D.108 [Repealed, 2000 c 349 s 2 ]
 
 ## 62D.109 SERVICES ASSOCIATED WITH CLINICAL TRIALS.
@@ -1224,11 +1248,11 @@ No health maintenance organization shall fail to comply with the special reinsta
 
 ### Subd. 19. Coverage of service.
 
-A health maintenance organization may not deny or limit coverage of a service which the enrollee has already received solely on the basis of lack of prior authorization or second opinion, to the extent that the service would otherwise have been covered under the member's contract by the health maintenance organization had prior authorization or second opinion been obtained.
+A health maintenance organization may not deny or limit coverage of a service which the enrollee has already received solely on the basis of lack of prior authorization or second opinion, to the extent that the service would otherwise have been covered under the member's contract by the health maintenance organization had prior authorization or second opinion been obtained. This subdivision expires December 31, 2025, for health plans offered, sold, issued, or renewed on or after that date.
 
 ### History:
 
-1973 c 670 s 12 ; 1974 c 284 s 8 ,9; 1975 c 323 s 4 ; 1976 c 296 art 1 s 18 ; 1977 c 305 s 45 ; 1980 c 614 s 74 ; 1983 c 289 s 114 subd 1; 1984 c 464 s 30 -36; 1984 c 641 s 5 ; 1984 c 655 art 1 s 92 ; 1985 c 248 s 70 ; 1987 c 384 art 2 s 1 ; 1988 c 434 s 11 ,12; 1988 c 592 s 8 ,9; 1988 c 612 s 19 ,20; 1989 c 330 s 23 ; 1993 c 345 art 5 s 6 ; 1994 c 485 s 65 ; 1994 c 625 art 10 s 13 ; 1995 c 75 s 2 ; 1996 c 305 art 1 s 20 ; 1997 c 205 s 15 ; 1999 c 177 s 43 ; 1Sp2019 c 9 art 8 s 3
+1973 c 670 s 12 ; 1974 c 284 s 8 ,9; 1975 c 323 s 4 ; 1976 c 296 art 1 s 18 ; 1977 c 305 s 45 ; 1980 c 614 s 74 ; 1983 c 289 s 114 subd 1; 1984 c 464 s 30 -36; 1984 c 641 s 5 ; 1984 c 655 art 1 s 92 ; 1985 c 248 s 70 ; 1987 c 384 art 2 s 1 ; 1988 c 434 s 11 ,12; 1988 c 592 s 8 ,9; 1988 c 612 s 19 ,20; 1989 c 330 s 23 ; 1993 c 345 art 5 s 6 ; 1994 c 485 s 65 ; 1994 c 625 art 10 s 13 ; 1995 c 75 s 2 ; 1996 c 305 art 1 s 20 ; 1997 c 205 s 15 ; 1999 c 177 s 43 ; 1Sp2019 c 9 art 8 s 3 ; 2024 c 127 art 57 s 12
 
 ## 62D.121 REQUIRED REPLACEMENT COVERAGE.
 
@@ -1368,7 +1392,7 @@ Notwithstanding any law to the contrary, an insurer or a hospital or medical ser
 
 ### Subdivision 1. Examination authority.
 
-The commissioner of health may make an examination of the affairs of any health maintenance organization and its contracts, agreements, or other arrangements with any participating entity as often as the commissioner of health deems necessary for the protection of the interests of the people of this state, but not less frequently than once every three years. Examinations of participating entities pursuant to this subdivision shall be limited to their dealings with the health maintenance organization and its enrollees, except that examinations of major participating entities may include inspection of the entity's financial statements kept in the ordinary course of business. The commissioner may require major participating entities to submit the financial statements directly to the commissioner. Financial statements of major participating entities are subject to the provisions of section 13.37, subdivision 1 , clause (b), upon request of the major participating entity or the health maintenance organization with which it contracts.
+The commissioner of health may make an examination of the affairs of any health maintenance organization and its contracts, agreements, or other arrangements with any participating entity as often as the commissioner of health deems necessary for the protection of the interests of the people of this state, but not less frequently than once every five years. Examinations of participating entities pursuant to this subdivision shall be limited to their dealings with the health maintenance organization and its enrollees, except that examinations of major participating entities may include inspection of the entity's financial statements kept in the ordinary course of business. The commissioner may require major participating entities to submit the financial statements directly to the commissioner. Financial statements of major participating entities are subject to the provisions of section 13.37, subdivision 1 , clause (b), upon request of the major participating entity or the health maintenance organization with which it contracts.
 
 ### Subd. 2. Notice of examination.
 
@@ -1408,7 +1432,7 @@ Failure to provide relevant information necessary for conducting examinations pu
 
 ### History:
 
-1973 c 670 s 14 ; 1977 c 305 s 45 ; 1984 c 464 s 37 ; 1986 c 444 ; 1987 c 384 art 2 s 1 ; 1988 c 612 s 22 ; 2000 c 468 s 18
+1973 c 670 s 14 ; 1977 c 305 s 45 ; 1984 c 464 s 37 ; 1986 c 444 ; 1987 c 384 art 2 s 1 ; 1988 c 612 s 22 ; 2000 c 468 s 18 ; 2024 c 127 art 59 s 1
 
 ## 62D.145 DISCLOSURE OF INFORMATION HELD BY HEALTH MAINTENANCE ORGANIZATIONS.
 
@@ -1664,7 +1688,7 @@ In an effort to achieve the stated purposes of sections 62D.01 to 62D.30 and to 
 
 ### Subdivision 1. Rulemaking.
 
-The commissioner of health may, pursuant to chapter 14, promulgate such reasonable rules as are necessary or proper to carry out the provisions of sections 62D.01 to 62D.30 . Included among such rules shall be those which provide minimum requirements for the provision of comprehensive health maintenance services, as defined in section 62D.02, subdivision 7 , and reasonable exclusions therefrom. Nothing in such rules shall force or require a health maintenance organization to provide elective, induced abortions, except as medically necessary to prevent the death of the mother, whether performed in a hospital, other abortion facility, or the office of a physician; the rules shall provide every health maintenance organization the option of excluding or including elective, induced abortions, except as medically necessary to prevent the death of the mother, as part of its comprehensive health maintenance services.
+The commissioner of health may, pursuant to chapter 14, promulgate such reasonable rules as are necessary or proper to carry out the provisions of sections 62D.01 to 62D.30 . Included among such rules shall be those which provide minimum requirements for the provision of comprehensive health maintenance services, as defined in section 62D.02, subdivision 7 , and reasonable exclusions therefrom.
 
 ### Subd. 2. Prior authorization.
 
@@ -1672,7 +1696,7 @@ The commissioner shall adopt rules that address the issue of appropriate prior a
 
 ### History:
 
-1973 c 670 s 20 ; 1977 c 305 s 45 ; 1981 c 122 s 2 ; 1982 c 424 s 130 ; 1985 c 248 s 70 ; 1987 c 384 art 2 s 1 ; 1988 c 434 s 16 ; 1988 c 592 s 10 ; 1997 c 205 s 16
+1973 c 670 s 20 ; 1977 c 305 s 45 ; 1981 c 122 s 2 ; 1982 c 424 s 130 ; 1985 c 248 s 70 ; 1987 c 384 art 2 s 1 ; 1988 c 434 s 16 ; 1988 c 592 s 10 ; 1997 c 205 s 16 ; 2024 c 127 art 57 s 13
 
 ## 62D.21 FEES.
 
@@ -1718,7 +1742,11 @@ To the extent that it furthers the purposes of sections 62D.01 to 62D.30 , the c
 
 ### Subd. 5. Other state law.
 
-Except as otherwise provided in sections 62A.01 to 62A.42 and 62D.01 to 62D.30 , and except as they eliminate elective, induced abortions, wherever performed, from health or maternity benefits, provisions of the insurance laws and provisions of nonprofit health service plan corporation laws shall not be applicable to any health maintenance organization granted a certificate of authority under sections 62D.01 to 62D.30 .
+Except as otherwise provided in sections 62A.01 to 62A.42 and 62D.01 to 62D.30 , provisions of the insurance laws and provisions of nonprofit health service plan corporation laws shall not be applicable to any health maintenance organization granted a certificate of authority under sections 62D.01 to 62D.30 .
+
+### Subd. 5a. Application of other law.
+
+Effective July 1, 2025, sections 145D.30 to 145D.37 apply to nonprofit health maintenance organizations operating under this chapter.
 
 ### Subd. 6.
 
@@ -1742,7 +1770,21 @@ Any person or committee conducting a review of a health maintenance organization
 
 ### History:
 
-1973 c 670 s 22 ; 1974 c 284 s 6 ; 1977 c 305 s 45 ; 1979 c 332 art 1 s 57 ; 1980 c 617 s 18 ; 1981 c 122 s 3 ; 1981 c 210 s 54 ; 1Sp1981 c 4 art 1 s 50 ; 1984 c 464 s 42 ,43; 1985 c 248 s 70 ; 1Sp1985 c 17 s 10 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 8 ; 1987 c 384 art 2 s 1 ; 1992 c 564 art 3 s 23 ; 2001 c 117 art 2 s 9
+1973 c 670 s 22 ; 1974 c 284 s 6 ; 1977 c 305 s 45 ; 1979 c 332 art 1 s 57 ; 1980 c 617 s 18 ; 1981 c 122 s 3 ; 1981 c 210 s 54 ; 1Sp1981 c 4 art 1 s 50 ; 1984 c 464 s 42 ,43; 1985 c 248 s 70 ; 1Sp1985 c 17 s 10 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 8 ; 1987 c 384 art 2 s 1 ; 1992 c 564 art 3 s 23 ; 2001 c 117 art 2 s 9 ; 2024 c 127 art 57 s 14 ,15
+
+## 62D.221 OVERSIGHT OF TRANSACTIONS.
+
+### Subdivision 1. Insurance provisions applicable to health maintenance organizations.
+
+Health maintenance organizations are subject to sections 60A.135 , 60A.136 , 60A.137 , 60A.16 , 60A.161 , 60D.17 , 60D.18 , and 60D.20 and must comply with the provisions of these sections applicable to insurers. In applying these sections to health maintenance organizations, "commissioner" means the commissioner of health. Health maintenance organizations are subject to Minnesota Rules, chapter 2720, as applicable to sections 60D.17 , 60D.18 , and 60D.20 , and must comply with the provisions of chapter 2720 applicable to insurers, unless the commissioner of health adopts rules to implement this subdivision.
+
+### Subd. 2. Statement.
+
+In addition to the conditions in section 60D.17, subdivision 1 , subjecting a health maintenance organization to filing requirements, no person other than the issuer shall acquire all or substantially all of the assets of a domestic nonprofit health maintenance organization through any means unless at the time the offer, request, or invitation is made or the agreement is entered into the person has filed with the commissioner and has sent to the health maintenance organization a statement containing the information required in section 60D.17 and the offer, request, invitation, agreement, or acquisition has been approved by the commissioner of health in the manner prescribed in section 60D.17 .
+
+### History:
+
+2024 c 127 art 57 s 16
 
 ## 62D.23 FILINGS AND REPORTS AS PUBLIC DOCUMENTS.
 
