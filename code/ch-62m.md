@@ -40,6 +40,8 @@ Section | Headnote
 
 62M.18 | ANNUAL POSTING ON WEBSITE; PRIOR AUTHORIZATIONS.
 
+62M.19 | ANNUAL REPORT TO COMMISSIONER OF HEALTH; PRIOR AUTHORIZATIONS.
+
 ## 62M.01 CITATION, JURISDICTION, AND SCOPE.
 
 ### Subdivision 1. Popular name.
@@ -54,11 +56,13 @@ This chapter applies to any insurance company licensed under chapter 60A to offe
 
 (a) Nothing in this chapter applies to review of claims after submission to determine eligibility for benefits under a health benefit plan. The appeal procedure described in section 62M.06 applies to any complaint as defined under section 62Q.68, subdivision 2 , that requires a medical determination in its resolution.
 
-(b) This chapter does not apply to managed care plans or county-based purchasing plans when the plan is providing coverage to state public health care program enrollees under chapter 256B or 256L.
+(b) Effective January 1, 2026, this chapter applies to managed care plans or county-based purchasing plans when the plan is providing coverage to state public health care program enrollees under chapter 256B or 256L.
+
+(c) Effective January 1, 2026, the following sections of this chapter apply to services delivered under chapters 256B and 256L: 62M.02, subdivisions 1 to 5, 7 to 12, 13, 14 to 18, and 21; 62M.04 ; 62M.05, subdivisions 1 to 4; 62M.06, subdivisions 1 to 3; 62M.07 ; 62M.072 ; 62M.09 ; 62M.10 ; 62M.12 ; 62M.17, subdivision 2 ; and 62M.18 .
 
 ### History:
 
-1992 c 574 s 1 ; 1999 c 239 s 3 ; 2006 c 255 s 31 ; 2020 c 114 art 1 s 1 ,2; art 2 s 20
+1992 c 574 s 1 ; 1999 c 239 s 3 ; 2006 c 255 s 31 ; 2020 c 114 art 1 s 1 ,2; art 2 s 20; 2024 c 127 art 55 s 1
 
 ## 62M.02 DEFINITIONS.
 
@@ -68,7 +72,11 @@ For the purposes of this chapter, the terms defined in this section have the mea
 
 ### Subd. 1a. Adverse determination.
 
-"Adverse determination" means a decision by a utilization review organization relating to an admission, extension of stay, or health care service that is partially or wholly adverse to the enrollee, including a decision to deny an admission, extension of stay, or health care service on the basis that it is not medically necessary.
+"Adverse determination" means a decision by a utilization review organization relating to an admission, extension of stay, or health care service that is partially or wholly adverse to the enrollee, including:
+
+(1) a decision to deny an admission, extension of stay, or health care service on the basis that it is not medically necessary; or
+
+(2) an authorization for a health care service that is less intensive than the health care service specified in the original request for authorization.
 
 ### Subd. 2. Appeal.
 
@@ -84,7 +92,7 @@ For the purposes of this chapter, the terms defined in this section have the mea
 
 ### Subd. 5. Authorization.
 
-"Authorization" means a determination by a utilization review organization that an admission, extension of stay, or other health care service has been reviewed and that, based on the information provided, it satisfies the utilization review requirements of the applicable health plan and the health plan company will then pay for the covered benefit, provided the preexisting limitation provisions, the general exclusion provisions, and any deductible, co-payment, coinsurance, or other policy requirements have been met.
+"Authorization" means a determination by a utilization review organization that an admission, extension of stay, or other health care service has been reviewed and that, based on the information provided, it satisfies the utilization review requirements of the applicable health benefit plan and the health plan company or commissioner will then pay for the covered benefit, provided the preexisting limitation provisions, the general exclusion provisions, and any deductible, co-payment, coinsurance, or other policy requirements have been met.
 
 ### Subd. 6. Claims administrator.
 
@@ -97,6 +105,10 @@ For the purposes of this chapter, the terms defined in this section have the mea
 ### Subd. 8. Clinical criteria.
 
 "Clinical criteria" means the written policies, rules, clinical protocols, medical protocols, or any other criteria or rationale used by the utilization review organization to determine whether a health care service is authorized.
+
+### Subd. 8a. Commissioner.
+
+"Commissioner" means, effective January 1, 2026, for the sections specified in section 62M.01, subdivision 3 , paragraph (c), the commissioner of human services, unless otherwise specified.
 
 ### Subd. 9. Concurrent review.
 
@@ -112,11 +124,21 @@ For the purposes of this chapter, the terms defined in this section have the mea
 
 ### Subd. 11. Enrollee.
 
-"Enrollee" means an individual covered by a health benefit plan and includes an insured policyholder, subscriber, contract holder, member, covered person, or certificate holder.
+"Enrollee" means:
+
+(1) an individual covered by a health benefit plan and includes an insured policyholder, subscriber, contract holder, member, covered person, or certificate holder; or
+
+(2) effective January 1, 2026, for the sections specified in section 62M.01, subdivision 3, paragraph (c), a recipient receiving coverage through fee-for-service under chapters 256B and 256L.
 
 ### Subd. 12. Health benefit plan.
 
-"Health benefit plan" means a policy, contract, or certificate issued by a health plan company for the coverage of medical, dental, or hospital benefits. A health benefit plan does not include coverage that is:
+(a) "Health benefit plan" means:
+
+(1) a policy, contract, or certificate issued by a health plan company for the coverage of medical, dental, or hospital benefits; or
+
+(2) effective January 1, 2026, for the sections specified in section 62M.01, subdivision 3, paragraph (c), coverage of medical, dental, or hospital benefits through fee-for-service under chapters 256B and 256L, as specified by the commissioner on the agency's public website or through other forms of recipient and provider guidance.
+
+(b) A health benefit plan does not include coverage that is:
 
 (1) limited to disability or income protection coverage;
 
@@ -176,11 +198,11 @@ MS 2018 [Repealed, 2020 c 114 art 1 s 22 ]
 
 ### Subd. 21. Utilization review organization.
 
-"Utilization review organization" means an entity including but not limited to an insurance company licensed under chapter 60A to offer, sell, or issue a policy of accident and sickness insurance as defined in section 62A.01 ; a prepaid limited health service organization issued a certificate of authority and operating under sections 62A.451 to 62A.4528 ; a health service plan licensed under chapter 62C; a health maintenance organization licensed under chapter 62D; a community integrated service network licensed under chapter 62N; an accountable provider network operating under chapter 62T; a fraternal benefit society operating under chapter 64B; a joint self-insurance employee health plan operating under chapter 62H; a multiple employer welfare arrangement, as defined in section 3 of the Employee Retirement Income Security Act of 1974 (ERISA), United States Code, title 29, section 1103, as amended; a third-party administrator licensed under section 60A.23, subdivision 8 , which conducts utilization review and authorizes or makes adverse determinations regarding an admission, extension of stay, or other health care services for a Minnesota resident; any other entity that provides, offers, or administers hospital, outpatient, medical, prescription drug, or other health benefits to individuals treated by a health professional under a policy, plan, or contract; or any entity performing utilization review that is affiliated with, under contract with, or conducting utilization review on behalf of, a business entity in this state. Utilization review organization does not include a clinic or health care system acting pursuant to a written delegation agreement with an otherwise regulated utilization review organization that contracts with the clinic or health care system. The regulated utilization review organization is accountable for the delegated utilization review activities of the clinic or health care system.
+"Utilization review organization" means an entity including but not limited to an insurance company licensed under chapter 60A to offer, sell, or issue a policy of accident and sickness insurance as defined in section 62A.01 ; a prepaid limited health service organization issued a certificate of authority and operating under sections 62A.451 to 62A.4528 ; a health service plan licensed under chapter 62C; a health maintenance organization licensed under chapter 62D; a community integrated service network licensed under chapter 62N; an accountable provider network operating under chapter 62T; a fraternal benefit society operating under chapter 64B; a joint self-insurance employee health plan operating under chapter 62H; a multiple employer welfare arrangement, as defined in section 3 of the Employee Retirement Income Security Act of 1974 (ERISA), United States Code, title 29, section 1103, as amended; a third-party administrator licensed under section 60A.23, subdivision 8 , which conducts utilization review and authorizes or makes adverse determinations regarding an admission, extension of stay, or other health care services for a Minnesota resident; effective January 1, 2026, for the sections specified in section 62M.01, subdivision 3 , paragraph (c), the commissioner of human services for purposes of delivering services through fee-for-service under chapters 256B and 256L; any other entity that provides, offers, or administers hospital, outpatient, medical, prescription drug, or other health benefits to individuals treated by a health professional under a policy, plan, or contract; or any entity performing utilization review that is affiliated with, under contract with, or conducting utilization review on behalf of, a business entity in this state. Utilization review organization does not include a clinic or health care system acting pursuant to a written delegation agreement with an otherwise regulated utilization review organization that contracts with the clinic or health care system. The regulated utilization review organization is accountable for the delegated utilization review activities of the clinic or health care system.
 
 ### History:
 
-1992 c 574 s 2 ; 1994 c 625 art 2 s 7 ,8; 1997 c 225 art 2 s 30 ; 1999 c 239 s 4 -16; 1Sp2001 c 9 art 16 s 5 ; 2002 c 379 art 1 s 113 ; 2008 c 344 s 15 ; 2020 c 114 art 1 s 3 -9; art 2 s 1,20; 2023 c 25 s 8
+1992 c 574 s 2 ; 1994 c 625 art 2 s 7 ,8; 1997 c 225 art 2 s 30 ; 1999 c 239 s 4 -16; 1Sp2001 c 9 art 16 s 5 ; 2002 c 379 art 1 s 113 ; 2008 c 344 s 15 ; 2020 c 114 art 1 s 3 -9; art 2 s 1,20; 2023 c 25 s 8 ; 2024 c 127 art 57 s 17 -22
 
 ## 62M.03 COMPLIANCE WITH STANDARDS.
 
@@ -206,7 +228,7 @@ If a utilization review organization fails to comply with this chapter, the orga
 
 ### Subdivision 1. Responsibility for obtaining authorization.
 
-A health benefit plan that includes utilization review requirements must specify the process for notifying the utilization review organization in a timely manner and obtaining authorization for health care services. Each health plan company must provide a clear and concise description of this process to an enrollee as part of the policy, subscriber contract, or certificate of coverage. In addition to the enrollee, the utilization review organization must allow any provider or provider's designee, or responsible patient representative, including a family member, to fulfill the obligations under the health plan.
+A health benefit plan that includes utilization review requirements must specify the process for notifying the utilization review organization in a timely manner and obtaining authorization for health care services. Each health plan company must provide a clear and concise description of this process to an enrollee as part of the policy, subscriber contract, or certificate of coverage. Effective January 1, 2026, the commissioner must provide a clear and concise description of this process to fee-for-service recipients receiving services under chapters 256B and 256L, through the agency's public website or through other forms of recipient guidance. In addition to the enrollee, the utilization review organization must allow any provider or provider's designee, or responsible patient representative, including a family member, to fulfill the obligations under the health benefit plan.
 
 A claims administrator that contracts directly with providers for the provision of health care services to enrollees may, through contract, require the provider to notify the review organization in a timely manner and obtain authorization for health care services.
 
@@ -352,7 +374,7 @@ To the extent allowed under sections 72A.49 to 72A.505 , a utilization review or
 
 ### History:
 
-1992 c 574 s 4 ; 1999 c 239 s 19 -22; 2020 c 114 art 2 s 2 -5
+1992 c 574 s 4 ; 1999 c 239 s 19 -22; 2020 c 114 art 2 s 2 -5; 2024 c 127 art 57 s 23
 
 ## 62M.05 PROCEDURES FOR REVIEW DETERMINATION.
 
@@ -370,7 +392,7 @@ A utilization review organization must have written procedures for providing not
 
 ### Subd. 3a. Standard review determination.
 
-(a) Notwithstanding subdivision 3b, a standard review determination on all requests for utilization review must be communicated to the provider and enrollee in accordance with this subdivision within five business days after receiving the request if the request is received electronically, or within six business days if received through nonelectronic means, provided that all information reasonably necessary to make a determination on the request has been made available to the utilization review organization. Effective January 1, 2022, a standard review determination on all requests for utilization review must be communicated to the provider and enrollee in accordance with this subdivision within five business days after receiving the request, regardless of how the request was received, provided that all information reasonably necessary to make a determination on the request has been made available to the utilization review organization.
+(a) A standard review determination on all requests for utilization review must be communicated to the provider and enrollee in accordance with this subdivision within five business days after receiving the request, regardless of how the request was received, provided that all information reasonably necessary to make a determination on the request has been made available to the utilization review organization.
 
 (b) When a determination is made to authorize, notification must be provided promptly by telephone to the provider. The utilization review organization shall send written notification to the provider or shall maintain an audit trail of the determination and telephone notification. For purposes of this subdivision, "audit trail" includes documentation of the telephone notification, including the date; the name of the person spoken to; the enrollee; the service, procedure, or admission authorized; and the date of the service, procedure, or admission. If the utilization review organization indicates authorization by use of a number, the number must be called the "authorization number." For purposes of this subdivision, notification may also be made by facsimile to a verified number or by electronic mail to a secure electronic mailbox. These electronic forms of notification satisfy the "audit trail" requirement of this paragraph.
 
@@ -394,7 +416,7 @@ If the utilization review organization and the claims administrator are separate
 
 ### History:
 
-1992 c 574 s 5 ; 1994 c 485 s 65 ; 1994 c 625 art 2 s 12 ; 1999 c 239 s 23 ; 2001 c 215 s 25 ; 2009 c 178 art 1 s 32 ; 2013 c 84 art 1 s 58 ; 2020 c 114 art 1 s 10 -12; art 2 s 6,7
+1992 c 574 s 5 ; 1994 c 485 s 65 ; 1994 c 625 art 2 s 12 ; 1999 c 239 s 23 ; 2001 c 215 s 25 ; 2009 c 178 art 1 s 32 ; 2013 c 84 art 1 s 58 ; 2020 c 114 art 1 s 10 -12; art 2 s 6,7; 2024 c 127 art 57 s 24
 
 ## 62M.06 APPEALS OF ADVERSE DETERMINATIONS.
 
@@ -460,9 +482,23 @@ Utilization review organizations conducting prior authorization of services must
 
 (5) procedures to ensure confidentiality of patient-specific information, consistent with applicable law.
 
-### Subd. 2. Prior authorization of emergency services prohibited.
+### Subd. 2. Prior authorization of certain services prohibited.
 
-No utilization review organization, health plan company, or claims administrator may conduct or require prior authorization of emergency confinement or an emergency service. The enrollee or the enrollee's authorized representative may be required to notify the health plan company, claims administrator, or utilization review organization as soon as reasonably possible after the beginning of the emergency confinement or emergency service.
+No utilization review organization, health plan company, or claims administrator may conduct or require prior authorization of:
+
+(1) emergency confinement or an emergency service. The enrollee or the enrollee's authorized representative may be required to notify the health plan company, claims administrator, or utilization review organization as soon as reasonably possible after the beginning of the emergency confinement or emergency service;
+
+(2) outpatient mental health treatment or outpatient substance use disorder treatment, except for treatment which is a medication. Prior authorizations required for medications used for outpatient mental health treatment or outpatient substance use disorder treatment must be processed according to section 62M.05, subdivision 3b , for initial determinations, and according to section 62M.06, subdivision 2 , for appeals;
+
+(3) antineoplastic cancer treatment that is consistent with guidelines of the National Comprehensive Cancer Network, except for treatment which is a medication. Prior authorizations required for medications used for antineoplastic cancer treatment must be processed according to section 62M.05, subdivision 3b , for initial determinations, and according to section 62M.06, subdivision 2 , for appeals;
+
+(4) services that currently have a rating of A or B from the United States Preventive Services Task Force, immunizations recommended by the Advisory Committee on Immunization Practices of the Centers for Disease Control and Prevention, or preventive services and screenings provided to women as described in Code of Federal Regulations, title 45, section 147.130 ;
+
+(5) pediatric hospice services provided by a hospice provider licensed under sections 144A.75 to 144A.755 ; and
+
+(6) treatment delivered through a neonatal abstinence program operated by pediatric pain or palliative care subspecialists.
+
+Clauses (2) to (6) are effective January 1, 2026, and apply to health benefit plans offered, sold, issued, or renewed on or after that date.
 
 ### Subd. 3. Retrospective revocation or limitation of prior authorization.
 
@@ -470,11 +506,21 @@ No utilization review organization, health plan company, or claims administrator
 
 ### Subd. 4. Submission of prior authorization requests.
 
-If prior authorization for a health care service is required, the utilization review organization, health plan company, or claim administrator must allow providers to submit requests for prior authorization of the health care services without unreasonable delay by telephone, facsimile, or voice mail or through an electronic mechanism 24 hours a day, seven days a week. This subdivision does not apply to dental service covered under MinnesotaCare or medical assistance.
+(a) If prior authorization for a health care service is required, the utilization review organization, health plan company, or claim administrator must allow providers to submit requests for prior authorization of the health care services without unreasonable delay by telephone, facsimile, or voice mail or through an electronic mechanism 24 hours a day, seven days a week. This subdivision does not apply to dental service covered under MinnesotaCare or medical assistance.
+
+(b) Effective January 1, 2027, for health benefit plans offered, sold, issued, or renewed on or after that date, utilization review organizations, health plan companies, and claims administrators must have and maintain a prior authorization application programming interface (API) that automates the prior authorization process for health care services, excluding prescription drugs and medications. The API must allow providers to determine whether a prior authorization is required for health care services, identify prior authorization information and documentation requirements, and facilitate the exchange of prior authorization requests and determinations from provider electronic health records or practice management systems. The API must use the Health Level Seven (HL7) Fast Healthcare Interoperability Resources (FHIR) standard in accordance with Code of Federal Regulations, title 45, section 170.215 (a)(1), and the most recent standards and guidance adopted by the United States Department of Health and Human Services to implement that section. Prior authorization submission requests for prescription drugs and medications must comply with the requirements of section 62J.497 .
+
+### Subd. 5. Treatment of a chronic condition.
+
+This subdivision is effective January 1, 2026, and applies to health benefit plans offered, sold, issued, or renewed on or after that date. An authorization for treatment of a chronic health condition does not expire unless the standard of treatment for that health condition changes. A chronic health condition is a condition that is expected to last one year or more and:
+
+(1) requires ongoing medical attention to effectively manage the condition or prevent an adverse health event; or
+
+(2) limits one or more activities of daily living.
 
 ### History:
 
-1992 c 574 s 7 ; 1994 c 485 s 65 ; 1995 c 234 art 8 s 12 ; 1999 c 239 s 25 ; 2004 c 246 s 1 ; 2016 c 158 art 2 s 22 ; 2020 c 114 art 1 s 15
+1992 c 574 s 7 ; 1994 c 485 s 65 ; 1995 c 234 art 8 s 12 ; 1999 c 239 s 25 ; 2004 c 246 s 1 ; 2016 c 158 art 2 s 22 ; 2020 c 114 art 1 s 15 ; 2024 c 127 art 57 s 25 -27
 
 ## 62M.072 USE OF EVIDENCE-BASED STANDARDS.
 
@@ -604,17 +650,21 @@ Nothing in this section limits the ability of a utilization review organization 
 
 (a) For utilization review determinations other than prior authorization, a utilization review organization shall, upon request, provide to an enrollee, a provider, and the commissioner of commerce the criteria used to determine the medical necessity, appropriateness, and efficacy of a procedure or service and identify the database, professional treatment guideline, or other basis for the criteria.
 
-(b) For prior authorization determinations, a utilization review organization must submit the organization's current prior authorization requirements and restrictions, including written, evidence-based, clinical criteria used to make an authorization or adverse determination, to all health plan companies for which the organization performs utilization review. A health plan company must post on its public website the prior authorization requirements and restrictions of any utilization review organization that performs utilization review for the health plan company. These prior authorization requirements and restrictions must be detailed and written in language that is easily understandable to providers.
+(b) For prior authorization determinations, a utilization review organization must submit the organization's current prior authorization requirements and restrictions, including written, evidence-based, clinical criteria used to make an authorization or adverse determination, to all health plan companies for which the organization performs utilization review. A health plan company must post on its public website the prior authorization requirements and restrictions of any utilization review organization that performs utilization review for the health plan company. These prior authorization requirements and restrictions must be detailed and written in language that is easily understandable to providers. This paragraph does not apply to the commissioner of human services when delivering services through fee-for-service under chapters 256B and 256L.
+
+(c) Effective January 1, 2026, the commissioner of human services must post on the department's public website the prior authorization requirements and restrictions, including written, evidence-based, clinical criteria used to make an authorization or adverse determination, that apply to prior authorization determinations for fee-for-service under chapters 256B and 256L. These prior authorization requirements and restrictions must be detailed and written in language that is easily understandable to providers.
 
 ### Subd. 8. Notice; new prior authorization requirements or restrictions; change to existing requirement or restriction.
 
-(a) Before a utilization review organization may implement a new prior authorization requirement or restriction or amend an existing prior authorization requirement or restriction, the utilization review organization must submit the new or amended requirement or restriction to all health plan companies for which the organization performs utilization review. A health plan company must post on its website the new or amended requirement or restriction.
+(a) Before a utilization review organization may implement a new prior authorization requirement or restriction or amend an existing prior authorization requirement or restriction, the utilization review organization must submit the new or amended requirement or restriction to all health plan companies for which the organization performs utilization review. A health plan company must post on its website the new or amended requirement or restriction. This paragraph does not apply to the commissioner of human services when delivering services through fee-for-service under chapters 256B and 256L.
 
-(b) At least 45 days before a new prior authorization requirement or restriction or an amended existing prior authorization requirement or restriction is implemented, the utilization review organization, health plan company, or claims administrator must provide written or electronic notice of the new or amended requirement or restriction to all Minnesota-based, in-network attending health care professionals who are subject to the prior authorization requirements and restrictions.
+(b) At least 45 days before a new prior authorization requirement or restriction or an amended existing prior authorization requirement or restriction is implemented, the utilization review organization, health plan company, or claims administrator must provide written or electronic notice of the new or amended requirement or restriction to all Minnesota-based, in-network attending health care professionals who are subject to the prior authorization requirements and restrictions. This paragraph does not apply to the commissioner of human services when delivering services through fee-for-service under chapters 256B and 256L.
+
+(c) Effective January 1, 2026, before the commissioner of human services may implement a new prior authorization requirement or restriction or amend an existing prior authorization requirement or restriction, the commissioner, at least 45 days before the new or amended requirement or restriction takes effect, must provide written or electronic notice of the new or amended requirement or restriction, to all health care professionals participating as fee-for-service providers under chapters 256B and 256L who are subject to the prior authorization requirements and restrictions.
 
 ### History:
 
-1992 c 574 s 10 ; 1995 c 234 art 8 s 14 ; 1999 c 239 s 27 -29; 2001 c 137 s 6 ; 2020 c 114 art 1 s 17 ,18
+1992 c 574 s 10 ; 1995 c 234 art 8 s 14 ; 1999 c 239 s 27 -29; 2001 c 137 s 6 ; 2020 c 114 art 1 s 17 ,18; 2024 c 127 art 57 s 28 ,29
 
 ## 62M.11 COMPLAINTS TO COMMERCE OR HEALTH.
 
@@ -676,13 +726,15 @@ If an enrollee obtains coverage from a new health plan company and the health pl
 
 (b) Paragraph (a) does not apply if a utilization review organization changes coverage terms for a drug or device that has been deemed unsafe by the United States Food and Drug Administration (FDA); that has been withdrawn by either the FDA or the product manufacturer; or when an independent source of research, clinical guidelines, or evidence-based standards has issued drug- or device-specific warnings or recommended changes in drug or device usage.
 
-(c) Paragraph (a) does not apply if a utilization review organization changes coverage terms for a service or the clinical criteria used to conduct prior authorizations for a service when an independent source of research, clinical guidelines, or evidence-based standards has recommended changes in usage of the service for reasons related to patient harm.
+(c) Paragraph (a) does not apply if a utilization review organization changes coverage terms for a service or the clinical criteria used to conduct prior authorizations for a service when an independent source of research, clinical guidelines, or evidence-based standards has recommended changes in usage of the service for reasons related to patient harm. This paragraph expires December 31, 2025, for health benefit plans offered, sold, issued, or renewed on or after that date.
 
-(d) Paragraph (a) does not apply if a utilization review organization removes a brand name drug from its formulary or places a brand name drug in a benefit category that increases the enrollee's cost, provided the utilization review organization (1) adds to its formulary a generic or multisource brand name drug rated as therapeutically equivalent according to the FDA Orange Book, or a biologic drug rated as interchangeable according to the FDA Purple Book, at a lower cost to the enrollee, and (2) provides at least a 60-day notice to prescribers, pharmacists, and affected enrollees.
+(d) Effective January 1, 2026, and applicable to health benefit plans offered, sold, issued, or renewed on or after that date, paragraph (a) does not apply if a utilization review organization changes coverage terms for a service or the clinical criteria used to conduct prior authorizations for a service when an independent source of research, clinical guidelines, or evidence-based standards has recommended changes in usage of the service for reasons related to previously unknown and imminent patient harm.
+
+(e) Paragraph (a) does not apply if a utilization review organization removes a brand name drug from its formulary or places a brand name drug in a benefit category that increases the enrollee's cost, provided the utilization review organization (1) adds to its formulary a generic or multisource brand name drug rated as therapeutically equivalent according to the FDA Orange Book, or a biologic drug rated as interchangeable according to the FDA Purple Book, at a lower cost to the enrollee, and (2) provides at least a 60-day notice to prescribers, pharmacists, and affected enrollees.
 
 ### History:
 
-2020 c 114 art 1 s 19
+2020 c 114 art 1 s 19 ; 2024 c 127 art 57 s 30
 
 ## 62M.18 ANNUAL POSTING ON WEBSITE; PRIOR AUTHORIZATIONS.
 
@@ -709,3 +761,37 @@ If an enrollee obtains coverage from a new health plan company and the health pl
 ### History:
 
 2020 c 114 art 1 s 20
+
+## 62M.19 ANNUAL REPORT TO COMMISSIONER OF HEALTH; PRIOR AUTHORIZATIONS.
+
+On or before September 1 each year, each utilization review organization must report to the commissioner of health, in a form and manner specified by the commissioner, information on prior authorization requests for the previous calendar year. The report submitted under this subdivision must include the following data:
+
+(1) the total number of prior authorization requests received;
+
+(2) the number of prior authorization requests for which an authorization was issued;
+
+(3) the number of prior authorization requests for which an adverse determination was issued;
+
+(4) the number of adverse determinations reversed on appeal;
+
+(5) the 25 codes with the highest number of prior authorization requests and the percentage of authorizations for each of these codes;
+
+(6) the 25 codes with the highest percentage of prior authorization requests for which an authorization was issued and the total number of the requests;
+
+(7) the 25 codes with the highest percentage of prior authorization requests for which an adverse determination was issued but which was reversed on appeal and the total number of the requests;
+
+(8) the 25 codes with the highest percentage of prior authorization requests for which an adverse determination was issued and the total number of the requests; and
+
+(9) the reasons an adverse determination to a prior authorization request was issued, expressed as a percentage of all adverse determinations. The reasons listed may include but are not limited to:
+
+(i) the patient did not meet prior authorization criteria;
+
+(ii) incomplete information was submitted by the provider to the utilization review organization;
+
+(iii) the treatment program changed; and
+
+(iv) the patient is no longer covered by the health benefit plan.
+
+### History:
+
+2024 c 127 art 57 s 31
