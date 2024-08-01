@@ -62,11 +62,11 @@ The definitions in this section apply to this chapter.
 
 ### Subd. 8. Local government.
 
-"Local government" has the meaning given in section 12.03, subdivision 5d .
+"Local government" has the meaning given in section 12.03, subdivision 5f.
 
 ### History:
 
-2014 c 312 art 8 s 2 ; 2015 c 65 art 7 s 2 ,3; 2017 c 95 art 3 s 3
+2014 c 312 art 8 s 2 ; 2015 c 65 art 7 s 2 ,3; 2017 c 95 art 3 s 3 ; 2024 c 85 s 2
 
 ## 12B.25 ELIGIBILITY CRITERIA; CONSIDERATIONS.
 
