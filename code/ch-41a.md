@@ -516,7 +516,7 @@ For the purposes of this section, the terms defined in this subdivision have the
 
 (a) "Ethanol" means fermentation ethyl alcohol derived from agricultural products, including potatoes, cereal grains, cheese whey, and sugar beets; forest products; or other renewable resources, including residue and waste generated from the production, processing, and marketing of agricultural products, forest products, and other renewable resources, that:
 
-(1) meets all of the specifications in ASTM specification D4806-04a; and
+(1) meets all of the specifications in ASTM specification D4806-21a; and
 
 (2) is denatured as specified in Code of Federal Regulations, title 27, parts 20 and 21.
 
@@ -568,7 +568,7 @@ MS 2012 [Repealed, 2011 c 14 s 16 ]
 
 ### History:
 
-1Sp1986 c 1 art 8 s 1 ; 1987 c 390 s 1 ,2; 1988 c 688 art 18 s 1 ; 1989 c 257 s 1 ,2; 1989 c 269 s 37 ; 1989 c 277 art 1 s 2 ; 1989 c 335 art 4 s 106 ; 1991 c 254 art 3 s 21 ; 1991 c 302 s 1 ; 1992 c 513 art 2 s 18 ; 1992 c 575 s 1 ,2; 1993 c 13 art 1 s 52 ; 1993 c 172 s 30 ,31; 1993 c 366 s 2 ; 1994 c 632 art 2 s 15 -17; 1995 c 220 s 45 -48; 1996 c 471 art 5 s 1 ; 1997 c 7 art 5 s 8 ; 1997 c 216 s 57 ; 1998 c 299 s 30 ; 1998 c 401 s 19 ,20; 2000 c 488 art 3 s 11 ; 1Sp2001 c 4 art 6 s 77 ; 2002 c 220 art 9 s 6 ; 2002 c 379 art 1 s 14 ; 2003 c 107 s 26 ; 2003 c 128 art 3 s 37 ,38; 1Sp2003 c 14 art 7 s 1 ; 2004 c 254 s 13 ; 1Sp2005 c 1 art 1 s 69 -72; art 4 s 2; 2008 c 297 art 1 s 20 ; 2008 c 363 art 7 s 5 ; 2009 c 94 art 1 s 82 ; 2011 c 107 s 99
+1Sp1986 c 1 art 8 s 1 ; 1987 c 390 s 1 ,2; 1988 c 688 art 18 s 1 ; 1989 c 257 s 1 ,2; 1989 c 269 s 37 ; 1989 c 277 art 1 s 2 ; 1989 c 335 art 4 s 106 ; 1991 c 254 art 3 s 21 ; 1991 c 302 s 1 ; 1992 c 513 art 2 s 18 ; 1992 c 575 s 1 ,2; 1993 c 13 art 1 s 52 ; 1993 c 172 s 30 ,31; 1993 c 366 s 2 ; 1994 c 632 art 2 s 15 -17; 1995 c 220 s 45 -48; 1996 c 471 art 5 s 1 ; 1997 c 7 art 5 s 8 ; 1997 c 216 s 57 ; 1998 c 299 s 30 ; 1998 c 401 s 19 ,20; 2000 c 488 art 3 s 11 ; 1Sp2001 c 4 art 6 s 77 ; 2002 c 220 art 9 s 6 ; 2002 c 379 art 1 s 14 ; 2003 c 107 s 26 ; 2003 c 128 art 3 s 37 ,38; 1Sp2003 c 14 art 7 s 1 ; 2004 c 254 s 13 ; 1Sp2005 c 1 art 1 s 69 -72; art 4 s 2; 2008 c 297 art 1 s 20 ; 2008 c 363 art 7 s 5 ; 2009 c 94 art 1 s 82 ; 2011 c 107 s 99 ; 1Sp2025 c 4 art 7 s 1
 
 41A.10 MS 2012 [Expired, 2013 c 114 art 2 s 45 ]
 
@@ -802,7 +802,7 @@ All forestry-derived cellulosic biomass used for advanced biofuel production mus
 
 ### Subd. 7. Eligibility for participants after April 1, 2023.
 
-(a) A facility eligible for payment under this section must source at least 80 percent raw materials from Minnesota. If a facility is sited 50 miles or less from the state border, raw materials may be sourced from within a 100-mile radius. Raw materials must be from agricultural or forestry sources or from solid waste. The facility must be located in Minnesota, must begin production at a specific location after April 1, 2023, and before June 30, 2025, and must not begin operating above 23,750 MMbtu of quarterly biofuel production before July 1, 2015. Eligible facilities include existing companies and facilities that are adding advanced biofuel production capacity, or retrofitting existing capacity, as well as new companies and facilities. Production of conventional corn ethanol and conventional biodiesel is not eligible. Eligible advanced biofuel facilities must produce at least 23,750 MMbtu of biofuel quarterly.
+(a) A facility eligible for payment under this section must source at least 80 percent raw materials from Minnesota. If a facility is sited 50 miles or less from the state border, raw materials may be sourced from within a 100-mile radius. Raw materials must be from agricultural or forestry sources or from solid waste. The facility must be located in Minnesota, must begin production at a specific location after April 1, 2023, and before June 30, 2025, and must not begin operating above 23,750 MMbtu of quarterly advanced biofuel production before July 1, 2015. Eligible facilities include existing companies and facilities that are adding advanced biofuel production capacity, or retrofitting existing capacity, as well as new companies and facilities. Production of conventional corn ethanol and conventional biodiesel is not eligible. Eligible advanced biofuel facilities must produce at least 23,750 MMbtu of biofuel quarterly.
 
 (b) No payments shall be made for advanced biofuel production that occurs after June 30, 2035, for those eligible biofuel producers under paragraph (a).
 
@@ -816,7 +816,7 @@ All forestry-derived cellulosic biomass used for advanced biofuel production mus
 
 ### History:
 
-1Sp2015 c 4 art 2 s 58 ; 2016 c 189 art 2 s 18 ; 1Sp2019 c 1 art 3 s 4 -6; 2021 c 28 s 15 ,16; 2022 c 95 art 2 s 18 ,19
+1Sp2015 c 4 art 2 s 58 ; 2016 c 189 art 2 s 18 ; 1Sp2019 c 1 art 3 s 4 -6; 2021 c 28 s 15 ,16; 2022 c 95 art 2 s 18 ,19; 2025 c 34 art 3 s 19
 
 ## 41A.17 RENEWABLE CHEMICAL PRODUCTION INCENTIVE.
 
@@ -1094,13 +1094,13 @@ If the commissioner requests additional information from the business, the commi
 
 ### Subd. 5. Allocation limits.
 
-(a) For tax credits allowed under subdivision 2, the commissioner must not issue credit certificates for more than:
+(a) Subject to additional rollover allocation as provided in paragraph (b), for tax credits allowed under subdivision 2, the commissioner must not issue credit certificates for more than $11,600,000 in total, allocated as follows:
 
 (1) $7,400,000 for fiscal year 2025; and
 
 (2) $2,100,000 for each of fiscal years 2026 and 2027.
 
-(b) If the entire amount authorized under paragraph (a) is not allocated in fiscal year 2025 or 2026, any remaining amount is available for allocation through fiscal year 2030 until the entire allocation has been made. The commissioner must not issue any credit certificates for fiscal years beginning after June 30, 2030, and any unallocated amounts cancel on that date.
+(b) Any portion of a fiscal year's credits that is not allocated by the commissioner does not cancel and may be carried forward to subsequent fiscal years until all credits have been allocated, except that the commissioner must not issue any credit certificates for fiscal years beginning after June 30, 2030, and any unallocated amounts cancel on that date.
 
 ### Subd. 6. Appeals.
 
@@ -1118,6 +1118,6 @@ This section expires for taxable years beginning after December 31, 2030.
 
 ### History:
 
-2023 c 68 art 3 s 1
+2023 c 68 art 3 s 1 ; 1Sp2025 c 13 art 1 s 3
 
 NOTE: This section, as added by Laws 2023, chapter 68, article 3, section 1, is effective for taxable years beginning after December 31, 2023, for sustainable aviation fuel sold after June 30, 2024, and before July 1, 2030. Laws 2023, chapter 68, article 3, section 1, the effective date.
