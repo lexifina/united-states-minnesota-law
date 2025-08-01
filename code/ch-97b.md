@@ -110,7 +110,7 @@ DEER
 
 97B.315 | [Repealed, 1988 c 588 s 17 ]
 
-97B.318 | ARMS USE AREAS AND RESTRICTIONS; REGULAR FIREARMS SEASON.
+97B.318 | MS 2024 [Repealed, 1Sp2025 c 1 art 4 s 28 ]
 
 97B.321 | SNARES, TRAPS, SET GUNS, AND SWIVEL GUNS PROHIBITED.
 
@@ -472,7 +472,7 @@ The commissioner shall obtain insurance to cover all liability incurred by the c
 
 ### Subd. 4. Student fee.
 
-To defray the expense of the course, the Enforcement Division shall collect a fee from each person that takes the firearm safety course. The commissioner shall establish a fee that neither significantly overrecovers nor underrecovers costs, including overhead costs, involved in providing the services. The fee is not subject to the rulemaking provisions of chapter 14 and section 14.386 does not apply. The fees shall be deposited in the game and fish fund and the amount thereof is appropriated annually to the Enforcement Division of the Department of Natural Resources for the administration of the program. In addition to the fee established by the commissioner, instructors may charge each person up to the established fee amount for class materials and expenses.
+To defray the expense of the course, the Enforcement Division shall collect a fee from each person that takes the firearm safety course. The commissioner shall establish a fee that neither significantly overrecovers nor underrecovers costs, including overhead costs, involved in providing the services. The fee is not subject to the rulemaking provisions of chapter 14, and section 14.386 does not apply. The fees shall be deposited in the game and fish fund and the amount thereof is appropriated annually to the Enforcement Division of the Department of Natural Resources for the administration of the program. In addition to the fee established by the commissioner, instructors may charge each person up to the established fee amount for class materials and expenses.
 
 ### Subd. 5. Firearms safety certificate.
 
@@ -488,11 +488,11 @@ Upon the recommendation of a course instructor, the commissioner may issue a pro
 
 ### Subd. 7. Fee for duplicate certificate.
 
-The commissioner shall collect a fee, to include a $1 issuing fee for licensing agents, for issuing a duplicate firearms safety certificate. The commissioner shall establish a fee that neither significantly overrecovers nor underrecovers costs, including overhead costs, involved in providing the service. The fee is not subject to the rulemaking provisions of chapter 14 and section 14.386 does not apply. The commissioner may establish the fee notwithstanding section 16A.1283 . The duplicate certificate fees, except for the issuing fee for licensing agents under this subdivision, shall be deposited in the game and fish fund and, except for the electronic licensing system commission established by the commissioner under section 84.027, subdivision 15 , and issuing fees collected by the commissioner, are appropriated annually to the Enforcement Division of the Department of Natural Resources for the administration of the firearm safety course program.
+The commissioner shall collect a fee, to include a $1 issuing fee for licensing agents, for issuing a duplicate firearms safety certificate. The commissioner shall establish a fee that neither significantly overrecovers nor underrecovers costs, including overhead costs, involved in providing the service. The fee is not subject to the rulemaking provisions of chapter 14, and section 14.386 does not apply. The commissioner may establish the fee notwithstanding section 16A.1283 . The duplicate certificate fees, except for the issuing fee for licensing agents under this subdivision, shall be deposited in the game and fish fund and, except for the electronic licensing system commission established by the commissioner under section 84.027, subdivision 15 , and issuing fees collected by the commissioner, are appropriated annually to the Enforcement Division of the Department of Natural Resources for the administration of the firearm safety course program.
 
 ### History:
 
-1986 c 386 art 2 s 4 ; 1989 c 45 s 1 ; 2000 c 473 s 6 ; 2000 c 495 s 36 ,37; 2004 c 215 s 18 ; 2004 c 221 s 41 ; 2005 c 56 s 1 ; 2005 c 146 s 23 -25; 1Sp2005 c 1 art 2 s 106 ; 2007 c 131 art 1 s 33 ; 2008 c 368 art 2 s 38 ; 1Sp2019 c 4 art 3 s 55
+1986 c 386 art 2 s 4 ; 1989 c 45 s 1 ; 2000 c 473 s 6 ; 2000 c 495 s 36 ,37; 2004 c 215 s 18 ; 2004 c 221 s 41 ; 2005 c 56 s 1 ; 2005 c 146 s 23 -25; 1Sp2005 c 1 art 2 s 106 ; 2007 c 131 art 1 s 33 ; 2008 c 368 art 2 s 38 ; 1Sp2019 c 4 art 3 s 55 ; 2025 c 20 s 51 ,52
 
 ## 97B.020 FIREARMS SAFETY CERTIFICATE REQUIRED.
 
@@ -636,9 +636,13 @@ A person may not use a firearm with a bore larger than a ten gauge to take a pro
 
 A person may use a muzzleloader with a scope to take deer during the muzzleloader season. The scope may have magnification capabilities.
 
+### Subd. 7. County authority to limit firearms for deer hunting.
+
+A county board of a county located in the shotgun zone under Minnesota Statutes 2024, section 97B.318 , may adopt an ordinance after notice and public hearing to limit the type of firearms that may be used to hunt deer within the county. Subsequent ordinances may be adopted under this subdivision only after additional notice and public hearing and are effective until repealed or modified by ordinance.
+
 ### History:
 
-1986 c 386 art 2 s 7 ; 1989 c 153 s 1 ; 1989 c 287 s 7 ; 2000 c 473 s 7 ; 2002 c 351 s 15 ; 2004 c 215 s 19 ; 2005 c 102 s 1 ; 2005 c 146 s 28 ,29; 2007 c 131 art 1 s 36 ; 2008 c 368 art 2 s 39 ; 1Sp2011 c 2 art 5 s 39 ; 2012 c 277 art 1 s 50 ,51; 2014 c 290 s 38 ; 1Sp2015 c 4 art 5 s 19 ,20; 2017 c 93 art 2 s 93 ; 2023 c 60 art 4 s 55
+1986 c 386 art 2 s 7 ; 1989 c 153 s 1 ; 1989 c 287 s 7 ; 2000 c 473 s 7 ; 2002 c 351 s 15 ; 2004 c 215 s 19 ; 2005 c 102 s 1 ; 2005 c 146 s 28 ,29; 2007 c 131 art 1 s 36 ; 2008 c 368 art 2 s 39 ; 1Sp2011 c 2 art 5 s 39 ; 2012 c 277 art 1 s 50 ,51; 2014 c 290 s 38 ; 1Sp2015 c 4 art 5 s 19 ,20; 2017 c 93 art 2 s 93 ; 2023 c 60 art 4 s 55 ; 1Sp2025 c 1 art 4 s 12
 
 ## 97B.035 RESTRICTIONS ON ARCHERY EQUIPMENT.
 
@@ -680,11 +684,11 @@ Notwithstanding section 97B.035, subdivisions 1 and 2, a person may take deer, b
 
 (a) Notwithstanding section 97B.035, subdivisions 1 and 2, a person may take deer, bear, turkey, common carp, or native rough fish by crossbow during the respective regular archery seasons. The transportation requirements of section 97B.051 apply to crossbows during the regular archery deer, bear, turkey, common carp, or native rough fish season. Crossbows must meet the requirements of section 97B.106, subdivision 2 . A person taking deer, bear, turkey, common carp, or native rough fish by crossbow under this section must have a valid license to take the respective game.
 
-(b) This section expires June 30, 2025.
+(b) This section expires June 30, 2026.
 
 ### History:
 
-2014 c 290 s 39 ; 2023 c 60 art 4 s 56 ; 2024 c 90 art 2 s 17
+2014 c 290 s 39 ; 2023 c 60 art 4 s 56 ; 2024 c 90 art 2 s 17 ; 1Sp2025 c 1 art 4 s 13
 
 ## 97B.041 POSSESSION OF FIREARMS AND AMMUNITION RESTRICTED IN DEER ZONES.
 
@@ -1488,19 +1492,9 @@ The commissioner may limit the number of persons that may hunt deer in an area i
 
 97B.315 [Repealed, 1988 c 588 s 17 ]
 
-## 97B.318 ARMS USE AREAS AND RESTRICTIONS; REGULAR FIREARMS SEASON.
+97B.318 MS 2024 [Repealed, 1Sp2025 c 1 art 4 s 28 ]
 
-### Subdivision 1. Shotgun use area.
-
-During the regular firearms season in the shotgun use area, only legal shotguns loaded with single-slug shotgun shells, legal muzzle-loading long guns, and legal handguns may be used for taking deer. Legal shotguns include those with rifled barrels. The shotgun use area is that portion of the state lying within the following described boundary: Beginning on the west boundary of the state at the northern boundary of Clay County; thence along the northern boundary of Clay County to State Trunk Highway (STH) 32; thence along STH 32 to STH 34; thence along STH 34 to Interstate Highway 94 (I-94); thence along I-94 to County State-Aid Highway (CSAH) 40, Douglas County; thence along CSAH 40 to CSAH 82, Douglas County; thence along CSAH 82 to CSAH 22, Douglas County; thence along CSAH 22 to CSAH 6, Douglas County; thence along CSAH 6 to CSAH 14, Douglas County; thence along CSAH 14 to STH 29; thence along STH 29 to CSAH 46, Otter Tail County; thence along CSAH 46, Otter Tail County, to CSAH 22, Todd County; thence along CSAH 22 to U.S. Highway 71; thence along U.S. Highway 71 to STH 27; thence along STH 27 to the Mississippi River; thence along the east bank of the Mississippi River to STH 23; thence along STH 23 to STH 95; thence along STH 95 to U.S. Highway 8; thence along U.S. Highway 8 to the eastern boundary of the state; thence along the east, south, and west boundaries of the state to the point of beginning.
-
-### Subd. 2. All legal firearms use area.
-
-The all legal firearms use area is that part of the state lying outside of the shotgun use area.
-
-### History:
-
-2006 c 281 art 2 s 40 ; 2007 c 131 art 1 s 44
+NOTE: The repeal of this section is effective January 1, 2026. The text may be viewed at MS 2024 in the statutes archives.
 
 ## 97B.321 SNARES, TRAPS, SET GUNS, AND SWIVEL GUNS PROHIBITED.
 
@@ -2232,7 +2226,7 @@ A person who is authorized to take a great horned owl under a federal permit doe
 
 (3) resident disabled veterans with a license issued under section 97A.441, subdivision 6a ; and
 
-(4) residents and nonresidents hunting on licenses issued under section 97A.475, subdivision 2 , clause (20); or 3, paragraph (a), clause (16).
+(4) residents and nonresidents hunting on licenses issued under section 97A.475, subdivision 2 , clause (19); or 3, paragraph (a), clause (15).
 
 ### Subd. 2.
 
@@ -2244,7 +2238,7 @@ A person may not take pheasants between the evening time that the commissioner e
 
 ### History:
 
-1986 c 386 art 2 s 60 ; 1988 c 588 s 7 ; 1991 c 259 s 23 ; 1997 c 216 s 85 ; 2002 c 323 s 13 ; 2007 c 57 art 1 s 99 ; 2012 c 277 art 2 s 30 ,38; 1Sp2021 c 6 art 2 s 67
+1986 c 386 art 2 s 60 ; 1988 c 588 s 7 ; 1991 c 259 s 23 ; 1997 c 216 s 85 ; 2002 c 323 s 13 ; 2007 c 57 art 1 s 99 ; 2012 c 277 art 2 s 30 ,38; 1Sp2021 c 6 art 2 s 67 ; 2025 c 20 s 53
 
 ## 97B.716 PRAIRIE CHICKENS.
 
@@ -2350,11 +2344,11 @@ A person who takes, harasses, destroys, buys, sells, possesses, transports, or s
 
 (b) Residents under age 18 or over age 65; resident disabled veterans with a license issued under section 97A.441, subdivision 6a ; and persons hunting on their own property are not required to possess a stamp validation under this section.
 
-(c) Residents and nonresidents with licenses issued under section 97A.475, subdivision 2 , clause (20); or 3, paragraph (a), clause (16), are not required to possess a stamp validation under this section.
+(c) Residents and nonresidents with licenses issued under section 97A.475, subdivision 2 , clause (19); or 3, paragraph (a), clause (15), are not required to possess a stamp validation under this section.
 
 ### History:
 
-1986 c 386 art 2 s 64 ; 1997 c 216 s 87 ; 2002 c 323 s 14 ; 2007 c 57 art 1 s 100 ; 2012 c 277 art 2 s 31 ,38; 1Sp2021 c 6 art 2 s 68
+1986 c 386 art 2 s 64 ; 1997 c 216 s 87 ; 2002 c 323 s 14 ; 2007 c 57 art 1 s 100 ; 2012 c 277 art 2 s 31 ,38; 1Sp2021 c 6 art 2 s 68 ; 2025 c 20 s 54
 
 97B.802 MS 2022 [Repealed, 2024 c 116 art 3 s 58 ]
 
