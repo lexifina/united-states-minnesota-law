@@ -172,8 +172,6 @@ Sections 145D.30 to 145D.37 apply to service plan corporations operating under t
 
 2024 c 127 art 57 s 8
 
-NOTE: This section, as added by Laws 2024, chapter 127, article 57, section 8, is effective July 1, 2025. Laws 2024, chapter 127, article 57, section 8, the effective date.
-
 ## 62C.05 ARTICLES OF INCORPORATION; BYLAWS.
 
 ### Subdivision 1. Required conformance.
