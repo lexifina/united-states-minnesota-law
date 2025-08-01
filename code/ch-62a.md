@@ -2612,7 +2612,9 @@ The policy must provide a minimum of the coverage set out in subdivision 2 and f
 
 ### Subd. 1b. Preexisting condition coverage.
 
-The policy must cover preexisting conditions during the first six months of coverage if the insured was not diagnosed or treated for the particular condition during the 90 days immediately preceding the effective date of coverage.
+(a) The policy must cover preexisting conditions during the first six months of coverage if the insured was not diagnosed or treated for the particular condition during the 90 days immediately preceding the effective date of coverage.
+
+(b) The policy must cover preexisting conditions if the insured meets the requirements under subdivision 1r, paragraph (c).
 
 [See Note.]
 
@@ -2634,7 +2636,7 @@ An outline of coverage as provided in section 62A.39 must be delivered at the ti
 
 (b) If suspension occurs and if the policyholder or certificate holder loses entitlement to this medical assistance, the policy or certificate shall be automatically reinstated, effective as of the date of termination of this entitlement, if the policyholder or certificate holder provides notice of loss of the entitlement within 90 days after the date of the loss and pays the premium attributable to the period, effective as of the date of termination of entitlement.
 
-(c) The policy must provide that upon reinstatement (1) there is no waiting period with respect to treatment of preexisting conditions, (2) coverage is provided which is substantially equivalent to coverage in effect before the date of the suspension. If the suspended policy provided coverage for outpatient prescription drugs, reinstitution of the policy for Medicare Part D enrollees must be without coverage for outpatient prescription drugs and must otherwise provide coverage substantially equivalent to the coverage in effect before the date of suspension, and (3) premiums are classified on terms that are at least as favorable to the policyholder or certificate holder as the premium classification terms that would have applied to the policyholder or certificate holder had coverage not been suspended.
+(c) The policy must provide that upon reinstatement (1) there is no waiting period if the enrollee meets the requirements under subdivision 1r, paragraph (c), with respect to treatment of preexisting conditions, (2) coverage is provided which is substantially equivalent to coverage in effect before the date of the suspension. If the suspended policy provided coverage for outpatient prescription drugs, reinstitution of the policy for Medicare Part D enrollees must be without coverage for outpatient prescription drugs and must otherwise provide coverage substantially equivalent to the coverage in effect before the date of suspension, and (3) premiums are classified on terms that are at least as favorable to the policyholder or certificate holder as the premium classification terms that would have applied to the policyholder or certificate holder had coverage not been suspended.
 
 [See Note.]
 
@@ -2644,15 +2646,23 @@ The written statement required by an application for Medicare supplement insuran
 
 ### Subd. 1h. Limitations on denials, conditions, and pricing of coverage.
 
-No health carrier issuing Medicare-related coverage in this state may impose preexisting condition limitations or otherwise deny or condition the issuance or effectiveness of any such coverage available for sale in this state, nor may it discriminate in the pricing of such coverage, because of the health status, claims experience, receipt of health care, medical condition, or age of an applicant where an application for such coverage is submitted: (1) prior to or during the six-month period beginning with the first day of the month in which an individual first enrolled for benefits under Medicare Part B; or (2) during the open enrollment period. This subdivision applies to each Medicare-related coverage offered by a health carrier regardless of whether the individual has attained the age of 65 years. If an individual who is enrolled in Medicare Part B due to disability status is involuntarily disenrolled due to loss of disability status, the individual is eligible for another six-month enrollment period provided under this subdivision beginning the first day of the month in which the individual later becomes eligible for and enrolls again in Medicare Part B and during the open enrollment period. An individual who is or was previously enrolled in Medicare Part B due to disability status is eligible for another six-month enrollment period under this subdivision beginning the first day of the month in which the individual has attained the age of 65 years and either maintains enrollment in, or enrolls again in, Medicare Part B and during the open enrollment period. If an individual enrolled in Medicare Part B voluntarily disenrolls from Medicare Part B because the individual becomes enrolled under an employee welfare benefit plan, the individual is eligible for another six-month enrollment period, as provided in this subdivision, beginning the first day of the month in which the individual later becomes eligible for and enrolls again in Medicare Part B and during the open enrollment period.
+(a) No health carrier issuing Medicare-related coverage in this state may impose preexisting condition limitations or otherwise deny or condition the issuance or effectiveness of any such coverage available for sale in this state, nor may it discriminate in the pricing of such coverage, because of the health status, claims experience, receipt of health care, medical condition, or age of an applicant where an application for such coverage is submitted: (1) prior to or during the six-month period beginning with the first day of the month in which an individual first enrolled for benefits under Medicare Part B; or (2) during the open enrollment period if the applicant:
+
+(i) is age 65 to 70 and the applicant is applying for coverage during the open enrollment period for the first time; and
+
+(ii) meets the requirements under subdivision 1r, paragraph (c).
+
+(b) Notwithstanding paragraph (a), the premium increases permitted under subdivision 1r are allowed.
+
+(c) This subdivision applies to each Medicare-related coverage offered by a health carrier regardless of whether the individual has attained the age of 65 years.
+
+(d) If an individual who is enrolled in Medicare Part B due to disability status is involuntarily disenrolled due to loss of disability status, the individual is eligible for another six-month enrollment period provided under this subdivision beginning the first day of the month in which the individual later becomes eligible for and enrolls again in Medicare Part B and during the open enrollment period. An individual who is or was previously enrolled in Medicare Part B due to disability status is eligible for another six-month enrollment period under this subdivision beginning the first day of the month in which the individual has attained the age of 65 years and either maintains enrollment in, or enrolls again in, Medicare Part B. If an individual enrolled in Medicare Part B voluntarily disenrolls from Medicare Part B because the individual becomes enrolled under an employee welfare benefit plan, the individual is eligible for another six-month enrollment period, as provided in this subdivision, beginning the first day of the month in which the individual later becomes eligible for and enrolls again in Medicare Part B.
 
 [See Note.]
 
 ### Subd. 1i. Replacement coverage.
 
 If a Medicare supplement policy or certificate replaces another Medicare supplement policy or certificate, the issuer of the replacing policy or certificate shall waive any time periods applicable to preexisting conditions, waiting periods, elimination periods, and probationary periods in the new Medicare supplement policy or certificate for benefits to the extent the time was spent under the original policy or certificate. For purposes of this subdivision, "Medicare supplement policy or certificate" means all coverage described in section 62A.011, subdivision 3 , clause (10).
-
-[See Note.]
 
 ### Subd. 1j. Filing and approval.
 
@@ -2708,9 +2718,9 @@ The notices must not contain or be accompanied by any solicitation.
 
 ### Subd. 1p. Renewal or continuation provisions.
 
-Medicare supplement policies and certificates shall include a renewal or continuation provision. The language or specifications of the provision shall be consistent with the type of contract issued. The provision shall be appropriately captioned and shall appear on the first page of the policy or certificate, and shall include any reservation by the issuer of the right to change premiums. Except for riders or endorsements by which the issuer effectuates a request made in writing by the insured, exercises a specifically reserved right under a Medicare supplement policy or certificate, or is required to reduce or eliminate benefits to avoid duplication of Medicare benefits, all riders or endorsements added to a Medicare supplement policy or certificate after the date of issue or at reinstatement or renewal that reduce or eliminate benefits or coverage in the policy or certificate shall require a signed acceptance by the insured. After the date of policy or certificate issue, a rider or endorsement that increases benefits or coverage with a concomitant increase in premium during the policy or certificate term shall be agreed to in writing and signed by the insured, unless the benefits are required by the minimum standards for Medicare supplement policies or if the increased benefits or coverage is required by law. Where a separate additional premium is charged for benefits provided in connection with riders or endorsements, the premium charge shall be set forth in the policy, declaration page, or certificate.
+(a) Medicare supplement policies and certificates shall include a renewal or continuation provision. The language or specifications of the provision shall be consistent with the type of contract issued. The provision shall be appropriately captioned and shall appear on the first page of the policy or certificate, and shall include any reservation by the issuer of the right to change premiums. Except for riders or endorsements by which the issuer effectuates a request made in writing by the insured, exercises a specifically reserved right under a Medicare supplement policy or certificate, or is required to reduce or eliminate benefits to avoid duplication of Medicare benefits, all riders or endorsements added to a Medicare supplement policy or certificate after the date of issue or at reinstatement or renewal that reduce or eliminate benefits or coverage in the policy or certificate shall require a signed acceptance by the insured. After the date of policy or certificate issue, a rider or endorsement that increases benefits or coverage with a concomitant increase in premium during the policy or certificate term shall be agreed to in writing and signed by the insured, unless the benefits are required by the minimum standards for Medicare supplement policies or if the increased benefits or coverage is required by law. Where a separate additional premium is charged for benefits provided in connection with riders or endorsements, the premium charge shall be set forth in the policy, declaration page, or certificate. If a Medicare supplement policy or certificate contains limitations with respect to preexisting conditions, the limitations must appear as a separate paragraph of the policy or certificate and be labeled as "preexisting condition limitations."
 
-Issuers of accident and sickness policies or certificates that provide hospital or medical expense coverage on an expense incurred or indemnity basis to persons eligible for Medicare shall provide to those applicants a "Guide to Health Insurance for People with Medicare" in the form developed by the Centers for Medicare and Medicaid Services and in a type size no smaller than 12-point type. Delivery of the guide must be made whether or not such policies or certificates are advertised, solicited, or issued as Medicare supplement policies or certificates as defined in this section and section 62A.3099 . Except in the case of direct response issuers, delivery of the guide must be made to the applicant at the time of application, and acknowledgment of receipt of the guide must be obtained by the issuer. Direct response issuers shall deliver the guide to the applicant upon request, but no later than the time at which the policy is delivered.
+(b) Issuers of accident and sickness policies or certificates that provide hospital or medical expense coverage on an expense incurred or indemnity basis to persons eligible for Medicare shall provide to those applicants a "Guide to Health Insurance for People with Medicare" in the form developed by the Centers for Medicare and Medicaid Services and in a type size no smaller than 12-point type. Delivery of the guide must be made whether or not such policies or certificates are advertised, solicited, or issued as Medicare supplement policies or certificates as defined in this section and section 62A.3099 . Except in the case of direct response issuers, delivery of the guide must be made to the applicant at the time of application, and acknowledgment of receipt of the guide must be obtained by the issuer. Direct response issuers shall deliver the guide to the applicant upon request, but no later than the time at which the policy is delivered.
 
 [See Note.]
 
@@ -2744,25 +2754,45 @@ Issuers of accident and sickness policies or certificates that provide hospital 
 
 ### Subd. 1r. Community rate.
 
-Each health maintenance organization, health service plan corporation, insurer, or fraternal benefit society that sells Medicare-related coverage shall establish a separate community rate for that coverage. Beginning January 1, 1993, no Medicare-related coverage may be offered, issued, sold, or renewed to a Minnesota resident, except at the community rate required by this subdivision. The same community rate must apply to newly issued coverage and to renewal coverage.
+(a) Each health maintenance organization, health service plan corporation, insurer, or fraternal benefit society that sells Medicare-related coverage shall establish a separate community rate for that coverage. No Medicare-related coverage may be offered, issued, sold, or renewed to a Minnesota resident, except at the community rate required by this subdivision. The same community rate must apply to newly issued coverage and to renewal coverage.
 
-For coverage that supplements Medicare and for the Part A rate calculation for plans governed by section 1833 of the federal Social Security Act, United States Code, title 42, section 1395, et seq., the community rate may take into account only the following factors:
+(b) For coverage that supplements Medicare and for the Part A rate calculation for plans governed by section 1833 of the federal Social Security Act, United States Code, title 42, section 1395, et seq., the community rate may take into account only the following factors:
 
 (1) actuarially valid differences in benefit designs or provider networks;
 
-(2) geographic variations in rates if preapproved by the commissioner of commerce; and
+(2) geographic variations in rates if preapproved by the commissioner of commerce;
 
-(3) premium reductions in recognition of healthy lifestyle behaviors, including but not limited to, refraining from the use of tobacco. Premium reductions must be actuarially valid and must relate only to those healthy lifestyle behaviors that have a proven positive impact on health. Factors used by the health carrier making this premium reduction must be filed with and approved by the commissioner of commerce.
+(3) premium reductions in recognition of healthy lifestyle behaviors, including but not limited to, refraining from the use of tobacco. Premium reductions must be actuarially valid and must relate only to those healthy lifestyle behaviors that have a proven positive impact on health. Factors used by the health carrier making this premium reduction must be filed with and approved by the commissioner of commerce; and
 
-For insureds not residing in Anoka, Carver, Chisago, Dakota, Hennepin, Ramsey, Scott, or Washington County, a health plan may, at the option of the health carrier, phase in compliance under the following timetable:
+(4) for coverage that supplements Medicare, premium increases on an individual who enrolls in a Medicare supplement policy outside of the individual's initial enrollment period in Medicare Part B. This paragraph does not apply to individuals who enroll in a Medicare supplement policy pursuant to subdivision 1u, paragraph (b), clauses (1) to (8). The increases described in paragraph (c) apply each year an individual is enrolled in a Medicare supplement policy and are in addition to any standard increases in community rate.
 
-(i) a premium adjustment as of March 1, 1993, that consists of one-half of the difference between the community rate that would be applicable to the person as of March 1, 1993, and the premium rate that would be applicable to the person as of March 1, 1993, under the rate schedule permitted on December 31, 1992. A health plan may, at the option of the health carrier, implement the entire premium difference described in this clause for any person as of March 1, 1993, if the premium difference would be 15 percent or less of the premium rate that would be applicable to the person as of March 1, 1993, under the rate schedule permitted on December 31, 1992, if the health plan does so uniformly regardless of whether the premium difference causes premiums to rise or to fall. The premium difference described in this clause is in addition to any premium adjustment attributable to medical cost inflation or any other lawful factor and is intended to describe only the premium difference attributable to the transition to the community rate; and
+(c) The premium increases permitted under paragraph (b), clause (4):
 
-(ii) with respect to any person whose premium adjustment was constrained under clause (i), a premium adjustment as of January 1, 1994, that consists of the remaining one-half of the premium difference attributable to the transition to the community rate, as described in clause (i).
+(1) apply to an individual age 65 to 70;
 
-A health plan that initially follows the phase-in timetable may at any subsequent time comply on a more rapid timetable. A health plan that is in full compliance as of January 1, 1993, may not use the phase-in timetable and must remain in full compliance. Health plans that follow the phase-in timetable must charge the same premium rate for newly issued coverage that they charge for renewal coverage. A health plan whose premiums are constrained by clause (i) may take the constraint into account in establishing its community rate.
+(2) apply to an individual who enrolls in a Medicare supplement policy pursuant to subdivision 1h, paragraph (a), clause (2);
 
-From January 1, 1993 to February 28, 1993, a health plan may, at the health carrier's option, charge the community rate under this paragraph or may instead charge premiums permitted as of December 31, 1992.
+(3) apply only the first time the individual enrolls;
+
+(4) apply for the duration of time the policy is in force; and
+
+(5) must equal:
+
+(i) for an individual who enrolls during the 2026 open enrollment period, 15 percent;
+
+(ii) for an individual who enrolls during the 2027 open enrollment period, 20 percent;
+
+(iii) for an individual who enrolls during the 2028 open enrollment period, 25 percent;
+
+(iv) for an individual who enrolls during the 2029 open enrollment period, 30 percent;
+
+(v) for an individual who enrolls during the 2030 open enrollment period, 35 percent; and
+
+(vi) for an individual who enrolls during an open enrollment period after 2029, 35 percent.
+
+If an individual age 65 to 70 enrolls in a subsequent Medicare supplement policy that is not a replacement or renewal, the individual is not subject to the premium increases as described in paragraph (b), clause (4).
+
+[See Note.]
 
 ### Subd. 1s. Prescription drug coverage.
 
@@ -2836,9 +2866,11 @@ Each policy or contract issued without prescription drug coverage by any insurer
 
 (6) the individual, upon first enrolling for benefits under Medicare Part B, enrolls in a Medicare Advantage plan under Medicare Part C, or with a PACE provider under section 1894 of the federal Social Security Act, and disenrolls from the plan by not later than 12 months after the effective date of enrollment;
 
-(7) the individual enrolls in a Medicare Part D plan during the initial Part D enrollment period, as defined under United States Code, title 42, section 1395ss(v)(6)(D), and, at the time of enrollment in Part D, was enrolled under a Medicare supplement policy that covers outpatient prescription drugs and the individual terminates enrollment in the Medicare supplement policy and submits evidence of enrollment in Medicare Part D along with the application for a policy described in paragraph (e), clause (4); or
+(7) the individual enrolls in a Medicare Part D plan during the initial Part D enrollment period, as defined under United States Code, title 42, section 1395ss(v)(6)(D), and, at the time of enrollment in Part D, was enrolled under a Medicare supplement policy that covers outpatient prescription drugs and the individual terminates enrollment in the Medicare supplement policy and submits evidence of enrollment in Medicare Part D along with the application for a policy described in paragraph (e), clause (4);
 
-(8) the individual was enrolled in a state public program and is losing coverage due to the unwinding of the Medicaid continuous enrollment conditions, as provided by Code of Federal Regulations, title 45, section 155.420 (d)(9) and (d)(1), and Public Law 117-328, section 5131 (2022).
+(8) the individual was enrolled in a state public program and is losing coverage due to the unwinding of the Medicaid continuous enrollment conditions, as provided by Code of Federal Regulations, title 45, section 155.420 (d)(9) and (d)(1), and Public Law 117-328, section 5131 (2022); or
+
+(9) the individual meets the requirements under subdivision 1r, paragraph (c), and enrolls during the open enrollment period.
 
 (c)(1) In the case of an individual described in paragraph (b), clause (1), the guaranteed issue period begins on the later of: (i) the date the individual receives a notice of termination or cessation of all supplemental health benefits or, if a notice is not received, notice that a claim has been denied because of a termination or cessation; or (ii) the date that the applicable coverage terminates or ceases; and ends 63 days after the later of those two dates.
 
@@ -2852,7 +2884,7 @@ Each policy or contract issued without prescription drug coverage by any insurer
 
 (6) In the case of an individual described in paragraph (b) but not described in this paragraph, the guaranteed issue period begins on the effective date of disenrollment and ends on the date that is 63 days after the effective date.
 
-(7) For all individuals described in paragraph (b), the open enrollment period is a guaranteed issue period.
+(7) For an individual described in paragraph (b), clause (9), the guarantee issue period is the open enrollment period.
 
 (d)(1) In the case of an individual described in paragraph (b), clause (5), or deemed to be so described, pursuant to this paragraph, whose enrollment with an organization or provider described in paragraph (b), clause (5), item (i), is involuntarily terminated within the first 12 months of enrollment, and who, without an intervening enrollment, enrolls with another such organization or provider, the subsequent enrollment is deemed to be an initial enrollment described in paragraph (b), clause (5).
 
@@ -2888,9 +2920,9 @@ Each policy or contract issued without prescription drug coverage by any insurer
 
 A Medicare supplemental policy or certificate must not provide coverage for 100 percent or any portion of the Medicare Part B deductible to a newly eligible individual.
 
-### Subd. 1w. Open enrollment.
+### Subd. 1w.
 
-A medicare supplement policy or certificate must not be sold or issued to an eligible individual outside of the time periods described in subdivision 1u.
+MS 2024 [Never effective, 1Sp2025 c 4 art 5 s 9 ]
 
 [See Note.]
 
@@ -2906,7 +2938,7 @@ For a policy to meet the requirements of this section and section 62A.3099 it mu
 
 (a) A Medicare supplement policy or certificate in force in the state shall not contain benefits that duplicate benefits provided by Medicare or contain exclusions on coverage that are more restrictive than those of Medicare. Duplication of benefits is permitted to the extent permitted under subdivision 1s, paragraph (a), for benefits provided by Medicare Part D.
 
-(b) No Medicare supplement policy or certificate may use waivers to exclude, limit, or reduce coverage or benefits for specifically named or described preexisting diseases or physical conditions.
+(b) No Medicare supplement policy or certificate may use waivers to exclude, limit, or reduce coverage or benefits for specifically named or described preexisting diseases or physical conditions, except as permitted under subdivision 1h.
 
 [See Note.]
 
@@ -2998,13 +3030,15 @@ This subdivision applies to all policies with policy years beginning on or after
 
 ### History:
 
-1981 c 318 s 1 ; 1983 c 263 s 10 ; 1986 c 397 s 2 ; 1987 c 337 s 55 ; 1989 c 258 s 3 ,4; 1990 c 403 s 3 ; 1990 c 415 s 3 ; 1991 c 43 s 1 ; 1991 c 129 s 1 ; 1992 c 549 art 3 s 11 ; 1992 c 554 art 1 s 1 -3; 1993 c 1 s 1 ; 1993 c 330 s 1 -3,12; 1994 c 465 art 1 s 2 ; 1994 c 625 art 10 s 6 ; 1995 c 258 s 29 ,30; 1996 c 446 art 1 s 27 -31; 1997 c 71 art 2 s 4 ; 1999 c 90 s 1 -3; 2001 c 215 s 13 -15; 2002 c 277 s 32 ; 2002 c 330 s 11 ; 1Sp2003 c 14 art 7 s 2 -4; 2005 c 17 art 1 s 1 -9,14; 2005 c 132 s 10 ; 2009 c 178 art 1 s 24 ,25; 2019 c 26 art 5 s 2 ,3,13; 2023 c 57 art 2 s 8 -14
+1981 c 318 s 1 ; 1983 c 263 s 10 ; 1986 c 397 s 2 ; 1987 c 337 s 55 ; 1989 c 258 s 3 ,4; 1990 c 403 s 3 ; 1990 c 415 s 3 ; 1991 c 43 s 1 ; 1991 c 129 s 1 ; 1992 c 549 art 3 s 11 ; 1992 c 554 art 1 s 1 -3; 1993 c 1 s 1 ; 1993 c 330 s 1 -3,12; 1994 c 465 art 1 s 2 ; 1994 c 625 art 10 s 6 ; 1995 c 258 s 29 ,30; 1996 c 446 art 1 s 27 -31; 1997 c 71 art 2 s 4 ; 1999 c 90 s 1 -3; 2001 c 215 s 13 -15; 2002 c 277 s 32 ; 2002 c 330 s 11 ; 1Sp2003 c 14 art 7 s 2 -4; 2005 c 17 art 1 s 1 -9,14; 2005 c 132 s 10 ; 2009 c 178 art 1 s 24 ,25; 2019 c 26 art 5 s 2 ,3,13; 2023 c 57 art 2 s 8 -14; 2025 c 20 s 290 ; 1Sp2025 c 4 art 5 s 1 -7,9
 
-NOTE: The amendments to subdivisions 1, 1f, 1h, 1p, 1u, and 4 by Laws 2023, chapter 57, article 2, sections 8 to 12 and 14, are effective August 1, 2026. Laws 2023, chapter 57, article 2, sections 8 to 12 and 14, the effective dates, as amended by Laws 2024, chapter 114, article 6, sections 2 to 6 and 8.
+NOTE: The amendment to subdivision 1 by Laws 2023, chapter 57, article 2, section 8, is effective August 1, 2026. Laws 2023, chapter 57, article 2, section 8, the effective date, as amended by Laws 2024, chapter 114, article 6, section 2.
 
-NOTE: Subdivisions 1b and 1i are repealed effective August 1, 2026. Laws 2023, chapter 57, article 2, section 66, the effective date, as amended by Laws 2024, chapter 114, article 6, section 7.
+NOTE: The amendments to subdivisions 1b, 1f, 1h, 1p, 1r, 1u, and 4, by Laws 2025, First Special Session chapter 4, article 5, sections 1 to 7, are effective August 1, 2026. Laws 2025, First Special Session chapter 4, article 5, sections 1 to 7, the effective dates.
 
-NOTE: Subdivision 1w, as added by Laws 2023, chapter 57, article 2, section 13, is effective August 1, 2026. Laws 2023, chapter 57, article 2, section 13, the effective date, as amended by Laws 2024, chapter 114, article 6, section 7.
+NOTE: Subdivision 1w was added by Laws 2023, chapter 57, article 2, section 13, with an August 1, 2026, effective date. Laws 2023, chapter 57, article 2, section 13, the effective date, as amended by Laws 2024, chapter 114, article 6, section 7.
+
+Subdivision 1w was subsequently repealed by Laws 2025, First Special Session chapter 4, article 5, section 9, with an August 1, 2026, effective date and so will never become effective. Laws 2025, First Special Session chapter 4, article 5, section 9.
 
 ## 62A.315 EXTENDED BASIC MEDICARE SUPPLEMENT PLAN; COVERAGE.
 
@@ -3760,6 +3794,12 @@ STATEMENT TO APPLICANT BY ISSUER, AGENT, (BROKER OR OTHER REPRESENTATIVE): I hav
 
  | .
 
+(1) Health conditions which you may presently have (preexisting conditions) may not be immediately or fully covered under the new policy or certificate. This could result in denial or delay of a claim for benefits under the new policy or certificate, whereas a similar claim might have been payable under your present policy or certificate.
+
+(2) State law provides that your replacement policy or certificate may not contain new preexisting conditions, waiting periods, elimination periods, or probationary periods. The insurer will waive any time periods applicable to preexisting conditions, waiting periods, elimination periods, or probationary periods in the new policy (or coverage) for similar benefits to the extent the time was spent (depleted) under the original policy or certificate.
+
+(3) If you still wish to terminate your present policy or certificate and replace it with new coverage, be certain to truthfully and completely answer all questions on the application concerning your medical and health history. Failure to include all material medical information on an application may provide a basis for the company to deny any future claims and to refund your premium as though your policy or certificate had never been in force. After the application has been completed and before you sign it, review it carefully to be certain that all information has been properly recorded. (If the policy or certificate is guaranteed issue, this paragraph need not appear.)
+
 Do not cancel your present policy or certificate until you have received your new policy or certificate and you are sure that you want to keep it.
 
  | . | 
@@ -3784,6 +3824,8 @@ Do not cancel your present policy or certificate until you have received your ne
 
 *Signature not required for direct response sales."
 
+(f) Paragraph (e), clauses (1) and (2), of the replacement notice (applicable to preexisting conditions) may be deleted by an issuer if the replacement does not involve application of a new preexisting condition limitation.
+
 [See Note.]
 
 ### Subd. 3. Electronic enrollment.
@@ -3800,9 +3842,9 @@ Do not cancel your present policy or certificate until you have received your ne
 
 ### History:
 
-1983 c 263 s 14 ; 1992 c 554 art 1 s 13 ; 1993 c 13 art 1 s 18 ; 1993 c 330 s 10 ; 1996 c 446 art 1 s 35 ; 2008 c 344 s 12 ; 2023 c 57 art 2 s 15
+1983 c 263 s 14 ; 1992 c 554 art 1 s 13 ; 1993 c 13 art 1 s 18 ; 1993 c 330 s 10 ; 1996 c 446 art 1 s 35 ; 2008 c 344 s 12 ; 2023 c 57 art 2 s 15 ; 1Sp2025 c 4 art 5 s 8
 
-NOTE: The amendment to subdivision 2 by Laws 2023, chapter 57, article 2, section 15, is effective August 1, 2026. Laws 2023, chapter 57, article 2, section 15, the effective date, as amended by Laws 2024, chapter 114, article 6, section 9.
+NOTE: The amendment to subdivision 2 by Laws 2025, First Special Session chapter 4, article 5, section 8, is effective August 1, 2026. Laws 2025, First Special Session chapter 4, article 5, section 8, the effective date.
 
 62A.45 [Renumbered 62A.3093 ]
 
@@ -4578,11 +4620,43 @@ An agreement between an insurer and a health care provider may not:
 
 ### Subdivision 1. Applicability.
 
-No health carrier, as defined in section 62A.011 , shall offer, sell, issue, or renew any individual health plan, as defined in section 62A.011 , to a Minnesota resident except in compliance with this section. This section does not apply to the Comprehensive Health Association established in section 62E.10 .
+No health carrier, as defined in section 62A.011 , shall offer, sell, issue, or renew any individual health plan, as defined in section 62A.011 , to a Minnesota resident except in compliance with this section.
 
 ### Subd. 2. Guaranteed renewal.
 
-No individual health plan may be offered, sold, issued, or renewed to a Minnesota resident unless the health plan provides that the plan is guaranteed renewable at a premium rate that does not take into account the claims experience or any change in the health status of any covered person that occurred after the initial issuance of the health plan to the person. The premium rate upon renewal must also otherwise comply with this section. A health carrier must not refuse to renew an individual health plan, except for nonpayment of premiums, fraud, or misrepresentation.
+No individual health plan may be offered, sold, issued, or renewed to a Minnesota resident unless the health plan provides that the plan is guaranteed renewable at a premium rate that does not take into account the claims experience or any change in the health status of any covered person that occurred after the initial issuance of the health plan to the person. The premium rate upon renewal must also otherwise comply with this section. A health carrier is prohibited from refusing to renew a Minnesota resident's individual health plan unless:
+
+(1) the enrollee has failed to pay premiums in accordance with the health plan's terms, including any timeliness requirements;
+
+(2) the enrollee has performed an act or practice that constitutes fraud or made an intentional misrepresentation of material fact under the health plan's terms;
+
+(3) the enrollee no longer lives in the area where the issuer is authorized to operate;
+
+(4) a health carrier discontinues an individual health plan under subdivision 2a; or
+
+(5) a health carrier discontinues issuing new individual health plans and refuses to renew all of the health carrier's existing individual health plans issued in Minnesota as provided under subdivision 8.
+
+### Subd. 2a. Discontinuing individual health plan.
+
+(a) In order to discontinue a particular type of individual health plan in Minnesota for purposes of subdivision 2, clause (4), a health carrier must:
+
+(1) provide written notice to the commissioner that approves the individual health plan's policy forms and filings, in a form and manner approved by the commissioner, regarding the health carrier's intent to discontinue a particular type of individual health plan in Minnesota. The notice must be provided no later than May 1 of the year before the date the individual health plan intends to discontinue the particular type of individual health plan;
+
+(2) provide written notice to each individual enrolled in the individual health plan no later than 90 days before the date the coverage is discontinued;
+
+(3) offer to each individual covered by the individual health plan that the health carrier intends to discontinue the option to purchase on a guaranteed issue basis any other individual health plan currently offered by the health carrier for individuals in the individual market; and
+
+(4) act uniformly without regard to any health status factor of a covered individual or a dependent of a covered individual who may become eligible for coverage.
+
+(b) Subject to paragraph (d), the commissioner may disapprove a health carrier discontinuing a particular type of individual health plan within 60 days after receiving notice under paragraph (a) if the commissioner determines discontinuing the plan is not in Minnesota policyholders' best interest. When making the determination under this paragraph, the commissioner may consider the plan's enrollment size, the availability of comparable individual health plan options offered by the health carrier in Minnesota, or any other factor the commissioner deems relevant.
+
+(c) A health carrier may appeal the commissioner's determination made under paragraph (b) to disapprove the health carrier's plan to discontinue a particular type of individual health plan in Minnesota. An appeal under this paragraph is subject to the contested case procedures under chapter 14 and must be made within 30 days of the date the commissioner makes a written determination under paragraph (b).
+
+(d) A health carrier may discontinue an individual health plan without commissioner approval if the individual health plan is not a catastrophic or platinum-level health plan, as defined in United States Code, title 42, section 18022, and the plan:
+
+(1) has fewer than 25 enrollees; or
+
+(2) is a grandfathered plan, as defined in section 62A.011, subdivision 1b .
 
 ### Subd. 3. Premium rate restrictions.
 
@@ -4688,7 +4762,7 @@ Notwithstanding the provisions of subdivisions 1 to 7, a health carrier may elec
 
 ### History:
 
-1992 c 549 art 3 s 12 ; 1993 c 247 art 3 s 6 ; 1993 c 345 art 8 s 4 ; 1994 c 506 s 1 ; 1994 c 625 art 10 s 8 -12; 1995 c 234 art 7 s 4 ,5; 1998 c 407 art 8 s 1 ; 1998 c 408 s 25 ; 1999 c 177 s 41 ; 2001 c 215 s 17 ; 2002 c 330 s 12 ; 1Sp2003 c 14 art 7 s 7 ; 2004 c 268 s 1 ,9; 2006 c 255 s 16 ; 2009 c 159 s 1 ; 2010 c 384 s 20 ; 2013 c 84 art 1 s 26 -31; 2013 c 108 art 1 s 67; 2013 c 144 s 21 ; 2018 c 182 art 1 s 109
+1992 c 549 art 3 s 12 ; 1993 c 247 art 3 s 6 ; 1993 c 345 art 8 s 4 ; 1994 c 506 s 1 ; 1994 c 625 art 10 s 8 -12; 1995 c 234 art 7 s 4 ,5; 1998 c 407 art 8 s 1 ; 1998 c 408 s 25 ; 1999 c 177 s 41 ; 2001 c 215 s 17 ; 2002 c 330 s 12 ; 1Sp2003 c 14 art 7 s 7 ; 2004 c 268 s 1 ,9; 2006 c 255 s 16 ; 2009 c 159 s 1 ; 2010 c 384 s 20 ; 2013 c 84 art 1 s 26 -31; 2013 c 108 art 1 s 67; 2013 c 144 s 21 ; 2018 c 182 art 1 s 109 ; 1Sp2025 c 4 art 3 s 3 -5
 
 62A.651 [Repealed, 2000 c 483 s 55 ]
 
@@ -4726,7 +4800,7 @@ This section may be cited as the "Minnesota Telehealth Act."
 
 (g) "Store-and-forward technology" means the asynchronous electronic transfer or transmission of a patient's medical information or data from an originating site to a distant site for the purposes of diagnostic and therapeutic assistance in the care of a patient.
 
-(h) "Telehealth" means the delivery of health care services or consultations through the use of real time two-way interactive audio and visual communications to provide or support health care delivery and facilitate the assessment, diagnosis, consultation, treatment, education, and care management of a patient's health care. Telehealth includes the application of secure video conferencing, store-and-forward technology, and synchronous interactions between a patient located at an originating site and a health care provider located at a distant site. Until July 1, 2025, telehealth also includes audio-only communication between a health care provider and a patient in accordance with subdivision 6, paragraph (b). Telehealth does not include communication between health care providers that consists solely of a telephone conversation, email, or facsimile transmission. Telehealth does not include communication between a health care provider and a patient that consists solely of an email or facsimile transmission. Telehealth does not include telemonitoring services as defined in paragraph (i).
+(h) "Telehealth" means the delivery of health care services or consultations through the use of real time two-way interactive audio and visual communications to provide or support health care delivery and facilitate the assessment, diagnosis, consultation, treatment, education, and care management of a patient's health care. Telehealth includes the application of secure video conferencing, store-and-forward technology, and synchronous interactions between a patient located at an originating site and a health care provider located at a distant site. Until July 1, 2027, telehealth also includes audio-only communication between a health care provider and a patient if the communication is a scheduled appointment and the standard of care for that particular service can be met through the use of audio-only communication or if, for substance use disorder treatment services and mental health care services delivered through telehealth by means of audio-only communication, the communication was initiated by the enrollee while in an emergency or crisis situation and a scheduled appointment was not possible due to the need of an immediate response. Telehealth does not include communication between health care providers that consists solely of a telephone conversation, email, or facsimile transmission. Telehealth does not include communication between a health care provider and a patient that consists solely of an email or facsimile transmission. Telehealth does not include telemonitoring services as defined in paragraph (i).
 
 (i) "Telemonitoring services" means the remote monitoring of clinical data related to the enrollee's vital signs or biometric data by a monitoring device or equipment that transmits the data electronically to a health care provider for analysis. Telemonitoring is intended to collect an enrollee's health-related data for the purpose of assisting a health care provider in assessing and monitoring the enrollee's medical condition or status.
 
@@ -4802,6 +4876,6 @@ This section does not apply to coverage provided to state public health care pro
 
 ### History:
 
-1Sp2021 c 7 art 6 s 1 ; 2022 c 98 art 4 s 1 ; 2023 c 70 art 2 s 4
+1Sp2021 c 7 art 6 s 1 ; 2022 c 98 art 4 s 1 ; 2023 c 70 art 2 s 4 ; 1Sp2025 c 3 art 8 s 1
 
 NOTE: The amendment to subdivision 2 by Laws 2022, chapter 98, article 4, section 1, is effective upon federal approval. The commissioner of human services shall notify the revisor of statutes when federal approval is obtained. Laws 2022, chapter 98, article 4, section 1, the effective date.
