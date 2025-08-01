@@ -206,9 +206,17 @@ The subcabinet consists of the following members:
 
 (7) the commissioner of higher education;
 
-(8) the chair of the Interagency Council on Homelessness; and
+(8) the commissioner of children, youth, and families;
 
-(9) the governor's director of addiction and recovery, who shall serve as chair of the subcabinet.
+(9) the chief executive officer of Direct Care and Treatment;
+
+(10) the commissioner of commerce;
+
+(11) the director of the Office of Cannabis Management;
+
+(12) the chair of the Interagency Council on Homelessness; and
+
+(13) the governor's director of addiction and recovery, who shall serve as chair of the subcabinet.
 
 ### Subd. 3. Policy and strategy development.
 
@@ -226,9 +234,11 @@ The subcabinet must engage in the following duties related to the development of
 
 (6) develop policies and strategies for agencies to manage addiction and the relationship it has with co-occurring conditions;
 
-(7) identify policies and strategies to address opioid or substance use disorder among Minnesotans experiencing homelessness; and
+(7) identify policies and strategies to address opioid or substance use disorder among Minnesotans experiencing homelessness;
 
-(8) submit recommendations to the legislature addressing opioid use, substance use, and addiction in Minnesota.
+(8) submit recommendations to the legislature addressing opioid use, substance use, and addiction in Minnesota; and
+
+(9) develop and publish a comprehensive substance use and addiction plan for the state. The plan must establish goals and priorities for a comprehensive continuum of care for substance misuse and substance use disorder for Minnesota. All state agencies' operating programs related to substance use prevention, harm reduction, treatment, or recovery or that are administering state or federal funds for those programs shall set program goals and priorities in accordance with the state plan. Each state agency shall submit its relevant plans and budgets to the subcabinet for review upon request.
 
 ### Subd. 4. Public engagement.
 
@@ -272,7 +282,7 @@ The commissioner of management and budget, in coordination with other state agen
 
 ### History:
 
-2022 c 98 art 6 s 1 ; 2023 c 61 art 4 s 1 ,2
+2022 c 98 art 6 s 1 ; 2023 c 61 art 4 s 1 ,2; 2025 c 38 art 4 s 2 ,3
 
 ## 4.047 HEALTH SUBCABINET.
 
@@ -490,15 +500,17 @@ The advisory council must:
 
 (4) review recommendations of the subcommittees and working groups;
 
-(5) review and comment on all grants dealing with traffic safety and on the development and implementation of state and local traffic safety plans; and
+(5) review and comment on the development and implementation of state and local traffic safety plans;
 
-(6) make recommendations on safe road zone safety measures under section 169.065 .
+(6) advise the commissioner of public safety on grant agreements for projects under subdivision 6, paragraph (b); and
+
+(7) make recommendations on safe road zone safety measures under section 169.065 .
 
 ### Subd. 5. Administration.
 
 (a) The Office of Traffic Safety in the Department of Public Safety, in cooperation with the Departments of Transportation and Health, must serve as the host agency for the advisory council and must manage the administrative and operational aspects of the advisory council's activities. The commissioner of public safety must perform financial management on behalf of the council.
 
-(b) The advisory council must meet no less than four times per year, or more frequently as determined by the chair, a vice chair, or a majority of the council members. The advisory council is subject to chapter 13D.
+(b) The advisory council must meet no less than four times per year, or more frequently as determined by the chair, a vice chair, or a majority of the council members. The advisory council is subject to chapter 13D. The advisory council may host an annual state traffic safety conference.
 
 (c) The chair must regularly report to the respective commissioners on the activities of the advisory council and on the state of traffic safety in Minnesota.
 
@@ -506,9 +518,29 @@ The advisory council must:
 
 (e) The advisory council may appoint subcommittees and working groups. Subcommittees must consist of council members. Working groups may include nonmembers. Nonmembers on working groups must be compensated pursuant to section 15.059, subdivision 3 , only for expenses incurred for working group activities.
 
+(f) The commissioner of public safety may enter into contracts and interagency agreements for data, expertise, and research projects to inform the advisory council.
+
+### Subd. 6. Grant agreements for safety projects.
+
+(a) For purposes of this section, "projects that reduce serious and fatal injury crashes" include but are not limited to the following:
+
+(1) improvements to rural high-risk roads;
+
+(2) traffic safety training for law enforcement;
+
+(3) safe and sober rides home programming;
+
+(4) the study of motorcycle operation rules under the circumstances specified in section 169.974, subdivision 5 , paragraph (g);
+
+(5) work zone safety and work zone redesign activities; and
+
+(6) safe work zones.
+
+(b) The commissioner of public safety, in consultation with the advisory council, may enter into grant agreements for projects that reduce serious and fatal injury crashes. Eligible recipients of a grant award are a local traffic safety coalition, local unit of government, nonprofit organization, law enforcement agency, or an educational institution. The commissioner must give priority to local traffic safety coalitions.
+
 ### History:
 
-2023 c 68 art 4 s 2 ; 2024 c 104 art 1 s 1
+2023 c 68 art 4 s 2 ; 2024 c 104 art 1 s 1 ; 1Sp2025 c 8 art 2 s 1 -3
 
 ## 4.077 ST. PAUL LANDMARK AUTHORITY.
 
