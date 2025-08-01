@@ -1616,11 +1616,13 @@ The administrator may waive or modify, in whole or in part, any or all of the re
 
 (2) a person without a place of business in this state if the person has had, during the preceding 12 months, not more than five clients that are resident in this state in addition to those specified under paragraph (1);
 
-(3) A private fund advisor, subject to the additional requirements of subsection (c), if the private fund adviser satisfies each of the following conditions:
+(3) A private fund adviser, subject to the additional requirements of subsection (c), if the private fund adviser satisfies each of the following conditions:
 
 (i) neither the private fund adviser nor any of its advisory affiliates are subject to a disqualification as described in Rule 262 of SEC Regulation A, Code of Federal Regulations, title 17, section 230.262;
 
-(ii) the private fund adviser files with the state each report and amendment thereto that an exempt reporting adviser is required to file with the Securities and Exchange Commission pursuant to SEC Rule 204-4, Code of Federal Regulations, title 17, section 275.204-4; or
+(ii) the private fund adviser files with the state each report and amendment thereto that an exempt reporting adviser is required to file with the Securities and Exchange Commission pursuant to SEC Rule 204-4, Code of Federal Regulations, title 17, section 275.204-4; and
+
+(iii) the private fund adviser pays the fees under section 80A.65, subdivision 2b ; or
 
 (4) any other person exempted by rule adopted or order issued under this chapter.
 
@@ -1660,7 +1662,7 @@ The administrator may waive or modify, in whole or in part, any or all of the re
 
 ### History:
 
-2006 c 196 art 1 s 19 ,52; 2008 c 256 s 10 ; 2013 c 106 s 3
+2006 c 196 art 1 s 19 ,52; 2008 c 256 s 10 ; 2013 c 106 s 3 ; 1Sp2025 c 4 art 7 s 7
 
 ## 80A.60 SECTION 405; FEDERAL COVERED INVESTMENT ADVISER NOTICE FILING REQUIREMENT.
 
@@ -1792,11 +1794,15 @@ Withdrawal of registration by a broker-dealer, agent, or investment adviser beco
 
 ### Subd. 2. Registration application and renewal filing fee.
 
-Every applicant for an initial or renewal registration shall pay a filing fee of $200 in the case of a broker-dealer, $65 in the case of an agent, $100 in the case of an investment adviser, and $50 in the case of an investment adviser representative. When an application is denied or withdrawn, the filing fee shall be retained. A registered agent who has terminated employment with one broker-dealer shall, before beginning employment with another broker-dealer, pay a transfer fee of $25.
+Every applicant for an initial or renewal registration shall pay a filing fee of $200 in the case of a broker-dealer, $65 in the case of an agent, $100 in the case of an investment adviser, and $50 in the case of an investment adviser representative. When an application is denied or withdrawn, the filing fee shall be retained. A registered agent who has terminated employment with one broker-dealer shall, before beginning employment with another broker-dealer, pay a transfer fee of $65. A registered investment adviser representative who has terminated employment with one investment adviser must, before beginning employment with another investment adviser, pay a $50 transfer fee.
 
 ### Subd. 2a. Federal covered investment adviser filings.
 
 Every federal covered investment adviser filing the initial or renewal notice required under section 80A.60 must pay a filing fee of $100.
+
+### Subd. 2b. Private fund adviser filings.
+
+A private fund adviser must pay a $100 filing fee when filing an initial or renewal notice required under section 80A.58 .
 
 ### Subd. 3. Amendment fee.
 
@@ -1834,7 +1840,7 @@ No filing for which a fee is required shall be deemed to be filed or given any e
 
 ### History:
 
-2006 c 196 art 1 s 25 ,52; 2007 c 57 art 3 s 35 ; 2008 c 256 s 12 ,13; 2008 c 363 art 6 s 5 ; 2009 c 101 art 2 s 109 ; 2010 c 384 s 46 ; 2017 c 94 art 8 s 7 ; 1Sp2019 c 10 art 3 s 14
+2006 c 196 art 1 s 25 ,52; 2007 c 57 art 3 s 35 ; 2008 c 256 s 12 ,13; 2008 c 363 art 6 s 5 ; 2009 c 101 art 2 s 109 ; 2010 c 384 s 46 ; 2017 c 94 art 8 s 7 ; 1Sp2019 c 10 art 3 s 14 ; 1Sp2025 c 4 art 7 s 8 ,9
 
 ## 80A.66 SECTION 411; POSTREGISTRATION REQUIREMENTS.
 
@@ -1886,11 +1892,11 @@ No filing for which a fee is required shall be deemed to be filed or given any e
 
 (h) Investment adviser brochure rule. With respect to an investment adviser registered or required to be registered under this chapter, a rule adopted or order issued under this chapter may require that information or other record be furnished or disseminated to clients or prospective clients in this state as necessary or appropriate in the public interest and for the protection of investors and advisory clients.
 
-(i) Continuing education. A rule adopted or order issued under this chapter may require an individual registered under section 80A.57 or 80A.58 to participate in a continuing education program approved by the Securities and Exchange Commission and administered by a self-regulatory organization.
+(i) Continuing education. A rule adopted or order issued under this chapter may require an individual registered under section 80A.57 or 80A.58 to participate in a continuing education program approved by the Securities and Exchange Commission and administered by a self-regulatory organization, the North American Securities Administrators Association, or the commissioner.
 
 ### History:
 
-2006 c 196 art 1 s 26 ,52; 2008 c 256 s 14 ; 2013 c 106 s 5 ; 2024 c 114 art 2 s 41
+2006 c 196 art 1 s 26 ,52; 2008 c 256 s 14 ; 2013 c 106 s 5 ; 2024 c 114 art 2 s 41 ; 1Sp2025 c 4 art 7 s 10
 
 ## 80A.67 SECTION 412; DENIAL, REVOCATION, SUSPENSION, WITHDRAWAL, RESTRICTION, CONDITION, OR LIMITATION OF REGISTRATION.
 
