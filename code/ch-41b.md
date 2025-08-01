@@ -46,7 +46,7 @@ Section | Headnote
 
 41B.055 | LIVESTOCK EQUIPMENT LOAN PROGRAM.
 
-41B.056 | PILOT AGRICULTURAL MICROLOAN PROGRAM.
+41B.056 | AGRICULTURAL MICROLOAN PROGRAM.
 
 41B.057 | FARM OPPORTUNITY LOAN PROGRAM.
 
@@ -468,7 +468,7 @@ The authority may establish, develop criteria, and implement a beginning farmer 
 
 ### Subd. 2. State participation.
 
-The state may participate in a new real estate loan with an eligible lender to a beginning farmer to the extent of 45 percent of the principal amount of the loan or $500,000, whichever is less. The interest rates and repayment terms of the authority's participation interest may be different than the interest rates and repayment terms of the lender's retained portion of the loan.
+The state may participate in a new real estate loan with an eligible lender to a beginning farmer to the extent of 45 percent of the principal amount of the loan. Individual loans must be no less than $20,000 and no more than $500,000. The interest rates and repayment terms of the authority's participation interest may be different than the interest rates and repayment terms of the lender's retained portion of the loan.
 
 ### Subd. 3.
 
@@ -484,7 +484,7 @@ The state may participate in a new real estate loan with an eligible lender to a
 
 ### History:
 
-1987 c 396 art 1 s 17 ; 1988 c 688 art 10 s 4 -6; 1989 c 273 s 6 ; 1992 c 381 s 6 ; 1992 c 532 s 1 ; 1993 c 332 s 3 ; 2000 c 477 s 55 ; 2000 c 488 art 3 s 14 ; 2004 c 254 s 16 ; 2009 c 94 art 1 s 84 ; 2015 c 44 s 22 ; 2024 c 126 art 2 s 56 ; 2024 c 127 art 38 s 56
+1987 c 396 art 1 s 17 ; 1988 c 688 art 10 s 4 -6; 1989 c 273 s 6 ; 1992 c 381 s 6 ; 1992 c 532 s 1 ; 1993 c 332 s 3 ; 2000 c 477 s 55 ; 2000 c 488 art 3 s 14 ; 2004 c 254 s 16 ; 2009 c 94 art 1 s 84 ; 2015 c 44 s 22 ; 2024 c 126 art 2 s 56 ; 2024 c 127 art 38 s 56 ; 2025 c 34 art 3 s 20
 
 ## 41B.0391 BEGINNING FARMER PROGRAM; TAX CREDITS.
 
@@ -526,13 +526,13 @@ The state may participate in a new real estate loan with an eligible lender to a
 
 The authority may waive the requirement in item (vi) if the participant requests a waiver and has a four-year degree in an agricultural program or related field, reasonable agricultural job-related experience, or certification as an adult farm management instructor.
 
-(d) "Emerging farmer" means an emerging farmer within the meaning of section 17.055 , subdivision 1.
+(d) "Family member" means a family member within the meaning of the Internal Revenue Code, section 267(c)(4).
 
-(e) "Family member" means a family member within the meaning of the Internal Revenue Code, section 267(c)(4).
+(e) "Farm product" means plants and animals useful to humans and includes, but is not limited to, forage and sod crops, oilseeds, grain and feed crops, dairy and dairy products, poultry and poultry products, livestock, fruits, and vegetables.
 
-(f) "Farm product" means plants and animals useful to humans and includes, but is not limited to, forage and sod crops, oilseeds, grain and feed crops, dairy and dairy products, poultry and poultry products, livestock, fruits, and vegetables.
+(f) "Farming" means the active use, management, and operation of real and personal property for the production of a farm product.
 
-(g) "Farming" means the active use, management, and operation of real and personal property for the production of a farm product.
+(g) "Limited land access farmer" means a farmer experiencing limited land access as defined in section 17.133, subdivision 1 .
 
 (h) "Owner of agricultural assets" means an individual, trust, or pass-through entity that is the owner in fee of agricultural land or has legal title to any other agricultural asset. Owner of agricultural assets does not mean an equipment dealer, livestock dealer defined in section 17A.03, subdivision 7 , or comparable entity that is engaged in the business of selling agricultural assets for profit and that is not engaged in farming as its primary business activity. An owner of agricultural assets approved and certified by the authority under subdivision 4 must notify the authority if the owner no longer meets the definition in this paragraph within the three year certification period and is then no longer eligible for credits under this section.
 
@@ -564,7 +564,7 @@ The authority may waive the requirement in item (vi) if the participant requests
 
 (2) a partner, member, shareholder, or trustee of the owner of the agricultural land.
 
-(g) For a sale to an emerging farmer, the credit rate under paragraph (a), clause (1), is twelve percent rather than eight percent.
+(g) For a sale to a limited land access farmer, the credit rate under paragraph (a), clause (1), is 12 percent rather than eight percent.
 
 ### Subd. 3. Beginning farmer management tax credit.
 
@@ -590,7 +590,7 @@ The authority may waive the requirement in item (vi) if the participant requests
 
 (b) The certification of a beginning farmer or an owner of agricultural assets under this section is valid for the year of the certification and the two following years, after which time the beginning farmer or owner of agricultural assets must apply to the authority for recertification.
 
-(c) For credits for owners of agricultural assets allowed under subdivision 2, the authority must not allocate more than $6,500,000 for taxable years beginning after December 31, 2022, and before January 1, 2024, and $4,000,000 for taxable years beginning after December 31, 2023. The authority must allocate credits on a first-come, first-served basis beginning on January 1 of each year, except that recertifications for the second and third years of credits under subdivision 2, paragraph (a), clauses (1) and (2), have first priority. Any amount authorized but not allocated for taxable years ending before January 1, 2023, is canceled and is not allocated for future taxable years. For taxable years beginning after December 31, 2022, any amount authorized but not allocated in any taxable year does not cancel and is added to the allocation for the next taxable year. For each taxable year, 50 percent of newly allocated credits must be allocated to emerging farmers. Any portion of a taxable year's newly allocated credits that is reserved for emerging farmers that is not allocated by September 30 of the taxable year is available for allocation to other credit allocations beginning on October 1.
+(c) For credits for owners of agricultural assets allowed under subdivision 2, the authority must not allocate more than $6,500,000 for taxable years beginning after December 31, 2022, and before January 1, 2024, and $4,000,000 for taxable years beginning after December 31, 2023. The authority must allocate credits on a first-come, first-served basis beginning on January 1 of each year, except that recertifications for the second and third years of credits under subdivision 2, paragraph (a), clauses (1) and (2), have first priority. Any amount authorized but not allocated for taxable years ending before January 1, 2023, is canceled and is not allocated for future taxable years. For taxable years beginning after December 31, 2022, any amount authorized but not allocated in any taxable year does not cancel and is added to the allocation for the next taxable year. For each taxable year, 50 percent of newly allocated credits must be allocated to limited land access farmers. Any portion of a taxable year's newly allocated credits that is reserved for limited land access farmers that is not allocated by September 30 of the taxable year is available for allocation to other credit allocations beginning on October 1.
 
 ### Subd. 5. Appeals of authority determinations.
 
@@ -600,9 +600,13 @@ The authority may waive the requirement in item (vi) if the participant requests
 
 (c) Nothing in this subdivision affects the commissioner of revenue's authority to audit, review, correct, or adjust returns claiming the credit.
 
-### Subd. 6. Report to legislature.
+### Subd. 6.
 
-(a) No later than February 1, 2024, the Rural Finance Authority, in consultation with the commissioner of revenue, must provide a report to the chairs and ranking minority members of the legislative committees having jurisdiction over agriculture, economic development, rural development, and taxes, in compliance with sections 3.195 and 3.197 , on the beginning farmer tax credits under this section issued in tax years beginning after December 31, 2017, and before January 1, 2024.
+MS 2024 [Repealed, 2025 c 20 s 294 ]
+
+### Subd. 6a. Report to legislature.
+
+(a) No later than February 1 each year the Rural Finance Authority, in consultation with the commissioner of revenue, must provide a report to the chairs and ranking minority members of the legislative committees having jurisdiction over agriculture, economic development, rural development, and taxes, in compliance with sections 3.195 and 3.197 , on the beginning farmer tax credits under this section.
 
 (b) The report must include background information on beginning farmers in Minnesota and any other information the commissioner and authority find relevant to evaluating the effect of the credits on increasing opportunities for and the number of beginning farmers.
 
@@ -618,11 +622,11 @@ The authority may waive the requirement in item (vi) if the participant requests
 
 (5) the number and amount of credits disallowed under subdivision 2, paragraph (d);
 
-(6) data on the number of beginning farmers by geographic region in calendar years 2017 through 2023, including:
+(6) data on the number of beginning farmers by geographic region, including:
 
 (i) the number of beginning farmers by race and ethnicity, as those terms are applied in the 2020 United States Census; and
 
-(ii) to the extent available, the number of beginning farmers who are emerging farmers; and
+(ii) to the extent available, the number of beginning farmers who are limited land access farmers; and
 
 (7) the number and amount of credit applications that exceeded the allocation available in each year.
 
@@ -642,7 +646,7 @@ This section expires for taxable years beginning after December 31, 2030.
 
 ### History:
 
-1Sp2017 c 1 art 1 s 1 ; 2019 c 38 s 23 ; 2023 c 64 art 1 s 1 -5
+1Sp2017 c 1 art 1 s 1 ; 2019 c 38 s 23 ; 2023 c 64 art 1 s 1 -5; 2025 c 34 art 3 s 21 -24
 
 ## 41B.04 LOAN RESTRUCTURING PROGRAM.
 
@@ -688,7 +692,7 @@ The authority shall exercise its best efforts to assure that the program provide
 
 ### Subd. 8. State participation.
 
-With respect to loans that are eligible for restructuring under sections 41B.01 to 41B.23 and upon acceptance by the authority, the authority shall enter into a participation agreement or other financial arrangement whereby it shall participate in a restructured loan to the extent of 45 percent of the primary principal or $625,000, whichever is less. The authority's portion of the loan must be protected during the authority's participation by the first mortgage held by the eligible lender to the extent of its participation in the loan.
+With respect to loans that are eligible for restructuring under sections 41B.01 to 41B.23 and upon acceptance by the authority, the authority shall enter into a participation agreement or other financial arrangement whereby it shall participate in a restructured loan to the extent of 45 percent of the primary principal. Individual loans must be no less than $20,000 and no more than $625,000. The authority's portion of the loan must be protected during the authority's participation by the first mortgage held by the eligible lender to the extent of its participation in the loan.
 
 ### Subd. 9. Restructured loan agreement.
 
@@ -748,7 +752,7 @@ The authority may impose a reasonable nonrefundable application fee for each app
 
 ### History:
 
-1986 c 398 art 6 s 5 ; 1987 c 396 art 1 s 18 -23,31; 1993 c 342 s 9 ,10; 1994 c 514 s 1 ; 1995 c 220 s 51 ; 2Sp1997 c 2 s 15 ; 2000 c 477 s 56 ; 2000 c 488 art 3 s 15 ; 2004 c 254 s 17 ; 2009 c 94 art 1 s 85 ; 2013 c 114 art 2 s 51 ; 2015 c 44 s 23 ; 1Sp2015 c 4 art 2 s 64 ; 2024 c 126 art 2 s 57 ; 2024 c 127 art 38 s 57
+1986 c 398 art 6 s 5 ; 1987 c 396 art 1 s 18 -23,31; 1993 c 342 s 9 ,10; 1994 c 514 s 1 ; 1995 c 220 s 51 ; 2Sp1997 c 2 s 15 ; 2000 c 477 s 56 ; 2000 c 488 art 3 s 15 ; 2004 c 254 s 17 ; 2009 c 94 art 1 s 85 ; 2013 c 114 art 2 s 51 ; 2015 c 44 s 23 ; 1Sp2015 c 4 art 2 s 64 ; 2024 c 126 art 2 s 57 ; 2024 c 127 art 38 s 57 ; 2025 c 34 art 3 s 25
 
 ## 41B.042 SELLER-SPONSORED PROGRAM.
 
@@ -766,11 +770,11 @@ The authority may not participate in seller-sponsored loans if the buyer or sell
 
 ### Subd. 4. Participation limit; interest.
 
-The authority may participate in new seller-sponsored loans to the extent of 45 percent of the principal amount of the loan or $500,000, whichever is less. The interest rates and repayment terms of the authority's participation interest may be different than the interest rates and repayment terms of the seller's retained portion of the loan.
+The authority may participate in new seller-sponsored loans to the extent of 45 percent of the principal amount of the loan. Individual loans must be no less than $20,000 and no more than $500,000. The interest rates and repayment terms of the authority's participation interest may be different than the interest rates and repayment terms of the seller's retained portion of the loan.
 
 ### History:
 
-1989 c 273 s 7 ; 1992 c 532 s 2 ; 1993 c 332 s 4 ; 2000 c 477 s 57 ; 2000 c 488 art 3 s 16 ; 2004 c 254 s 18 ; 2009 c 94 art 1 s 86 ; 2015 c 44 s 24 ; 2024 c 126 art 2 s 58 ; 2024 c 127 art 38 s 58
+1989 c 273 s 7 ; 1992 c 532 s 2 ; 1993 c 332 s 4 ; 2000 c 477 s 57 ; 2000 c 488 art 3 s 16 ; 2004 c 254 s 18 ; 2009 c 94 art 1 s 86 ; 2015 c 44 s 24 ; 2024 c 126 art 2 s 58 ; 2024 c 127 art 38 s 58 ; 2025 c 34 art 3 s 26
 
 ## 41B.043 AGRICULTURAL IMPROVEMENT LOAN PROGRAM.
 
@@ -784,7 +788,7 @@ The authority may establish, adopt rules for, and implement an agricultural impr
 
 ### Subd. 1b. Loan participation.
 
-The authority may participate in an agricultural improvement loan with an eligible lender to a farmer who meets the requirements of section 41B.03, subdivision 1 , clauses (1) and (2), and who is actively engaged in farming. Participation is limited to 45 percent of the principal amount of the loan or $500,000, whichever is less. The interest rates and repayment terms of the authority's participation interest may be different than the interest rates and repayment terms of the lender's retained portion of the loan.
+The authority may participate in an agricultural improvement loan with an eligible lender to a farmer who meets the requirements of section 41B.03, subdivision 1 , clauses (1) and (2), and who is actively engaged in farming. Participation is limited to 45 percent of the principal amount of the loan. Individual loans must be no less than $20,000 and no more than $500,000. The interest rates and repayment terms of the authority's participation interest may be different than the interest rates and repayment terms of the lender's retained portion of the loan.
 
 ### Subd. 2. Specifications.
 
@@ -808,7 +812,7 @@ A prospective borrower for an agricultural improvement loan in which the authori
 
 ### History:
 
-1992 c 602 s 9 ; 1993 c 298 s 2 ; 1995 c 220 s 52 -54; 2Sp1997 c 2 s 16 ; 1998 c 383 s 31 ; 2000 c 477 s 58 ; 2000 c 488 art 3 s 17 ; 1Sp2001 c 2 s 69 ,70; 2004 c 254 s 19 ,20; 2007 c 45 art 1 s 49 -51; 2009 c 94 art 1 s 87 ; 2015 c 44 s 25 ; 1Sp2015 c 4 art 2 s 65 ; 2017 c 88 art 2 s 62 ; 2024 c 126 art 2 s 59 ; 2024 c 127 art 38 s 59
+1992 c 602 s 9 ; 1993 c 298 s 2 ; 1995 c 220 s 52 -54; 2Sp1997 c 2 s 16 ; 1998 c 383 s 31 ; 2000 c 477 s 58 ; 2000 c 488 art 3 s 17 ; 1Sp2001 c 2 s 69 ,70; 2004 c 254 s 19 ,20; 2007 c 45 art 1 s 49 -51; 2009 c 94 art 1 s 87 ; 2015 c 44 s 25 ; 1Sp2015 c 4 art 2 s 65 ; 2017 c 88 art 2 s 62 ; 2024 c 126 art 2 s 59 ; 2024 c 127 art 38 s 59 ; 2025 c 34 art 3 s 27
 
 ## 41B.044 ETHANOL DEVELOPMENT PROGRAM.
 
@@ -850,7 +854,7 @@ The authority may establish, adopt rules for, and implement a loan program to fi
 
 The authority may participate in a livestock expansion and modernization loan with an eligible lender to a livestock farmer who meets the requirements of section 41B.03, subdivision 1 , clauses (1) and (2), and who are actively engaged in a livestock operation. A prospective borrower must have a total net worth, including assets and liabilities of the borrower's spouse and dependents, of less than $1,700,000 in 2017 and an amount in subsequent years which is adjusted for inflation by multiplying that amount by the cumulative inflation rate as determined by the United States All-Items Consumer Price Index.
 
-Participation is limited to 45 percent of the principal amount of the loan or $625,000, whichever is less. The interest rates and repayment terms of the authority's participation interest may be different from the interest rates and repayment terms of the lender's retained portion of the loan.
+Participation is limited to 45 percent of the principal amount of the loan. Individual loans must be no less than $20,000 and no more than $625,000. The interest rates and repayment terms of the authority's participation interest may be different from the interest rates and repayment terms of the lender's retained portion of the loan.
 
 ### Subd. 3. Specifications.
 
@@ -866,7 +870,7 @@ The interest rate per annum on the livestock expansion and modernization loan pa
 
 ### History:
 
-1994 c 619 s 7 ; 1995 c 220 s 55 ; 2000 c 477 s 59 ; 2000 c 488 art 3 s 18 ; 2002 c 379 art 1 s 15 ; 2004 c 254 s 21 ; 2009 c 94 art 1 s 88 ; 2015 c 44 s 26 ; 1Sp2015 c 4 art 2 s 66 ,67; 2017 c 88 art 2 s 63 ; 1Sp2019 c 1 art 2 s 14 ; 2024 c 126 art 2 s 60 ; 2024 c 127 art 38 s 60
+1994 c 619 s 7 ; 1995 c 220 s 55 ; 2000 c 477 s 59 ; 2000 c 488 art 3 s 18 ; 2002 c 379 art 1 s 15 ; 2004 c 254 s 21 ; 2009 c 94 art 1 s 88 ; 2015 c 44 s 26 ; 1Sp2015 c 4 art 2 s 66 ,67; 2017 c 88 art 2 s 63 ; 1Sp2019 c 1 art 2 s 14 ; 2024 c 126 art 2 s 60 ; 2024 c 127 art 38 s 60 ; 2025 c 34 art 3 s 28
 
 ## 41B.046 VALUE-ADDED AGRICULTURAL PRODUCT LOAN PROGRAM.
 
@@ -972,11 +976,13 @@ To be eligible for this program, a borrower must:
 
 (1) meet the requirements of section 41B.03, subdivision 1 ;
 
-(2) certify that the damage or loss was (i) sustained within a county that was the subject of a state or federal disaster declaration; (ii) due to the confirmed presence of a highly contagious animal disease in Minnesota; (iii) due to an infectious human disease for which the governor has declared a peacetime emergency; or (iv) due to an emergency as determined by the authority;
+(2) certify that the damage or loss was: (i) sustained within a county that was the subject of a state or federal disaster declaration; (ii) due to the confirmed presence of a highly contagious animal disease in Minnesota; (iii) due to an infectious human disease for which the governor has declared a peacetime emergency; or (iv) due to an emergency as determined by the authority;
 
-(3) demonstrate an ability to repay the loan; and
+(3) demonstrate an ability to repay the loan;
 
-(4) have received at least 25 percent of annual gross income from farming in the past year.
+(4) have received at least 25 percent of annual gross income from farming in the past year; and
+
+(5) have a total net worth, including assets and liabilities of the borrower's spouse and dependents, of less than $10,000,000.
 
 ### Subd. 4. Loans.
 
@@ -994,7 +1000,7 @@ To be eligible for this program, a borrower must:
 
 ### History:
 
-1998 c 383 s 32 ; 2002 c 379 art 1 s 17 ; 2007 c 45 art 1 s 52 ; 2015 c 44 s 27 -29; 1Sp2015 c 4 art 2 s 69 -71; 2019 c 4 s 1 ,2; 2020 c 71 art 2 s 1 ,2; 2022 c 95 art 3 s 1 ; 2024 c 126 art 2 s 61 ; 2024 c 127 art 38 s 61
+1998 c 383 s 32 ; 2002 c 379 art 1 s 17 ; 2007 c 45 art 1 s 52 ; 2015 c 44 s 27 -29; 1Sp2015 c 4 art 2 s 69 -71; 2019 c 4 s 1 ,2; 2020 c 71 art 2 s 1 ,2; 2022 c 95 art 3 s 1 ; 2024 c 126 art 2 s 61 ; 2024 c 127 art 38 s 61 ; 2025 c 34 art 3 s 29
 
 ## 41B.048 AGROFORESTRY LOAN PROGRAM.
 
@@ -1202,11 +1208,11 @@ Money may be used for loans for the acquisition of equipment for animal housing,
 
 1Sp2005 c 1 art 1 s 76 ; 2007 c 45 art 1 s 53 ; 2012 c 244 art 1 s 47 ; 1Sp2015 c 4 art 2 s 74 ; 2019 c 38 s 26 ; 1Sp2019 c 1 art 2 s 15
 
-## 41B.056 PILOT AGRICULTURAL MICROLOAN PROGRAM.
+## 41B.056 AGRICULTURAL MICROLOAN PROGRAM.
 
 ### Subdivision 1. Establishment.
 
-The authority shall establish and implement a pilot agricultural microloan program to help finance the production of specialty crops or eligible livestock. The authority may contract with an intermediary to provide an efficient delivery system for this program.
+The authority shall establish and implement an agricultural microloan program to help finance the purchase of agricultural land or the production of specialty crops or eligible livestock. The authority may contract with an intermediary to provide an efficient delivery system for this program.
 
 ### Subd. 2. Definitions.
 
@@ -1258,7 +1264,7 @@ To be eligible for this program a borrower must:
 
 ### History:
 
-2012 c 244 art 1 s 48 ; 1Sp2015 c 4 art 2 s 75 ; 2020 c 89 art 4 s 25
+2012 c 244 art 1 s 48 ; 1Sp2015 c 4 art 2 s 75 ; 2020 c 89 art 4 s 25 ; 2025 c 34 art 3 s 30
 
 ## 41B.057 FARM OPPORTUNITY LOAN PROGRAM.
 
@@ -1266,13 +1272,9 @@ To be eligible for this program a borrower must:
 
 The authority shall establish a farm opportunity loan program to provide loans that enable farmers to:
 
-(1) add value to crops or livestock produced in Minnesota;
+(1) add value to crops or livestock produced in Minnesota; or
 
-(2) adopt best management practices that emphasize sufficiency and self-sufficiency;
-
-(3) reduce or improve management of agricultural inputs resulting in environmental improvements; or
-
-(4) increase production of on-farm energy.
+(2) increase production of on-farm energy.
 
 ### Subd. 2. Loan criteria.
 
@@ -1290,11 +1292,11 @@ The authority shall establish a farm opportunity loan program to provide loans t
 
 ### Subd. 3. Loan participation.
 
-The authority may participate in a farm opportunity loan with an eligible lender, as defined in section 41B.02, subdivision 8 , to a farmer or a group of farmers on joint projects who are eligible under subdivision 2, paragraph (c), and who are actively engaged in farming. Participation is limited to 45 percent of the principal amount of the loan or $100,000 per individual, whichever is less. For loans to a group made up of four or more individuals, participation is limited to 45 percent of the principal amount of the loan or $250,000, whichever is less. The interest rate on the loans must not exceed six percent.
+The authority may participate in a farm opportunity loan with an eligible lender, as defined in section 41B.02, subdivision 8 , to a farmer or a group of farmers on joint projects who are eligible under subdivision 2, paragraph (c), and who are actively engaged in farming. Participation is limited to 45 percent of the principal amount of the loan or $100,000 per individual, whichever is less. For loans to a group made up of four or more individuals, participation is limited to 45 percent of the principal amount of the loan or $250,000, whichever is less. The interest rate on the loans must not exceed six percent. A borrower must have a total net worth, including assets and liabilities of the borrower's spouse and dependents, of less than $1,700,000 in 2017 and an amount in subsequent years that is adjusted for inflation by multiplying that amount by the cumulative inflation rate as determined by the United States All-Items Consumer Price Index.
 
 ### History:
 
-1Sp2015 c 4 art 2 s 76 ; 2019 c 38 s 27
+1Sp2015 c 4 art 2 s 76 ; 2019 c 38 s 27 ; 2025 c 34 art 3 s 31 ,32
 
 ## 41B.06 RURAL FINANCE AUTHORITY REVOLVING LOAN ACCOUNT.
 
