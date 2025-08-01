@@ -1160,13 +1160,13 @@ If a registration is in effect on December 31 and a renewal application has been
 
 ### Subd. 8. PFAS prohibitions.
 
-(a) Beginning January 1, 2026, the commissioner may not register a cleaning product if the product contains intentionally added PFAS unless the commissioner determines that the use of PFAS is a currently unavoidable use.
+(a) Beginning January 1, 2026, the commissioner may not register a product in the categories listed in section 116.943, subdivision 5 , paragraph (a), if the product contains intentionally added PFAS unless the commissioner determines that the use of PFAS is a currently unavoidable use.
 
 (b) Beginning January 1, 2032, the commissioner may not register a pesticide product that contains intentionally added PFAS unless the commissioner determines that the use of PFAS is a currently unavoidable use.
 
 ### History:
 
-1987 c 358 s 68 ; 1989 c 326 art 5 s 30 -33; 1990 c 597 s 2 ; 1991 c 309 s 11 ; 1992 c 439 s 1 ; 1992 c 513 art 2 s 15 ; 1992 c 603 s 22 ; 1993 c 226 s 15 ; 1993 c 367 s 6 ,7; 1999 c 6 s 1 ; 1999 c 231 s 39 ; 2003 c 128 art 3 s 26 ; 1Sp2005 c 1 art 1 s 17 ; 2007 c 45 art 1 s 24 ; 2008 c 297 art 1 s 7 ; 2009 c 94 art 1 s 55 ,56; 2013 c 114 art 2 s 32 ; 2016 c 189 art 2 s 9 ; 2017 c 88 art 2 s 13 ; 2023 c 43 art 2 s 28 ,29; 2024 c 126 art 2 s 14 ; 2024 c 127 art 38 s 14
+1987 c 358 s 68 ; 1989 c 326 art 5 s 30 -33; 1990 c 597 s 2 ; 1991 c 309 s 11 ; 1992 c 439 s 1 ; 1992 c 513 art 2 s 15 ; 1992 c 603 s 22 ; 1993 c 226 s 15 ; 1993 c 367 s 6 ,7; 1999 c 6 s 1 ; 1999 c 231 s 39 ; 2003 c 128 art 3 s 26 ; 1Sp2005 c 1 art 1 s 17 ; 2007 c 45 art 1 s 24 ; 2008 c 297 art 1 s 7 ; 2009 c 94 art 1 s 55 ,56; 2013 c 114 art 2 s 32 ; 2016 c 189 art 2 s 9 ; 2017 c 88 art 2 s 13 ; 2023 c 43 art 2 s 28 ,29; 2024 c 126 art 2 s 14 ; 2024 c 127 art 38 s 14 ; 2025 c 34 art 3 s 11
 
 ## 18B.27 PESTICIDE REGISTRATION FOR SPECIAL LOCAL NEEDS.
 
@@ -1840,7 +1840,7 @@ The commissioner may enter a commercial, noncommercial, or structural pest contr
 
 ### Subd. 6. Access to pesticide application information.
 
-(a) A physician licensed to practice in Minnesota, or a Minnesota licensed veterinarian, may submit a request to the commissioner for access to available information on the application of pesticides by a commercial or noncommercial pesticide applicator related to a course of diagnosis, care, or treatment of a patient under the care of the physician or veterinarian.
+(a) A physician, physician assistant, or nurse practitioner, or a Minnesota licensed veterinarian, may submit a request to the commissioner for access to available information on the application of pesticides by a commercial or noncommercial pesticide applicator related to a course of diagnosis, care, or treatment of a patient under the care of the physician or veterinarian. For purposes of this subdivision, the physician, physician assistant, or nurse practitioner making the request must be licensed to practice in Minnesota.
 
 (b) A request for pesticide application information under this subdivision must include available details as to the specific location of a known or suspected application that occurred on one or more specified dates and times. The request must also include information on symptoms displayed by the patient that prompted the physician or veterinarian to suspect pesticide exposure. The request must indicate that any information discovered will become part of the confidential patient record and will not be released publicly.
 
@@ -1850,7 +1850,7 @@ The commissioner may enter a commercial, noncommercial, or structural pest contr
 
 ### History:
 
-1987 c 358 s 79 ; 1989 c 326 art 5 s 47 -50; 1993 c 367 s 10 ; 2003 c 128 art 3 s 27 ; 2009 c 94 art 1 s 61 ; 2010 c 333 art 1 s 9 ; 2013 c 114 art 2 s 39 ; 2015 c 44 s 7 -9; 2017 c 88 art 2 s 20 ; 2024 c 126 art 2 s 29 ,30; 2024 c 127 art 38 s 29 ,30
+1987 c 358 s 79 ; 1989 c 326 art 5 s 47 -50; 1993 c 367 s 10 ; 2003 c 128 art 3 s 27 ; 2009 c 94 art 1 s 61 ; 2010 c 333 art 1 s 9 ; 2013 c 114 art 2 s 39 ; 2015 c 44 s 7 -9; 2017 c 88 art 2 s 20 ; 2024 c 126 art 2 s 29 ,30; 2024 c 127 art 38 s 29 ,30; 2025 c 34 art 3 s 12
 
 ## 18B.38 PROTECTION OF TRADE SECRETS.
 
