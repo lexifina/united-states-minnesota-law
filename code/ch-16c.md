@@ -150,7 +150,7 @@ RECYCLABILITY AND ENERGY EFFICIENCY
 
 16C.35 | JOB ORDER CONTRACTING.
 
-16C.36 | REORGANIZATION SERVICES UNDER MASTER CONTRACT.
+16C.36 | MS 2024 [Repealed, 2025 c 39 art 2 s 69 ]
 
 ## 16C.001 COMMISSIONER'S AUTHORITY; SCOPE.
 
@@ -476,6 +476,8 @@ Agencies shall fully cooperate with the commissioner in the creation, management
 
 (f) Before executing a contract or license agreement involving intellectual property developed or acquired by the state, a state agency shall seek review and comment from the attorney general on the terms and conditions of the contract or agreement.
 
+(g) If funding is canceled, withdrawn, or terminated, an agency may, at its option, suspend its performance until funding is restored. Nothing in this paragraph releases the state from its obligations during a period of suspension.
+
 ### Subd. 2a. Emergency authorization.
 
 The commissioner may grant an agency approval to authorize work to begin on a contract prior to the full execution of the contract in the event of an emergency as defined in section 16C.10, subdivision 2 .
@@ -500,9 +502,31 @@ The attorney general may pursue remedies available by law to avoid the obligatio
 
 Notwithstanding any other law, an agency may not require an Indian tribe or band to deny its sovereignty as a requirement or condition of a contract with an agency.
 
+### Subd. 8. Unenforceable terms.
+
+(a) A contract entered into by the state shall not contain a term that:
+
+(1) requires the state to defend, indemnify, or hold harmless another person or entity, unless specifically authorized by statute;
+
+(2) binds a party by terms and conditions that may be unilaterally changed by the other party;
+
+(3) requires mandatory arbitration;
+
+(4) attempts to extend arbitration obligations to disputes unrelated to the original contract;
+
+(5) construes the contract in accordance with the laws of a state other than Minnesota;
+
+(6) obligates state funds in subsequent fiscal years in the form of automatic renewal as defined in section 325G.56 ; or
+
+(7) is inconsistent with chapter 13, the Minnesota Government Data Practices Act.
+
+(b) If a contract is entered into that contains a term prohibited in paragraph (a), that term shall be void and the contract is enforceable as if it did not contain that term.
+
+(c) The commissioner shall post a copy of this section on the department's website.
+
 ### History:
 
-1994 c 632 art 3 s 33 ; 1998 c 386 art 1 s 6 ; 1999 c 86 art 1 s 11 ; 1999 c 230 s 1 ; 2000 c 488 art 2 s 1 ; 1Sp2001 c 8 art 2 s 10 ; 1Sp2001 c 10 art 2 s 37 ; 2003 c 130 s 12 ; 1Sp2003 c 1 art 2 s 48 ,49; 2004 c 206 s 7 ; 2007 c 148 art 2 s 35 ,36; 2009 c 101 art 2 s 109 ; 2014 c 187 s 3 ; 2014 c 196 art 1 s 5 ; art 2 s 4
+1994 c 632 art 3 s 33 ; 1998 c 386 art 1 s 6 ; 1999 c 86 art 1 s 11 ; 1999 c 230 s 1 ; 2000 c 488 art 2 s 1 ; 1Sp2001 c 8 art 2 s 10 ; 1Sp2001 c 10 art 2 s 37 ; 2003 c 130 s 12 ; 1Sp2003 c 1 art 2 s 48 ,49; 2004 c 206 s 7 ; 2007 c 148 art 2 s 35 ,36; 2009 c 101 art 2 s 109 ; 2014 c 187 s 3 ; 2014 c 196 art 1 s 5 ; art 2 s 4; 2025 c 39 art 2 s 44 ,45
 
 ## 16C.051 CONTRACTS WITH RUSSIA OR BELARUS.
 
@@ -1146,9 +1170,9 @@ Each state department must, whenever legally, technically, and economically feas
 
 (3) increase its use of web-based Internet applications and other electronic information technologies to enhance the access to and delivery of government information and services to the public, and reduce the reliance on the department's fleet for the delivery of such information and services.
 
-### Subd. 2. Report.
+### Subd. 2. Evaluation.
 
-(a) The commissioner of administration, in collaboration with the commissioners of the Pollution Control Agency, the Departments of Agriculture, Commerce, Natural Resources, and Transportation, and other state departments, must evaluate the goals and directives established in this section and report their findings to the governor and the appropriate committees of the legislature by February 1 of each odd-numbered year. In the report, the commissioner must make recommendations for new or adjusted goals, directives, or legislative initiatives, in light of the progress the state has made implementing this section and the availability of new or improved technologies.
+(a) The commissioner of administration, in collaboration with the commissioners of the Pollution Control Agency, the Departments of Agriculture, Commerce, Natural Resources, and Transportation, and other state departments, must evaluate the goals and directives established in this section and include their findings in the public dashboard under section 16B.372 . In the public dashboard, the commissioner must make recommendations for new or adjusted goals, directives, or legislative initiatives, in light of the progress the state has made implementing this section and the availability of new or improved technologies.
 
 (b) The Department of Administration shall implement a fleet reporting and information management system. Each department will use this management system to demonstrate its progress in complying with this section.
 
@@ -1158,7 +1182,7 @@ Petroleum-based diesel fuel used in a vehicle which a department has retrofit to
 
 ### History:
 
-1Sp2005 c 1 art 1 s 6 ; 2009 c 134 s 1 ; 2014 c 281 s 2 ,3; 2015 c 21 art 1 s 6 ; 2023 c 60 art 12 s 4
+1Sp2005 c 1 art 1 s 6 ; 2009 c 134 s 1 ; 2014 c 281 s 2 ,3; 2015 c 21 art 1 s 6 ; 2023 c 60 art 12 s 4 ; 2025 c 39 art 2 s 46
 
 ## 16C.138 STATE PURCHASING OF ELECTRIC AND PLUG-IN HYBRID ELECTRIC VEHICLES.
 
@@ -1442,7 +1466,7 @@ The commissioner shall track, by the commodity code for each service area identi
 
 ### Subd. 2. Small business.
 
-The commissioner shall adopt the size standards for "small business" found in Code of Federal Regulations, title 49, section 26.65, for purposes of sections 16C.16 to 16C.21 , 137.31 , 137.35 , 161.321 , and 473.142 , provided that the business has its principal place of business in Minnesota.
+The commissioner shall adopt the size standards for a small business for purposes of sections 16C.16 to 16C.21 , 137.31 , 137.35 , 161.321 , and 473.142 , provided that the business has its principal place of business in Minnesota. The commissioner may use the definition for "small business" in the Code of Federal Regulations, title 49, section 26.65 , or may adopt another standard.
 
 ### Subd. 3. Professional or technical procurements.
 
@@ -1468,7 +1492,7 @@ The commissioner shall establish a program for purchasing goods and services fro
 
 (c) The commissioner may designate a purchase of goods or services for award only to small businesses or small targeted group businesses if the commissioner determines that at least three small businesses or small targeted group businesses are likely to respond to a solicitation.
 
-(d) The commissioner, as a condition of awarding a construction contract or approving a contract for professional or technical services, may set goals that require the prime contractor to subcontract a portion of the contract to small businesses or small targeted group businesses. The commissioner must establish a procedure for granting waivers from the subcontracting requirement when qualified small businesses or small targeted group businesses are not reasonably available. The commissioner may establish financial incentives for prime contractors who exceed the goals for use of small business or small targeted group business subcontractors and financial penalties for prime contractors who fail to meet goals under this paragraph. The subcontracting requirements of this paragraph do not apply to prime contractors who are small businesses or small targeted group businesses.
+(d) The commissioner, as a condition of awarding a construction contract or approving a contract for professional or technical services, may set goals that require the prime contractor to subcontract a portion of the contract to small businesses or small targeted group businesses. The commissioner must establish a procedure for granting waivers from the subcontracting requirement when qualified small businesses or small targeted group businesses are not reasonably available. The commissioner may establish financial incentives for prime contractors who exceed the goals for use of small business or small targeted group business subcontractors and financial penalties for prime contractors who fail to meet goals under this paragraph.
 
 ### Subd. 6a. Veteran-owned small businesses.
 
@@ -1478,7 +1502,7 @@ The commissioner shall establish a program for purchasing goods and services fro
 
 (c) The commissioner may designate a purchase of goods or services for award only to a veteran-owned small business if the commissioner determines that at least three veteran-owned small businesses are likely to respond to a solicitation.
 
-(d) The commissioner, as a condition of awarding a construction contract or approving a contract for professional or technical services, may set goals that require the prime contractor to subcontract a portion of the contract to a veteran-owned small business. The commissioner must establish a procedure for granting waivers from the subcontracting requirement when qualified veteran-owned small businesses are not reasonably available. The commissioner may establish financial incentives for prime contractors who exceed the goals for use of veteran-owned small business subcontractors and financial penalties for prime contractors who fail to meet goals under this paragraph. The subcontracting requirements of this paragraph do not apply to prime contractors who are veteran-owned small businesses.
+(d) The commissioner, as a condition of awarding a construction contract or approving a contract for professional or technical services, may set goals that require the prime contractor to subcontract a portion of the contract to a veteran-owned small business. The commissioner must establish a procedure for granting waivers from the subcontracting requirement when qualified veteran-owned small businesses are not reasonably available. The commissioner may establish financial incentives for prime contractors who exceed the goals for use of veteran-owned small business subcontractors and financial penalties for prime contractors who fail to meet goals under this paragraph.
 
 (e) The purpose of this designation is to facilitate the transition of veterans from military to civilian life, and to help compensate veterans for their sacrifices, including but not limited to their sacrifice of health and time, to the state and nation during their military service, as well as to enhance economic development within Minnesota.
 
@@ -1492,7 +1516,7 @@ The commissioner shall establish a program for purchasing goods and services fro
 
 (c) The commissioner may designate a purchase of goods or services for award only to a small business located in an economically disadvantaged area if the commissioner determines that at least three small businesses located in an economically disadvantaged area are likely to respond to a solicitation.
 
-(d) The commissioner, as a condition of awarding a construction contract or approving a contract for professional or technical services, may set goals that require the prime contractor to subcontract a portion of the contract to a small business located in an economically disadvantaged area. The commissioner must establish a procedure for granting waivers from the subcontracting requirement when qualified small businesses located in an economically disadvantaged area are not reasonably available. The commissioner may establish financial incentives for prime contractors who exceed the goals for use of subcontractors that are small businesses located in an economically disadvantaged area and financial penalties for prime contractors who fail to meet goals under this paragraph. The subcontracting requirements of this paragraph do not apply to prime contractors who are small businesses located in an economically disadvantaged area.
+(d) The commissioner, as a condition of awarding a construction contract or approving a contract for professional or technical services, may set goals that require the prime contractor to subcontract a portion of the contract to a small business located in an economically disadvantaged area. The commissioner must establish a procedure for granting waivers from the subcontracting requirement when qualified small businesses located in an economically disadvantaged area are not reasonably available. The commissioner may establish financial incentives for prime contractors who exceed the goals for use of subcontractors that are small businesses located in an economically disadvantaged area and financial penalties for prime contractors who fail to meet goals under this paragraph.
 
 (e) A business is located in an economically disadvantaged area if:
 
@@ -1522,7 +1546,7 @@ Surety bonds guaranteed by the federal Small Business Administration and second 
 
 ### Subd. 10. Limits.
 
-At least 75 percent of the value of the subcontracts awarded to small businesses or small targeted group businesses under subdivision 6, paragraph (c), must be performed by the business to which the subcontract is awarded or by another small business or small targeted group business.
+At least 75 percent of the value of the subcontracts awarded to small businesses or small targeted group businesses under subdivision 6, paragraph (d), must be performed by the business to which the subcontract is awarded or by another small business or small targeted group business.
 
 ### Subd. 11. Procurement procedures.
 
@@ -1542,7 +1566,7 @@ This section does not apply to construction contracts or contracts for professio
 
 ### History:
 
-1998 c 386 art 1 s 17 ; 1999 c 232 s 1 ; 1Sp2003 c 8 art 1 s 11 ; 2005 c 156 art 2 s 25 ; 2009 c 94 art 3 s 3 ; 2009 c 101 art 2 s 56 ,110; 2010 c 333 art 2 s 3 ; 2010 c 385 s 12 ; 2010 c 392 art 1 s 6 ; 2011 c 76 art 1 s 80 ; 2012 c 294 art 2 s 1 ; 2014 c 312 art 4 s 7 ; 2015 c 77 art 2 s 13 -15; 2016 c 189 art 12 s 4 -8; 2023 c 62 art 2 s 77 -79
+1998 c 386 art 1 s 17 ; 1999 c 232 s 1 ; 1Sp2003 c 8 art 1 s 11 ; 2005 c 156 art 2 s 25 ; 2009 c 94 art 3 s 3 ; 2009 c 101 art 2 s 56 ,110; 2010 c 333 art 2 s 3 ; 2010 c 385 s 12 ; 2010 c 392 art 1 s 6 ; 2011 c 76 art 1 s 80 ; 2012 c 294 art 2 s 1 ; 2014 c 312 art 4 s 7 ; 2015 c 77 art 2 s 13 -15; 2016 c 189 art 12 s 4 -8; 2023 c 62 art 2 s 77 -79; 2025 c 20 s 4 ; 2025 c 39 art 2 s 47 -50
 
 ## 16C.17 ENCOURAGEMENT OF PARTICIPATION.
 
@@ -2258,14 +2282,4 @@ The commissioner in requesting bidding for projects using job order contracting 
 
 2005 c 78 s 9
 
-## 16C.36 REORGANIZATION SERVICES UNDER MASTER CONTRACT.
-
-The commissioner of administration must make available under a master contract program a list of eligible contractors who can assist state agencies in using data analytics to:
-
-(1) accomplish agency reorganization along service rather than functional lines in order to provide more efficient and effective service; and
-
-(2) bring about internal reorganization of management functions in order to flatten the organizational structure by requiring that decisions are made closer to the service needed, eliminating redundancies, and optimizing the span of control ratios to public and private sector industry benchmarks.
-
-### History:
-
-2012 c 220 s 1 ; 2023 c 62 art 2 s 83
+16C.36 MS 2024 [Repealed, 2025 c 39 art 2 s 69 ]
