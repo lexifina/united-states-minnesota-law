@@ -974,6 +974,10 @@ For the purposes of sections 62E.21 to 62E.25 , the terms defined in this sectio
 
 "Affordable Care Act" means the federal act as defined in section 62A.011, subdivision 1a .
 
+### Subd. 2a. Assessment.
+
+"Assessment" means the amount a group health carrier must pay to the association under section 62E.23, subdivision 1a .
+
 ### Subd. 3. Attachment point.
 
 "Attachment point" means an amount as provided in section 62E.23, subdivision 2, paragraph (b).
@@ -999,6 +1003,16 @@ For the purposes of sections 62E.21 to 62E.25 , the terms defined in this sectio
 "Eligible health carrier" means all of the following that offer individual health plans and incur claims costs for an individual enrollee's covered benefits in the applicable benefit year:
 
 (1) an insurance company licensed under chapter 60A to offer, sell, or issue a policy of accident and sickness insurance as defined in section 62A.01 ;
+
+(2) a nonprofit health service plan corporation operating under chapter 62C; or
+
+(3) a health maintenance organization operating under chapter 62D.
+
+### Subd. 8a. Group health carrier.
+
+"Group health carrier" means any of the following that offer a group health plan, as defined in section 62A.011, subdivision 1c :
+
+(1) an insurance company licensed under chapter 60A to offer, sell, or issue a policy of accident and sickness insurance, as defined in section 62A.01 ;
 
 (2) a nonprofit health service plan corporation operating under chapter 62C; or
 
@@ -1034,7 +1048,7 @@ For the purposes of sections 62E.21 to 62E.25 , the terms defined in this sectio
 
 ### History:
 
-2017 c 13 art 1 s 2
+2017 c 13 art 1 s 2 ; 1Sp2025 c 4 art 6 s 2 ,3
 
 ## 62E.22 DUTIES OF COMMISSIONER.
 
@@ -1062,6 +1076,22 @@ The commissioner shall require eligible health carriers to calculate the premium
 
 (g) By August 15 of the year following the applicable benefit year, the association must disburse all applicable reinsurance payments to an eligible health carrier.
 
+### Subd. 1a. 2028 assessment on group health carriers.
+
+(a) An assessment is imposed in calendar year 2028 on group health carriers operating under the Minnesota premium security plan in benefit year 2027. This is a onetime assessment.
+
+(b) By May 1, 2028, the association must provide each group health carrier with an estimate of the carrier's assessment under paragraph (a).
+
+(c) By June 30, 2028, the association must notify each group health carrier of the carrier's assessment amount under paragraph (a). The association must determine each carrier's assessment amount, in consultation with the commissioner, based on the group health carrier's portion of the total premiums for group health plans written in Minnesota for benefit year 2027. The association must establish the assessment amount for each group health plan so that the aggregate assessment amount collected from group health plans under this subdivision equals the amount necessary for the appropriations and transfers under section 62E.25, subdivision 1 .
+
+(d) Subject to paragraph (e), each group health carrier must pay the assessment under paragraph (a) to the association by August 1, 2028. A group health plan must pay the assessment in the manner determined by the commissioner.
+
+(e) A group health carrier may apply to the commissioner to defer all or part of the assessment imposed under paragraph (a). The application must be submitted to the commissioner by May 15, 2028. The commissioner may defer all or part of the assessment if the commissioner determines the payment of the assessment places the group health carrier in a financially impaired condition. The commissioner may deny an application for deferral under this paragraph. No later than June 15, 2028, the commissioner must notify the association and the group health carrier whether the assessment deferral is approved or denied. If the commissioner approves the deferral request, the notice must include the amount of and due date for the deferred portion of the assessment. If all or part of the assessment is deferred, the association must include the amount deferred in the other group health carriers' assessments in a proportionate manner consistent with this subdivision. The group health carrier that receives a deferral is liable to the association for the amount deferred and is prohibited from receiving or becoming entitled to a reinsurance payment under the Minnesota premium security plan until the group health carrier has paid the deferred assessment.
+
+(f) If the association determines the assessment imposed under paragraph (a) exceeds or is less than the amount necessary to operate and administer the Minnesota premium security plan and issue reinsurance payments, the association must require group health carriers to pay an additional amount or the association must issue a refund to the group health carriers. The association must determine the accuracy of the assessment by May 30, 2029.
+
+(g) By August 15, 2028, the association must remit the assessments collected under this subdivision to the commissioner for deposit in the premium security plan account created under section 62E.25 .
+
 ### Subd. 2. Payment parameters.
 
 (a) The board must design and adjust the payment parameters to ensure the payment parameters:
@@ -1074,9 +1104,13 @@ The commissioner shall require eligible health carriers to calculate the premium
 
 (4) mitigate the impact high-risk individuals have on premium rates in the individual market;
 
-(5) take into account any federal funding available for the plan; and
+(5) take into account any federal funding available for the plan;
 
-(6) take into account the total amount available to fund the plan.
+(6) for benefit year 2027, take into account the assessment under subdivision 1a;
+
+(7) ensure the premium security plan account created under section 62E.25, subdivision 1, has sufficient money to ensure MNsure's stable operation after taking into account the Minnesota premium security plan's effect on MNsure's funding; and
+
+(8) take into account the total amount available to fund the plan.
 
 (b) The attachment point for the plan is the threshold amount for claims costs incurred by an eligible health carrier for an enrolled individual's covered benefits in a benefit year, beyond which the claims costs for benefits are eligible for reinsurance payments. The attachment point shall be set by the board at $50,000 or more, but not exceeding the reinsurance cap.
 
@@ -1086,11 +1120,13 @@ The commissioner shall require eligible health carriers to calculate the premium
 
 (e) The board may adjust the payment parameters to the extent necessary to secure federal approval of the state innovation waiver request in Laws 2017, chapter 13, article 1, section 8.
 
+(f) For purposes of paragraph (a), clause (7), the association must consult with the commissioner of management and budget and the board of directors of MNsure to determine the amount of funding necessary to ensure MNsure's stable operation.
+
 ### Subd. 3. Operation.
 
 (a) The board shall propose to the commissioner the payment parameters for the next benefit year by January 15 of the year before the applicable benefit year. The commissioner shall approve or reject the payment parameters no later than 14 days following the board's proposal. If the commissioner fails to approve or reject the payment parameters within 14 days following the board's proposal, the proposed payment parameters are final and effective.
 
-(b) If the amount in the premium security plan account in section 62E.25, subdivision 1, is not anticipated to be adequate to fully fund the approved payment parameters as of July 1 of the year before the applicable benefit year, the board, in consultation with the commissioner and the commissioner of management and budget, shall propose payment parameters within the available appropriations. The commissioner must permit an eligible health carrier to revise an applicable rate filing based on the final payment parameters for the next benefit year.
+(b) If the amount in the premium security plan account in section 62E.25, subdivision 1, is not anticipated to be adequate to fully fund the approved payment parameters as of July 1 of the year before the applicable benefit year, the board, in consultation with the commissioner and the commissioner of management and budget, shall propose payment parameters within the available appropriations or, for benefit year 2027, assess group health carriers to obtain the necessary funding. The commissioner must permit an eligible health carrier to revise an applicable rate filing based on the final payment parameters for the next benefit year.
 
 (c) Notwithstanding paragraph (a), the payment parameters for benefit years 2023 through 2027 are:
 
@@ -1132,13 +1168,19 @@ The commissioner shall require eligible health carriers to calculate the premium
 
 (3) provide the association with written documentation of the corrective action once taken.
 
+### Subd. 5a. Group health carrier records; audit.
+
+(a) A group health carrier must maintain documents and records, whether paper, electronic, or in other media, sufficient to substantiate the amount assessed, paid, or deferred under subdivision 1a. The documents and records must be maintained for at least six years. A group health carrier must make documents and records maintained under this subdivision available to the commissioner upon the commissioner's request.
+
+(b) Effective January 1, 2028, the association may have a group health carrier audited to assess the carrier's compliance with this section. The group health carrier must ensure that the group health carrier's contractors, subcontractors, and agents cooperate with any audit under this paragraph.
+
 ### Subd. 6. Data.
 
 Government data of the association under this section are private data on individuals, or nonpublic data, as defined under section 13.02, subdivision 9 or 12.
 
 ### History:
 
-2017 c 13 art 1 s 4 ; 1Sp2019 c 9 art 8 s 6 ; 2022 c 44 s 2
+2017 c 13 art 1 s 4 ; 1Sp2019 c 9 art 8 s 6 ; 2022 c 44 s 2 ; 1Sp2025 c 4 art 6 s 4 -7
 
 ## 62E.24 ACCOUNTING, REPORTS, AND AUDITS OF THE ASSOCIATION.
 
@@ -1150,9 +1192,11 @@ The board must keep an accounting for each benefit year of all:
 
 (2) requests for reinsurance payments received from eligible health carriers;
 
-(3) reinsurance payments made to eligible health carriers; and
+(3) for benefit year 2027, assessments collected and deferred under section 62E.23 , subdivision 1a;
 
-(4) administrative and operational expenses incurred for the plan.
+(4) reinsurance payments made to eligible health carriers; and
+
+(5) administrative and operational expenses incurred for the plan.
 
 ### Subd. 2. Reports.
 
@@ -1168,7 +1212,7 @@ The board must keep an accounting for each benefit year of all:
 
 (4) the estimated reinsurance payments by plan type based on carrier-submitted templates;
 
-(5) funds appropriated for reinsurance payments and administrative and operational expenses for each year, including the federal and state contributions received, investment income, and any other revenue or funds received;
+(5) funds appropriated for reinsurance payments and administrative and operational expenses for each year, including: (i) the federal and state contributions received; (ii) investment income; (iii) for benefit year 2027, assessments collected under section 62E.23 , subdivision 1a; and (iv) any other revenue or funds received;
 
 (6) the total amount of reinsurance payments made to each eligible health carrier; and
 
@@ -1208,13 +1252,19 @@ The Minnesota premium security plan is subject to audit by the legislative audit
 
 ### History:
 
-2017 c 13 art 1 s 5 ; 1Sp2019 c 9 art 8 s 7
+2017 c 13 art 1 s 5 ; 1Sp2019 c 9 art 8 s 7 ; 1Sp2025 c 4 art 6 s 8 ,9
 
 ## 62E.25 ACCOUNTS.
 
 ### Subdivision 1. Premium security plan account.
 
-The premium security plan account is created in the special revenue fund of the state treasury. Funds in the account are appropriated annually to the commissioner of commerce for grants to the Minnesota Comprehensive Health Association for the operational and administrative costs and reinsurance payments relating to the start-up and operation of the Minnesota premium security plan. Notwithstanding section 11A.20 , all investment income and all investment losses attributable to the investment of the premium security plan account shall be credited to the premium security plan account.
+(a) The premium security plan account is created in the special revenue fund of the state treasury.
+
+(b) Funds in the account are appropriated annually to the commissioner of commerce for grants to the Minnesota Comprehensive Health Association for the operational and administrative costs and reinsurance payments relating to the operation of the Minnesota premium security plan. Notwithstanding section 11A.20 , all investment income and all investment losses attributable to the investment of the premium security plan account shall be credited to the premium security plan account.
+
+(c) The commissioner of commerce must annually transfer the amount determined by the association under section 62E.23, subdivision 2 , paragraph (a), clause (7), from the premium security plan account to the MNsure account established in section 62V.07 .
+
+(d) Federal funds received for the Minnesota premium security plan must not be used for the transfer under paragraph (c).
 
 ### Subd. 2. Deposits.
 
@@ -1226,7 +1276,7 @@ Funds received by the commissioner of commerce or other state agency pursuant to
 
 ### History:
 
-2017 c 13 art 1 s 6
+2017 c 13 art 1 s 6 ; 1Sp2025 c 4 art 6 s 10
 
 62E.51 [Repealed, 1994 c 625 art 10 s 49 ]
 
