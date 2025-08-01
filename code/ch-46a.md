@@ -400,13 +400,13 @@ A financial institution must establish a written plan addressing business contin
 
 ## 46A.04 EXCEPTIONS AND EXEMPTIONS.
 
-(a) The requirements under section 46A.03, subdivisions 3 ; 5, paragraph (a); 9; and 10, do not apply to financial institutions that maintain customer information concerning fewer than 5,000 consumers.
+(a) The requirements under section 46A.03, subdivisions 3, paragraph (b) ; 5, paragraph (b); 9; and 10, do not apply to financial institutions that maintain customer information concerning fewer than 5,000 consumers.
 
 (b) This chapter does not apply to credit unions or federally insured depository institutions.
 
 ### History:
 
-2024 c 114 art 2 s 4
+2024 c 114 art 2 s 4 ; 1Sp2025 c 4 art 2 s 1
 
 ## 46A.05 ALTERATION OF FEDERAL REGULATION.
 
