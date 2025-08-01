@@ -110,7 +110,7 @@ Section | Headnote
 
 6.475 | CITY AND TOWN ACCOUNTING SYSTEM SOFTWARE.
 
-6.48 | 
+6.48 | [Repealed, 2015 c 77 art 2 s 88 ; 1Sp2015 c 6 s 3 ]
 
 6.481 | COUNTY AUDITS.
 
@@ -205,6 +205,8 @@ Section | Headnote
 6.91 | LOCAL PERFORMANCE MEASUREMENT AND REPORTING.
 
 6.92 | LITIGATION EXPENSES; LEGISLATIVE REPORT.
+
+6.93 | EXPENSES OF STATE AUDITOR-ELECT.
 
 ## 6.01 DUTIES, SEAL.
 
@@ -1037,3 +1039,25 @@ The state auditor must report to the chairs and ranking minority members of the 
 ### History:
 
 1Sp2017 c 4 art 2 s 14
+
+## 6.93 EXPENSES OF STATE AUDITOR-ELECT.
+
+### Subdivision 1. Definitions.
+
+(a) For purposes of this section, the terms defined have the meanings given them.
+
+(b) "State auditor-elect" means the person who is not currently state auditor and is the apparent successful candidate for the Office of State Auditor following a general election.
+
+(c) "Commissioner" means the commissioner of the Department of Management and Budget.
+
+### Subd. 2. Transition expenses.
+
+In the fiscal year of an election for state auditor and subject to availability of funds, the commissioner shall transfer up to $25,000 from the general contingent account in the general fund to the Department of Management and Budget. This transfer is subject to the review and advice of the Legislative Advisory Commission pursuant to section 3.30 . In consultation with the state auditor-elect, the commissioner shall use the transferred funds to pay expenses of the state auditor-elect associated with preparing for the assumption of official duties as state auditor. The commissioner may use the transferred funds for expenses necessary and prudent for establishment of a transition office prior to the election and for dissolution of the office if the incumbent state auditor is reelected or after the inauguration of a new state auditor. Expenses of the state auditor-elect may include suitable office space and equipment, communications and technology support, consulting services, compensation and travel costs, and other reasonable expenses. Compensation rates for temporary employees hired to support the state auditor-elect and rates paid for consulting services for the state auditor-elect shall be determined by the state auditor-elect.
+
+### Subd. 3. Unused funds.
+
+No new obligations shall be incurred for expenses of the state auditor-elect after the date of the inauguration. By March 31 of the year of the inauguration, the commissioner shall return to the general contingent account any funds transferred under this section that the commissioner determines are not needed to pay expenses of the state auditor-elect.
+
+### History:
+
+2025 c 39 art 7 s 2
