@@ -474,13 +474,15 @@ It shall be unlawful for any manufacturer, distributor, or factory branch to req
 
 For purposes of this section and sections 80E.07, subdivision 1 , paragraph (c), and 80E.14 , subdivision 4, reasonable facilities requirements shall not include a requirement that a dealer establish or maintain exclusive facilities for the manufacturer of a line make unless determined to be reasonable in light of all existing circumstances or the dealer and the manufacturer voluntarily agree to such a requirement and separate and adequate consideration was offered and accepted;
 
-(i) during the course of the agreement, change the location of the new motor vehicle dealership or make any substantial alterations to the dealership premises during the course of the agreement, when to do so would be unreasonable or if the manufacturer fails to provide the dealer 180 days' prior written notice of a required change in location or substantial premises alteration; or
+(i) during the course of the agreement, change the location of the new motor vehicle dealership or make any substantial alterations to the dealership premises during the course of the agreement, when to do so would be unreasonable or if the manufacturer fails to provide the dealer 180 days' prior written notice of a required change in location or substantial premises alteration;
 
-(j) prospectively assent to a release, assignment, novation, waiver, or estoppel whereby a dealer relinquishes any rights under sections 80E.01 to 80E.17 , or which would relieve any person from liability imposed by sections 80E.01 to 80E.17 or to require any controversy between a new motor vehicle dealer and a manufacturer, distributor, or factory branch to be referred to any person or tribunal other than the duly constituted courts of this state or the United States, if the referral would be binding upon the new motor vehicle dealer.
+(j) prospectively assent to a release, assignment, novation, waiver, or estoppel whereby a dealer relinquishes any rights under sections 80E.01 to 80E.17 , or which would relieve any person from liability imposed by sections 80E.01 to 80E.17 or to require any controversy between a new motor vehicle dealer and a manufacturer, distributor, or factory branch to be referred to any person or tribunal other than the duly constituted courts of this state or the United States, if the referral would be binding upon the new motor vehicle dealer; or
+
+(k) refrain from participation in an auto show described in section 168.27, subdivision 10a.
 
 ### History:
 
-1981 c 59 s 13 ; 1985 c 34 s 4 ; 1991 c 69 s 5 ; 2009 c 34 s 4 ; 2010 c 339 s 2
+1981 c 59 s 13 ; 1985 c 34 s 4 ; 1991 c 69 s 5 ; 2009 c 34 s 4 ; 2010 c 339 s 2 ; 1Sp2025 c 4 art 7 s 11
 
 ## 80E.13 UNFAIR PRACTICES BY MANUFACTURERS, DISTRIBUTORS, FACTORY BRANCHES.
 
