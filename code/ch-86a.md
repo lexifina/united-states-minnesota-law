@@ -208,15 +208,15 @@ The outdoor recreation system shall be comprised of units classified as follows,
 
 (c) State scientific and natural areas shall be administered by the commissioner of natural resources, in consultation with qualified persons, in a manner which is consistent with the purposes of this subdivision to preserve, perpetuate and protect from unnatural influences the scientific and educational resources within them. Interpretive studies may be provided for the general public. Physical development shall be limited to the facilities absolutely necessary for protection, research, and educational projects, and, where appropriate, for interpretive services.
 
-(d) An area designated as a state scientific and natural area shall not be altered in designation or use without holding a public hearing on the matter at a time and place designated in the notice of the hearing, which shall be published once in a legal newspaper in each county in which the lands are situated at least seven days in advance of the hearing. At the hearing the commissioner shall provide an opportunity for any person to be heard. The commissioner may designate these areas by written order published in the State Register. Designations are not subject to the rulemaking provisions of chapter 14 and section 14.386 does not apply.
+(d) An area designated as a state scientific and natural area shall not be altered in designation or use without holding a public hearing on the matter at a time and place designated in the notice of the hearing, which shall be published once in a legal newspaper in each county in which the lands are situated at least seven days in advance of the hearing. At the hearing the commissioner shall provide an opportunity for any person to be heard. The commissioner may designate these areas by written order published in the State Register. Designations are not subject to the rulemaking provisions of chapter 14, and section 14.386 does not apply.
 
 (e) At the discretion of the managing agency, each scientific and natural area shall be designated as one of the following types:
 
-(i) Research unit. Use is limited to programs conducted by qualified scientists and college graduate and postgraduate students.
+(1) Research unit. Use is limited to programs conducted by qualified scientists and college graduate and postgraduate students.
 
-(ii) Educational unit. Permitted uses include all activities specified in paragraph (i) above and primary, secondary, and college undergraduate programs.
+(2) Educational unit. Permitted uses include all activities specified in clause (1) and primary, secondary, and college undergraduate programs.
 
-(iii) Public use unit. Permitted uses include all uses permitted in paragraphs (i) and (ii) above and interpretive programs for the benefit of the general public.
+(3) Public use unit. Permitted uses include all uses permitted in clauses (1) and (2) and interpretive programs for the benefit of the general public.
 
 ### Subd. 6. State wilderness area; purpose; resource and site qualifications; administration.
 
@@ -342,7 +342,7 @@ All other state parks which, though not meeting the resource and site qualificat
 
 ### History:
 
-1975 c 353 s 5 ; 1976 c 166 s 7 ; 1984 c 599 s 5 ; 1986 c 444 ; 1990 c 391 art 8 s 17 ; 1992 c 462 s 3 ; 1992 c 566 s 16 ; 1993 c 172 s 39 ,40; 1993 c 285 s 5 ; 2004 c 221 s 22 ; 2004 c 262 art 2 s 4 ; 2009 c 176 art 1 s 17 ; 2023 c 25 s 13 -17
+1975 c 353 s 5 ; 1976 c 166 s 7 ; 1984 c 599 s 5 ; 1986 c 444 ; 1990 c 391 art 8 s 17 ; 1992 c 462 s 3 ; 1992 c 566 s 16 ; 1993 c 172 s 39 ,40; 1993 c 285 s 5 ; 2004 c 221 s 22 ; 2004 c 262 art 2 s 4 ; 2009 c 176 art 1 s 17 ; 2023 c 25 s 13 -17; 2025 c 20 s 31
 
 ## 86A.055 PROHIBITION ON SALES OF OUTDOOR RECREATION SYSTEM LANDS FOR CERTAIN PURPOSES.
 
