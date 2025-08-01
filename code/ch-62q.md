@@ -254,6 +254,8 @@ DENTAL PLANS
 
 62Q.82 | BENEFITS AND COVERAGE EXPLANATION.
 
+62Q.83 | FORMULARY CHANGES.
+
 62Q.001 MS 2006 [Renumbered 15.001 ]
 
 ## 62Q.01 DEFINITIONS.
@@ -1994,19 +1996,13 @@ The commissioner of health shall enforce this section.
 
 MS 2023 Supp [Repealed, 2024 c 114 art 1 s 17; 2024 c 127 art 57 s 71 ]
 
-[See Note.]
-
 ### Subd. 4.
 
 MS 2023 Supp [Repealed, 2024 c 114 art 1 s 17; 2024 c 127 art 57 s 71 ]
 
-[See Note.]
-
 ### History:
 
 2023 c 70 art 2 s 27 ; 2024 c 114 art 1 s 5
-
-NOTE: The repeal of subdivisions 3 and 4 is effective January 1, 2025. The text may be viewed at MS 2023 in the statutes archives.
 
 ## 62Q.523 COVERAGE FOR PRESCRIPTION CONTRACEPTIVES; SUPPLY REQUIREMENTS.
 
@@ -2184,15 +2180,13 @@ This section applies to a qualified individual residing in this state who partic
 
 (a) For purposes of this section, the following terms have the meanings given them.
 
-(b) "Emotional disturbance" has the meaning given in section 245.4871, subdivision 15 .
+(b) "Mental illness" has the meaning given in sections 245.462, subdivision 20 , paragraph (a), and 245.4871, subdivision 15 .
 
-(c) "Mental illness" has the meaning given in section 245.462, subdivision 20 , paragraph (a).
-
-(d) "Health plan" has the meaning given in section 62Q.01, subdivision 3 , but includes the coverages described in section 62A.011, subdivision 3 , clauses (7) and (10).
+(c) "Health plan" has the meaning given in section 62Q.01, subdivision 3 , but includes the coverages described in section 62A.011, subdivision 3 , clauses (7) and (10).
 
 ### Subd. 2. Required coverage for antipsychotic drugs.
 
-(a) A health plan that provides prescription drug coverage must provide coverage for an antipsychotic drug prescribed to treat emotional disturbance or mental illness regardless of whether the drug is in the health plan's drug formulary, if the health care provider prescribing the drug:
+(a) A health plan that provides prescription drug coverage must provide coverage for an antipsychotic drug prescribed to treat mental illness regardless of whether the drug is in the health plan's drug formulary, if the health care provider prescribing the drug:
 
 (1) indicates to the dispensing pharmacist, orally or in writing according to section 151.21 , that the prescription must be dispensed as communicated; and
 
@@ -2208,7 +2202,7 @@ This section applies to a qualified individual residing in this state who partic
 
 ### Subd. 3. Continuing care.
 
-(a) Enrollees receiving a prescribed drug to treat a diagnosed mental illness or emotional disturbance may continue to receive the prescribed drug for up to one year without the imposition of a special deductible, co-payment, coinsurance, or other special payment requirements, when a health plan's drug formulary changes or an enrollee changes health plans and the medication has been shown to effectively treat the patient's condition. In order to be eligible for this continuing care benefit:
+(a) Enrollees receiving a prescribed drug to treat a diagnosed mental illness may continue to receive the prescribed drug for up to one year without the imposition of a special deductible, co-payment, coinsurance, or other special payment requirements, when a health plan's drug formulary changes or an enrollee changes health plans and the medication has been shown to effectively treat the patient's condition. In order to be eligible for this continuing care benefit:
 
 (1) the patient must have been treated with the drug for 90 days prior to a change in a health plan's drug formulary or a change in the enrollee's health plan;
 
@@ -2236,7 +2230,7 @@ A health plan company must promptly grant an exception to the health plan's drug
 
 ### History:
 
-1Sp2001 c 9 art 9 s 2 ; 2002 c 379 art 1 s 113
+1Sp2001 c 9 art 9 s 2 ; 2002 c 379 art 1 s 113 ; 2025 c 38 art 8 s 1 -3
 
 ## 62Q.528 DRUG COVERAGE IN EMERGENCY SITUATIONS.
 
@@ -3232,7 +3226,7 @@ An adverse determination does not include complaints relating to fraudulent mark
 
 ### Subd. 4. Contract.
 
-Pursuant to a request for proposal, the commissioner of administration, in consultation with the commissioners of health and commerce, shall contract with at least three organizations or business entities to provide independent external reviews of all adverse determinations submitted for external review. The contract shall ensure that the fees for services rendered in connection with the reviews are reasonable.
+Pursuant to a request for proposal, the commissioners of health and commerce must contract with more than one organization or business entity to provide independent external reviews of all adverse determinations submitted for external review. The contract must ensure that the fees for services rendered in connection with the reviews are reasonable.
 
 ### Subd. 5. Criteria.
 
@@ -3326,7 +3320,7 @@ The commissioners shall make available to the public, upon request, summary data
 
 ### History:
 
-1999 c 239 s 39 ; 2000 c 474 s 2 ; 2001 c 215 s 27 ; 2013 c 84 art 1 s 86 ; 2013 c 107 art 1 s 9 ; 2016 c 158 art 2 s 28 ; 2020 c 114 art 2 s 18 ; 2020 c 115 art 4 s 13 ; 2022 c 58 s 13 ; 2023 c 70 art 2 s 32 ,33; 2024 c 121 art 4 s 4 ; 2024 c 127 art 57 s 45
+1999 c 239 s 39 ; 2000 c 474 s 2 ; 2001 c 215 s 27 ; 2013 c 84 art 1 s 86 ; 2013 c 107 art 1 s 9 ; 2016 c 158 art 2 s 28 ; 2020 c 114 art 2 s 18 ; 2020 c 115 art 4 s 13 ; 2022 c 58 s 13 ; 2023 c 70 art 2 s 32 ,33; 2024 c 121 art 4 s 4 ; 2024 c 127 art 57 s 45 ; 1Sp2025 c 4 art 3 s 11
 
 ## 62Q.731 APPEAL FROM ADVERSE DETERMINATION.
 
@@ -3604,7 +3598,19 @@ All health plan companies and third-party administrators must pay or deny claims
 
 ### Subd. 3. Claims filing.
 
-Unless otherwise provided by contract, by section 16A.124, subdivision 4a , or by federal law, the health care providers and facilities specified in subdivision 2 must submit their charges to a health plan company or third-party administrator within six months from the date of service or the date the health care provider knew or was informed of the correct name and address of the responsible health plan company or third-party administrator, whichever is later. A health care provider or facility that does not make an initial submission of charges within the six-month period shall not be reimbursed for the charge and may not collect the charge from the recipient of the service or any other payer. The six-month submission requirement may be extended to 12 months in cases where a health care provider or facility specified in subdivision 2 has determined and can substantiate that it has experienced a significant disruption to normal operations that materially affects the ability to conduct business in a normal manner and to submit claims on a timely basis. Any request by a health care provider or facility specified in subdivision 2 for an exception to a contractually defined claims submission timeline must be reviewed and acted upon by the health plan company within the same time frame as the contractually agreed upon claims filing timeline. This subdivision also applies to all health care providers and facilities that submit charges to workers' compensation payers for treatment of a workers' compensation injury compensable under chapter 176, or to reparation obligors for treatment of an injury compensable under chapter 65B.
+(a) Unless otherwise provided by contract, by section 16A.124, subdivision 4a , or by federal law, the health care providers and facilities specified in subdivision 2 must submit their charges to a health plan company or third-party administrator within six months from the date of service or the date the health care provider knew or was informed of the correct name and address of the responsible health plan company or third-party administrator, whichever is later.
+
+(b) A health care provider or facility that does not make an initial submission of charges within the six-month period in paragraph (a), the 12-month period in paragraph (c), or the additional six-month period in paragraph (d) shall not be reimbursed for the charge and may not collect the charge from the recipient of the service or any other payer.
+
+(c) The six-month submission requirement in paragraph (a) may be extended to 12 months in cases where a health care provider or facility specified in subdivision 2 has determined and can substantiate that it has experienced a significant disruption to normal operations that materially affects the ability to conduct business in a normal manner and to submit claims on a timely basis.
+
+(d) The six-month submission requirement in paragraph (a) must be extended an additional six months if a health plan company or third-party administrator makes any adjustment or recoupment of payment. The additional six months begins on the date the health plan company or third-party administrator adjusts or recoups the payment.
+
+(e) Any request by a health care provider or facility under paragraph (c) or (d) must reference that the submission is pursuant to this subdivision.
+
+(f) Any request by a health care provider or facility specified in subdivision 2 for an exception to a contractually defined claims submission timeline must be reviewed and acted upon by the health plan company within the same time frame as the contractually agreed upon claims filing timeline.
+
+(g) This subdivision also applies to all health care providers and facilities that submit charges to workers' compensation payers for treatment of a workers' compensation injury compensable under chapter 176, or to reparation obligors for treatment of an injury compensable under chapter 65B.
 
 ### Subd. 4. Claims adjustment timeline.
 
@@ -3614,7 +3620,7 @@ Unless otherwise provided by contract, by section 16A.124, subdivision 4a , or b
 
 ### History:
 
-2000 c 349 s 1 ; 2004 c 246 s 10 ; 2005 c 77 s 4 ; 2010 c 331 s 4 ,5; 2013 c 84 art 1 s 87
+2000 c 349 s 1 ; 2004 c 246 s 10 ; 2005 c 77 s 4 ; 2010 c 331 s 4 ,5; 2013 c 84 art 1 s 87 ; 2025 c 38 art 9 s 1
 
 ## 62Q.751 COLLECTING DEDUCTIBLES AND COINSURANCE.
 
@@ -4103,3 +4109,43 @@ Except in connection with a policy renewal or reissuance, if a health plan compa
 ### History:
 
 2013 c 84 art 1 s 90
+
+## 62Q.83 FORMULARY CHANGES.
+
+### Subdivision 1. Definitions.
+
+(a) For purposes of this section, the following terms have the meanings given.
+
+(b) "Drug" has the meaning given in section 151.01, subdivision 5 .
+
+(c) "Enrollee" has the meaning given in section 62Q.01, subdivision 2b .
+
+(d) "Formulary" means a current list of covered prescription drug products that is subject to periodic review and update.
+
+(e) "Health plan" has the meaning given in section 62Q.01, subdivision 3 .
+
+(f) "Pharmacy benefit manager" has the meaning given in section 62W.02, subdivision 15.
+
+(g) "Prescription" has the meaning given in section 151.01, subdivision 16a .
+
+### Subd. 2. Formulary changes.
+
+(a) Except as provided in paragraphs (b) and (c), a health plan must not, with respect to an enrollee who was previously prescribed the drug during the plan year, remove a drug from the health plan's formulary or place a drug in a benefit category that increases the enrollee's cost for the duration of the enrollee's plan year.
+
+(b) Paragraph (a) does not apply if a health plan changes the health plan's formulary:
+
+(1) for a drug that has been deemed unsafe by the United States Food and Drug Administration (FDA);
+
+(2) for a drug that has been withdrawn by the FDA or the drug manufacturer; or
+
+(3) when an independent source of research, clinical guidelines, or evidence-based standards has issued drug-specific warnings or recommended changes with respect to a drug's use for reasons related to previously unknown and imminent patient harm.
+
+(c) Paragraph (a) does not apply if a health plan removes a brand name drug from the health plan's formulary or places a brand name drug in a benefit category that increases the enrollee's cost if the health plan:
+
+(1) adds to the health plan's formulary a generic or multisource brand name drug rated as therapeutically equivalent according to the FDA Orange Book, a biologic drug rated as interchangeable according to the FDA Purple Book, or a biosimilar at the same or lower cost to the enrollee; and
+
+(2) provides at least a 60-day notice to prescribers, pharmacists, and affected enrollees.
+
+### History:
+
+1Sp2025 c 3 art 4 s 1
