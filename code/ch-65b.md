@@ -266,7 +266,7 @@ Unless the language or context clearly indicates a different meaning is intended
 
 (2) For insurance coverages on all other automobiles, including insurance for fleets, commercial vehicles, public vehicles and garages, the ratio shall be based on the total Minnesota gross, direct automobile insurance premiums written, including both policy and membership fees less return premiums and premiums on policies not taken, without including reinsurance assumed and without deducting reinsurance ceded, and less the amount of such premiums reported as received for insurance on private passenger nonfleet vehicles, for the calendar year ending December 31 of the second prior year.
 
-(3) For the purpose of determining each member's responsibility for expenses and assessments, the ratio shall be based on each member's total Minnesota car years and gross, direct premiums written, including both policy and membership fees less return premiums and premiums on policies not taken, without including reinsurance assumed and without deducting reinsurance ceded, for the calendar year ending December 31 of the second prior year, provided, however, that the preliminary determination of each member's responsibility for expenses and assessments may use the calendar year ending December 31 of the third prior year.
+(3) For the purpose of determining each member's responsibility for expenses and assessments to operate the facility, the ratio shall be based on each member's total Minnesota car years and gross, direct premiums written, including both policy and membership fees less return premiums and premiums on policies not taken, without including reinsurance assumed and without deducting reinsurance ceded, for the calendar year ending December 31 of the second prior year, provided, however, that the preliminary determination of each member's responsibility for expenses and assessments may use the calendar year ending December 31 of the third prior year.
 
 ### Subd. 8. Commissioner.
 
@@ -274,7 +274,7 @@ Unless the language or context clearly indicates a different meaning is intended
 
 ### History:
 
-1971 c 813 s 2 ; 1974 c 408 s 32 subd 4; 1977 c 276 s 1 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1992 c 520 s 3 -5; 1999 c 177 s 66
+1971 c 813 s 2 ; 1974 c 408 s 32 subd 4; 1977 c 276 s 1 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1992 c 520 s 3 -5; 1999 c 177 s 66 ; 1Sp2025 c 4 art 3 s 12
 
 ## 65B.03 GOVERNING COMMITTEE.
 
@@ -320,29 +320,31 @@ Every insurer authorized to write automobile bodily injury liability, property d
 
 ## 65B.05 POWER OF FACILITY, GOVERNING COMMITTEE.
 
-The governing committee shall have the power to direct the operation of the facility in all pursuits consistent with the purposes and terms of sections 65B.01 to 65B.12 , including but not limited to the following:
+(a) The facility is authorized to: (1) issue or cause to be issued insurance policies in the name of the Minnesota automobile insurance plan to applicants for the types of insurance available under the plan, subject to limits specified in the plan of operation; (2) underwrite the insurance and adjust and pay losses with respect to the plan; and (3) retain, hire, or appoint an individual or company to perform a function under clause (1) or (2).
 
-(1) To sue and be sued in the name of the facility and to assess each member in accord with its participation ratio to pay any judgment against the facility as an entity, provided, however, that no judgment against the facility shall create any liabilities in one or more members disproportionate to their participation ratio or an individual representing members on the governing committee.
+(b) The governing committee shall have the power to direct the operation of the facility in all pursuits consistent with the purposes and terms of sections 65B.01 to 65B.12 , including but not limited to:
 
-(2) To delegate ministerial duties, to hire a manager and to contract for goods and services from others.
+(1) suing and being sued in the name of the facility and assess each member in accord with its participation ratio to pay any judgment against the facility as an entity, provided, however, that no judgment against the facility shall create any liabilities in one or more members disproportionate to their participation ratio or an individual representing members on the governing committee;
 
-(3) To assess members on the basis of participation ratios to cover anticipated costs of operation and administration of the facility.
+(2) delegating ministerial duties, hiring a manager, and contracting for goods and services from others;
 
-(4) To impose limitations on cancellation or nonrenewal by members of insureds covered pursuant to placement through the facility in addition to the limitations imposed by chapter 72A and sections 65B.1311 to 65B.21 .
+(3) assessing members on the basis of participation ratios to cover anticipated costs of operation and administration of the facility; and
+
+(4) imposing limitations on cancellation or nonrenewal by members of insureds covered pursuant to placement through the facility in addition to the limitations imposed by chapter 72A and sections 65B.1311 to 65B.21 .
 
 ### History:
 
-1971 c 813 s 5 ; 1Sp1981 c 4 art 1 s 56 ; 1992 c 520 s 10 ; 2001 c 7 s 16
+1971 c 813 s 5 ; 1Sp1981 c 4 art 1 s 56 ; 1992 c 520 s 10 ; 2001 c 7 s 16 ; 1Sp2025 c 4 art 3 s 13
 
 ## 65B.06 DISTRIBUTION OF RISKS; COVERAGE.
 
 ### Subdivision 1. Distribution of private passenger, nonfleet auto risks.
 
-With respect to private passenger, nonfleet automobiles, the facility shall provide for the equitable distribution of qualified applicants to members in accordance with the participation ratio or among these insurance companies as selected under the provisions of the plan of operation.
+With respect to private passenger, nonfleet automobiles, the facility shall provide for members to share premium, losses, costs, and expenses in accordance with the participation ratio.
 
 ### Subd. 2. Private passenger; nonfleet auto coverage.
 
-With respect to private passenger, nonfleet automobiles, the facility shall provide for the issuance of policies of automobile insurance by members with coverage as follows:
+With respect to private passenger, nonfleet automobiles, the facility shall provide for the issuance of policies of automobile insurance with coverage as follows:
 
 (1) bodily injury liability and property damage liability coverage in the minimum amounts specified in section 65B.49, subdivision 3 ;
 
@@ -360,7 +362,7 @@ With respect to all automobiles not included in subdivisions 1 and 2, the facili
 
 (1) the minimum limits of coverage required by section 65B.49, subdivisions 2, 3, 3a, and 4a , or higher limits of liability coverage as recommended by the governing committee and approved by the commissioner;
 
-(2) for the equitable distribution of qualified applicants for this coverage among the members in accord with the applicable participation ratio, or among these insurance companies as selected under the provisions of the plan of operation; and
+(2) for the equitable sharing of premium, losses, costs, and expenses for this coverage among the members in accordance with the applicable participation ratio; and
 
 (3) for a school district or contractor transporting school children under contract with a school district, that amount of automobile liability insurance coverage, not to exceed $1,000,000, required by the school district by resolution or contract, or that portion of such $1,000,000 of coverage for which the school district or contractor applies and for which it is eligible under section 65B.10 .
 
@@ -370,7 +372,7 @@ Coverage made available under this section shall be the automobile policy and en
 
 ### History:
 
-1971 c 813 s 6 ; 1974 c 408 s 32 subds 4,5; 1976 c 2 s 41 ; 1977 c 276 s 2 ; 1Sp1981 c 4 art 1 s 57 ; 1984 c 592 s 53 ; 1986 c 313 s 9 ; 1992 c 520 s 11 ; 1995 c 258 s 47 ; 2001 c 215 s 30 ,31
+1971 c 813 s 6 ; 1974 c 408 s 32 subds 4,5; 1976 c 2 s 41 ; 1977 c 276 s 2 ; 1Sp1981 c 4 art 1 s 57 ; 1984 c 592 s 53 ; 1986 c 313 s 9 ; 1992 c 520 s 11 ; 1995 c 258 s 47 ; 2001 c 215 s 30 ,31; 1Sp2025 c 4 art 3 s 14 -16
 
 ## 65B.07 OTHER PROVISIONS AND FUNCTIONS.
 
@@ -444,7 +446,7 @@ To be eligible for coverage through the facility an otherwise qualified applican
 
 ### Subd. 2. Termination of eligibility.
 
-Eligibility for placement through the facility will terminate if an insured is offered equivalent coverage in the voluntary market at a rate lower than the facility rate. If the member that is required to provide coverage by the facility makes such an offer after giving 30 days' advance written notice to the agent of record before making the offer, the member shall have no further obligation to the agent of record.
+Eligibility for placement through the facility will terminate if an insured is offered equivalent coverage in the voluntary market at a rate lower than the facility rate.
 
 ### Subd. 3. Review of insureds.
 
@@ -452,7 +454,7 @@ At least annually, every member shall review every private passenger nonfleet ap
 
 ### History:
 
-1971 c 813 s 10 ; 1986 c 444 ; 1992 c 520 s 16 ; 1995 c 258 s 50
+1971 c 813 s 10 ; 1986 c 444 ; 1992 c 520 s 16 ; 1995 c 258 s 50 ; 1Sp2025 c 4 art 3 s 17
 
 ## 65B.11 USE OF FACILITY BY PUBLIC.
 
@@ -2040,7 +2042,7 @@ Whoever violates the provisions of subdivision 1 or 2 is guilty of a misdemeanor
 
 ### Subdivision 1. Program described; commissioner's duties; appropriation.
 
-(a) The commissioner of commerce shall:
+(a) The commissioner of public safety shall:
 
 (1) develop and sponsor the implementation of statewide plans, programs, and strategies to combat automobile theft, improve the administration of the automobile theft laws, and provide a forum for identification of critical problems for those persons dealing with automobile theft;
 
@@ -2060,7 +2062,7 @@ Whoever violates the provisions of subdivision 1 or 2 is guilty of a misdemeanor
 
 (v) an estimate of the funds required to implement the plan; and
 
-(5) distribute money, in consultation with the commissioner of public safety, pursuant to subdivision 3 from the automobile theft prevention special revenue account for automobile theft prevention activities, including:
+(5) distribute money, in consultation with the commissioner of commerce, pursuant to subdivision 3 from the automobile theft prevention special revenue account for automobile theft prevention activities, including:
 
 (i) paying the administrative costs of the program;
 
@@ -2078,19 +2080,19 @@ Whoever violates the provisions of subdivision 1 or 2 is guilty of a misdemeanor
 
 (b) The commissioner may not spend in any fiscal year more than ten percent of the money in the fund for the program's administrative and operating costs. The commissioner is annually appropriated and must distribute the amount of the proceeds credited to the automobile theft prevention special revenue account each year, less the transfer of $1,300,000 each year to the insurance fraud prevention account described in section 297I.11, subdivision 2 .
 
-(c) At the end of each fiscal year, the commissioner may transfer any unobligated balances in the auto theft prevention account to the insurance fraud prevention account under section 45.0135, subdivision 6 .
+(c) At the end of each fiscal year, the commissioner may transfer any unobligated balances in the auto theft prevention account to the insurance fraud prevention account under section 299C.061, subdivision 9 .
 
 (d) The commissioner must establish a library of equipment to combat automobile-related theft offenses. The equipment must be available to all law enforcement agencies upon request to support law enforcement agency efforts to combat automobile theft.
 
 ### Subd. 2. Annual report.
 
-By September 30 each year, the commissioner shall report to the governor and the chairs and ranking minority members of the house of representatives and senate committees having jurisdiction over the Departments of Commerce and Public Safety on the activities and expenditures in the preceding year.
+By September 30 each year, the commissioner of public safety shall report to the governor and the chairs and ranking minority members of the house of representatives and senate committees having jurisdiction over the Department of Public Safety on the activities and expenditures in the preceding year.
 
 ### Subd. 3. Grant criteria; application.
 
 (a) A county attorney's office, law enforcement agency, neighborhood organization, community organization, or business organization may apply for a grant under this section. Multiple offices or agencies within a county may apply for a grant under this section.
 
-(b) The commissioner, in consultation with the commissioner of public safety, must develop criteria for the fair distribution of grants from the automobile theft prevention account that address the following factors:
+(b) The commissioner of public safety, in consultation with the commissioner of commerce, must develop criteria for the fair distribution of grants from the automobile theft prevention account that address the following factors:
 
 (1) the number of reported automobile thefts per capita in a city, county, or region, not merely the total number of automobile thefts;
 
@@ -2110,7 +2112,7 @@ By September 30 each year, the commissioner shall report to the governor and the
 
 ### Subd. 4. Advisory board; creation; membership.
 
-An Automobile Theft Prevention Advisory Board is established to advise the commissioner on the distribution of grants under this section. The board must consist of seven members appointed by the commissioner and must include representatives of law enforcement, prosecuting agencies, automobile insurers, and the public. The commissioner must annually select a chair from among its members.
+An Automobile Theft Prevention Advisory Board is established to advise the commissioner on the distribution of grants under this section. The board must consist of seven members appointed by the commissioner of public safety and must include representatives of law enforcement, prosecuting agencies, automobile insurers, and the public. The commissioner must annually select a chair from among its members.
 
 ### Subd. 5. Definition.
 
@@ -2118,4 +2120,4 @@ For purposes of this section, "automobile theft" includes automobile-related the
 
 ### History:
 
-2000 c 488 art 6 s 7 ; 1Sp2001 c 8 art 5 s 6 -8; 2002 c 220 art 7 s 12 ; 2004 c 269 art 2 s 1 -3,5; 2013 c 85 art 6 s 3 ; 2013 c 142 art 5 s 2 ; 2014 c 286 art 5 s 4 ; 2017 c 94 art 8 s 4 ; 2017 c 98 s 4 ; 2022 c 93 art 2 s 27 ,28
+2000 c 488 art 6 s 7 ; 1Sp2001 c 8 art 5 s 6 -8; 2002 c 220 art 7 s 12 ; 2004 c 269 art 2 s 1 -3,5; 2013 c 85 art 6 s 3 ; 2013 c 142 art 5 s 2 ; 2014 c 286 art 5 s 4 ; 2017 c 94 art 8 s 4 ; 2017 c 98 s 4 ; 2022 c 93 art 2 s 27 ,28; 2025 c 35 art 3 s 15 ,24
