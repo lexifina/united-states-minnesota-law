@@ -34,7 +34,7 @@ MS 2022 [Repealed, 2023 c 43 art 2 s 142 ]
 
 ### Subd. 2a. Agriculturally related organism.
 
-"Agriculturally related organism" means any organism that is used in agricultural production or processing of agricultural products. It includes livestock and livestock products; dairy animals and dairy products; poultry and poultry products; domestic fur-bearing animals; animal feeds; horticultural stock; nursery stock, as defined in section 18G.02, subdivision 17 ; fruit; vegetables; forage grain; wild rice; seeds; bees; apiary products; and products for the control or mitigation of noxious weeds. It excludes vaccines and drugs for use in humans; genetic engineering of human germ cells and human somatic cells intended for use in human gene therapy; vaccines for use in livestock, dairy animals, poultry, domestic fur-bearing animals, or private aquatic life; genetically engineered wild animals; and forestry products.
+"Agriculturally related organism" means any organism that is used in agricultural production or processing of agricultural products. It includes livestock and livestock products; dairy animals and dairy products; poultry and poultry products; domestic fur-bearing animals; animal feeds; horticultural stock; nursery stock, as defined in section 18H.02, subdivision 20 ; fruit; vegetables; forage grain; wild rice; seeds; bees; apiary products; and products for the control or mitigation of noxious weeds. It excludes vaccines and drugs for use in humans; genetic engineering of human germ cells and human somatic cells intended for use in human gene therapy; vaccines for use in livestock, dairy animals, poultry, domestic fur-bearing animals, or private aquatic life; genetically engineered wild animals; and forestry products.
 
 ### Subd. 3. Commissioner.
 
@@ -74,7 +74,7 @@ MS 2022 [Repealed, 2023 c 43 art 2 s 142 ]
 
 ### History:
 
-1991 c 250 s 2 ; 1994 c 454 s 2 -4; 2004 c 228 art 1 s 12 ; 2023 c 43 art 2 s 43 ,44
+1991 c 250 s 2 ; 1994 c 454 s 2 -4; 2004 c 228 art 1 s 12 ; 2023 c 43 art 2 s 43 ,44; 2025 c 20 s 6
 
 ## 18F.04 POWERS AND DUTIES OF COMMISSIONER.
 
