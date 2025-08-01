@@ -66,7 +66,7 @@ Section | Headnote
 
 11A.25 | ADDITIONAL INVESTMENT PROVISIONS.
 
-11A.27 | REPORT ON INVESTMENT CONSULTANT ACTIVITIES AND DELIVERABLES.
+11A.27 | MS 2024 [Repealed, 2025 c 37 art 22 s 3 ]
 
 ## 11A.01 STATEMENT OF PURPOSE.
 
@@ -146,13 +146,13 @@ The state board shall:
 
 (14) Adopt a compensation plan setting the terms and conditions of employment for unclassified employees of the state board pursuant to section 43A.18, subdivision 3b .
 
-(15) Contract, as necessary, with the board of trustees of the Minnesota State Universities and Colleges System for the provision of investment review and selection services under section 354B.25, subdivision 3 , and arrange for the receipt of payment for those services.
+(15) Contract, as necessary, with the board of trustees of the Minnesota State Colleges and Universities System for the provision of investment review and selection services under section 354B.25, subdivision 3 , and arrange for the receipt of payment for those services.
 
 There is annually appropriated to the state board, from the assets of the funds for which the state board provides investment services, sums sufficient to pay the costs of all necessary expenses for the administration of the board. These sums will be deposited in the State Board of Investment operating account, which must be established by the commissioner of management and budget.
 
 ### History:
 
-1980 c 607 art 14 s 4 ; 1982 c 587 s 1 ; 1986 c 444 ; 1987 c 372 art 8 s 1 ; 1989 c 319 art 8 s 3 ; 1993 c 244 art 2 s 1 ; 1998 c 254 art 1 s 2 ; 2003 c 112 art 2 s 50 ; 2005 c 55 s 1 ; 2006 c 277 art 4 s 2 ; 2009 c 101 art 2 s 109 ; 2010 c 359 art 8 s 1 ; 2022 c 65 art 6 s 1
+1980 c 607 art 14 s 4 ; 1982 c 587 s 1 ; 1986 c 444 ; 1987 c 372 art 8 s 1 ; 1989 c 319 art 8 s 3 ; 1993 c 244 art 2 s 1 ; 1998 c 254 art 1 s 2 ; 2003 c 112 art 2 s 50 ; 2005 c 55 s 1 ; 2006 c 277 art 4 s 2 ; 2009 c 101 art 2 s 109 ; 2010 c 359 art 8 s 1 ; 2022 c 65 art 6 s 1 ; 2025 c 20 s 2
 
 11A.041 [Repealed, 2009 c 169 art 1 s 77 ]
 
@@ -188,7 +188,7 @@ The director, at the direction of the state board, shall:
 
 (7) cause securities acquired to be kept in the custody of the commissioner of management and budget or other depositories consistent with chapter 356A, as the state board deems appropriate;
 
-(8) prepare and file with the director of the Legislative Reference Library, by December 31 of each year, a report summarizing the activities of the state board, the council, and the director during the preceding fiscal year;
+(8) prepare and file with the director of the Legislative Reference Library a report summarizing the activities of the state board, the council, and the director during the preceding fiscal year;
 
 (9) include on the state board's website its annual report and an executive summary of its quarterly reports;
 
@@ -210,7 +210,7 @@ The director, at the direction of the state board, shall:
 
 ### Subd. 4b. Annual report.
 
-The report required under subdivision 4, clause (8), must include an executive summary and must be prepared so as to provide the legislature and the people of the state with:
+The report required under subdivision 4, clause (8), must include an executive summary, must be prepared and filed after the completion of the applicable fiscal year audit but no later than March 31 of each year, and must be prepared so as to provide the legislature and the people of the state with:
 
 (1) a clear, comprehensive summary of the portfolio composition, the transactions, the total annual rate of return, and the yield to the state treasury and to each of the funds with assets invested by the state board; and
 
@@ -230,7 +230,7 @@ The annual expenses incurred by the State Board of Investment will be apportione
 
 ### History:
 
-1980 c 607 art 14 s 5 ; 1982 c 560 s 3 ; 1983 c 324 s 1 ; 1Sp1985 c 13 s 76 ; 1986 c 444 ; 1989 c 319 art 8 s 4 ; 1990 c 594 art 1 s 40 ; 2003 c 112 art 2 s 50 ; 2005 c 55 s 2 ; 2006 c 277 art 4 s 3 ,4; 2009 c 101 art 2 s 19 ,109; 2012 c 286 art 10 s 1 ; 2022 c 65 art 6 s 2 -4
+1980 c 607 art 14 s 5 ; 1982 c 560 s 3 ; 1983 c 324 s 1 ; 1Sp1985 c 13 s 76 ; 1986 c 444 ; 1989 c 319 art 8 s 4 ; 1990 c 594 art 1 s 40 ; 2003 c 112 art 2 s 50 ; 2005 c 55 s 2 ; 2006 c 277 art 4 s 3 ,4; 2009 c 101 art 2 s 19 ,109; 2012 c 286 art 10 s 1 ; 2022 c 65 art 6 s 2 -4; 2025 c 37 art 22 s 1 ,2; 2025 c 39 art 2 s 12 ,13
 
 ## 11A.075 DISCLOSURE OF EXPENSE REIMBURSEMENT.
 
@@ -844,9 +844,13 @@ The aggregate value of investments under subdivision 5, plus the aggregate value
 
 There is annually appropriated to the state board, from the assets of the funds for which the state board invests relating to authorized investments under subdivision 6, paragraph (a), sums sufficient to pay the costs for the management of these assets by private management firms.
 
+### Subd. 8. Contracts.
+
+Section 16C.05, subdivision 8 , paragraph (a), clauses (2) and (5), do not apply to contracts entered into by the State Board of Investment related to an investment under this section.
+
 ### History:
 
-1980 c 607 art 14 s 22 ; 1981 c 208 s 3 -6,9; 1982 c 587 s 2 ; 1983 c 216 art 1 s 5 ; 1983 c 324 s 7 -9; 1984 c 382 s 1 ; 1984 c 383 s 2 ,3; 1985 c 224 s 3 -5; 1987 c 72 s 1 ; 1987 c 372 art 8 s 2 -6; 1988 c 453 s 7 ,8; 1991 c 47 s 1 ; 1991 c 206 s 1 ; 1992 c 539 s 9 ; 1992 c 587 art 2 s 2 ; 1992 c 592 s 2 ; 1993 c 300 s 6 ,7; 1994 c 604 art 1 s 7 -11; 1995 c 122 s 1 ; 1998 c 386 art 2 s 8 ; 2000 c 392 s 1 ,2; 2005 c 156 art 2 s 7 ; 2005 c 163 s 2 ; 2009 c 86 art 1 s 90 ; 2012 c 286 art 10 s 3 ; 2013 c 111 art 1 s 1 ; 2020 c 108 art 1 s 1 ,2
+1980 c 607 art 14 s 22 ; 1981 c 208 s 3 -6,9; 1982 c 587 s 2 ; 1983 c 216 art 1 s 5 ; 1983 c 324 s 7 -9; 1984 c 382 s 1 ; 1984 c 383 s 2 ,3; 1985 c 224 s 3 -5; 1987 c 72 s 1 ; 1987 c 372 art 8 s 2 -6; 1988 c 453 s 7 ,8; 1991 c 47 s 1 ; 1991 c 206 s 1 ; 1992 c 539 s 9 ; 1992 c 587 art 2 s 2 ; 1992 c 592 s 2 ; 1993 c 300 s 6 ,7; 1994 c 604 art 1 s 7 -11; 1995 c 122 s 1 ; 1998 c 386 art 2 s 8 ; 2000 c 392 s 1 ,2; 2005 c 156 art 2 s 7 ; 2005 c 163 s 2 ; 2009 c 86 art 1 s 90 ; 2012 c 286 art 10 s 3 ; 2013 c 111 art 1 s 1 ; 2020 c 108 art 1 s 1 ,2; 2025 c 39 art 2 s 14
 
 ## 11A.241 INVESTMENT IN NORTHERN IRELAND.
 
@@ -1106,18 +1110,4 @@ When investing assets of any funds or accounts specifically made subject to this
 
 1980 c 607 art 14 s 23 ; 1987 c 372 art 8 s 7
 
-## 11A.27 REPORT ON INVESTMENT CONSULTANT ACTIVITIES AND DELIVERABLES.
-
-(a) Annually, on or before November 1, the State Board of Investment shall file a report with the Legislative Reference Library on the activities and work product during that year of any investment consultants retained by the board.
-
-(b) The report must include the following items:
-
-(1) the total contract fee paid to each investment consultant;
-
-(2) a listing of the projects in which the investment consultant was involved; and
-
-(3) examples of the written work product provided by the investment consultant on those projects during the report coverage period.
-
-### History:
-
-2007 c 148 art 2 s 7
+11A.27 MS 2024 [Repealed, 2025 c 37 art 22 s 3 ]
