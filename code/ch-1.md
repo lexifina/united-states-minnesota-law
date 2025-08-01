@@ -54,6 +54,8 @@ Section | Headnote
 
 1.1465 | STATE BEE.
 
+1.1466 | STATE FOSSIL.
+
 1.147 | STATE GEMSTONE.
 
 1.1471 | STATE FIRE MUSEUM.
@@ -65,6 +67,8 @@ Section | Headnote
 1.1485 | STATE SOIL.
 
 1.149 | STATE MUSHROOM.
+
+1.1493 | STATE CONSTELLATION.
 
 1.1495 | STATE DRINK.
 
@@ -346,7 +350,7 @@ This section prescribes the design and states the historical symbolism of the Gr
 
 ### Subd. 2. Official seal.
 
-The seal described in subdivision 3a is the "Great Seal of the State of Minnesota." When the seal, the impression of the seal, the scene within the seal, or its likeness is reproduced at state expense, it must conform to subdivision 3 and section 4.04 . A seal, impression, scene, or likeness which does not conform to these provisions is not official.
+The seal described in subdivision 3a is the "Great Seal of the State of Minnesota." When the seal, the impression of the seal, the scene within the seal, or its likeness is reproduced at state expense, it must conform to subdivision 3a and section 4.04 . A seal, impression, scene, or likeness which does not conform to these provisions is not official.
 
 ### Subd. 3.
 
@@ -370,7 +374,7 @@ State agencies and departments using the seal, its impression, or its likeness s
 
 ### History:
 
-1983 c 119 s 1 ; 1987 c 384 art 1 s 1 ; 2023 c 62 art 2 s 1 -4
+1983 c 119 s 1 ; 1987 c 384 art 1 s 1 ; 2023 c 62 art 2 s 1 -4; 2025 c 20 s 1
 
 1.14 [Repealed, 1961 c 561 s 17 ]
 
@@ -480,6 +484,20 @@ A photograph of the rusty patched bumble bee must be preserved in the Office of 
 
 1Sp2019 c 4 art 3 s 1
 
+## 1.1466 STATE FOSSIL.
+
+### Subdivision 1. Designation.
+
+Castoroides ohioensis , commonly known as the giant beaver, or capa in Dakota and amik in Ojibwe, is designated as the official state fossil of the state of Minnesota.
+
+### Subd. 2. Photograph.
+
+A photograph of the giant beaver, approved by the commissioner of natural resources, shall be preserved and may be displayed in the Office of the Secretary of State.
+
+### History:
+
+2025 c 39 art 2 s 1
+
 ## 1.147 STATE GEMSTONE.
 
 ### Subdivision 1. Lake Superior agate.
@@ -545,6 +563,14 @@ A photograph of the morel, approved by the commissioner of natural resources, sh
 ### History:
 
 1984 c 394 s 1
+
+## 1.1493 STATE CONSTELLATION.
+
+Ursa Minor is the official constellation of the state of Minnesota.
+
+### History:
+
+2025 c 39 art 2 s 2
 
 ## 1.1495 STATE DRINK.
 
