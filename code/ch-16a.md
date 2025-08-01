@@ -192,7 +192,7 @@ DEPOSITS; TRANSFERS; CARRYFORWARDS
 
 16A.286 | TRANSFER; DISASTER ASSISTANCE CONTINGENCY ACCOUNT.
 
-16A.287 | TRANSFER; HOUSING SUPPORT.
+16A.287 | MS 2024 [Repealed, 2025 c 32 art 1 s 4 ]
 
 16A.30 | [Repealed, 2005 c 156 art 2 s 52 ]
 
@@ -306,7 +306,7 @@ BONDS; CERTIFICATES; NEGOTIABLE INSTRUMENTS
 
 16A.661 | GENERAL OBLIGATION SPECIAL TAX BONDS.
 
-16A.662 | INFRASTRUCTURE DEVELOPMENT BONDS.
+16A.662 | MS 2024 [Repealed, 1Sp2025 c 15 art 2 s 12 ]
 
 16A.67 | MS 2000 [Repealed, 1Sp2001 c 10 art 2 s 102 ]
 
@@ -390,7 +390,7 @@ TRANSIT SYSTEMS
 
 IMPROVING STATE SERVICE
 
-16A.90 | EMPLOYEE GAINSHARING SYSTEM.
+16A.90 | MS 2024 [Repealed, 2025 c 39 art 2 s 69 ]
 
 16A.93 | MS 2022 [Repealed, 2023 c 71 art 2 s 13 ]
 
@@ -840,7 +840,9 @@ The commissioner must administer a program for sharing internal auditors among e
 
 ### Subd. 5. Monitoring Office of the Legislative Auditor audits.
 
-The commissioner must review audit reports from the Office of the Legislative Auditor and take appropriate steps to address internal control problems found in executive agencies.
+(a) The commissioner must review audit reports from the Office of the Legislative Auditor and take appropriate steps to address internal control problems found in executive agencies.
+
+(b) The commissioner must submit a report to the legislative auditor no later than September 1 of each year detailing the implementation status of all recommendations identified in an auditor's financial audit, program evaluation, or special review during the prior five years. The report must include a specific itemization of recommendations that have not been implemented during that period, along with the basis for that decision.
 
 ### Subd. 6. Budget for internal controls.
 
@@ -860,7 +862,7 @@ This section does not apply to the Minnesota State Colleges and Universities sys
 
 ### History:
 
-2009 c 101 art 2 s 44 ,109
+2009 c 101 art 2 s 44 ,109; 2025 c 39 art 2 s 29
 
 ## 16A.06 ADDITIONAL COMMISSIONER DUTIES AND POWERS.
 
@@ -1082,7 +1084,7 @@ In February and November each year, the commissioner shall prepare a forecast of
 
 ### Subd. 1a. Forecast parameters.
 
-The forecast must assume the continuation of current laws and reasonable estimates of projected growth in the national and state economies and affected populations. Revenue must be estimated for all sources provided for in current law. Expenditures must be estimated for all obligations imposed by law and those projected to occur as a result of inflation and variables outside the control of the legislature.
+The forecast must assume the continuation of current laws and reasonable estimates of projected growth in the national and state economies and affected populations. Revenue must be estimated for all sources provided for in current law. Expenditures must be estimated for all obligations imposed by law and those projected to occur as a result of inflation and variables outside the control of the legislature. Expenditure estimates related to the amount of state bonding must not include any assumptions of future authorizations of state general obligation bonds.
 
 ### Subd. 1b. Forecast variable.
 
@@ -1134,7 +1136,7 @@ In February and November of each year, the commissioner of revenue shall prepare
 
 ### History:
 
-1994 c 587 art 7 s 2 ; 1997 c 202 art 2 s 13 ; 1998 c 366 s 22 ; 1999 c 250 art 1 s 46 ; 2000 c 488 art 12 s 9 ; 2002 c 220 art 13 s 1 ,2; 2005 c 156 art 2 s 13 ; 2007 c 148 art 2 s 12 ; 2008 c 154 art 16 s 5 ; 2009 c 101 art 2 s 109 ; 2016 c 189 art 13 s 18 ; 2023 c 10 s 1 ,2; 2023 c 62 art 2 s 52 -54; 2024 c 115 art 20 s 1
+1994 c 587 art 7 s 2 ; 1997 c 202 art 2 s 13 ; 1998 c 366 s 22 ; 1999 c 250 art 1 s 46 ; 2000 c 488 art 12 s 9 ; 2002 c 220 art 13 s 1 ,2; 2005 c 156 art 2 s 13 ; 2007 c 148 art 2 s 12 ; 2008 c 154 art 16 s 5 ; 2009 c 101 art 2 s 109 ; 2016 c 189 art 13 s 18 ; 2023 c 10 s 1 ,2; 2023 c 62 art 2 s 52 -54; 2024 c 115 art 20 s 1 ; 2025 c 39 art 2 s 30
 
 ## 16A.105 DEBT CAPACITY FORECAST.
 
@@ -1548,8 +1550,6 @@ The statewide systems account is a separate account in the special revenue fund.
 
 The commissioner may bill each fiscal year for statewide systems services provided to state agencies in the executive, legislative, and judicial branches, the Minnesota State Colleges and Universities, and other entities. Each entity shall be billed based on that entity's usage of the statewide systems. Each agency shall transfer from agency operating appropriations to the statewide systems account the amount billed by the commissioner. The commissioner shall develop billing policies and procedures.
 
-[See Note.]
-
 ### Subd. 3. Appropriation.
 
 Money transferred into the account is appropriated to the commissioner to pay for statewide systems services.
@@ -1565,8 +1565,6 @@ Money transferred into the account is appropriated to the commissioner to pay fo
 ### History:
 
 1Sp2001 c 10 art 2 s 22 ; 2005 c 156 art 2 s 14 ; 2007 c 148 art 2 s 13 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109 ; 1Sp2011 c 10 art 3 s 24 ; 2023 c 62 art 2 s 56
-
-NOTE: The amendment to subdivision 2 by Laws 2023, chapter 62, article 2, section 56, is effective July 1, 2025. Laws 2023, chapter 62, article 2, section 56, the effective date.
 
 ## 16A.129 OTHER COMMISSIONER POWERS.
 
@@ -1830,15 +1828,13 @@ In the case of appropriations made for permanent improvements, including acquisi
 
 (d) State agencies may accept funds as directed by a federal court for any restitution or monetary penalty under United States Code, title 18, section 3663(a)(3), or United States Code, title 18, section 3663A(a)(3). Funds received must be deposited in a special revenue account and are appropriated to the commissioner of the agency for the purpose as directed by the federal court.
 
-(e) Tobacco settlement revenues as defined in section 16A.98, subdivision 1 , paragraph (t), may be deposited as provided in section 16A.98, subdivision 12 .
+(e) Any money received by the state resulting from a settlement agreement or an assurance of discontinuance entered into by the attorney general of the state, or a court order in litigation brought by the attorney general of the state, on behalf of the state or a state agency, related to alleged violations of consumer fraud laws in the marketing, sale, or distribution of opioids in this state or other alleged illegal actions that contributed to the excessive use of opioids, must be deposited in the settlement account established in the opiate epidemic response fund under section 256.043, subdivision 1 . This paragraph does not apply to attorney fees and costs awarded to the state or the Attorney General's Office, to contract attorneys hired by the state or Attorney General's Office, or to other state agency attorneys.
 
-(f) Any money received by the state resulting from a settlement agreement or an assurance of discontinuance entered into by the attorney general of the state, or a court order in litigation brought by the attorney general of the state, on behalf of the state or a state agency, related to alleged violations of consumer fraud laws in the marketing, sale, or distribution of opioids in this state or other alleged illegal actions that contributed to the excessive use of opioids, must be deposited in the settlement account established in the opiate epidemic response fund under section 256.043, subdivision 1. This paragraph does not apply to attorney fees and costs awarded to the state or the Attorney General's Office, to contract attorneys hired by the state or Attorney General's Office, or to other state agency attorneys.
+(f) Notwithstanding paragraph (e), if money is received from a settlement agreement or an assurance of discontinuance entered into by the attorney general of the state or a court order in litigation brought by the attorney general of the state on behalf of the state or a state agency against a consulting firm working for an opioid manufacturer or opioid wholesale drug distributor, the commissioner shall deposit any money received into the settlement account established within the opiate epidemic response fund under section 256.042, subdivision 1 . Notwithstanding section 256.043, subdivision 3a , paragraph (a), any amount deposited into the settlement account in accordance with this paragraph shall be appropriated to the commissioner of human services to award as grants as specified by the opiate epidemic response advisory council in accordance with section 256.043, subdivision 3a , paragraph (e).
 
-(g) Notwithstanding paragraph (f), if money is received from a settlement agreement or an assurance of discontinuance entered into by the attorney general of the state or a court order in litigation brought by the attorney general of the state on behalf of the state or a state agency against a consulting firm working for an opioid manufacturer or opioid wholesale drug distributor, the commissioner shall deposit any money received into the settlement account established within the opiate epidemic response fund under section 256.042, subdivision 1 . Notwithstanding section 256.043, subdivision 3a, paragraph (a), any amount deposited into the settlement account in accordance with this paragraph shall be appropriated to the commissioner of human services to award as grants as specified by the opiate epidemic response advisory council in accordance with section 256.043, subdivision 3a , paragraph (e).
+(g) If the Minnesota Pollution Control Agency, through litigation or settlement of a matter that could have resulted in litigation, recovers $250,000 or more in a civil penalty from violations of a permit issued by the agency, then 40 percent of the money recovered must be distributed to the community health board, as defined in section 145A.02 , where the permitted facility is located. Within 30 days of a final court order in the litigation or the effective date of the settlement agreement, the commissioner of the Minnesota Pollution Control Agency must notify the applicable community health board that the litigation has concluded or a settlement has been reached. The commissioner must collect the money and transfer it to the applicable community health board. The community health board must meet directly with the residents potentially affected by the pollution that was the subject of the litigation or settlement to identify the residents' concerns and incorporate those concerns into a project that benefits the residents. The project must be implemented by the community health board and funded as directed in this paragraph. The community health board may recover the reasonable costs it incurs to administer this paragraph from the funds transferred to the board under this paragraph. This paragraph directs the transfer and use of money only and does not create a right of intervention in the litigation or settlement of the enforcement action for any person or entity. A supplemental environmental project funded as part of a settlement agreement is not part of a civil penalty and must not be included in calculating the amount of funds required to be distributed to a community health board under this paragraph. For the purposes of this paragraph, "supplemental environmental project" means a project that benefits the environment or public health that a regulated facility agrees to undertake, though not legally required to do so, as part of a settlement with respect to an enforcement action taken by the Minnesota Pollution Control Agency to resolve noncompliance.
 
-(h) If the Minnesota Pollution Control Agency, through litigation or settlement of a matter that could have resulted in litigation, recovers $250,000 or more in a civil penalty from violations of a permit issued by the agency, then 40 percent of the money recovered must be distributed to the community health board, as defined in section 145A.02 , where the permitted facility is located. Within 30 days of a final court order in the litigation or the effective date of the settlement agreement, the commissioner of the Minnesota Pollution Control Agency must notify the applicable community health board that the litigation has concluded or a settlement has been reached. The commissioner must collect the money and transfer it to the applicable community health board. The community health board must meet directly with the residents potentially affected by the pollution that was the subject of the litigation or settlement to identify the residents' concerns and incorporate those concerns into a project that benefits the residents. The project must be implemented by the community health board and funded as directed in this paragraph. The community health board may recover the reasonable costs it incurs to administer this paragraph from the funds transferred to the board under this paragraph. This paragraph directs the transfer and use of money only and does not create a right of intervention in the litigation or settlement of the enforcement action for any person or entity. A supplemental environmental project funded as part of a settlement agreement is not part of a civil penalty and must not be included in calculating the amount of funds required to be distributed to a community health board under this paragraph. For the purposes of this paragraph, "supplemental environmental project" means a project that benefits the environment or public health that a regulated facility agrees to undertake, though not legally required to do so, as part of a settlement with respect to an enforcement action taken by the Minnesota Pollution Control Agency to resolve noncompliance.
-
-(i) A community health board receiving a transfer of funds under paragraph (h) must, no later than one year after receiving the funds, submit a report to the chairs and ranking minority members of the senate and house of representatives committees with primary jurisdiction over environment policy and natural resources that describes:
+(h) A community health board receiving a transfer of funds under paragraph (g) must, no later than one year after receiving the funds, submit a report to the chairs and ranking minority members of the senate and house of representatives committees with primary jurisdiction over environment policy and natural resources that describes:
 
 (1) the process of community engagement employed to solicit community input regarding the use of the funds;
 
@@ -1846,13 +1842,15 @@ In the case of appropriations made for permanent improvements, including acquisi
 
 (3) an account of expenditures.
 
-(j) The commissioner of the Minnesota Pollution Control Agency must submit a report in September each even-numbered year, beginning in 2024, to the chairs and ranking minority members of the senate and house of representatives committees with primary jurisdiction over environmental policy and natural resources that includes:
+(i) The commissioner of the Minnesota Pollution Control Agency must submit a report in September each even-numbered year, beginning in 2024, to the chairs and ranking minority members of the senate and house of representatives committees with primary jurisdiction over environmental policy and natural resources that includes:
 
-(1) the amount transferred under paragraph (h) to each community health board during the previous two years; and
+(1) the amount transferred under paragraph (g) to each community health board during the previous two years; and
 
 (2) any agency services provided to the community health board or community residents during the duration of the project funded by the transfer, and the cost of those agency services, for consideration by the legislature for future appropriations that address reimbursement of the amount of the transfers and the cost of services provided by the agency.
 
-(k) Any money received by the state resulting from a settlement agreement or an assurance of discontinuance entered into by the attorney general of the state, or a court order in litigation brought by the attorney general of the state on behalf of the state or a state agency related to alleged violations of consumer fraud laws in the marketing, sale, or distribution of electronic nicotine delivery systems in this state or other alleged illegal actions that contributed to the exacerbation of youth nicotine use, must be deposited in the tobacco use prevention account under section 144.398 . This paragraph does not apply to: (1) attorney fees and costs awarded or paid to the state or the Attorney General's Office; (2) contract attorneys hired by the state or Attorney General's Office; or (3) other state agency attorneys. The commissioner of management and budget must transfer to the tobacco use prevention account, any money subject to this paragraph that is received by the state before May 24, 2023.
+(j) Any money received by the state resulting from a settlement agreement or an assurance of discontinuance entered into by the attorney general of the state, or a court order in litigation brought by the attorney general of the state on behalf of the state or a state agency related to alleged violations of consumer fraud laws in the marketing, sale, or distribution of electronic nicotine delivery systems in this state or other alleged illegal actions that contributed to the exacerbation of youth nicotine use, must be deposited in the tobacco use prevention account under section 144.398 . This paragraph does not apply to: (1) attorney fees and costs awarded or paid to the state or the Attorney General's Office; (2) contract attorneys hired by the state or Attorney General's Office; or (3) other state agency attorneys. The commissioner of management and budget must transfer to the tobacco use prevention account, any money subject to this paragraph that is received by the state before May 24, 2023.
+
+(k) This section does not apply to money deposited in the consumer protection restitution account under section 8.37 .
 
 [See Note.]
 
@@ -1876,9 +1874,9 @@ This section supersedes section 8.31, subdivision 2c .
 
 ### History:
 
-1Sp2001 c 10 art 2 s 23 ; 2002 c 379 art 1 s 7 ,8; 1Sp2003 c 1 art 2 s 34 ; 1Sp2003 c 2 art 8 s 1 ; 2005 c 156 art 2 s 15 ; 2009 c 101 art 2 s 48 ; 1Sp2011 c 7 art 11 s 1 ; 2019 c 63 art 1 s 1 ; 2020 c 115 art 3 s 1 ; 1Sp2021 c 7 art 5 s 1 ; 2022 c 53 s 2 ; 2023 c 25 s 3 ; 2023 c 60 art 8 s 1 ; 2023 c 70 art 4 s 4
+1Sp2001 c 10 art 2 s 23 ; 2002 c 379 art 1 s 7 ,8; 1Sp2003 c 1 art 2 s 34 ; 1Sp2003 c 2 art 8 s 1 ; 2005 c 156 art 2 s 15 ; 2009 c 101 art 2 s 48 ; 1Sp2011 c 7 art 11 s 1 ; 2019 c 63 art 1 s 1 ; 2020 c 115 art 3 s 1 ; 1Sp2021 c 7 art 5 s 1 ; 2022 c 53 s 2 ; 2023 c 25 s 3 ; 2023 c 60 art 8 s 1 ; 2023 c 70 art 4 s 4 ; 1Sp2025 c 13 art 8 s 10
 
-NOTE: Subdivision 2, paragraph (k), as added by Laws 2023, chapter 70, article 4, section 4, is effective retroactively from April 1, 2023, and applies to settlement agreements or assurances of discontinuance entered into, or court orders issues on or after that date. Laws 2023, chapter 70, article 4, section 4, the effective date.
+NOTE: Subdivision 2, paragraph (j), as added by Laws 2023, chapter 70, article 4, section 4, is effective retroactively from April 1, 2023, and applies to settlement agreements or assurances of discontinuance entered into, or court orders issued on or after that date. Laws 2023, chapter 70, article 4, section 4, the effective date.
 
 ## 16A.152 BUDGET RESERVE AND CASH FLOW ACCOUNTS.
 
@@ -1954,7 +1952,7 @@ The commissioner may delay paying up to 15 percent of an appropriation to a spec
 
 (a) The commissioner of management and budget shall develop and annually review a methodology for evaluating the adequacy of the budget reserve based on the volatility of Minnesota's general fund tax structure. The review must take into consideration relevant statistical and economic literature. After completing the review, the commissioner may revise the methodology if necessary. The commissioner must use the methodology to annually estimate the percentage of the current biennium's general fund nondedicated revenues recommended as a budget reserve.
 
-(b) By September 30 of each year, the commissioner shall report the percentage of the current biennium's general fund nondedicated revenue that is recommended as a budget reserve to the chairs and ranking minority members of the senate Committee on Finance, the house of representatives Committee on Ways and Means, and the senate and house of representatives Committees on Taxes. The report must also specify:
+(b) By October 30 of each year, the commissioner shall report the percentage of the current biennium's general fund nondedicated revenue that is recommended as a budget reserve to the chairs and ranking minority members of the senate Committee on Finance, the house of representatives Committee on Ways and Means, and the senate and house of representatives Committees on Taxes. The report must also specify:
 
 (1) whether the commissioner revised the recommendation as a result of significant changes in the mix of general fund taxes or the base of one or more general fund taxes;
 
@@ -1964,7 +1962,7 @@ The commissioner may delay paying up to 15 percent of an appropriation to a spec
 
 ### History:
 
-1973 c 492 s 23 ; 1978 c 793 s 47 ; 1981 c 1 s 2 ; 1Sp1981 c 5 s 1 ; 2Sp1981 c 1 s 3 ; 3Sp1981 c 1 art 1 s 1 ; 3Sp1981 c 2 art 2 s 3 ; 1983 c 342 art 18 s 1 -3; 1984 c 502 art 1 s 1 ; 1984 c 628 art 2 s 1 ; 1Sp1985 c 14 art 18 s 1 ,2,4; 1Sp1986 c 1 art 5 s 1 -3; 1987 c 268 art 18 s 1 -3; 1988 c 690 art 2 s 1 ; 1988 c 719 art 13 s 1 ,2; 1989 c 329 art 1 s 1 ; 1Sp1989 c 1 art 15 s 1 ,2; 1990 c 604 art 10 s 4 ; 1991 c 291 art 21 s 2 ; 1992 c 511 art 9 s 1 ; 1993 c 192 s 58 -63,111; 1993 c 375 art 17 s 1 ,2; 1994 c 632 art 5 s 1 ; 1994 c 647 art 1 s 1 ; 1995 c 264 art 6 s 1 ; 1Sp1995 c 3 art 14 s 1 -3; 1996 c 461 s 1 ; 1996 c 471 art 10 s 1 ; 1997 c 231 art 9 s 1 ; 1998 c 389 art 9 s 1 ; 1Sp2001 c 5 art 20 s 2 ,3; 1Sp2001 c 10 art 2 s 24 ; 2002 c 220 art 13 s 3 -5; 2002 c 377 art 12 s 1 ; 1Sp2003 c 21 art 11 s 2 -4; 2004 c 272 art 3 s 1 ; 2005 c 156 art 2 s 16 ; 2007 c 146 art 1 s 1 ; 2009 c 36 art 3 s 1 ; 2009 c 86 art 1 s 4 ; 2009 c 101 art 2 s 49 ,109; 2010 c 215 art 11 s 15 ; 1Sp2011 c 11 art 5 s 1 ; 2012 c 289 s 1 ; 2014 c 150 art 6 s 1 -3; 2015 c 77 art 2 s 7 ; 1Sp2015 c 4 art 4 s 1 ,2; 2016 c 189 art 13 s 19 ; 2017 c 40 art 1 s 4 ; 1Sp2017 c 1 art 11 s 1 ; 1Sp2020 c 1 s 1 ; 2021 c 31 art 1 s 9 ; 1Sp2021 c 14 art 4 s 1 ; art 11 s 7; 2023 c 62 art 2 s 58 ,59
+1973 c 492 s 23 ; 1978 c 793 s 47 ; 1981 c 1 s 2 ; 1Sp1981 c 5 s 1 ; 2Sp1981 c 1 s 3 ; 3Sp1981 c 1 art 1 s 1 ; 3Sp1981 c 2 art 2 s 3 ; 1983 c 342 art 18 s 1 -3; 1984 c 502 art 1 s 1 ; 1984 c 628 art 2 s 1 ; 1Sp1985 c 14 art 18 s 1 ,2,4; 1Sp1986 c 1 art 5 s 1 -3; 1987 c 268 art 18 s 1 -3; 1988 c 690 art 2 s 1 ; 1988 c 719 art 13 s 1 ,2; 1989 c 329 art 1 s 1 ; 1Sp1989 c 1 art 15 s 1 ,2; 1990 c 604 art 10 s 4 ; 1991 c 291 art 21 s 2 ; 1992 c 511 art 9 s 1 ; 1993 c 192 s 58 -63,111; 1993 c 375 art 17 s 1 ,2; 1994 c 632 art 5 s 1 ; 1994 c 647 art 1 s 1 ; 1995 c 264 art 6 s 1 ; 1Sp1995 c 3 art 14 s 1 -3; 1996 c 461 s 1 ; 1996 c 471 art 10 s 1 ; 1997 c 231 art 9 s 1 ; 1998 c 389 art 9 s 1 ; 1Sp2001 c 5 art 20 s 2 ,3; 1Sp2001 c 10 art 2 s 24 ; 2002 c 220 art 13 s 3 -5; 2002 c 377 art 12 s 1 ; 1Sp2003 c 21 art 11 s 2 -4; 2004 c 272 art 3 s 1 ; 2005 c 156 art 2 s 16 ; 2007 c 146 art 1 s 1 ; 2009 c 36 art 3 s 1 ; 2009 c 86 art 1 s 4 ; 2009 c 101 art 2 s 49 ,109; 2010 c 215 art 11 s 15 ; 1Sp2011 c 11 art 5 s 1 ; 2012 c 289 s 1 ; 2014 c 150 art 6 s 1 -3; 2015 c 77 art 2 s 7 ; 1Sp2015 c 4 art 4 s 1 ,2; 2016 c 189 art 13 s 19 ; 2017 c 40 art 1 s 4 ; 1Sp2017 c 1 art 11 s 1 ; 1Sp2020 c 1 s 1 ; 2021 c 31 art 1 s 9 ; 1Sp2021 c 14 art 4 s 1 ; art 11 s 7; 2023 c 62 art 2 s 58 ,59; 2025 c 39 art 2 s 31
 
 16A.1521 [Repealed, 1Sp2001 c 5 art 20 s 24 ]
 
@@ -2192,7 +2190,7 @@ No money shall be carried forward without the approval of the commissioner of ma
 
 ### Subd. 3. Lapse.
 
-Any portion of any appropriation not carried forward and remaining unexpended and unencumbered at the close of a fiscal year lapses to the fund from which it was originally appropriated. Any appropriation amounts not carried forward and remaining unexpended and unencumbered at the close of a biennium lapse to the fund from which the appropriation was made.
+Any portion of any appropriation not carried forward and remaining unexpended and unencumbered at the close of a fiscal year lapses to the fund from which it was originally appropriated. Except as provided in section 15.761 , any appropriation amounts not carried forward and remaining unexpended and unencumbered at the close of a biennium lapse to the fund from which the appropriation was made.
 
 ### Subd. 4. Reinstatement; final lapse.
 
@@ -2226,7 +2224,7 @@ Except as provided by law, an appropriation made to the Minnesota Historical Soc
 
 ### History:
 
-( 53-18p ) 1939 c 431 art 2 s 17 ; 1969 c 399 s 1 ; 1973 c 720 s 77 ; 1976 c 231 s 19 ; 1984 c 628 art 2 s 1 ; art 6 s 1; 1984 c 654 art 2 s 62 ; 1993 c 192 s 64 ; 1993 c 369 s 39 ; 1995 c 254 art 1 s 48 ,49; 1996 c 463 s 29 ; 2002 c 374 art 7 s 6 ; 2009 c 101 art 2 s 109 ; 2011 c 24 s 2 ; 2014 c 312 art 7 s 10 ; 2019 c 50 art 1 s 9
+( 53-18p ) 1939 c 431 art 2 s 17 ; 1969 c 399 s 1 ; 1973 c 720 s 77 ; 1976 c 231 s 19 ; 1984 c 628 art 2 s 1 ; art 6 s 1; 1984 c 654 art 2 s 62 ; 1993 c 192 s 64 ; 1993 c 369 s 39 ; 1995 c 254 art 1 s 48 ,49; 1996 c 463 s 29 ; 2002 c 374 art 7 s 6 ; 2009 c 101 art 2 s 109 ; 2011 c 24 s 2 ; 2014 c 312 art 7 s 10 ; 2019 c 50 art 1 s 9 ; 2025 c 39 art 2 s 32
 
 ## 16A.281 APPROPRIATIONS TO LEGISLATURE.
 
@@ -2286,13 +2284,7 @@ The commissioner shall report the transfers to the chairs of the senate finance 
 
 2024 c 123 art 1 s 8
 
-## 16A.287 TRANSFER; HOUSING SUPPORT.
-
-In fiscal year 2025 and each year thereafter, the commissioner of management and budget must transfer $450,000 from the general fund to the housing support account, under section 462A.43 .
-
-### History:
-
-2024 c 127 art 70 s 1
+16A.287 MS 2024 [Repealed, 2025 c 32 art 1 s 4 ]
 
 16A.30 [Repealed, 2005 c 156 art 2 s 52 ]
 
@@ -2524,13 +2516,13 @@ By December 31 of each year, the commissioner shall report to the legislature on
 
 ## 16A.501 REPORT ON EXPENDITURE OF BOND PROCEEDS.
 
-(a) The commissioner of management and budget must report annually to the legislature on the degree to which entities receiving appropriations for capital projects in previous omnibus capital improvement acts have encumbered or expended that money. The report must be submitted to the chairs of the house of representatives Ways and Means Committee and the senate Finance Committee by January 1 of each year.
+(a) The commissioner of management and budget must report annually to the legislature on the degree to which entities receiving appropriations for capital projects in previous omnibus capital improvement acts have encumbered or expended that money. The report must be submitted to the chairs of the house of representatives Ways and Means Committee and the senate Finance Committee by January 15 of each year.
 
 (b) The commissioner of management and budget must report by January 15 of each year to the chairs and ranking minority members of the house of representatives and senate committees with jurisdiction over capital investment, finance, and ways and means on the amount and percentage of each agency's capital appropriation that is used to pay for the costs of staff directly attributable to capital programs or projects funded with state general obligation bond proceeds. The report must also include information on agencies' compliance with the commissioner's policies governing the use of general obligation bond proceeds to pay staff costs and any changes to the commissioner's policies.
 
 ### History:
 
-1994 c 643 s 33 ; 1998 c 404 s 31 ; 2002 c 393 s 33 ; 2003 c 112 art 1 s 12 ; 1Sp2003 c 1 art 2 s 37 ; 2009 c 101 art 2 s 109 ; 2010 c 189 s 28
+1994 c 643 s 33 ; 1998 c 404 s 31 ; 2002 c 393 s 33 ; 2003 c 112 art 1 s 12 ; 1Sp2003 c 1 art 2 s 37 ; 2009 c 101 art 2 s 109 ; 2010 c 189 s 28 ; 1Sp2025 c 15 art 2 s 1
 
 ## 16A.502 NONSTATE COMMITMENTS TO CAPITAL PROJECTS.
 
@@ -3160,45 +3152,7 @@ The proceeds of the bonds must be deposited and spent as provided in this subdiv
 
 1987 c 400 s 31 ; 1988 c 633 s 1 ; 1989 c 271 s 6 ; 1997 c 106 art 2 s 2 ; 2000 c 418 art 1 s 44
 
-## 16A.662 INFRASTRUCTURE DEVELOPMENT BONDS.
-
-### Subdivision 1. Infrastructure development fund.
-
-The infrastructure development fund is created as an account in the state treasury. The commissioner of management and budget shall credit to the fund income from the sources provided by law. The commissioner of management and budget shall from time to time certify to the State Board of Investment the assets of the fund not currently needed. The amount certified must be invested by the State Board of Investment subject to section 11A.24 . Investment income and investment losses attributable to investment of fund assets must be credited to or borne by the fund.
-
-### Subd. 2. Bonds authorized.
-
-When authorized by law enacted in accordance with the constitution, article XI, sections 5 and 7, the commissioner may by order sell and issue bonds of the state evidencing public debt incurred for any purpose stated in the law. The bonds are general obligations of the state, and the full faith and credit of the state are pledged for their payment.
-
-### Subd. 3. Manner of issuance; maturities.
-
-The bonds must be issued and sold in accordance with section 16A.641 . Sections 16A.672 and 16A.675 apply to the bonds.
-
-### Subd. 4. Debt service account; appropriation of debt service account money.
-
-There is established within the state bond fund a separate and special account designated as the infrastructure development bond debt service account. The money on hand in the debt service account must be used solely for the payment of the principal of and interest on bonds issued under Laws 1990, chapter 610, article 1, section 30, subdivision 2, and is appropriated for this purpose. This appropriation does not cancel as long as any of the bonds remain outstanding.
-
-### Subd. 5. Assessment to higher education systems.
-
-(a) In order to reduce the amount otherwise required to be transferred to the state bond fund with respect to bonds heretofore or hereafter issued under Laws 1990, chapter 610, article 1, section 30, subdivision 2, the commissioner of management and budget shall assess each higher education system for one-third the amount that would otherwise need to be transferred with respect to those bonds sold to finance capital improvement projects at institutions under the control of the system; provided that, to the extent that the amount to be transferred is for payment of principal and interest on bonds sold to finance life safety improvements, the commissioner must not assess the higher education systems for the transfer.
-
-(b) After each sale of the bonds, the commissioner of management and budget shall notify the Board of Trustees of the Minnesota State Colleges and Universities and the regents of the University of Minnesota of the amounts for which each system is responsible for each year for the life of the bonds. The amounts payable each year are reduced by one-third of the net income from investment of those bond proceeds that must be allocated among the systems in proportion to the amount of principal and interest otherwise required to be paid by each. Each higher education system shall pay its annual share of debt service payments to the commissioner of management and budget by December 1 each year. If a higher education system fails to make a payment when due, the commissioner of management and budget shall reduce allotments for appropriations from the general fund otherwise payable to the system to cover the amount of the missed debt service payment. The commissioner of management and budget shall credit the payments received from the higher education systems to the infrastructure development bond debt service account in the state bond fund each December 1 before the transfer is made under subdivision 4.
-
-### Subd. 6. Appropriation from general fund.
-
-There is annually appropriated from the general fund for transfer to the infrastructure development bond debt service account the amount that, added to the amount in the infrastructure development bond debt service account on December 1 each year, after giving effect to subdivisions 4 and 5, is equal to the full amount of principal and interest to come due on all bonds to and including July 1 in the second ensuing year.
-
-### Subd. 7. Constitutional tax levy.
-
-Under the constitution, article XI, section 7, the state auditor must levy each year on all taxable property within the state a tax sufficient, with the amount then on hand in the infrastructure development bond debt service account, to pay all principal and interest on the bonds due and to become due to and including July 1 in the second ensuing year. The tax is not subject to limit as to rate or amount. However, the amount of money appropriated from other sources as provided in subdivisions 4, 5, and 6, and actually received and on hand before the levy in any year, reduces the amount of the tax otherwise required to be levied. The proceeds of the tax must be credited to the infrastructure development bond debt service account.
-
-### Subd. 8. Application and appropriation of proceeds.
-
-The proceeds of the bonds must be deposited and spent as provided in this subdivision and are appropriated for those purposes. Any accrued interest and any premium received on the sale of the bonds must be credited to the infrastructure development bond debt service account. Except as otherwise required by law, the balance of the bond proceeds shall be credited to the infrastructure development fund and spent for the purposes specified in the law authorizing the issuance of the bonds. So much of the proceeds as is necessary must be used to pay costs incurred in issuing and selling the bonds.
-
-### History:
-
-1990 c 610 art 1 s 37 ; 1991 c 233 s 39 -41; 1991 c 345 art 1 s 55 ; 1997 c 183 art 3 s 38 ; 2009 c 101 art 2 s 109
+16A.662 MS 2024 [Repealed, 1Sp2025 c 15 art 2 s 12 ]
 
 16A.67 MS 1980 [Repealed, 2Sp1981 c 1 s 7 ]
 
@@ -3850,7 +3804,7 @@ A transit assistance fund is established within the state treasury. The fund rec
 
 ### Subd. 1a. Greater Minnesota transit account.
 
-The greater Minnesota transit account is established within the transit assistance fund in the state treasury. Money in the account is annually appropriated to the commissioner of transportation for assistance to transit systems outside the metropolitan area under section 174.24 . The commissioner may use up to two percent of the available revenues in the account in each fiscal year for administration of the transit program. The commissioner shall use the account for transit operations as provided in section 174.24 and related program administration.
+The greater Minnesota transit account is established within the transit assistance fund in the state treasury. Money in the account is annually appropriated to the commissioner of transportation for assistance to transit systems outside the metropolitan area under section 174.24 . The commissioner may use up to two percent of the available revenues in the account in each fiscal year for administration of the transit program. The commissioner must use the account for transit operations as provided in section 174.24 and related program administration. The commissioner may maintain a reserved balance in the account of no more than five percent of the total annual transit assistance fund balance forward from the previous fiscal year.
 
 ### Subd. 2. Metropolitan area transit account.
 
@@ -3862,47 +3816,11 @@ The metropolitan area transit account is established within the transit assistan
 
 ### History:
 
-1Sp2001 c 5 art 3 s 2 ; 2002 c 220 art 7 s 7 ; 1Sp2003 c 19 art 2 s 2 ; 2007 c 143 art 2 s 1 ; 1Sp2021 c 5 art 4 s 2
+1Sp2001 c 5 art 3 s 2 ; 2002 c 220 art 7 s 7 ; 1Sp2003 c 19 art 2 s 2 ; 2007 c 143 art 2 s 1 ; 1Sp2021 c 5 art 4 s 2 ; 1Sp2025 c 8 art 2 s 5
 
 ## IMPROVING STATE SERVICE
 
-## 16A.90 EMPLOYEE GAINSHARING SYSTEM.
-
-### Subdivision 1. Commissioner must establish program.
-
-(a) The commissioner shall establish a program to provide onetime bonus compensation to state employees for efforts made to reduce the costs of operating state government or for ways of providing better or more efficient state services. The commissioner may authorize an executive branch appointing authority to make a onetime award to an employee or group of employees whose suggestion or involvement in a project is determined by the commissioner to have resulted in documented cost-savings to the state. Before authorizing awards under this section, the commissioner shall establish guidelines for the program including but not limited to:
-
-(1) the maximum award is ten percent of the documented savings in the first fiscal year in which the savings are realized up to $50,000;
-
-(2) the award must be paid from the appropriation to which the savings accrued; and
-
-(3) employees whose primary job responsibility is to identify cost savings or ways of providing better or more efficient state services are generally not eligible for bonus compensation under this section except in extraordinary circumstances as defined by the commissioner.
-
-(b) The program required by this section must be in addition to any existing monetary or nonmonetary performance-based recognition programs for state employees, including achievement awards, continuous improvement awards, and general employee recognitions.
-
-### Subd. 2. Biannual legislative report.
-
-No later than August 1, 2017, and biannually thereafter, the commissioner must report to the chairs and ranking minority members of the house of representatives and senate committees with jurisdiction over Minnesota Management and Budget on the status of the program required by this section. The report must detail:
-
-(1) the specific program guidelines established by the commissioner as required by subdivision 1, if the guidelines have not been described in a previous report;
-
-(2) any proposed modifications to the established guidelines under consideration by the commissioner, including the reason for the proposed modifications;
-
-(3) the methods used by the commissioner to promote the program to state employees, if the methods have not been described in a previous report;
-
-(4) a summary of the results of the program that includes the following, categorized by agency:
-
-(i) the number of state employees whose suggestions or involvement in a project were considered for possible bonus compensation, and a description of each suggestion or project that was considered;
-
-(ii) the total amount of bonus compensation actually awarded, itemized by each suggestion or project that resulted in an award and the amount awarded for that suggestion or project; and
-
-(iii) the total amount of documented cost-savings that accrued to the agency as a result of each suggestion or project for which bonus compensation was granted; and
-
-(5) any recommendations for legislation that, in the judgment of the commissioner, would improve the effectiveness of the bonus compensation program established by this section or which would otherwise increase opportunities for state employees to actively participate in the development and implementation of strategies for reducing the costs of operating state government or for providing better or more efficient state services.
-
-### History:
-
-1Sp2011 c 10 art 3 s 25 ; 2012 c 205 s 1 ; 1Sp2017 c 4 art 2 s 19
+16A.90 MS 2024 [Repealed, 2025 c 39 art 2 s 69 ]
 
 16A.93 MS 2022 [Repealed, 2023 c 71 art 2 s 13 ]
 
