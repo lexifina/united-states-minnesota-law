@@ -436,7 +436,7 @@ LEGISLATIVE COMMISSION ON METROPOLITAN GOVERNMENT
 
 LEGISLATIVE COMMISSION ON MINNESOTA SPORTS FACILITIES
 
-3.8842 | LEGISLATIVE COMMISSION ON MINNESOTA SPORTS FACILITIES.
+3.8842 | MS 2024 [Repealed, 2025 c 39 art 2 s 69 ]
 
 3.8843 | MS 2018 [Expired, 1Sp2017 c 4 art 2 s 2]
 
@@ -446,7 +446,7 @@ LEGISLATIVE COMMISSION ON DATA PRACTICES
 
 LEGISLATIVE COMMISSION ON HOUSING AFFORDABILITY
 
-3.8845 | LEGISLATIVE COMMISSION ON HOUSING AFFORDABILITY.
+3.8845 | MS 2024 [Repealed, 2025 c 39 art 2 s 69 ]
 
 LEGISLATIVE COMMISSION ON PLANNING AND FISCAL POLICY
 
@@ -698,7 +698,7 @@ If a law assigns a power or duty to a named legislative committee or its chair, 
 
 Thereupon, if a quorum is present, the houses shall elect the following officers, any of whom may be removed by resolution of the appointing body.
 
-The senate shall elect a secretary, a first and a second assistant secretary, an enrolling clerk, an engrossing clerk, a sergeant-at-arms, an assistant sergeant-at-arms, and a chaplain.
+The senate shall elect a president, who shall be a member of the senate, secretary, a first and a second assistant secretary, an enrolling clerk, an engrossing clerk, a sergeant-at-arms, an assistant sergeant-at-arms, and a chaplain.
 
 The house of representatives shall elect a speaker, who shall be a member of the house of representatives, a chief clerk, a first and a second assistant clerk, an index clerk, a chief sergeant-at-arms, a first and a second assistant sergeant-at-arms, a postmaster, an assistant postmaster, and a chaplain.
 
@@ -708,7 +708,7 @@ If an officer of the house of representatives or senate resigns or dies, the dut
 
 ### History:
 
-( 29 , 30 ) GS 1894 s 220; RL s 14 ; 1905 c 52 s 1 ; Ex1936 c 4 s 1 ; 1947 c 233 s 1 ; 1Sp1987 c 2 s 1 ; 1988 c 469 art 1 s 1
+( 29 , 30 ) GS 1894 s 220; RL s 14 ; 1905 c 52 s 1 ; Ex1936 c 4 s 1 ; 1947 c 233 s 1 ; 1Sp1987 c 2 s 1 ; 1988 c 469 art 1 s 1 ; 2025 c 39 art 2 s 3
 
 ## 3.07 ADDITIONAL EMPLOYEES.
 
@@ -888,7 +888,7 @@ On January 15 in the first month of each term and on the first day of each follo
 
 ### Subd. 3. Leaders.
 
-The senate Committee on Rules and Administration for the senate and the house of representatives Committee on Rules and Legislative Administration for the house of representatives may each designate for their respective body up to five leadership positions to receive up to 140 percent of the compensation of other members.
+The senate Committee on Rules and Administration for the senate and the house of representatives Committee on Rules and Legislative Administration for the house of representatives may each designate for their respective body up to six leadership positions to receive up to 140 percent of the compensation of other members.
 
 At the commencement of each biennial legislative session, each house of the legislature shall adopt a resolution designating its majority and minority leader.
 
@@ -896,7 +896,7 @@ The majority leader is the person elected by the caucus of members in each house
 
 ### History:
 
-Ex1971 c 32 s 22 subd 1; 1973 c 492 s 14 ; 1977 c 35 s 10 ; 1984 c 654 art 2 s 30 ; 1Sp1985 c 13 s 59 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 2009 c 101 art 2 s 109 ; 2023 c 62 art 2 s 9
+Ex1971 c 32 s 22 subd 1; 1973 c 492 s 14 ; 1977 c 35 s 10 ; 1984 c 654 art 2 s 30 ; 1Sp1985 c 13 s 59 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 2009 c 101 art 2 s 109 ; 2023 c 62 art 2 s 9 ; 2025 c 39 art 2 s 4
 
 3.10 [Repealed, Ex1971 c 32 s 22 subd 2]
 
@@ -1044,15 +1044,15 @@ A person who fraudulently alters the engrossed copy or enrollment of a bill whic
 
 ## 3.192 REQUIREMENTS FOR NEW OR RENEWED TAX EXPENDITURES.
 
-(a) Any bill that creates, renews, or continues a tax expenditure must include a statement of intent that clearly provides the purpose of the tax expenditure and a standard or goal against which its effectiveness may be measured.
+(a) Within 60 days after final enactment of a bill that creates, renews, or continues a tax expenditure, the chairs of the house of representatives and senate committees with primary jurisdiction over taxes must submit to the Tax Expenditure Review Commission a statement of objective that clearly provides the purpose of the tax expenditure and a standard or goal against which its effectiveness may be measured.
 
-(b) For purposes of this section, "tax expenditure" has the meaning given in section 270C.11, subdivision 6 .
+(b) For purposes of this section, "tax expenditure" has the meaning given in section 270C.11, subdivision 6 , and "Tax Expenditure Review Commission" means the commission established under section 3.8855 .
 
 (c) Any bill that creates a new tax expenditure or continues an expiring tax expenditure must include an expiration date for the tax expenditure that is no more than eight years from the day the provision takes effect.
 
 ### History:
 
-2010 c 389 art 10 s 1 ; 1Sp2021 c 14 art 11 s 2
+2010 c 389 art 10 s 1 ; 1Sp2021 c 14 art 11 s 2 ; 1Sp2025 c 13 art 8 s 1
 
 ## 3.195 REPORTS TO THE LEGISLATURE.
 
@@ -1137,8 +1137,6 @@ Nothing in this section precludes the house of representatives, the senate, or a
 ### History:
 
 2023 c 62 art 2 s 11
-
-NOTE: This section, as added by Laws 2023, chapter 62, article 2, section 11, is effective July 1, 2025, and applies to appropriations for fiscal years 2026 and thereafter. Laws 2023, chapter 62, article 2, section 11, the effective date.
 
 ## 3.199 ACCESSIBILITY IN THE LEGISLATURE'S INFORMATION TECHNOLOGY.
 
@@ -1556,9 +1554,9 @@ The Legislative Coordinating Commission is created to coordinate the legislative
 
 The commission consists of the majority leader of the senate, the president of the senate, two senators appointed by the majority leader, the minority leader of the senate, and one senator appointed by the minority leader; and the majority leader of the house of representatives, the speaker of the house, two representatives appointed by the speaker, the minority leader of the house of representatives, and one representative appointed by the minority leader. Each member shall serve until a successor is named during a regular session following appointment. A vacancy shall be filled for the unexpired term in the same manner as the original appointment.
 
-### Subd. 3. Chair.
+### Subd. 3. Chair and vice-chair.
 
-The chair of the commission alternates between the president of the senate and the speaker of the house of representatives at the start of the regular legislative session in each odd-numbered year.
+The chair of the commission alternates between the president of the senate and the speaker of the house at the start of the regular legislative session in each odd-numbered year. When not serving as chair, the president of the senate or the speaker of the house serves as vice-chair.
 
 ### Subd. 4. Reimbursement.
 
@@ -1650,7 +1648,7 @@ The commission may accept gifts and grants for purposes related to the duties of
 
 ### History:
 
-1973 c 598 s 1 ; 1975 c 271 s 6 ; 1Sp1985 c 13 s 62 ; 1986 c 444 ; 1987 c 404 s 61 ; 1988 c 469 art 1 s 1 ; 1995 c 248 art 2 s 1 ; 1Sp2005 c 1 art 4 s 1 ; 2007 c 148 art 2 s 1 ,2; 2009 c 101 art 2 s 1 ; 2009 c 172 art 5 s 2 ; 1Sp2011 c 6 art 5 s 1 ; 2012 c 264 art 6 s 1 ; 2013 c 142 art 3 s 2 ; 2016 c 130 s 4 ,5; 2021 c 31 art 1 s 2 ; 2023 c 62 art 2 s 12
+1973 c 598 s 1 ; 1975 c 271 s 6 ; 1Sp1985 c 13 s 62 ; 1986 c 444 ; 1987 c 404 s 61 ; 1988 c 469 art 1 s 1 ; 1995 c 248 art 2 s 1 ; 1Sp2005 c 1 art 4 s 1 ; 2007 c 148 art 2 s 1 ,2; 2009 c 101 art 2 s 1 ; 2009 c 172 art 5 s 2 ; 1Sp2011 c 6 art 5 s 1 ; 2012 c 264 art 6 s 1 ; 2013 c 142 art 3 s 2 ; 2016 c 130 s 4 ,5; 2021 c 31 art 1 s 2 ; 2023 c 62 art 2 s 12 ; 2025 c 39 art 2 s 5
 
 ## 3.304
 
@@ -1692,7 +1690,7 @@ MS 2012 [Renumbered 3.305, subd 10 ]
 
 (a) "Legislative commission" means a joint commission, committee, or other entity in the legislative branch composed exclusively of members of the senate and the house of representatives.
 
-(b) "Joint offices" means the Revisor of Statutes, Legislative Reference Library, the Office of Legislative Auditor, the Legislative Budget Office, and any other joint legislative service office.
+(b) "Joint offices" means the Revisor of Statutes, Legislative Reference Library, the Office of Legislative Auditor, the Legislative Budget Office, Legislative Coordinating Commission, and any other joint legislative service office.
 
 ### Subd. 1a. Approval of budgets; compensation.
 
@@ -1728,7 +1726,7 @@ Upon written request of two or more of its members or five or more members of th
 
 ### Subd. 9. Joint legislative studies.
 
-The Legislative Coordinating Commission shall oversee and coordinate all joint legislative studies mandated by the legislature and may require regular progress reports to the commission and appropriate standing committees of the house of representatives and the senate. Appropriations for all joint legislative studies except those specifically assigned to an existing legislative commission shall be made to the Legislative Coordinating Commission. Responsibility and appropriations for a joint legislative study may be delegated by the Legislative Coordinating Commission to an existing staff office of the house of representatives or senate, a legislative commission, a joint legislative committee or office or a state agency. The office, commission, joint committee, or agency responsible for the study may contract with another agent for assistance.
+The Legislative Coordinating Commission shall oversee and coordinate all joint legislative studies mandated by the legislature and may require regular progress reports to the commission and appropriate standing committees of the house of representatives and the senate. Appropriations for all joint legislative studies except those specifically assigned to an existing legislative office or commission shall be made to the Legislative Coordinating Commission. Responsibility and appropriations for a joint legislative study may be delegated by the Legislative Coordinating Commission to an existing staff office of the house of representatives or senate, a legislative commission, a joint legislative committee or office or a state agency. The office, commission, joint committee, or agency responsible for the study may contract with another agent for assistance.
 
 ### Subd. 10. State agencies to cooperate with Legislative Coordinating Commission.
 
@@ -1736,7 +1734,7 @@ The Legislative Coordinating Commission may call upon any agency or political su
 
 ### History:
 
-1973 c 598 s 2 ; 1974 c 404 s 1 ,2; 1975 c 252 s 2 -5; 1975 c 271 s 6 ; 1978 c 548 s 1 ; 1981 c 356 s 251 ; 1983 c 299 s 1 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1992 c 513 art 4 s 25 ; 1995 c 248 art 2 s 2 ; 1997 c 187 art 5 s 1 ; 1Sp2017 c 4 art 2 s 1 ; 2018 c 214 art 5 s 10
+1973 c 598 s 2 ; 1974 c 404 s 1 ,2; 1975 c 252 s 2 -5; 1975 c 271 s 6 ; 1978 c 548 s 1 ; 1981 c 356 s 251 ; 1983 c 299 s 1 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1992 c 513 art 4 s 25 ; 1995 c 248 art 2 s 2 ; 1997 c 187 art 5 s 1 ; 1Sp2017 c 4 art 2 s 1 ; 2018 c 214 art 5 s 10 ; 2025 c 39 art 2 s 6 ,7
 
 ## 3.3056 COMMITTEES; TASK FORCES.
 
@@ -1860,7 +1858,7 @@ A legislative commission may appoint legislators to a committee, subcommittee, o
 
 As used in this section and section 3.736 the terms defined in this section have the meanings given them.
 
-(1) "State" includes each of the departments, boards, agencies, commissions, courts, and officers in the executive, legislative, and judicial branches of the state of Minnesota and includes but is not limited to the Housing Finance Agency, the Minnesota Office of Higher Education, the Higher Education Facilities Authority, the Health Technology Advisory Committee, the Armory Building Commission, the Zoological Board, the Department of Iron Range Resources and Rehabilitation, the Minnesota Historical Society, the State Agricultural Society, the University of Minnesota, the Minnesota State Colleges and Universities, state hospitals, and state penal institutions. It does not include a city, town, county, school district, or other local governmental body corporate and politic.
+(1) "State" includes each of the departments, boards, agencies, commissions, courts, and officers in the executive, legislative, and judicial branches of the state of Minnesota and includes but is not limited to the Housing Finance Agency, the Minnesota Office of Higher Education, the Health and Education Facilities Authority, the Health Technology Advisory Committee, the Armory Building Commission, the Zoological Board, the Department of Iron Range Resources and Rehabilitation, the Minnesota Historical Society, the State Agricultural Society, the University of Minnesota, the Minnesota State Colleges and Universities, state hospitals, and state penal institutions. It does not include a city, town, county, school district, or other local governmental body corporate and politic.
 
 (2) "Employee of the state" means all present or former officers, members, directors, or employees of the state, members of the Minnesota National Guard, members of a bomb disposal unit approved by the commissioner of public safety and employed by a municipality defined in section 466.01 when engaged in the disposal or neutralization of bombs or other similar hazardous explosives, as defined in section 299C.063 , outside the jurisdiction of the municipality but within the state, or persons acting on behalf of the state in an official capacity, temporarily or permanently, with or without compensation. It does not include either an independent contractor except, for purposes of this section and section 3.736 only, a guardian ad litem acting under court appointment, or members of the Minnesota National Guard while engaged in training or duty under United States Code, title 10, or title 32, section 316, 502, 503, 504, or 505, as amended through December 31, 1983. Notwithstanding sections 43A.02 and 611.263 , for purposes of this section and section 3.736 only, "employee of the state" includes a district public defender or assistant district public defender in the Second or Fourth Judicial District, a member of the Health Technology Advisory Committee, and any officer, agent, or employee of the state of Wisconsin performing work for the state of Minnesota pursuant to a joint state initiative.
 
@@ -1890,7 +1888,7 @@ The head of each department or agency, or a designee, acting on behalf of the st
 
 ### History:
 
-1971 c 962 s 13 ; 1973 c 123 art 5 s 7 ; 1973 c 349 s 2 ; 1974 c 557 s 8 -10; 1975 c 271 s 6 ; 1975 c 321 s 2 ; 1976 c 331 s 30 -32; 1978 c 669 s 1 ; 1983 c 193 s 1 ; 1983 c 258 s 9 ; 1983 c 301 s 58 ; 1984 c 619 s 10 ; 1985 c 166 s 1 ; 1Sp1985 c 13 s 374 ; 1986 c 444 ; 1987 c 7 s 1 ; 1988 c 469 art 1 s 1 ; 1988 c 530 s 1 ; 1988 c 602 s 1 ; 1988 c 717 s 1 ; 1989 c 335 art 3 s 1 ; 1993 c 146 art 2 s 8 ; 1993 c 345 art 5 s 1 ; 1995 c 212 art 3 s 59 ; 1995 c 226 art 4 s 1 ; 1996 c 395 s 18 ; 1997 c 17 s 3 ; 1998 c 386 art 2 s 3 ; 2005 c 107 art 2 s 60 ; 2007 c 54 art 5 s 2 ; 2009 c 101 art 2 s 2 ; 2014 c 174 s 1 ; 2017 c 94 art 7 s 1
+1971 c 962 s 13 ; 1973 c 123 art 5 s 7 ; 1973 c 349 s 2 ; 1974 c 557 s 8 -10; 1975 c 271 s 6 ; 1975 c 321 s 2 ; 1976 c 331 s 30 -32; 1978 c 669 s 1 ; 1983 c 193 s 1 ; 1983 c 258 s 9 ; 1983 c 301 s 58 ; 1984 c 619 s 10 ; 1985 c 166 s 1 ; 1Sp1985 c 13 s 374 ; 1986 c 444 ; 1987 c 7 s 1 ; 1988 c 469 art 1 s 1 ; 1988 c 530 s 1 ; 1988 c 602 s 1 ; 1988 c 717 s 1 ; 1989 c 335 art 3 s 1 ; 1993 c 146 art 2 s 8 ; 1993 c 345 art 5 s 1 ; 1995 c 212 art 3 s 59 ; 1995 c 226 art 4 s 1 ; 1996 c 395 s 18 ; 1997 c 17 s 3 ; 1998 c 386 art 2 s 3 ; 2005 c 107 art 2 s 60 ; 2007 c 54 art 5 s 2 ; 2009 c 101 art 2 s 2 ; 2014 c 174 s 1 ; 2017 c 94 art 7 s 1 ; 1Sp2025 c 3 art 7 s 1
 
 3.735 [Repealed, 1976 c 331 s 42 ]
 
@@ -2602,9 +2600,9 @@ A person who knowingly and willfully presents, or attempts to present, a false o
 
 (d) "Released claim" means any cause of action or other claim that has been released in a statewide opioid settlement agreement, including matters identified as a released claim as that term or a comparable term is defined in a statewide opioid settlement agreement.
 
-(e) "Settling defendant" means Johnson & Johnson, AmerisourceBergen Corporation, Cardinal Health, Inc., McKesson Corporation, Teva Pharmaceuticals, Allergan plc, CVS Health Corporation, Walgreens Boots Alliance, Inc., and Walmart, Inc., as well as related subsidiaries, affiliates, officers, directors, and other related entities specifically named as a released entity in a statewide opioid settlement agreement.
+(e) "Settling defendant" means an entity that engages in, has engaged in, or has provided consultation services regarding the manufacture, marketing, promotion, sale, distribution, or dispensing of opioids, and that has been the subject of a statewide opioid settlement agreement or bankruptcy plan, including but not limited to Johnson & Johnson, AmerisourceBergen Corporation, Cardinal Health, Inc., McKesson Corporation, Teva Pharmaceuticals, Allergan plc, CVS Health Corporation, Walgreens Boots Alliance, Inc., Walmart, Inc., and Purdue Pharma L.P., as well as related subsidiaries, affiliates, officers, directors, and other related entities specifically named as a released entity in a statewide opioid settlement agreement.
 
-(f) "Statewide opioid settlement agreement" means an agreement, including consent judgments, assurances of discontinuance, and related agreements or documents, between the attorney general, on behalf of the state, and a settling defendant, to provide or allocate remuneration for conduct related to the marketing, sale, or distribution of opioids in this state or other alleged illegal actions that contributed to the excessive use of opioids.
+(f) "Statewide opioid settlement agreement" means an agreement between the attorney general, on behalf of the state, and a settling defendant, to provide or allocate remuneration for conduct related to the manufacture, marketing, promotion, sale, dispensing, or distribution of opioids in this state or other alleged illegal actions that contributed to the excessive use of opioids. A statewide opioid settlement agreement includes consent judgments, assurances of discontinuance, and related agreements or documents, that contain structural or payment provisions requiring or anticipating the participation of municipalities and allowing for the allocation of settlement funds between the state and municipalities to be set through a state-specific agreement.
 
 ### Subd. 2. Release of claims.
 
@@ -2620,7 +2618,7 @@ A person who knowingly and willfully presents, or attempts to present, a false o
 
 ### History:
 
-2022 c 53 s 1 ; 2023 c 50 art 4 s 1
+2022 c 53 s 1 ; 2023 c 50 art 4 s 1 ; 2025 c 38 art 4 s 1
 
 3.76 [Repealed, 1976 c 331 s 42 ]
 
@@ -2746,7 +2744,7 @@ The commission shall make a continuing study and investigation of retirement ben
 
 (c) considering all aspects of pension planning and operation and making recommendations designed to establish and maintain sound pension policy for all funds;
 
-(d) analyzing each item of proposed pension and retirement legislation, including amendments to each, with particular reference to analysis of their cost, actuarial soundness, and adherence to sound pension policy, and reporting its findings to the legislature;
+(d) analyzing proposed pension and retirement legislation, including amendments, with particular reference to analysis of the legislation's cost, actuarial soundness, and adherence to sound pension policy;
 
 (e) creating and maintaining a library for reference concerning pension and retirement matters, including information about laws and systems in other states; and
 
@@ -2754,7 +2752,7 @@ The commission shall make a continuing study and investigation of retirement ben
 
 ### Subd. 3. Membership.
 
-The commission consists of seven members of the senate appointed by the Subcommittee on Committees of the Committee on Rules and Administration and seven members of the house of representatives appointed by the speaker. No more than five members from each chamber may be from the majority caucus in that chamber. Members shall be appointed at the commencement of each regular session of the legislature for a two-year term beginning January 16 of the first year of the regular session. Members continue to serve until their successors are appointed. Vacancies that occur while the legislature is in session shall be filled like regular appointments. If the legislature is not in session, senate vacancies shall be filled by the last Subcommittee on Committees of the senate Committee on Rules and Administration or other appointing authority designated by the senate rules, and house of representatives vacancies shall be filled by the last speaker of the house, or if the speaker is not available, by the last chair of the house of representatives Rules Committee.
+The commission consists of seven members of the senate appointed by the Subcommittee on Committees of the Committee on Rules and Administration and seven members of the house of representatives appointed by the speaker. No more than five members from each chamber may be from the majority caucus in that chamber. Members shall be appointed at the commencement of each regular session of the legislature for a two-year term beginning January 16 of the first year of the regular session. A member continues to serve until the earlier of the appointment of the member's successor or the end of the member's legislative term or office. Vacancies that occur while the legislature is in session shall be filled like regular appointments. If the legislature is not in session, senate vacancies shall be filled by the last Subcommittee on Committees of the senate Committee on Rules and Administration or other appointing authority designated by the senate rules, and house of representatives vacancies shall be filled by the last speaker of the house, or if the speaker is not available, by the last chair of the house of representatives Rules Committee.
 
 ### Subd. 4. Office, meetings, officers.
 
@@ -2782,7 +2780,7 @@ Expenses of the commission shall be approved by the chair or another member as t
 
 ### Subd. 10. Standards for pension valuations and cost estimates.
 
-The commission shall adopt standards prescribing specific detailed methods to calculate, evaluate, and display current and proposed law liabilities, costs, and actuarial equivalents of all public employee pension plans in Minnesota. These standards shall be consistent with chapter 356 and be updated annually. At a minimum, the standards shall contain requirements that comply with generally accepted accounting principles applicable to government pension plans. The standards may include additional financial, funding, or valuation requirements that are not required under generally accepted accounting principles applicable to government pension plans.
+The commission shall adopt standards prescribing methods to calculate, evaluate, and display current and projected liabilities, costs, and actuarial equivalents of covered public pension plans under section 356.20, subdivision 2 , that are defined benefit plans. These standards must be consistent with chapter 356 and be updated periodically. At a minimum, the standards must contain requirements that comply with actuarial standards of practice applicable to government pension plans.
 
 ### Subd. 11.
 
@@ -2794,7 +2792,7 @@ The commission shall adopt standards prescribing specific detailed methods to ca
 
 ### History:
 
-1967 c 549 s 1 -6; 1969 c 399 s 1 ; 1971 c 818 s 1 ,2; 1974 c 406 s 53 ; 1975 c 271 s 6 ; 1981 c 224 s 1 ; 1984 c 564 s 1 ,2; 1Sp1985 c 7 s 1 ,2,35; 1Sp1985 c 13 s 65 ; 1986 c 359 s 1 ; 1986 c 444 ; 1987 c 259 s 1 ; 1987 c 404 s 62 ; 1988 c 469 art 1 s 1 ; 1991 c 269 art 3 s 1 ; 1995 c 248 art 2 s 3 ; 1995 c 254 art 1 s 36 ; 1997 c 202 art 2 s 5 ; 1997 c 233 art 1 s 1 ,2; 1998 c 390 art 8 s 1 ; 1999 c 222 art 2 s 1 ,2; art 4 s 1; art 20 s 1; 2000 c 461 art 1 s 1 ; 2001 c 7 s 1 ; 1Sp2001 c 10 art 2 s 8 ; 2003 c 2 art 1 s 1 ; 2007 c 134 art 11 s 1 ; 1Sp2011 c 10 art 3 s 1 ; 2013 c 111 art 2 s 1 ; art 5 s 80; 2013 c 142 art 3 s 3 ,4; 1Sp2019 c 8 art 8 s 1 ; 2024 c 102 art 2 s 31
+1967 c 549 s 1 -6; 1969 c 399 s 1 ; 1971 c 818 s 1 ,2; 1974 c 406 s 53 ; 1975 c 271 s 6 ; 1981 c 224 s 1 ; 1984 c 564 s 1 ,2; 1Sp1985 c 7 s 1 ,2,35; 1Sp1985 c 13 s 65 ; 1986 c 359 s 1 ; 1986 c 444 ; 1987 c 259 s 1 ; 1987 c 404 s 62 ; 1988 c 469 art 1 s 1 ; 1991 c 269 art 3 s 1 ; 1995 c 248 art 2 s 3 ; 1995 c 254 art 1 s 36 ; 1997 c 202 art 2 s 5 ; 1997 c 233 art 1 s 1 ,2; 1998 c 390 art 8 s 1 ; 1999 c 222 art 2 s 1 ,2; art 4 s 1; art 20 s 1; 2000 c 461 art 1 s 1 ; 2001 c 7 s 1 ; 1Sp2001 c 10 art 2 s 8 ; 2003 c 2 art 1 s 1 ; 2007 c 134 art 11 s 1 ; 1Sp2011 c 10 art 3 s 1 ; 2013 c 111 art 2 s 1 ; art 5 s 80; 2013 c 142 art 3 s 3 ,4; 1Sp2019 c 8 art 8 s 1 ; 2024 c 102 art 2 s 31 ; 2025 c 37 art 18 s 1 -3
 
 ## EMPLOYEE RELATIONS
 
@@ -2936,65 +2934,7 @@ The commission must monitor appointments to the Metropolitan Council and may mak
 
 ## LEGISLATIVE COMMISSION ON MINNESOTA SPORTS FACILITIES
 
-## 3.8842 LEGISLATIVE COMMISSION ON MINNESOTA SPORTS FACILITIES.
-
-### Subdivision 1. Purpose.
-
-The Legislative Commission on Minnesota Sports Facilities is established by and under the authority of the Legislative Coordinating Commission to oversee the Minnesota Sports Facilities Authority's operating and capital budgets. The legislature finds that continuous legislative review of the financial management of the authority is necessary to promote fiscal responsibility and good management, and strengthen the accountability of the authority. The commission is charged with:
-
-(1) providing financial oversight of the authority as described in subdivision 8;
-
-(2) adoption of a statewide authority structure for the operation and management of sports facilities and entertainment venues under the jurisdiction of the authority. The authority membership shall represent the interests of both the metropolitan area and greater Minnesota; and
-
-(3) creating a comprehensive management plan that alleviates booking and scheduling concerns regarding the sports facilities and entertainment venues under the jurisdiction of the authority.
-
-### Subd. 2. Membership.
-
-The commission consists of three senators appointed by the senate majority leader, three senators appointed by the senate minority leader, three state representatives appointed by the speaker of the house, and three state representatives appointed by the house minority leader. The appointing authorities must ensure balanced geographic representation. Each appointing authority must make appointments as soon as possible after the opening of the next regular session of the legislature in each odd-numbered year.
-
-### Subd. 3. Terms; vacancies.
-
-Members of the commission serve for a two-year term beginning upon appointment and expiring upon appointment of a successor after the opening of the next regular session of the legislature in the odd-numbered year. A vacancy in the membership of the commission must be filled for the unexpired term in a manner that will preserve the representation established by this section.
-
-### Subd. 4. Chair.
-
-The commission must meet as soon as practicable after members are appointed in each odd-numbered year to elect its chair and other officers as it may determine necessary. A chair serves a two-year term, expiring in the odd-numbered year after a successor is elected. The chair must alternate biennially between the senate and the house of representatives.
-
-### Subd. 5. Compensation.
-
-Members serve without compensation but may be reimbursed for their reasonable expenses as members of the legislature.
-
-### Subd. 6. Staff.
-
-Legislative staff must provide administrative and research assistance to the commission.
-
-### Subd. 7. Meetings; procedures.
-
-The commission meets at least semiannually. If there is a quorum, the commission may take action by a simple majority vote of commission members present.
-
-### Subd. 8. Powers; duties; Minnesota Sports Facilities Authority, budget oversight.
-
-The commission must monitor, review, and make recommendations to the authority and to the legislature for the following calendar year on:
-
-(1) any proposed increases in the rate or dollar amount of tax;
-
-(2) any proposed increases in the debt of the authority;
-
-(3) the overall work and role of the authority;
-
-(4) the authority's proposed operating and capital budgets;
-
-(5) the authority's implementation of the operating and capital budgets; and
-
-(6) any other topics as deemed necessary by the commission to fulfill the purpose described in subdivision 1.
-
-### Subd. 9. Report.
-
-The commission shall report on January 15 of the even-numbered year on the effectiveness and future prospects of the commission.
-
-### History:
-
-2012 c 299 art 1 s 1
+3.8842 MS 2024 [Repealed, 2025 c 39 art 2 s 69 ]
 
 3.8843 MS 2018 [Expired, 1Sp2017 c 4 art 2 s 2]
 
@@ -3038,57 +2978,7 @@ The commission shall:
 
 ## LEGISLATIVE COMMISSION ON HOUSING AFFORDABILITY
 
-## 3.8845 LEGISLATIVE COMMISSION ON HOUSING AFFORDABILITY.
-
-### Subdivision 1. Membership.
-
-(a) The Legislative Commission on Housing Affordability consists of:
-
-(1) two senators appointed by the senate majority leader;
-
-(2) two senators appointed by the senate minority leader;
-
-(3) two representatives appointed by the speaker of the house; and
-
-(4) two representatives appointed by the minority leader of the house of representatives.
-
-(b) Each appointing authority must make appointments by January 31 of the regular legislative session in the odd-numbered year.
-
-### Subd. 2. Meetings.
-
-The ranking senator from the majority party appointed to the commission must convene the first meeting of a biennium by February 15 in the odd-numbered year.
-
-### Subd. 3. Terms; vacancies.
-
-Members of the commission serve for terms beginning upon appointment and ending at the beginning of the regular legislative session in the next odd-numbered year. The appropriate appointing authority must fill a vacancy for a seat of a current legislator for the remainder of the unexpired term.
-
-### Subd. 4. Officers.
-
-The commission must elect a chair and may elect other officers as it determines are necessary at the first meeting of the commission in an odd-numbered year. The chair alternates between a member of the senate and a member of the house of representatives at the start of the regular legislative session in each odd-numbered year.
-
-### Subd. 5. Staff.
-
-The Legislative Coordinating Commission must provide administrative and research assistance to the commission.
-
-### Subd. 6. Duties.
-
-The commission shall:
-
-(1) define housing affordability and study issues relating to housing affordability and the construction, preservation, and rehabilitation of owner-occupied and rental housing, including subsidized housing, existing and future government regulations impacting housing affordability, market forces impacting housing affordability, and access to homeownership;
-
-(2) review and provide the legislature with research and analysis of emerging issues affecting housing affordability and homeownership access, including but not limited to construction work force, innovation, building practices, and building material costs;
-
-(3) review and provide the legislature with research and analysis of policies to reduce the homeownership equity gap; and
-
-(4) review and make recommendations on legislative and rulemaking proposals positively impacting personal housing affordability, access to homeownership, and other related barriers to homeownership, especially with regard to first-time home buyers and economically disadvantaged buyers and renters.
-
-### Subd. 7. Expiration.
-
-This section expires June 30, 2023.
-
-### History:
-
-1Sp2019 c 10 art 2 s 2
+3.8845 MS 2024 [Repealed, 2025 c 39 art 2 s 69 ]
 
 ## LEGISLATIVE COMMISSION ON PLANNING AND FISCAL POLICY
 
@@ -3330,7 +3220,11 @@ The Tax Expenditure Review Commission is created to review Minnesota's tax expen
 
 ### Subd. 2. Definitions.
 
-For the purposes of this section, "significant tax expenditure," "tax," and "tax expenditure" have the meanings given in section 270C.11, subdivision 6 .
+For the purposes of this section:
+
+(1) "commissioner" means the commissioner of revenue; and
+
+(2) "significant tax expenditure," "tax," and "tax expenditure" have the meanings given in section 270C.11, subdivision 6 .
 
 ### Subd. 3. Membership.
 
@@ -3344,19 +3238,21 @@ For the purposes of this section, "significant tax expenditure," "tax," and "tax
 
 (4) two representatives appointed by the minority leader of the house of representatives; and
 
-(5) the commissioner of revenue or the commissioner's designee.
+(5) the commissioner or the commissioner's designee.
 
 (b) Each appointing authority must make appointments by January 31 of the regular legislative session in the odd-numbered year.
 
 (c) If the chair of the house or senate committee with primary jurisdiction over taxes is not an appointed member, the chair is an ex officio, nonvoting member of the commission.
 
+(d) The commissioner may designate another individual to represent the commissioner or the commissioner's designee at any meeting of the commission.
+
 ### Subd. 4. Duties.
 
-(a) For not more than three years after the commission is established, the commission must complete an initial review of the state's tax expenditures. The initial review must identify the purpose of each of the state's tax expenditures, if none was identified in the enacting legislation in accordance with section 3.192 . The commission may also identify metrics for evaluating the effectiveness of an expenditure.
+(a) For not more than three years after the commission is established, the commission must complete an initial review of the state's tax expenditures. The initial review must identify the objective of each of the state's tax expenditures if none was submitted to the commission in accordance with section 3.192 . The commission may also identify metrics for evaluating the effectiveness of an expenditure.
 
 (b) The commission must review and evaluate Minnesota's tax expenditures on a regular, rotating basis. The commission must establish a review schedule that ensures each tax expenditure will be reviewed by the commission at least once every ten years. The commission may review expenditures affecting similar constituencies or policy areas in the same year, but the commission must review a subset of the tax expenditures within each tax type each year. To the extent possible, the commission must review a similar number of tax expenditures within each tax type each year. The commission may decide not to review a tax expenditure that is adopted by reference to federal law.
 
-(c) Before December 1 of the year a tax expenditure is included in a commission report, the commission must hold a public hearing on the expenditure, including but not limited to a presentation of the review components in subdivision 5.
+(c) Before February 1 of the year a tax expenditure is included in a commission report, the commission must hold a public hearing on the expenditure, including but not limited to a presentation of the review components in subdivision 5.
 
 ### Subd. 5. Components of review.
 
@@ -3364,11 +3260,11 @@ For the purposes of this section, "significant tax expenditure," "tax," and "tax
 
 (1) provide an estimate of the annual revenue lost as a result of the expenditure;
 
-(2) identify the purpose of the tax expenditure if none was identified in the enacting legislation in accordance with section 3.192 ;
+(2) identify the objective of the tax expenditure if none was submitted to the commission in accordance with section 3.192 ;
 
-(3) estimate the measurable impacts and efficiency of the tax expenditure in accomplishing the purpose of the expenditure;
+(3) estimate the measurable impacts and efficiency of the tax expenditure in accomplishing the objective of the expenditure;
 
-(4) compare the effectiveness of the tax expenditure and a direct expenditure with the same purpose;
+(4) compare the effectiveness of the tax expenditure and a direct expenditure with the same objective;
 
 (5) identify potential modifications to the tax expenditure to increase its efficiency or effectiveness;
 
@@ -3392,19 +3288,21 @@ For the purposes of this section, "significant tax expenditure," "tax," and "tax
 
 ### Subd. 7. Report to legislature.
 
-(a) By December 15 of each year, the commission must submit a written report to the legislative committees with jurisdiction over tax policy. The report must detail the results of the commission's review of tax expenditures for the year, including the review components detailed in subdivision 5.
+(a) By February 15 of each year, the commission must submit a written report to the legislative committees with jurisdiction over tax policy. The report must detail the results of the commission's review of tax expenditures for the year, including the review components detailed in subdivision 5.
 
-(b) Notwithstanding paragraph (a), during the period of initial review under subdivision 4, the report may be limited to the purpose statements and metrics for evaluating the effectiveness of expenditures, as identified by the commission. The report may also include relevant publicly available data on an expenditure.
+(b) Notwithstanding paragraph (a), during the period of initial review under subdivision 4, the report may be limited to the objective statements and metrics for evaluating the effectiveness of expenditures, as identified by the commission. The report may also include relevant publicly available data on an expenditure.
 
 (c) The report may include any additional information the commission deems relevant to the review of an expenditure.
 
 (d) The legislative committees with jurisdiction over tax policy must hold a public hearing on the report during the regular legislative session in the year following the year in which the report was submitted.
 
-### Subd. 8. Terms; vacancies.
+### Subd. 8. Terms; vacancies; meetings.
 
 (a) Members of the commission serve a term beginning upon appointment and ending at the beginning of the regular legislative session in the next odd-numbered year. The appropriate appointing authority must fill a vacancy for a seat of a current legislator for the remainder of the unexpired term. Members may be removed or replaced at the pleasure of the appointing authority.
 
 (b) If a commission member ceases to be a member of the legislative body from which the member was appointed, the member vacates membership on the commission.
+
+(c) The commissioner must convene the first meeting of each year required under subdivision 4, paragraph (c).
 
 ### Subd. 9. Officers.
 
@@ -3420,7 +3318,7 @@ The members of the commission and its staff shall be reimbursed for all expenses
 
 ### History:
 
-1Sp2021 c 14 art 11 s 4 ; 2023 c 64 art 15 s 1 ,2
+1Sp2021 c 14 art 11 s 4 ; 2023 c 64 art 15 s 1 ,2; 1Sp2025 c 13 art 8 s 2 -7
 
 3.886 MS 2018 [Expired, 2014 c 312 art 4 s 3]
 
@@ -3764,6 +3662,8 @@ the commissioner of veterans affairs;
 
 the commissioner of administration;
 
+the commissioner of children, youth, and families;
+
 Each of the commissioners listed in this clause may designate a staff member to serve on the council instead of the commissioner;
 
 (3) two members of the house of representatives, appointed by the speaker; and
@@ -3836,7 +3736,7 @@ The council shall prepare and submit a report to the governor and legislature by
 
 ### History:
 
-1963 c 888 s 2 subd 2-4,6-8; 1965 c 888 s 7 subd 1,3; 1967 c 299 s 9 ; Ex1967 c 55 s 1 ,2; 1969 c 540 s 3 ; 1969 c 975 s 17 ; 1969 c 1005 s 1 ,2; 1969 c 1129 art 3 s 1 ; 1974 c 539 s 1 ; 1975 c 54 s 1 ; 1975 c 271 s 6 ; 1976 c 314 s 1 ; 1980 c 374 s 1 ; 1981 c 356 s 68 ; 1983 c 260 s 1 ; 1983 c 289 s 115 subd 1; 1983 c 299 s 3 ; 1983 c 301 s 59 ; 1984 c 654 art 5 s 58 ; 1986 c 344 s 1 ; 1986 c 444 ; 1987 c 186 s 15 ; 1987 c 312 art 1 s 26 subd 2; 1987 c 375 s 1 ; 1988 c 469 art 1 s 1 ; 1988 c 629 s 1 ,2; 1988 c 689 art 2 s 1 ; 1991 c 292 art 3 s 1 ,2; 1Sp1995 c 3 art 16 s 13 ; 1996 c 420 s 1 ,2; 1998 c 386 art 2 s 4 ; 1999 c 139 art 4 s 2 ; 2001 c 88 s 1 ; 1Sp2001 c 4 art 2 s 1 ; 2003 c 130 s 12 ; 1Sp2003 c 4 s 1 ; 2004 c 206 s 1 ; 2006 c 234 s 1 ; 2007 c 130 s 1 ; 2009 c 101 art 2 s 109 ; 2012 c 278 art 2 s 1 ; 2014 c 286 art 8 s 1 ; 2024 c 80 art 8 s 70
+1963 c 888 s 2 subd 2-4,6-8; 1965 c 888 s 7 subd 1,3; 1967 c 299 s 9 ; Ex1967 c 55 s 1 ,2; 1969 c 540 s 3 ; 1969 c 975 s 17 ; 1969 c 1005 s 1 ,2; 1969 c 1129 art 3 s 1 ; 1974 c 539 s 1 ; 1975 c 54 s 1 ; 1975 c 271 s 6 ; 1976 c 314 s 1 ; 1980 c 374 s 1 ; 1981 c 356 s 68 ; 1983 c 260 s 1 ; 1983 c 289 s 115 subd 1; 1983 c 299 s 3 ; 1983 c 301 s 59 ; 1984 c 654 art 5 s 58 ; 1986 c 344 s 1 ; 1986 c 444 ; 1987 c 186 s 15 ; 1987 c 312 art 1 s 26 subd 2; 1987 c 375 s 1 ; 1988 c 469 art 1 s 1 ; 1988 c 629 s 1 ,2; 1988 c 689 art 2 s 1 ; 1991 c 292 art 3 s 1 ,2; 1Sp1995 c 3 art 16 s 13 ; 1996 c 420 s 1 ,2; 1998 c 386 art 2 s 4 ; 1999 c 139 art 4 s 2 ; 2001 c 88 s 1 ; 1Sp2001 c 4 art 2 s 1 ; 2003 c 130 s 12 ; 1Sp2003 c 4 s 1 ; 2004 c 206 s 1 ; 2006 c 234 s 1 ; 2007 c 130 s 1 ; 2009 c 101 art 2 s 109 ; 2012 c 278 art 2 s 1 ; 2014 c 286 art 8 s 1 ; 2024 c 80 art 8 s 70 ; 2025 c 21 s 1
 
 ## 3.9221 INDIAN TRIBES; COMPACTS TO BE NEGOTIATED.
 
@@ -4374,7 +4274,7 @@ The legislative auditor is the executive secretary of the commission. The legisl
 
 ### Subd. 2. Staff; compensation.
 
-(a) The legislative auditor shall establish a Financial Audits Division and a Program Evaluation Division to fulfill the duties prescribed in this section.
+(a) The legislative auditor shall establish a Financial Audits Division, a Program Evaluation Division, and a Special Reviews Division to fulfill the duties prescribed in this section.
 
 (b) Each division may be supervised by a deputy auditor, appointed by the legislative auditor, with the approval of the commission, for a term coterminous with the legislative auditor's term. The deputy auditors may be removed before the expiration of their terms only for cause. The legislative auditor and deputy auditors may each appoint an administrative support specialist to serve at pleasure. The salaries and benefits of the legislative auditor, deputy auditors, and administrative support specialists shall be determined by the compensation plan approved by the Legislative Coordinating Commission. The deputy auditors may perform and exercise the powers, duties and responsibilities imposed by law on the legislative auditor when authorized by the legislative auditor.
 
@@ -4418,15 +4318,33 @@ The legislative auditor shall conduct program evaluations to determine the degre
 
 ### Subd. 8a. Special reviews.
 
-The legislative auditor may conduct a special review to: (1) fulfill a legal requirement; (2) investigate allegations that an individual or organization subject to audit by the legislative auditor may not have complied with legal requirements related to the use of public money, other public resources, or government data classified as not public; (3) respond to a legislative request for a review of an organization or program subject to audit by the legislative auditor; or (4) investigate allegations that an individual may not have complied with section 43A.38 or 43A.39 .
+The legislative auditor may conduct a special review to: (1) fulfill a legal requirement; (2) investigate allegations that an individual or organization subject to audit by the legislative auditor may not have complied with legal requirements, including but not limited to legal requirements related to the use of public money, other public resources, or government data classified as not public; (3) respond to a legislative request for a review of an organization or program subject to audit by the legislative auditor; or (4) investigate allegations that an individual may not have complied with section 43A.38 or 43A.39 . After the legislative auditor conducts a special review, the legislative auditor may periodically conduct a follow-up special review to assess what changes have occurred.
 
 ### Subd. 9. Obligation to notify the legislative auditor.
 
-The chief executive, financial, or information officers of an organization subject to audit under this section must promptly notify the legislative auditor when the officer obtains information indicating that public money or other public resources may have been used for an unlawful purpose, or when the officer obtains information indicating that government data classified by chapter 13 as not public may have been accessed by or provided to a person without lawful authorization. As necessary, the legislative auditor shall coordinate an investigation of the allegation with appropriate law enforcement officials.
+(a) An obligated officer of an organization subject to audit under this section must promptly notify the legislative auditor when the officer obtains information indicating that public money or other public resources may have been used for an unlawful purpose, or when the officer obtains information indicating that government data classified by chapter 13 as not public may have been accessed by or provided to a person without lawful authorization. As necessary, the legislative auditor shall coordinate an investigation of the allegation with appropriate law enforcement officials.
+
+(b) For purposes of this subdivision, "obligated officer" means the organization's:
+
+(1) chief executive officer;
+
+(2) deputy and assistant chief executive officers;
+
+(3) chief administrative, chief financial, chief information, and chief investigative officers;
+
+(4) heads of divisions, bureaus, departments, institutes, or other organizational units; and
+
+(5) board chair, where applicable.
+
+### Subd. 10. Implementation of audit recommendations.
+
+(a) By February 1 each year, as resources permit, the legislative auditor must submit a report to the chairs and ranking minority members of the legislative committees with fiscal jurisdiction over an entity subject to audit under this section. The report must detail whether the entity has implemented any recommendations identified by the legislative auditor during the prior five years in a financial audit, program evaluation, or special review.
+
+(b) By July 1 each year, as resources permit, the legislative auditor must submit a report to designated legislators listing the standing committees in the senate and the house of representatives to which the legislative auditor did or did not present their reports under paragraph (a) in a public hearing. For purposes of this paragraph, "designated legislators" means the chairs and ranking minority members of the senate Committees on State and Local Government, Rules and Administration, and Finance, and the house of representatives Committees on State Government Finance and Policy, Rules and Legislative Administration, and Ways and Means.
 
 ### History:
 
-( 53-13 , 3286-9 , 3286-16 ) 1925 c 426 art 3 s 10 ; 1939 c 431 art 4 s 2 ,9; 1949 c 33 s 1 ; 1973 c 492 s 12 ,27; 1973 c 720 s 76 subd 2; 1975 c 204 s 90 ,91; 1980 c 484 s 1 -3; 1981 c 311 s 39 ; 1982 c 545 s 24 ; 1983 c 317 s 1 ; 1984 c 638 s 1 ; 1985 c 248 s 70 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1988 c 703 art 1 s 7 ; 1989 c 351 s 1 ; 1991 c 345 art 1 s 38 ,39; 1993 c 4 s 5 ; 1993 c 192 s 35 ; 1994 c 632 art 3 s 15 ,16; 1997 c 184 s 1 ,2; 1998 c 325 s 1 ; 1999 c 99 s 2 ,23; 1Sp2003 c 1 art 2 s 2 ; 2008 c 194 s 2 ; 2008 c 290 s 2 ; 2009 c 101 art 2 s 4 ,109; 2012 c 299 art 1 s 2 ; 2013 c 142 art 3 s 5 -7; 1Sp2017 c 4 art 2 s 4 ,5; 1Sp2019 c 10 art 2 s 4 ; 2021 c 31 art 1 s 3 ,4
+( 53-13 , 3286-9 , 3286-16 ) 1925 c 426 art 3 s 10 ; 1939 c 431 art 4 s 2 ,9; 1949 c 33 s 1 ; 1973 c 492 s 12 ,27; 1973 c 720 s 76 subd 2; 1975 c 204 s 90 ,91; 1980 c 484 s 1 -3; 1981 c 311 s 39 ; 1982 c 545 s 24 ; 1983 c 317 s 1 ; 1984 c 638 s 1 ; 1985 c 248 s 70 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1988 c 703 art 1 s 7 ; 1989 c 351 s 1 ; 1991 c 345 art 1 s 38 ,39; 1993 c 4 s 5 ; 1993 c 192 s 35 ; 1994 c 632 art 3 s 15 ,16; 1997 c 184 s 1 ,2; 1998 c 325 s 1 ; 1999 c 99 s 2 ,23; 1Sp2003 c 1 art 2 s 2 ; 2008 c 194 s 2 ; 2008 c 290 s 2 ; 2009 c 101 art 2 s 4 ,109; 2012 c 299 art 1 s 2 ; 2013 c 142 art 3 s 5 -7; 1Sp2017 c 4 art 2 s 4 ,5; 1Sp2019 c 10 art 2 s 4 ; 2021 c 31 art 1 s 3 ,4; 2025 c 39 art 2 s 8 -11
 
 ## 3.972 AUDITS OF AGENCIES.
 
