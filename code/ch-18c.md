@@ -430,9 +430,13 @@ The commissioner may, by written agreements, delegate specific inspection, enfor
 
 The Department of Agriculture is the lead state agency for the regulation of fertilizer containing PFAS, including the storage, handling, distribution, use, and disposal of fertilizer containing PFAS. In order to reduce duplication, a distributor, registrant, or guarantor is not required to provide technical data to another state agency if the distributor, registrant, or guarantor has previously submitted the data to the commissioner and the data is available to the other state agencies.
 
+### Subd. 6. Fertilizers and fertilizer by-products.
+
+The commissioner may coordinate the protection of public health and the environment from the unreasonable adverse effects of fertilizers and fertilizer by-products among state agencies and local governments and may assist other state agencies and local governments in providing such protection.
+
 ### History:
 
-1989 c 326 art 6 s 4 ; 2011 c 14 s 9 ; 2013 c 114 art 2 s 40 ; 2023 c 43 art 2 s 36 ,37
+1989 c 326 art 6 s 4 ; 2011 c 14 s 9 ; 2013 c 114 art 2 s 40 ; 2023 c 43 art 2 s 36 ,37; 2025 c 34 art 3 s 13
 
 ## 18C.115 ADOPTION OF NATIONAL STANDARDS.
 
