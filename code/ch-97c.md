@@ -300,11 +300,11 @@ The commissioner may, in accordance with the procedures in subdivision 2 or by r
 
 ### Subd. 3. Seasons, limits, and other rules.
 
-The commissioner may, in accordance with the procedures in subdivision 2, paragraphs (c) and (e), or by rule under chapter 14, establish open seasons, limits, methods, and other requirements for taking fish on special management waters. The commissioner may, by written order published in the State Register, amend daily, possession, or size limits to make midseason adjustments based on available harvest, angling pressure, and population data to manage the fisheries in the 1837 Ceded Territory in compliance with the court orders in Mille Lacs Band of Chippewa v. Minnesota , 119 S. Ct. 1187 (1999) and in the state waters of Upper Red Lake. The midseason adjustments in daily, possession, or size limits are not subject to the rulemaking provisions of chapter 14 and section 14.386 does not apply. Before the written order is effective, the commissioner shall attempt to notify persons or groups of persons affected by the written order by public announcement, posting, and other appropriate means as determined by the commissioner.
+The commissioner may, in accordance with the procedures in subdivision 2, paragraphs (c) and (f), or by rule under chapter 14, establish open seasons, limits, methods, and other requirements for taking fish on special management waters. The commissioner may, by written order published in the State Register, amend daily, possession, or size limits to make midseason adjustments based on available harvest, angling pressure, and population data to manage the fisheries in the 1837 Ceded Territory in compliance with the court orders in Mille Lacs Band of Chippewa v. Minnesota , 119 S. Ct. 1187 (1999) and in the state waters of Upper Red Lake. The midseason adjustments in daily, possession, or size limits are not subject to the rulemaking provisions of chapter 14, and section 14.386 does not apply. Before the written order is effective, the commissioner shall attempt to notify persons or groups of persons affected by the written order by public announcement, posting, and other appropriate means as determined by the commissioner.
 
 ### History:
 
-1986 c 386 art 3 s 2 ; 1992 c 462 s 16 ; 1Sp2011 c 2 art 5 s 54 ; 1Sp2021 c 6 art 2 s 70 ; 2024 c 116 art 3 s 42
+1986 c 386 art 3 s 2 ; 1992 c 462 s 16 ; 1Sp2011 c 2 art 5 s 54 ; 1Sp2021 c 6 art 2 s 70 ; 2024 c 116 art 3 s 42 ; 2025 c 20 s 55
 
 ## 97C.007 NORTHERN PIKE EXPERIMENTAL AND SPECIAL MANAGEMENT WATERS.
 
@@ -640,9 +640,9 @@ Notwithstanding the limits in subdivision 8, the commissioner may allow up to fi
 
 For purposes of this section, the following terms have the meanings given:
 
-(1) "Permitted fishing contest" means an open water fishing contest or ice fishing contest that requires a permit from the commissioner under subdivision 3.
+(1) "Permitted fishing contest" means an open-water fishing contest or ice fishing contest that requires a permit from the commissioner under subdivision 3.
 
-(2) "Large permitted fishing contest" means an open water fishing contest with more than 50 boats or more than 100 participants that requires a permit from the commissioner under subdivision 3.
+(2) "Large permitted fishing contest" means an open-water fishing contest with more than 50 boats or more than 100 participants that requires a permit from the commissioner under subdivision 3.
 
 (3) "Participant" means a person who is taking part in a fishing contest.
 
@@ -654,7 +654,7 @@ For purposes of this section, the following terms have the meanings given:
 
 ### History:
 
-1986 c 386 art 3 s 17 ; 1991 c 259 s 23 ; 1993 c 231 s 49 -51; 1993 c 269 s 25 ; 1Sp1995 c 1 s 33 ; 2000 c 473 s 13 -19; 2002 c 351 s 22 ; 2006 c 281 art 2 s 43 -46; 2007 c 57 art 1 s 101 ; 2009 c 176 art 2 s 51 -55; 2011 c 107 s 51 ; 1Sp2011 c 2 art 5 s 56 ,57; 2017 c 93 art 2 s 99 ; 2020 c 83 art 1 s 14 ; 1Sp2021 c 6 art 2 s 71 ,72; 2024 c 90 art 2 s 24
+1986 c 386 art 3 s 17 ; 1991 c 259 s 23 ; 1993 c 231 s 49 -51; 1993 c 269 s 25 ; 1Sp1995 c 1 s 33 ; 2000 c 473 s 13 -19; 2002 c 351 s 22 ; 2006 c 281 art 2 s 43 -46; 2007 c 57 art 1 s 101 ; 2009 c 176 art 2 s 51 -55; 2011 c 107 s 51 ; 1Sp2011 c 2 art 5 s 56 ,57; 2017 c 93 art 2 s 99 ; 2020 c 83 art 1 s 14 ; 1Sp2021 c 6 art 2 s 71 ,72; 2024 c 90 art 2 s 24 ; 2025 c 20 s 56
 
 ## 97C.085 PERMIT REQUIRED FOR TAGGING FISH.
 
@@ -756,11 +756,11 @@ The commissioner and state agencies may only stock fish in waters where there is
 
 (3) prescribe methods for stocking the fish in public waters that give priority to the needs of the community where the fish are reared and the desires of the organization operating the rearing pond.
 
-(e) A person age 16 or under may, for purposes of display in a home aquarium, transport largemouth bass, smallmouth bass, yellow perch, rock bass, black crappie, white crappie, bluegill pumpkinseed, green sunfish, orange spotted sunfish, and black, yellow, and brown bullheads taken by angling, except as otherwise ordered by the commissioner upon documentation of an emergency fish disease in Minnesota waters, as defined in section 17.4982, subdivision 9 . No more than four of each species may be transported at any one time, and any individual fish can be no longer than ten inches in total length. The commissioner may, by written order published in the State Register, prohibit transportation of live fish under this paragraph to help prevent spread of an emergency fish disease documented to occur in Minnesota waters. The order is exempt from the rulemaking provisions of chapter 14 and section 14.386 does not apply.
+(e) A person age 16 or under may, for purposes of display in a home aquarium, transport largemouth bass, smallmouth bass, yellow perch, rock bass, black crappie, white crappie, bluegill pumpkinseed, green sunfish, orange spotted sunfish, and black, yellow, and brown bullheads taken by angling, except as otherwise ordered by the commissioner upon documentation of an emergency fish disease in Minnesota waters, as defined in section 17.4982, subdivision 9 . No more than four of each species may be transported at any one time, and any individual fish can be no longer than ten inches in total length. The commissioner may, by written order published in the State Register, prohibit transportation of live fish under this paragraph to help prevent spread of an emergency fish disease documented to occur in Minnesota waters. The order is exempt from the rulemaking provisions of chapter 14, and section 14.386 does not apply.
 
 ### History:
 
-1986 c 386 art 3 s 19 ; 1993 c 231 s 53 ; 1996 c 410 s 43 ; 2006 c 281 art 2 s 47 ; 2008 c 307 s 13 ; 2008 c 368 art 2 s 59 ; 1Sp2011 c 2 art 5 s 59
+1986 c 386 art 3 s 19 ; 1993 c 231 s 53 ; 1996 c 410 s 43 ; 2006 c 281 art 2 s 47 ; 2008 c 307 s 13 ; 2008 c 368 art 2 s 59 ; 1Sp2011 c 2 art 5 s 59 ; 2025 c 20 s 57
 
 97C.209 [Repealed, 1992 c 566 s 23 ]
 
@@ -1104,7 +1104,7 @@ As a part of commercial licensing procedures, a list of water bodies requiring a
 
 ### Subd. 4. Certification fees.
 
-Notwithstanding section 16A.1283 , the commissioner may by written order published in the State Register, establish fees for the services and testing required to issue health certifications for a water body. The fees must be set in an amount that does not recover significantly more or less than the costs of providing services to health certify a water body. The fees are not subject to the rulemaking provisions of chapter 14 and sections 14.125 and 14.386 do not apply. The services covered under this subdivision include:
+Notwithstanding section 16A.1283 , the commissioner may by written order published in the State Register establish fees for the services and testing required to issue health certifications for a water body. The fees must be set in an amount that does not recover significantly more or less than the costs of providing services to health certify a water body. The fees are not subject to the rulemaking provisions of chapter 14, and sections 14.125 and 14.386 do not apply. The services covered under this subdivision include:
 
 (1) cost of collecting the species for testing;
 
@@ -1144,7 +1144,7 @@ A person on, or taking wild animals in, waters of the state with frozen or dead 
 
 ### History:
 
-1Sp2011 c 2 art 5 s 62 ; 1Sp2021 c 6 art 2 s 73
+1Sp2011 c 2 art 5 s 62 ; 1Sp2021 c 6 art 2 s 73 ; 2025 c 20 s 58
 
 ## 97C.345 RESTRICTIONS ON USING AND POSSESSING NETS AND SPEARS.
 
@@ -1450,7 +1450,7 @@ The commissioner may by rule establish reasonable conditions on the buying and s
 
 (a) The open seasons to take fish by angling are as follows:
 
-(1) for walleye, sauger, northern pike, muskellunge, largemouth bass, and smallmouth bass, the Saturday two weeks prior to the Saturday of Memorial Day weekend through the last Sunday in February;
+(1) for walleye, sauger, northern pike, and muskellunge, the Saturday two weeks prior to the Saturday of Memorial Day weekend through the last Sunday in February;
 
 (2) for brown trout, brook trout, lake trout, rainbow trout, and splake, between January 1 through October 31 as prescribed by the commissioner by rule except as provided in section 97C.415, subdivision 2 ; and
 
@@ -1460,11 +1460,11 @@ The commissioner may by rule establish reasonable conditions on the buying and s
 
 ### Subd. 2. Continuous season for certain species.
 
-For sunfish, white crappie, black crappie, yellow perch, channel catfish, rock bass, white bass, yellow bass, burbot, cisco (tullibee), lake whitefish, common carp, and native rough fish, the open season is continuous.
+For largemouth bass, smallmouth bass, sunfish, white crappie, black crappie, yellow perch, channel catfish, rock bass, white bass, yellow bass, burbot, cisco (tullibee), lake whitefish, common carp, and native rough fish, the open season is continuous.
 
 ### History:
 
-1986 c 386 art 3 s 41 ; 1989 c 242 s 2 ; 1991 c 259 s 23 ; 1Sp1995 c 1 s 42 ; 2005 c 146 s 46 ; 2008 c 368 art 2 s 67 ; 2009 c 176 art 2 s 63 ; 2012 c 277 art 1 s 75 ; 1Sp2019 c 4 art 3 s 73 ; 2023 c 60 art 4 s 70 ; 2024 c 90 art 2 s 33 ; 2024 c 116 art 3 s 44
+1986 c 386 art 3 s 41 ; 1989 c 242 s 2 ; 1991 c 259 s 23 ; 1Sp1995 c 1 s 42 ; 2005 c 146 s 46 ; 2008 c 368 art 2 s 67 ; 2009 c 176 art 2 s 63 ; 2012 c 277 art 1 s 75 ; 1Sp2019 c 4 art 3 s 73 ; 2023 c 60 art 4 s 70 ; 2024 c 90 art 2 s 33 ; 2024 c 116 art 3 s 44 ; 1Sp2025 c 1 art 4 s 14
 
 ## 97C.401 LIMITS.
 
@@ -2062,7 +2062,7 @@ The commissioner shall specify inland commercial fishing areas, taking into acco
 
 ### Subd. 2. Assignment.
 
-(a) The commissioner shall assign licensed inland commercial fishing operators to commercial fishing areas and each operator is obligated to fish in the area that the commissioner has assigned to them. The commissioner's assignment is valid as long as the assigned operator continues to purchase a license, continues to provide an adequate removal effort in a good and professional manner, and is not convicted of two or more violations of laws or rules governing inland commercial fishing operations during any one license period. In the operator assignment, the commissioner shall consider the proximity of the operator to the area, the type and quantity of fish gear and equipment possessed, knowledge of the affected waters, and general ability to perform the work well.
+(a) The commissioner shall assign licensed inland commercial fishing operators to commercial fishing areas, and each operator is obligated to fish in the area that the commissioner has assigned to them. The commissioner's assignment is valid as long as the assigned operator continues to purchase a license, continues to provide an adequate removal effort in a good and professional manner, and is not convicted of two or more violations of laws or rules governing inland commercial fishing operations during any one license period. In the operator assignment, the commissioner shall consider the proximity of the operator to the area, the type and quantity of fish gear and equipment possessed, knowledge of the affected waters, and general ability to perform the work well.
 
 (b) Area assignments must not restrict permits and contracts that the commissioner issues to governmental subdivisions and their subcontractors for invasive species control.
 
@@ -2076,7 +2076,7 @@ The commissioner shall consult with representatives of the Inland Commercial Fis
 
 ### History:
 
-1986 c 386 art 3 s 63 ; 1991 c 259 s 23 ; 1996 c 410 s 47 ; 1Sp2019 c 4 art 3 s 74
+1986 c 386 art 3 s 63 ; 1991 c 259 s 23 ; 1996 c 410 s 47 ; 1Sp2019 c 4 art 3 s 74 ; 2025 c 20 s 59
 
 ## 97C.821 POSSESSING, SELLING, AND TRANSPORTING COMMERCIAL FISH.
 
@@ -2276,11 +2276,11 @@ A license to buy or sell fish or to take fish commercially in international wate
 
 ## 97C.855 UPPER AND LOWER RED LAKE AND NETT LAKE; TRANSPORTATION, SALE, AND DISPOSAL.
 
-The commissioner may, by rule, allow the transportation, sale, and disposal of fish taken within the Red Lake Indian Reservation on Upper Red Lake and Lower Red Lake and from waters within the Nett Lake Indian Reservation also known as Bois Forte Indian Reservation.
+The commissioner may, by rule, allow the transportation, sale, and disposal of fish taken within the Red Lake Indian Reservation on Upper Red Lake and Lower Red Lake and from waters within the Nett Lake Indian Reservation, also known as Bois Forte Indian Reservation.
 
 ### History:
 
-1986 c 386 art 3 s 71 ; 1991 c 259 s 23
+1986 c 386 art 3 s 71 ; 1991 c 259 s 23 ; 2025 c 20 s 60
 
 ## 97C.861 FISH VENDORS; REQUIREMENTS.
 
