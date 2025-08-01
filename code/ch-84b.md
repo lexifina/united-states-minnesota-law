@@ -58,7 +58,27 @@ All lands, including but not limited to trust fund lands, tax-forfeited lands, a
 
 ### Subdivision 1. Governor's duties.
 
-Notwithstanding the provisions of any other law to the contrary, the governor, after consulting with the commissioner of natural resources and, in regard to lands forfeited to the state for nonpayment of taxes and held in trust by the state for taxing districts, the commissioner of revenue, shall donate and convey to the United States of America the state's interest in all of the following lands lying within the boundaries of Voyageurs National Park, as described by section 102 of the act of Congress authorizing the establishment of the park: (1) trust fund lands; (2) lands forfeited to the state for nonpayment of taxes and held in trust by the state for taxing districts; and (3) other lands acquired or otherwise owned by the state. Each conveyance of these lands shall contain the following: (1) a provision that the lands shall revert to the state of Minnesota if (a) the secretary of the interior does not establish the park within five years after donation of all state-owned lands, or if (b) the lands so conveyed are no longer used for national park purposes; (2) a reservation to the state of all minerals and water power rights; (3) a provision that the conveyance is subject to the rights of any person having an interest in the land on the date of conveyance pursuant to state lease, license, or permit; and (4) to satisfy the provisions of section 301(c) of the act authorizing the establishment of Voyageurs National Park, each conveyance of these lands also shall contain the covenant required by that section to prohibit mining or water power development.
+(a) Notwithstanding the provisions of any other law to the contrary, the governor, after consulting with the commissioner of natural resources and, in regard to lands forfeited to the state for nonpayment of taxes and held in trust by the state for taxing districts, the commissioner of revenue, shall donate and convey to the United States of America the state's interest in all of the following lands lying within the boundaries of Voyageurs National Park, as described by section 102 of the act of Congress authorizing the establishment of the park:
+
+(1) trust fund lands;
+
+(2) lands forfeited to the state for nonpayment of taxes and held in trust by the state for taxing districts; and
+
+(3) other lands acquired or otherwise owned by the state.
+
+(b) Each conveyance of these lands shall contain the following:
+
+(1) a provision that the lands shall revert to the state of Minnesota if:
+
+(i) the secretary of the interior does not establish the park within five years after donation of all state-owned lands; or
+
+(ii) the lands so conveyed are no longer used for national park purposes;
+
+(2) a reservation to the state of all minerals and water power rights;
+
+(3) a provision that the conveyance is subject to the rights of any person having an interest in the land on the date of conveyance pursuant to state lease, license, or permit; and
+
+(4) to satisfy the provisions of section 301(c) of the act authorizing the establishment of Voyageurs National Park, the covenant required by that section to prohibit mining or water power development.
 
 ### Subd. 2. Trust fund land; condemnation.
 
@@ -70,7 +90,7 @@ The commissioner of administration shall also acquire fee title, free from any t
 
 ### Subd. 4. Conveyance.
 
-In furtherance of boundary adjustments to Voyageurs National Park authorized by Congress in Public Law 97-405, and notwithstanding any other law to the contrary, the governor, after consulting the commissioner of natural resources, shall donate and convey to the United States of America, for Voyageurs National Park, the state's interest in the following described lands:
+(a) In furtherance of boundary adjustments to Voyageurs National Park authorized by Congress in Public Law 97-405, and notwithstanding any other law to the contrary, the governor, after consulting the commissioner of natural resources, shall donate and convey to the United States of America, for Voyageurs National Park, the state's interest in the following described lands:
 
 (1) Lot 7, Section 4, Township 68 North, Range 18 West;
 
@@ -78,11 +98,11 @@ In furtherance of boundary adjustments to Voyageurs National Park authorized by 
 
 (3) land not exceeding 120 acres consisting of a strip of land through that portion of Section 1, Township 68 North, Range 20 West, which is roughly parallel to and 400 feet on each side of the unimproved road extending northward from a point of beginning at the Ash River Trail in the Southeast Quarter of the Southeast Quarter of Section 1 to a point of termination in the Northeast Quarter of the Northwest Quarter in Section 1.
 
-Lands described in clause (1) shall be donated and conveyed only after $30,000 has been paid by the commissioner of natural resources to the city of Tower in return for a conveyance to the state of all right, title, and interest of the city of Tower in the land. Lands described in clauses (2) and (3) shall be donated and conveyed only after the lands have been condemned by the commissioner of natural resources in the manner required by subdivision 2, and the time to appeal from the condemnation award has expired. All conveyances required by this subdivision shall comply with subdivision 1, except for the provision required by clause (1)(a) of that subdivision.
+(b) Lands described in paragraph (a), clause (1), shall be donated and conveyed only after $30,000 has been paid by the commissioner of natural resources to the city of Tower in return for a conveyance to the state of all right, title, and interest of the city of Tower in the land. Lands described in paragraph (a), clauses (2) and (3), shall be donated and conveyed only after the lands have been condemned by the commissioner of natural resources in the manner required by subdivision 2, and the time to appeal from the condemnation award has expired. All conveyances required by this subdivision shall comply with subdivision 1, except for the provision required by subdivision 1, paragraph (b), clause (1), item (i).
 
 ### History:
 
-1971 c 852 s 3 ; 1973 c 582 s 3 ; 1976 c 2 s 172 ; 1984 c 654 art 2 s 85 ; 1Sp1985 c 13 s 195
+1971 c 852 s 3 ; 1973 c 582 s 3 ; 1976 c 2 s 172 ; 1984 c 654 art 2 s 85 ; 1Sp1985 c 13 s 195 ; 2025 c 20 s 25 ,26
 
 ## 84B.04 ACQUIRING LANDS OF POLITICAL SUBDIVISIONS.
 
