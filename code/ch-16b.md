@@ -194,13 +194,13 @@ CAPITAL IMPROVEMENTS
 
 16B.355 | COOPERATIVE LOCAL FACILITIES GRANTS.
 
-16B.356 | DEFINITIONS.
+16B.356 | MS 2024 [Repealed, 2025 c 39 art 2 s 69 ]
 
-16B.357 | MINNESOTA ADVISORY COUNCIL ON INFRASTRUCTURE.
+16B.357 | MS 2024 [Repealed, 2025 c 39 art 2 s 69 ]
 
-16B.358 | POWERS; RESPONSIBILITIES AND DUTIES.
+16B.358 | MS 2024 [Repealed, 2025 c 39 art 2 s 69 ]
 
-16B.359 | PERSONNEL.
+16B.359 | MS 2024 [Repealed, 2025 c 39 art 2 s 69 ]
 
 SERVICES TO STATE AGENCIES
 
@@ -234,7 +234,7 @@ SERVICES TO STATE AGENCIES
 
 16B.44 | [Renumbered 16E.16 ]
 
-16B.45 | FUNCTION OF LEGISLATIVE AUDITOR.
+16B.45 | MS 2024 [Repealed, 2025 c 39 art 2 s 69 ]
 
 16B.46 | [Renumbered 16E.17 ]
 
@@ -552,9 +552,9 @@ The Department of Administration is designated as the responsible agency to assi
 
 ### Subdivision 1. Federal Assistive Technology Act.
 
-(a) The Department of Administration is designated as the lead agency to carry out all the responsibilities under the Assistive Technology Act of 1998, as provided by Public Law 108-364, as amended. The Minnesota Assistive Technology Advisory Council is established to fulfill the responsibilities required by the Assistive Technology Act, as provided by Public Law 108-364, as amended. Because the existence of this council is required by federal law, this council does not expire.
+(a) The Department of Administration is designated as the lead agency to carry out all the responsibilities under the 21st Century Assistive Technology Act, as provided by Public Law 117-263. The Minnesota Assistive Technology Advisory Council is established to fulfill the responsibilities required by the 21st Century Assistive Technology Act, as provided by Public Law 117-263. Because the existence of this council is required by federal law, this council does not expire.
 
-(b) Except as provided in paragraph (c), the governor shall appoint the membership of the council as required by the Assistive Technology Act of 1998, as provided by Public Law 108-364, as amended. After the governor has completed the appointments required by this subdivision, the commissioner of administration, or the commissioner's designee, shall convene the first meeting of the council following the appointments. Members shall serve two-year terms commencing July 1 of each odd-numbered year, and receive the compensation specified by the Assistive Technology Act of 1998, as provided by Public Law 108-364, as amended. The members of the council shall select their chair at the first meeting following their appointment.
+(b) Except as provided in paragraph (c), the governor shall appoint the membership of the council as required by the 21st Century Assistive Technology Act, as provided by Public Law 117-263. After the governor has completed the appointments required by this subdivision, the commissioner of administration, or the commissioner's designee, shall convene the first meeting of the council following the appointments. Members shall serve two-year terms commencing July 1 of each odd-numbered year, and receive the compensation specified by the 21st Century Assistive Technology Act, as provided by Public Law 117-263. The members of the council shall select their chair at the first meeting following their appointment.
 
 (c) After consulting with the appropriate commissioner, the commissioner of administration shall appoint a representative from:
 
@@ -562,9 +562,11 @@ The Department of Administration is designated as the responsible agency to assi
 
 (2) vocational rehabilitation services who has assistive technology expertise;
 
-(3) the Workforce Development Board; and
+(3) the Workforce Development Board;
 
-(4) the Department of Education who has assistive technology expertise.
+(4) the Department of Education who has assistive technology expertise; and
+
+(5) the Board on Aging.
 
 ### Subd. 2.
 
@@ -576,7 +578,7 @@ The Department of Administration is designated as the responsible agency to assi
 
 ### History:
 
-1998 c 359 s 5 ; 1999 c 250 art 1 s 114 ; 2001 c 162 s 2 ; 2007 c 133 art 2 s 1 ; 2014 c 286 art 8 s 3 ; 1Sp2017 c 4 art 2 s 20 ; 2018 c 182 art 1 s 108
+1998 c 359 s 5 ; 1999 c 250 art 1 s 114 ; 2001 c 162 s 2 ; 2007 c 133 art 2 s 1 ; 2014 c 286 art 8 s 3 ; 1Sp2017 c 4 art 2 s 20 ; 2018 c 182 art 1 s 108 ; 2025 c 39 art 2 s 33
 
 16B.06 [Repealed, 1998 c 386 art 1 s 35 ]
 
@@ -1790,25 +1792,9 @@ For purposes of this section, the following terms have the meanings given:
 
 (6) "outdoor lighting fixture" means any type of fixed or movable lighting equipment that is designed or used for illumination outdoors. The term includes billboard lighting, streetlights, searchlights, and other lighting used for advertising purposes and area lighting. The term does not include lighting equipment that is required by law to be installed on motor vehicles or lighting required for the safe operation of aircraft.
 
-### Subd. 2. Model ordinance.
+### Subd. 2.
 
-The commissioner of administration, in consultation with the commissioner of commerce, associations for local governments, and any other interested person, shall develop a model ordinance that can be adapted for use by cities, counties, and towns, governing outdoor lighting to reduce light pollution. The model ordinance must address:
-
-(1) standards for lighting on private property; outdoor advertising; lighting on commercial, industrial, or institutional property; canopies covering fueling stations; and public streets, sidewalks, and alleys;
-
-(2) how illumination levels should be measured;
-
-(3) possible exemptions, such as for temporary emergency or hazard lighting;
-
-(4) recommended elements for an exterior lighting plan for a development;
-
-(5) treatment of nonconforming lighting;
-
-(6) lighting standards that might apply in special subdistricts;
-
-(7) light pole maximum heights; and
-
-(8) light trespass.
+MS 2024 [Repealed, 2025 c 39 art 2 s 69 ]
 
 ### Subd. 3. Standards for state-funded outdoor lighting fixtures.
 
@@ -1946,7 +1932,7 @@ No later than December 31 of every fifth year starting in 2025, the commissioner
 
 ### Subd. 2. Other projects.
 
-All other capital projects for which a specific appropriation is made must not proceed until the recipient undertaking the project has notified the chairs and ranking minority members of the senate Capital Investment and Finance Committees and the house of representatives Capital Investment and Ways and Means Committees that the work is ready to begin. Notice is not required for:
+All other capital projects for which a specific appropriation is made, including projects that are exempt under subdivision 1, paragraph (b), must not proceed until the recipient undertaking the project has notified the chairs and ranking minority members of the senate Capital Investment and Finance Committees and the house of representatives Capital Investment and Ways and Means Committees that the work is ready to begin. Notice is not required for:
 
 (1) capital projects needed to comply with the Americans with Disabilities Act;
 
@@ -1982,7 +1968,7 @@ No state agency or department shall propose and the legislature shall not consid
 
 ### History:
 
-1989 c 300 art 1 s 27 ; 1990 c 591 art 6 s 1 ; 1990 c 610 art 1 s 42 ; 1992 c 513 art 4 s 23 ; 1993 c 4 s 11 ; 1994 c 643 s 42 -45; 1Sp1995 c 2 art 1 s 24 -26; 1996 c 463 s 35 ; 1997 c 159 art 2 s 5 ; 1997 c 202 art 3 s 35 ; 1997 c 246 s 11 ; 1998 c 404 s 34 ; 1999 c 86 art 1 s 9 ; 1Sp2001 c 4 art 6 s 8 ; 1Sp2001 c 12 s 12 ; 2002 c 393 s 39 ; 2005 c 156 art 5 s 23 ; 2008 c 179 s 31 ; 2008 c 365 s 10 ; 2008 c 370 s 2 ; 2010 c 189 s 34 ; 2013 c 134 s 30 ; 2013 c 142 art 3 s 36 ; 2014 c 196 art 1 s 5 ; 2014 c 227 art 1 s 2 ; 2014 c 294 art 2 s 4 -6; 2018 c 214 art 2 s 5 ; 2021 c 31 art 2 s 16 ; 1Sp2021 c 6 art 2 s 1
+1989 c 300 art 1 s 27 ; 1990 c 591 art 6 s 1 ; 1990 c 610 art 1 s 42 ; 1992 c 513 art 4 s 23 ; 1993 c 4 s 11 ; 1994 c 643 s 42 -45; 1Sp1995 c 2 art 1 s 24 -26; 1996 c 463 s 35 ; 1997 c 159 art 2 s 5 ; 1997 c 202 art 3 s 35 ; 1997 c 246 s 11 ; 1998 c 404 s 34 ; 1999 c 86 art 1 s 9 ; 1Sp2001 c 4 art 6 s 8 ; 1Sp2001 c 12 s 12 ; 2002 c 393 s 39 ; 2005 c 156 art 5 s 23 ; 2008 c 179 s 31 ; 2008 c 365 s 10 ; 2008 c 370 s 2 ; 2010 c 189 s 34 ; 2013 c 134 s 30 ; 2013 c 142 art 3 s 36 ; 2014 c 196 art 1 s 5 ; 2014 c 227 art 1 s 2 ; 2014 c 294 art 2 s 4 -6; 2018 c 214 art 2 s 5 ; 2021 c 31 art 2 s 16 ; 1Sp2021 c 6 art 2 s 1 ; 2025 c 39 art 2 s 34
 
 ## 16B.34 INMATE LABOR.
 
@@ -2088,269 +2074,13 @@ At least one-half of the money provided as grants each fiscal biennium must be f
 
 2010 c 189 s 35 ; 2010 c 392 art 1 s 4
 
-## 16B.356 DEFINITIONS.
+16B.356 MS 2024 [Repealed, 2025 c 39 art 2 s 69 ]
 
-### Subdivision 1. Terms.
+16B.357 MS 2024 [Repealed, 2025 c 39 art 2 s 69 ]
 
-For the purposes of sections 16B.356 to 16B.359 , the terms defined in this section have the meanings given.
+16B.358 MS 2024 [Repealed, 2025 c 39 art 2 s 69 ]
 
-### Subd. 2. Council.
-
-"Council" means the Minnesota Advisory Council on Infrastructure established in section 16B.357 .
-
-### Subd. 3. Infrastructure.
-
-"Infrastructure" means physical structures and facilities, including but not limited to property, lands, buildings, and other assets of a capital nature. The term includes infrastructure related to agriculture, commerce, communications, economic development, energy, food, health, housing, natural resources, public safety, transportation, drinking water, stormwater, and wastewater.
-
-### History:
-
-2024 c 127 art 3 s 4
-
-## 16B.357 MINNESOTA ADVISORY COUNCIL ON INFRASTRUCTURE.
-
-### Subdivision 1. Establishment; purpose.
-
-(a) The Minnesota Advisory Council on Infrastructure is established as provided under sections 16B.356 to 16B.359 .
-
-(b) The purpose of the council is to define and maintain a vision for the future of Minnesota's infrastructure that provides for its proper management, coordination, and investment.
-
-### Subd. 2. Voting membership.
-
-The council consists of the following voting members:
-
-(1) two members appointed by the governor;
-
-(2) two members appointed by the senate majority leader;
-
-(3) two members appointed by the senate minority leader;
-
-(4) two members appointed by the speaker of the house;
-
-(5) two members appointed by the house minority leader; and
-
-(6) one member appointed by the Indian Affairs Council.
-
-### Subd. 3. Nonvoting membership.
-
-The council consists of the following nonvoting members:
-
-(1) the commissioner of administration;
-
-(2) the commissioner of agriculture;
-
-(3) the commissioner of commerce;
-
-(4) the commissioner of employment and economic development;
-
-(5) the commissioner of health;
-
-(6) the commissioner of management and budget;
-
-(7) the commissioner of natural resources;
-
-(8) the commissioner of the Pollution Control Agency;
-
-(9) the commissioner of transportation;
-
-(10) the commissioner of Iron Range resources and rehabilitation;
-
-(11) the chair of the Metropolitan Council;
-
-(12) the chair of the Board of Water and Soil Resources;
-
-(13) the executive director of the Minnesota Public Facilities Authority;
-
-(14) the chancellor of Minnesota State Colleges and Universities; and
-
-(15) the president of the University of Minnesota.
-
-### Subd. 4. Voting members; appointment requirements.
-
-(a) An appointing authority under subdivision 2 may only appoint an individual who has direct and practical expertise and experience, whether from the public or private sector, in any of the following:
-
-(1) asset management in one or more of the areas of planning, design, construction, management, or operations and maintenance, for: (i) drinking water; (ii) wastewater; (iii) stormwater; (iv) transportation; (v) energy; or (vi) communications;
-
-(2) financial management and procurement; or
-
-(3) regional asset management across jurisdictions and infrastructure sectors.
-
-(b) Each appointing authority under subdivision 2, clauses (1) to (5), must appoint one individual who resides in a metropolitan county, as defined in section 473.121, subdivision 4, and one individual who resides outside of a metropolitan county.
-
-(c) No current legislator may be appointed to the council.
-
-(d) Prior to making appointments, the appointing authorities under subdivision 2 must coordinate and provide for:
-
-(1) geographic representation throughout the state;
-
-(2) representation for all major types of infrastructure assets; and
-
-(3) representation from the public and private sectors.
-
-### Subd. 5. Voting members; recommendations for appointment.
-
-Each appointing authority under subdivision 2 must acknowledge and give consideration to appointment recommendations made by interested stakeholders, including but not limited to:
-
-(1) the Association of Minnesota Counties;
-
-(2) the League of Minnesota Cities;
-
-(3) the Coalition of Greater Minnesota Cities;
-
-(4) the Minnesota Association of Townships;
-
-(5) the Minnesota Chapter of the American Public Works Association;
-
-(6) the Associated General Contractors of Minnesota;
-
-(7) a labor union representing the building trades;
-
-(8) a public utility;
-
-(9) the Minnesota Municipal Utilities Association;
-
-(10) the Minnesota Chamber of Commerce;
-
-(11) the Minnesota section of the American Water Works Association;
-
-(12) the Minnesota Rural Water Association; and
-
-(13) the Minnesota Rural Electric Association.
-
-### Subd. 6. Nonvoting members; delegation.
-
-(a) Notwithstanding section 15.06 , subdivision 6, an individual specified under subdivision 3 may appoint a designee to serve on the council only as provided in this subdivision.
-
-(b) An individual specified under subdivision 3 may appoint a designee who serves on an ongoing basis to exercise the powers and duties as a nonvoting council member under this section. The designation must be made by written order, filed with the secretary of state. The designee must be a public employee who is:
-
-(1) a deputy commissioner or deputy director;
-
-(2) an assistant commissioner;
-
-(3) an immediate subordinate of the appointing authority;
-
-(4) a director of a relevant office; or
-
-(5) if the appointing authority is the chair of a board or council specified under subdivision 3, another member of that board or council.
-
-### Subd. 7. Officers.
-
-(a) The council must elect from among its voting members a chair, or cochairs, and vice-chair. As necessary, the council may elect other council members to serve as officers.
-
-(b) The chair is responsible for convening meetings of the council and setting each meeting agenda.
-
-### Subd. 8. Council actions.
-
-(a) A majority of the council, including voting and nonvoting members and excluding vacancies, is a quorum.
-
-(b) The council may conduct business as provided under section 13D.015 .
-
-### Subd. 9. Compensation; terms; removal; vacancies.
-
-The compensation, membership terms, filling of vacancies, and removal of members on the council are as provided in section 15.0575 .
-
-### Subd. 10. Open Meeting Law.
-
-The council is subject to the Minnesota Open Meeting Law under chapter 13D.
-
-### Subd. 11. Data practices.
-
-The council is subject to the Minnesota Data Practices Act under chapter 13.
-
-### History:
-
-2024 c 127 art 3 s 5
-
-## 16B.358 POWERS; RESPONSIBILITIES AND DUTIES.
-
-### Subdivision 1. General powers.
-
-The council has the nonregulatory powers necessary to carry out its responsibilities and duties specified by law.
-
-### Subd. 2. General responsibilities.
-
-(a) The council is responsible for activities in a nonregulatory capacity and in coordination with stakeholders to identify and recommend best practices that:
-
-(1) preserve and extend the longevity of Minnesota's public and privately owned infrastructure; and
-
-(2) provide for effective and efficient management of infrastructure.
-
-(b) Unless specifically provided otherwise, nothing in sections 16B.356 to 16B.359 requires transfer of personnel, specific responsibilities, or administrative functions from a department or agency to the council.
-
-### Subd. 3. Duties.
-
-The duties of the council are to:
-
-(1) identify approaches to enhance and expedite infrastructure coordination across jurisdictions, agencies, state and local government, and public and private sectors, including in planning, design, engineering, construction, maintenance, and operations;
-
-(2) analyze methods to improve efficiency and the use of resources related to (i) public infrastructure, and (ii) public asset management practices;
-
-(3) identify opportunities to reduce duplication in infrastructure projects and asset management;
-
-(4) identify barriers and gaps in effective asset management;
-
-(5) identify objectives and strategies that enhance the longevity and adaptability of infrastructure throughout the state;
-
-(6) develop advisory recommendations, if any, related to the responsibilities and duties specified under this section, including to state agencies for programs, policies, and practices; and
-
-(7) implement the requirements under sections 16B.356 to 16B.359 .
-
-### Subd. 4. Asset managers program.
-
-The council must develop and recommend a plan for a statewide asset managers program that provides for:
-
-(1) identification, exchange, and distribution of (i) information on existing asset management tools and resources, and (ii) best practices on infrastructure management;
-
-(2) training for infrastructure owners and asset managers; and
-
-(3) coordination and collaboration among infrastructure owners and asset managers.
-
-### Subd. 5. Administrative support.
-
-The commissioner must provide the council with suitable space to maintain an office, hold meetings, and keep records. The commissioner must provide administrative staff and information technology resources to the council as necessary for the expeditious conduct of the council's duties and responsibilities.
-
-### Subd. 6. Report.
-
-By December 15 annually, the council must submit a report to the governor and the legislative committees with jurisdiction over capital investment, climate, economic development, energy, and transportation. At a minimum, the report must:
-
-(1) summarize the activities of the council;
-
-(2) provide an overview for each of the duties and requirements under sections 16B.356 to 16B.359 ;
-
-(3) identify any barriers and constraints related to activities of the council; and
-
-(4) provide any recommendations of the council.
-
-### History:
-
-2024 c 127 art 3 s 6
-
-## 16B.359 PERSONNEL.
-
-### Subdivision 1. Executive director.
-
-(a) The commissioner must hire an executive director in the classified service, with the advice of the council. The executive director is the principal administrative officer for the council. The executive director is not an ex officio member of the council.
-
-(b) The executive director must have (1) leadership or management experience, and (2) training and experience in public works or asset management.
-
-(c) The executive director must perform the duties as specified by the council to manage and implement the requirements of sections 16B.356 to 16B.359 .
-
-### Subd. 2. Staffing.
-
-(a) The executive director must:
-
-(1) hire any employees on the basis of merit and fitness that the executive director considers necessary to discharge the functions of the office; and
-
-(2) prescribe the powers and duties of an employee.
-
-(b) The executive director may:
-
-(1) hire a deputy director and other staff; and
-
-(2) delegate the powers, duties, and responsibilities of the executive director to employees, under conditions prescribed by the executive director.
-
-### History:
-
-2024 c 127 art 3 s 7
+16B.359 MS 2024 [Repealed, 2025 c 39 art 2 s 69 ]
 
 ## SERVICES TO STATE AGENCIES
 
@@ -2538,13 +2268,7 @@ The commissioner of administration may establish an endowment fund to reward sta
 
 16B.44 [Renumbered 16E.16 ]
 
-## 16B.45 FUNCTION OF LEGISLATIVE AUDITOR.
-
-The legislative auditor may conduct performance evaluations of all systems analysis, information services, and computerization efforts of agencies, the University of Minnesota, and metropolitan boards, agencies, and commissions. Upon request of the governing body or the state Information Systems Advisory Council, the legislative auditor shall conduct the same services for political subdivisions of the state and report the findings to the governor and the legislature. The cost of these evaluations must be paid by the agencies being evaluated.
-
-### History:
-
-1984 c 544 s 50
+16B.45 MS 2024 [Repealed, 2025 c 39 art 2 s 69 ]
 
 16B.46 [Renumbered 16E.17 ]
 
@@ -2622,7 +2346,13 @@ Money in the state treasury credited to the general services revolving fund and 
 
 ### Subd. 4. Reimbursements.
 
-Except as specifically provided otherwise by law, each agency shall reimburse the general services revolving funds for the cost of all services, supplies, materials, labor, and depreciation of equipment, including reasonable overhead costs, which the commissioner is authorized and directed to furnish an agency. The cost of all publications or other materials produced by the commissioner and financed from the general services revolving fund must include reasonable overhead costs. The commissioner of administration shall report the rates to be charged for the general services revolving funds no later than July 1 each year to the chair of the committee or division in the senate and house of representatives with primary jurisdiction over the budget of the Department of Administration. The commissioner of management and budget shall make appropriate transfers to the revolving funds described in this section when requested by the commissioner of administration. The commissioner of administration may make allotments, encumbrances, and, with the approval of the commissioner of management and budget, disbursements in anticipation of such transfers. In addition, the commissioner of administration, with the approval of the commissioner of management and budget, may require an agency to make advance payments to the revolving funds in this section sufficient to cover the agency's estimated obligation for a period of at least 60 days. All reimbursements and other money received by the commissioner of administration under this section must be deposited in the appropriate revolving fund. Any earnings remaining in the fund established to account for the documents service prescribed by section 16B.51 at the end of each fiscal year not otherwise needed for present or future operations, as determined by the commissioners of administration and management and budget, must be transferred to the general fund.
+(a) Except as specifically provided otherwise by law, each agency shall reimburse the general services revolving funds for the cost of all services, supplies, materials, labor, and depreciation of equipment, including reasonable overhead costs, which the commissioner is authorized and directed to furnish an agency. The cost of all publications or other materials produced by the commissioner and financed from the general services revolving fund must include reasonable overhead costs.
+
+(b) The commissioner of administration shall report the rates to be charged for the general services revolving funds no later than September 15 each year to the chair of the committee or division in the senate and house of representatives with primary jurisdiction over the budget of the Department of Administration.
+
+(c) The commissioner of management and budget shall make appropriate transfers to the revolving funds described in this section when requested by the commissioner of administration. The commissioner of administration may make allotments, encumbrances, and, with the approval of the commissioner of management and budget, disbursements in anticipation of such transfers. In addition, the commissioner of administration, with the approval of the commissioner of management and budget, may require an agency to make advance payments to the revolving funds in this section sufficient to cover the agency's estimated obligation for a period of at least 60 days.
+
+(d) All reimbursements and other money received by the commissioner of administration under this section must be deposited in the appropriate revolving fund. Any earnings remaining in the fund established to account for the documents service prescribed by section 16B.51 at the end of each fiscal year not otherwise needed for present or future operations, as determined by the commissioners of administration and management and budget, must be transferred to the general fund.
 
 ### Subd. 5. Liquidation.
 
@@ -2630,7 +2360,7 @@ If the general services revolving funds are abolished or liquidated, the total n
 
 ### History:
 
-1984 c 544 s 53 ; 1984 c 654 art 2 s 50 ; 1984 c 655 art 2 s 13 subd 1; 1Sp1985 c 13 s 125 ; 1986 c 363 s 7 ; 1988 c 613 s 13 ; 1989 c 335 art 4 s 10 ; 1990 c 506 art 2 s 13 ; 1991 c 345 art 1 s 65 ; 1994 c 634 art 1 s 10 ,11; 1996 c 457 s 8 ; 2000 c 488 art 12 s 15 ; 1Sp2003 c 1 art 2 s 44 ; 2005 c 156 art 5 s 4 ,5; 2009 c 101 art 2 s 109 ; 2010 c 215 art 12 s 26 ; 2014 c 196 art 1 s 4 ; 2021 c 31 art 1 s 13
+1984 c 544 s 53 ; 1984 c 654 art 2 s 50 ; 1984 c 655 art 2 s 13 subd 1; 1Sp1985 c 13 s 125 ; 1986 c 363 s 7 ; 1988 c 613 s 13 ; 1989 c 335 art 4 s 10 ; 1990 c 506 art 2 s 13 ; 1991 c 345 art 1 s 65 ; 1994 c 634 art 1 s 10 ,11; 1996 c 457 s 8 ; 2000 c 488 art 12 s 15 ; 1Sp2003 c 1 art 2 s 44 ; 2005 c 156 art 5 s 4 ,5; 2009 c 101 art 2 s 109 ; 2010 c 215 art 12 s 26 ; 2014 c 196 art 1 s 4 ; 2021 c 31 art 1 s 13 ; 2025 c 39 art 2 s 35
 
 ## 16B.4805 ACCOMMODATION REIMBURSEMENT.
 
@@ -2834,9 +2564,11 @@ The commissioner shall manage an enterprise fleet of passenger motor vehicles an
 
 (9) the Office of the Attorney General;
 
-(10) the investigative staff of the Gambling Control Board; and
+(10) the investigative staff of the Gambling Control Board;
 
-(11) the Department of Corrections inmate community work crew program under section 352.91, subdivision 3g .
+(11) the Department of Corrections inmate community work crew program under section 352.91, subdivision 3g ; and
+
+(12) the Office of Ombudsman for Long-Term Care.
 
 ### Subd. 3. Responsible person; personnel.
 
@@ -2868,7 +2600,7 @@ This section does not apply to motor vehicles of the State Patrol or the Univers
 
 ### History:
 
-1984 c 544 s 59 ; 1Sp1985 c 13 s 126 ; 1986 c 444 ; 1989 c 277 art 1 s 1 ; 1989 c 334 art 6 s 4 ; 1990 c 506 art 2 s 14 ; 1990 c 572 s 8 ; 1991 c 233 s 109 ; 1992 c 486 s 1 ; 1994 c 483 s 1 ; 1996 c 269 s 1 ; 1996 c 398 s 20 ; 1997 c 129 art 2 s 1 ; 1997 c 206 s 6 ; 1Sp2001 c 8 art 2 s 9 ; 2004 c 206 s 52 ; 2009 c 78 art 2 s 2 ; 2021 c 31 art 1 s 14 ,15,26; 2024 c 125 art 5 s 42 ; 2024 c 127 art 50 s 42
+1984 c 544 s 59 ; 1Sp1985 c 13 s 126 ; 1986 c 444 ; 1989 c 277 art 1 s 1 ; 1989 c 334 art 6 s 4 ; 1990 c 506 art 2 s 14 ; 1990 c 572 s 8 ; 1991 c 233 s 109 ; 1992 c 486 s 1 ; 1994 c 483 s 1 ; 1996 c 269 s 1 ; 1996 c 398 s 20 ; 1997 c 129 art 2 s 1 ; 1997 c 206 s 6 ; 1Sp2001 c 8 art 2 s 9 ; 2004 c 206 s 52 ; 2009 c 78 art 2 s 2 ; 2021 c 31 art 1 s 14 ,15,26; 2024 c 125 art 5 s 42 ; 2024 c 127 art 50 s 42 ; 2025 c 39 art 2 s 36
 
 ## 16B.55 USE OF STATE VEHICLES; COMPENSATION FOR USE OF PERSONAL VEHICLES.
 
@@ -3304,11 +3036,15 @@ The commissioner of administration shall review on a regular basis the duties an
 
 ## 16B.97 GRANTS MANAGEMENT.
 
-### Subdivision 1. Grant agreement.
+### Subdivision 1. Definitions.
 
-(a) A grant agreement is a written instrument or electronic document defining a legal relationship between a granting agency and a grantee when the principal purpose of the relationship is to transfer cash or something of value to the recipient to support a public purpose authorized by law instead of acquiring by professional or technical contract, purchase, lease, or barter property or services for the direct benefit or use of the granting agency.
+(a) For purposes of this section, the following terms have the meanings given:
 
-(b) This section does not apply to general obligation grants as defined by section 16A.695 and capital project grants to political subdivisions as defined by section 16A.86 .
+(1) "grant agreement" means a written instrument or electronic document defining a legal relationship between a granting agency and a grantee when the principal purpose of the relationship is to transfer cash or something of value to the recipient to support a public purpose authorized by law instead of acquiring by professional or technical contract, purchase, lease, or barter property or services for the direct benefit or use of the granting agency; and
+
+(2) "grantee" means a potential or current recipient of a state-issued grant.
+
+(b) This section does not apply to general obligation grants as defined by section 16A.695 , capital project grants to political subdivisions as defined by section 16A.86 , or capital project grants otherwise subject to section 16A.642 , all of which are subject to the policies and procedures adopted by the commissioner of management and budget and other requirements specified in applicable law.
 
 ### Subd. 2. Grants governance.
 
@@ -3366,15 +3102,15 @@ Data maintained by the commissioner that identify a person providing comments to
 
 ### History:
 
-2007 c 148 art 2 s 22 ; 2010 c 365 art 1 s 9 ; 2015 c 77 art 2 s 9 ; 2023 c 62 art 7 s 2 -4
+2007 c 148 art 2 s 22 ; 2010 c 365 art 1 s 9 ; 2015 c 77 art 2 s 9 ; 2023 c 62 art 7 s 2 -4; 2025 c 39 art 2 s 37
 
 ## 16B.98 GRANTS MANAGEMENT PROCESS.
 
 ### Subdivision 1. Limitation.
 
-(a) As a condition of receiving a grant from an appropriation of state funds, the recipient of the grant must agree to minimize administrative costs. The granting agency is responsible for negotiating appropriate limits to these costs so that the state derives the optimum benefit for grant funding.
+(a) As a condition of receiving a grant from an appropriation of state funds, the recipient of the grant must agree that administrative costs must be necessary and reasonable. The granting agency is responsible for negotiating appropriate limits to these costs so that the state derives the optimum benefit for grant funding.
 
-(b) This section does not apply to general obligation grants as defined by section 16A.695 and also capital project grants to political subdivisions as defined by section 16A.86 .
+(b) This section does not apply to general obligation grants as defined by section 16A.695 and also capital project grants to political subdivisions as defined by section 16A.86 , or capital project grants otherwise subject to section 16A.642 .
 
 ### Subd. 2. Ethical practices and conflict of interest.
 
@@ -3402,7 +3138,7 @@ An employee of the executive branch involved directly or indirectly in grants pr
 
 ### Subd. 4. Reporting of violations.
 
-A state employee who discovers evidence of violation of laws or rules governing grants is encouraged to report the violation or suspected violation to the employee's supervisor, the commissioner or the commissioner's designee, or the legislative auditor. The legislative auditor shall report to the Legislative Audit Commission if there are multiple complaints about the same agency. The auditor's report to the Legislative Audit Commission under this section must disclose only the number and type of violations alleged. An employee making a good faith report under this section has the protections provided for under section 181.932 , prohibiting the employer from discriminating against the employee.
+A state employee who discovers evidence of violation of laws or rules governing grants must promptly report the violation or suspected violation to the employee's supervisor or manager, the commissioner or the commissioner's designee, or the legislative auditor. If the state employee notifies the employee's supervisor or manager, or the commissioner or the commissioner's designee, then the supervisor, manager, commissioner, or commissioner's designee must notify the legislative auditor. The legislative auditor shall report to the Legislative Audit Commission if there are multiple complaints about the same agency. An employee making a good faith report under this section has the protections provided for under section 181.932 , prohibiting the employer from discriminating against the employee.
 
 ### Subd. 5. Creation and validity of grant agreements.
 
@@ -3414,19 +3150,25 @@ A state employee who discovers evidence of violation of laws or rules governing 
 
 (3) the accounting system shows an encumbrance for the amount of the grant in accordance with policy approved by the commissioner except as provided in subdivision 11; and
 
-(4) the grant agreement and amendments include an effective date that references either section 16C.05, subdivision 2 , or 16B.98, subdivisions 5 and 7, as determined by the granting agency.
+(4) the grant agreement and amendments include an effective date that references either subdivisions 5 and 7, or section 16C.05, subdivision 2 , as determined by the granting agency.
 
 (b) The combined grant agreement and amendments must not exceed five years without specific, written approval by the commissioner according to established policy, procedures, and standards, or unless the commissioner determines that a longer duration is in the best interest of the state.
 
 (c) A fully executed copy of the grant agreement with all amendments and other required records relating to the grant must be kept on file at the granting agency for a time equal to that required of grantees in subdivision 8.
 
-(d) Grant agreements must comply with policies established by the commissioner for minimum grant agreement standards and practices.
+(d) Grant agreements must comply with policies established by the commissioner for minimum grant agreement standards and practices. As determined by the commissioner, grant agreements must require the grantee to clearly post on the grantee's website the names of, and contact information for, the organization's leadership and the employee or other person who directly manages and oversees the grant for the grantee.
 
 (e) The attorney general may periodically review and evaluate a sample of state agency grants to ensure compliance with applicable laws.
+
+(f) If funding is canceled, withdrawn, or terminated, an agency may, at its option, suspend its performance until funding is restored. Nothing in this paragraph releases the state from its obligations during a period of suspension.
 
 ### Subd. 6. Grant administration.
 
 A granting agency shall diligently administer and monitor any grant it has entered into. A granting agency must report to the commissioner at any time at the commissioner's request on the status of any grant to which the agency is a party.
+
+### Subd. 6a. Grants management training.
+
+All state agency staff assigned grant management responsibilities must complete initial grants management training before assuming grants management job duties and must complete continuing grants management training on an annual basis.
 
 ### Subd. 7. Grant payments.
 
@@ -3478,7 +3220,7 @@ Unless amounts are otherwise appropriated for administrative costs, a state agen
 
 ### History:
 
-2007 c 148 art 2 s 23 ; 2012 c 264 art 5 s 1 ,2; 2014 c 187 s 1 ,2; 2015 c 77 art 2 s 10 ,11; 2023 c 62 art 7 s 5 -10; 2023 c 69 s 9
+2007 c 148 art 2 s 23 ; 2012 c 264 art 5 s 1 ,2; 2014 c 187 s 1 ,2; 2015 c 77 art 2 s 10 ,11; 2023 c 62 art 7 s 5 -10; 2023 c 69 s 9 ; 2025 c 39 art 2 s 38 -41
 
 ## 16B.981 FINANCIAL REVIEW OF GRANT AND BUSINESS SUBSIDY RECIPIENTS.
 
@@ -3512,15 +3254,15 @@ The agency may require additional information and may provide enhanced oversight
 
 ### Subd. 4. Agency authority to not award grant.
 
-(a) If, while performing the required steps in subdivision 2 and pursuant to sections 16B.97 , 16B.98 , and 16B.991 , the agency requires additional information to determine whether there is a substantial risk that the potential grantee cannot or would not perform the required duties of the grant agreement, the agency must give the grantee 30 business days within which the grantee can respond to the agency for the purpose of satisfying the agency's concerns or work with the agency to develop a plan to satisfy the concerns.
+(a) If, while performing the required steps in subdivision 2 and pursuant to sections 16B.97 , 16B.98 , and 16B.991 , the agency requires additional information to determine whether there is a substantial risk that the potential grantee cannot or would not perform the required duties of the grant agreement, the agency must give the grantee 15 calendar days within which the grantee can respond to the agency for the purpose of satisfying the agency's concerns or work with the agency to develop a plan to satisfy the concerns.
 
 (b) If, after performing the required steps in subdivision 2 and pursuant to sections 16B.97 , 16B.98 , and 16B.991 , and after reviewing any additional requested information from the grantee, the agency still has concerns that there is a substantial risk that a potential grantee cannot or would not perform the required duties under the grant agreement, the agency must either create a plan to satisfy remaining concerns with the grantee or must not award the grant.
 
-(c) If, pursuant to paragraphs (a) and (b), the agency does not award a competitive, single-source, or sole-source grant, the agency must provide notification to the grantee and the commissioner of administration of the determination. The notification to the grantee must include the agency's reason for postponing or forgoing the grant, including information sufficient to explain and support the agency's decision, and notify the applicant of the process for contesting the agency's decision with the agency and the applicant's options under paragraph (d). If the applicant contests the agency's decision no later than 15 business days after receiving the notice, the agency must consider any additional written information submitted by the grantee. The agency has 15 business days to consider this information, during which the agency may reverse or modify the agency's initial decision to postpone or forgo the grant.
+(c) If, pursuant to paragraphs (a) and (b), the agency does not award a competitive, single-source, or sole-source grant, the agency must provide notification to the grantee and the commissioner of administration of the determination. The notification to the grantee must include the agency's reason for postponing or forgoing the grant, including information sufficient to explain and support the agency's decision, and notify the applicant of the process for contesting the agency's decision under paragraph (d).
 
-(d) The final decision by an agency under paragraph (c) may be challenged as a contested case under chapter 14. The contested case proceeding must be initiated within 30 business days of the date of written notification of a final decision by the agency.
+(d) The final decision by an agency under paragraph (c) may be challenged as a contested case under chapter 14. The contested case proceeding must be initiated within 30 calendar days of the date of written notification of a final decision by the agency.
 
-(e) If, pursuant to paragraphs (a) and (b), the agency does not award a legislatively named grant, the agency must delay award of the grant until adjournment of the next regular or special legislative session for action from the legislature. The agency must provide notification to the potential grantee, the commissioner of administration, and the chairs and ranking minority members of the Ways and Means Committee in the house of representatives and the chairs and ranking minority members of the Finance Committee in the senate. The notification to the grantee must include the agency's reason for postponing or forgoing the grant, including information sufficient to explain and support the agency's decision and notify the applicant of the process for contesting the agency's decision. If the applicant contests the agency's decision no later than 15 business days after receiving the notice, the agency must consider any additional written information submitted by the grantee. The agency has 15 business days to consider this information, during which the agency may reverse or modify the agency's initial decision to postpone or forgo the grant. The notification to the commissioner of administration and legislators must identify the legislatively named potential grantee and the agency's reason for postponing or forgoing the grant. After hearing the concerns of the agency, the legislature may reaffirm the award of the grant or reappropriate the funds to a different legislatively named grantee. Based on the action of the legislature, the agency must award the grant to the legislatively named grantee. If the legislature does not provide direction to the agency on the disposition of the grant, the funds revert to the original appropriation source.
+(e) If, pursuant to paragraphs (a) and (b), the agency does not award a legislatively named grant, the agency must delay award of the grant until adjournment of the next regular or special legislative session for action from the legislature. The agency must provide notification to the potential grantee, the commissioner of administration, and the chairs and ranking minority members of the Ways and Means Committee in the house of representatives and the chairs and ranking minority members of the Finance Committee in the senate. The notification to the grantee must include the agency's reason for postponing or forgoing the grant, including information sufficient to explain and support the agency's decision and notify the applicant of the process for contesting the agency's decision under paragraph (d). The notification to the commissioner of administration and legislators must identify the legislatively named potential grantee and the agency's reason for postponing or forgoing the grant. After hearing the concerns of the agency, the legislature may reaffirm the award of the grant or reappropriate the funds to a different legislatively named grantee. Based on the action of the legislature, the agency must award the grant to the legislatively named grantee. If the legislature does not provide direction to the agency on the disposition of the grant, the funds revert to the original appropriation source.
 
 ### Subd. 5. Authority to award subject to additional assistance and oversight.
 
@@ -3532,7 +3274,7 @@ Notwithstanding any other law, an agency may not require an Indian Tribe or band
 
 ### History:
 
-2023 c 62 art 7 s 11
+2023 c 62 art 7 s 11 ; 2025 c 39 art 2 s 42
 
 16B.99 MS 2010 [Renumbered 16E.30 ]
 
@@ -3544,8 +3286,8 @@ Each grant agreement subject to sections 16B.97 and 16B.98 must provide that the
 
 ### Subd. 2. Authority.
 
-A grant agreement must by its terms permit the commissioner to unilaterally terminate the grant agreement prior to completion if the commissioner determines that further performance under the grant agreement would not serve agency purposes or is not in the best interests of the state.
+A grant agreement must by its terms permit the commissioner to unilaterally terminate the grant agreement prior to completion if the commissioner determines that further performance under the grant agreement would not serve agency purposes or performance under the grant agreement is not in the best interests of the state.
 
 ### History:
 
-1Sp2017 c 4 art 2 s 23 ; 2023 c 62 art 7 s 12
+1Sp2017 c 4 art 2 s 23 ; 2023 c 62 art 7 s 12 ; 2025 c 39 art 2 s 43
