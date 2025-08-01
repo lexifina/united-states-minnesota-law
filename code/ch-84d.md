@@ -232,7 +232,7 @@ By December 31, 2023, and every five years thereafter, the commissioner shall pr
 
 (6) a reasonable and workable inspection requirement for watercraft and equipment including those participating in organized events on the waters of the state;
 
-(7) the closing of points of access to infested waters, if the commissioner determines it is necessary, for a total of not more than seven days during the open water season for control or eradication purposes;
+(7) the closing of points of access to infested waters, if the commissioner determines it is necessary, for a total of not more than seven days during the open-water season for control or eradication purposes;
 
 (8) maintaining public accesses on infested waters to be reasonably free of aquatic macrophytes;
 
@@ -268,7 +268,7 @@ The commissioner may contract for or accept the services of any persons whose ai
 
 ### History:
 
-1996 c 385 art 1 s 2 ; 1999 c 92 s 3 ; 2004 c 243 s 15 -19; 2006 c 281 art 1 s 9 ; 2007 c 57 art 1 s 32 ; 2011 c 107 s 20 ; 2023 c 60 art 4 s 18
+1996 c 385 art 1 s 2 ; 1999 c 92 s 3 ; 2004 c 243 s 15 -19; 2006 c 281 art 1 s 9 ; 2007 c 57 art 1 s 32 ; 2011 c 107 s 20 ; 2023 c 60 art 4 s 18 ; 2025 c 20 s 27
 
 ## 84D.03 INFESTED WATERS; RESTRICTED ACTIVITIES.
 
