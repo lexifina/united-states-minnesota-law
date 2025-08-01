@@ -96,21 +96,21 @@ As used in this chapter, the terms defined in this section have the meanings giv
 
 (b) persons engaged in the business of farming, when purchasing livestock for breeding or herd replacement purposes or feeding programs, and when selling the livestock they have owned and raised, fed out or fattened for slaughter in their specific farming program.
 
-### Subd. 8. Agent.
+### Subd. 8. Livestock dealer agent.
 
-"Agent" means any individual who is engaged by a livestock dealer to act as the dealer's representative.
+"Livestock dealer agent" means any individual who is engaged by a livestock dealer to act as the dealer's representative.
 
 ### Subd. 9. Feeder pig market.
 
 "Feeder pig market" means a trading place where producers sell feeder pigs directly to livestock dealers or other farmers.
 
-### Subd. 10. Packing plants and slaughtering houses.
+### Subd. 10. Meat packing companies, packers, and slaughtering houses.
 
-"Packing plants" and "slaughtering houses" means places of business where livestock purchased or acquired is slaughtered.
+"Meat packing companies," "packers," and "slaughtering houses" mean places of business that have the meaning given to "packers" as defined in section 31B.02, subdivision 8 .
 
 ### Subd. 11. Buying station.
 
-"Buying station" means any stockyard or concentration point, other than a public stockyard, at which livestock is bought and sold or assembled for shipment to a packing plant or a public stockyard, or graded or weighed for the purpose of establishing a basis for sale or reshipment.
+"Buying station" means any stockyard or concentration point, other than a public stockyard, at which livestock is bought and sold or assembled for shipment to a meat packing company or a public stockyard, or graded or weighed for the purpose of establishing a basis for sale or reshipment.
 
 ### Subd. 12. Public stockyard.
 
@@ -128,9 +128,13 @@ As used in this chapter, the terms defined in this section have the meanings giv
 
 "Commercial livestock scale" means a livestock scale or monorail scale used in the purchase or sale of livestock or livestock carcasses. For purposes of this subdivision, "livestock scale" means a scale equipped with stock racks and gates and adapted to weighing single or multiple heads of livestock standing on the scale platform, and "monorail scale" means a scale, also called an abattoir scale, a track scale, or a rail scale, the load receiving element of which is part of a monorail conveyor system and which is used primarily for the weighing of livestock carcasses.
 
+### Subd. 16. Meat packing company agent.
+
+"Meat packing company agent" means an individual who is engaged by a meat packing company to act as the company's representative.
+
 ### History:
 
-1974 c 347 s 3 ; 1977 c 299 s 1 ,2; 1981 c 54 s 2 ; 1984 c 654 art 3 s 16 -18; 1986 c 444 ; 1991 c 288 s 2 -4; 1993 c 375 art 9 s 7 ; 2000 c 477 s 3 ; 2000 c 488 art 3 s 9 ; 1Sp2001 c 2 s 32 ; 2006 c 212 art 1 s 22
+1974 c 347 s 3 ; 1977 c 299 s 1 ,2; 1981 c 54 s 2 ; 1984 c 654 art 3 s 16 -18; 1986 c 444 ; 1991 c 288 s 2 -4; 1993 c 375 art 9 s 7 ; 2000 c 477 s 3 ; 2000 c 488 art 3 s 9 ; 1Sp2001 c 2 s 32 ; 2006 c 212 art 1 s 22 ; 2025 c 34 art 4 s 1 -4
 
 ## 17A.036 CUSTODIAL ACCOUNT FOR SHIPPERS PROCEEDS.
 
@@ -144,7 +148,9 @@ Every market agency engaged in selling livestock on a commission or agency basis
 
 ### Subdivision 1. Licensing provisions.
 
-Licenses shall be issued to livestock market agencies and public stockyards annually and shall expire on December 31 each year, renewable annually thereafter. A separate license must be obtained for each separate geographical location even though operated under the same management or same person, partnership, firm, corporation, or livestock market. The license issued to a livestock market agency and public stockyard shall be conspicuously posted at the licensee's place of business. Licenses shall be required for livestock dealers and their agents for the period beginning July 1 each year and ending June 30. The license issued to a livestock dealer or the agent of a livestock dealer shall be carried by the person so licensed. The livestock dealer shall be responsible for the acts of the dealer's agents. Licensed livestock market agencies, public stockyards, and livestock dealers shall be responsible for the faithful performance of duty of the public livestock weighers at their places of business. The license issued to a livestock market agency, public stockyard or livestock dealer or agent of a livestock dealer is not transferable. The operation of livestock market agencies, livestock dealers, agents and packers at a public stockyard are exempt from sections 17A.01 to 17A.09 and 17A.12 to 17A.17 .
+(a) Licenses shall be issued to livestock market agencies and public stockyards annually and shall expire on December 31 each year, renewable annually thereafter. A separate license must be obtained for each separate geographical location even though operated under the same management or same person, partnership, firm, corporation, or livestock market. The license issued to a livestock market agency or public stockyard shall be conspicuously posted at the licensee's place of business.
+
+(b) Licenses shall be required for livestock dealers, livestock dealer agents, meat packing companies, and meat packing company agents for the period beginning July 1 each year and ending June 30. A license issued under this subdivision is renewable annually thereafter. The license issued to a livestock dealer, livestock dealer agent, meat packing company, or meat packing company agent shall be carried by the person who is licensed. A livestock dealer or meat packing company shall be responsible for the acts of the livestock dealer agent or meat packing company agent. Licensed livestock market agencies, public stockyards, and livestock dealers shall be responsible for the faithful performance of duty of the public livestock weighers at their places of business. The license issued to a livestock market agency, public stockyard, meat packing company, meat packing company agent, livestock dealer, or livestock dealer agent is not transferable. The operation of livestock market agencies, livestock dealers, agents, and meat packing companies at a public stockyard are exempt from sections 17A.01 to 17A.09 and 17A.12 to 17A.17 .
 
 ### Subd. 1a.
 
@@ -152,7 +158,7 @@ Licenses shall be issued to livestock market agencies and public stockyards annu
 
 ### Subd. 2. Application.
 
-Any person desiring to carry on the business of a livestock market agency or livestock dealer, or both, or a public stockyard shall make application to the commissioner on a form or forms provided by the commissioner.
+Any person desiring to carry on the business of a livestock market agency or livestock dealer, or both, or a public stockyard, livestock dealer agent, meat packing company, or meat packing company agent shall make application to the commissioner on a form or forms provided by the commissioner.
 
 ### Subd. 3. Financial statement or volume report.
 
@@ -160,7 +166,7 @@ Each new applicant for a license to operate as a livestock market agency or live
 
 ### Subd. 4. Surety bonds required.
 
-Each livestock market agency and livestock dealer applying for a license under Laws 1974, chapter 347 shall file with the commissioner a valid and effective bond issued by a surety company licensed to do business in this state, or meeting the requirements of section 17A.05 , in the form and amount set forth in section 17A.05 . No bond shall be required of a public stockyard or any agent of a bonded livestock dealer. The commissioner may at any time raise or lower bond requirements if it appears that a modification of such bond requirements is justified and will protect the public. The bonds of livestock market agencies and dealers whose residence or principal place of business is within the state of Minnesota shall name the commissioner as the trustee. Any license issued under Laws 1974, chapter 347 shall automatically become void upon the termination of the surety bond covering the licensed operations.
+Each livestock market agency and livestock dealer applying for a license shall file with the commissioner a valid and effective bond issued by a surety company licensed to do business in this state, or meeting the requirements of section 17A.05 , in the form and amount set forth in section 17A.05 . No bond shall be required of a public stockyard or any agent of a bonded livestock dealer. The commissioner may at any time raise or lower bond requirements if it appears that a modification of such bond requirements is justified and will protect the public. The bonds of livestock market agencies and dealers whose residence or principal place of business is within the state of Minnesota shall name the commissioner as the trustee. A license shall automatically become void upon the termination of the surety bond covering the licensed operations.
 
 ### Subd. 5. License fee.
 
@@ -178,19 +184,19 @@ The applicant shall submit to the commissioner the following applicable fees and
 
 ### Subd. 6. Refusal to license.
 
-The commissioner shall refuse to issue a livestock market agency or livestock dealer license if the applicant has not filed a surety bond in the form and amount required under this section and section 17A.05 ; the commissioner may refuse to issue a license if the applicant (1) has not satisfactorily demonstrated by a current balance sheet and financial statement that the applicant's assets exceed liabilities; (2) has been found by the department to have failed to pay, without reasonable cause, obligations incurred in connection with livestock transactions; (3) has failed to maintain and operate livestock or monorail scales in a manner to ensure accurate and correct weights; or (4) has failed to comply with other statutes, rules, or regulations enforced by the commissioner, the Board of Animal Health, the Division of Weights and Measures of the Department of Commerce, or the federal Packers and Stockyards Administration.
+The commissioner shall refuse to issue or renew a livestock market agency, meat packing company, or livestock dealer license if the applicant has not filed a surety bond in the form and amount required under this section and section 17A.05 ; the commissioner may refuse to issue or renew a license if the applicant: (1) has not satisfactorily demonstrated by a current balance sheet and financial statement that the applicant's assets exceed liabilities; (2) has been found by the department to have failed to pay, without reasonable cause, obligations incurred in connection with livestock transactions; (3) has failed to maintain and operate livestock or monorail scales in a manner to ensure accurate and correct weights; or (4) has failed to comply with other statutes, rules, or regulations enforced by the commissioner, the Board of Animal Health, the Division of Weights and Measures of the Department of Commerce, or the federal Packers and Stockyards Administration.
 
 ### Subd. 7. Revocation of license.
 
-Whenever the commissioner finds that any livestock market agency or livestock dealer has violated the provisions of this chapter, or has failed to comply with other laws, rules, or regulations enforced by the Board of Animal Health, the Division of Weights and Measures of the Department of Commerce, or the federal Packers and Stockyards Administration, the commissioner may, by order, pursuant to the provisions of chapter 14, and this subdivision, revoke the license of the offender. Before any such license shall be revoked, the licensee shall be furnished with a statement of the complaints made against the licensee, and a hearing shall be had before the commissioner upon at least ten days' notice to the licensee to determine whether such license shall be revoked, which notice may be served either by certified mail addressed to the address of the licensee as shown in the license application or in the manner provided by law for the service of a summons. At the time and place fixed for hearing, the commissioner or any official, employee or agent of the department authorized by the commissioner, shall receive evidence, administer oaths, examine witnesses, hear the testimony and thereafter file an order either dismissing the proceedings or revoking the license.
+Whenever the commissioner finds that any livestock market agency, meat packing company, or livestock dealer has violated the provisions of this chapter, or has failed to comply with other laws, rules, or regulations enforced by the Board of Animal Health, the Division of Weights and Measures of the Department of Commerce, or the federal Packers and Stockyards Administration, the commissioner may, by order, pursuant to the provisions of chapter 14, and this subdivision, revoke the license of the offender.
 
 ### Subd. 8. Suspension of license.
 
-Whenever the commissioner finds that the licensee has violated provisions of this chapter, or has failed to comply with other laws, rules, or regulations enforced by the Board of Animal Health, the Division of Weights and Measures of the Department of Commerce, or the federal Packers and Stockyards Administration, and that the continued activity of a licensee may cause irreparable injury or loss to persons engaged in business with the licensee, the commissioner may, without hearing, suspend the license of the licensee, provided that when a license is so suspended, the commissioner shall immediately initiate procedures to afford the licensee a hearing pursuant to subdivision 7 except that the ten days' notice required in subdivision 7 may be waived by the licensee.
+Whenever the commissioner finds that the licensee has violated provisions of this chapter, or has failed to comply with other laws, rules, or regulations enforced by the Board of Animal Health, the Division of Weights and Measures of the Department of Commerce, or the federal Packers and Stockyards Administration, and that the continued activity of a licensee may cause irreparable injury or loss to persons engaged in business with the licensee, the commissioner may, without hearing, suspend the license of the licensee, provided that when a license is so suspended, the commissioner shall immediately initiate procedures to afford the licensee a hearing pursuant to subdivision 7.
 
 ### History:
 
-1974 c 347 s 4 ; 1977 c 299 s 3 ,4; 1978 c 674 s 60 ; 1980 c 467 s 31 ; 1981 c 356 s 257 ; 1982 c 424 s 130 ; 1983 c 293 s 30 ; 1984 c 654 art 3 s 19 -22; 1985 c 233 s 1 -3; 1986 c 322 s 1 ,2; 1986 c 444 ; 1987 c 358 s 39 ; 1987 c 384 art 2 s 6 ; 1991 c 288 s 5 ; 1997 c 131 s 1 ; 1Sp2001 c 4 art 6 s 77 ; 2002 c 379 art 1 s 10
+1974 c 347 s 4 ; 1977 c 299 s 3 ,4; 1978 c 674 s 60 ; 1980 c 467 s 31 ; 1981 c 356 s 257 ; 1982 c 424 s 130 ; 1983 c 293 s 30 ; 1984 c 654 art 3 s 19 -22; 1985 c 233 s 1 -3; 1986 c 322 s 1 ,2; 1986 c 444 ; 1987 c 358 s 39 ; 1987 c 384 art 2 s 6 ; 1991 c 288 s 5 ; 1997 c 131 s 1 ; 1Sp2001 c 4 art 6 s 77 ; 2002 c 379 art 1 s 10 ; 2025 c 34 art 4 s 5 -10
 
 ## 17A.05 AMOUNT OF BONDS.
 
@@ -216,31 +222,31 @@ Any person claiming to be damaged by any breach of the conditions of a bond give
 
 ### Subd. 2. Hearing on claims.
 
-In case of default by the licensee, the commissioner shall have the power to have the matter heard as a contested case pursuant to procedures outlined in chapter 14. No hearing shall be required if all affected parties to a bond claim proceeding waive their right to a hearing and agree to accept the commissioner's determination as to the validity of the claim and the allocation of the proceeds of the bond.
+In case of default by the licensee, the commissioner shall have the power to have the matter heard as a contested case pursuant to procedures outlined in chapter 14. The commissioner must first determine whether a claim is valid. If the commissioner determines that a claim is valid, the commissioner must notify the licensee of the determination and that the licensee has 15 days to either pay the claim or appeal the determination. If the licensee does not respond within 15 days, the determination must be considered a final order by the commissioner. If the commissioner determines that a claim is not valid, the commissioner must notify the claimant of the determination and that the claimant has 15 days to appeal the determination. If the claimant does not respond within 15 days, the determination must be considered a final order by the commissioner.
 
 ### Subd. 3. Public notice.
 
-Prior to a hearing, the commissioner shall publish a notice setting forth the default of the licensee and requiring all claimants to file proof of claim with the commissioner within 45 days of the date such notice is published or be barred from participating in the proceeds of the bond. Such publication shall be made in a newspaper published in the county in which the licensee's principal place of business is located. The commissioner shall also fulfill any notice requirements prescribed by chapter 14 and rules of the Office of Administrative Hearings. No claim shall be allowed unless it is filed with the commissioner within one year of the date of the transaction. If a livestock market agency or livestock dealer has on file a Packers and Stockyards Act bond and is registered with the Packers and Stockyards Administration, the terms of the bond or that federal agency's regulations will control.
+After the commissioner determines that a claim is valid, the commissioner shall publish a notice setting forth the default of the licensee and requiring all claimants to file proof of claim with the commissioner within 45 days of the date such notice is published or be barred from participating in the proceeds of the bond. Such publication shall be made in a newspaper published in the county in which the licensee's principal place of business is located. The commissioner shall also fulfill any notice requirements prescribed by chapter 14 and rules of the Office of Administrative Hearings. No claim shall be allowed unless it is filed with the commissioner within one year of the date of the transaction. If a livestock market agency, meat packing company, or livestock dealer has on file a Packers and Stockyards Act bond and is registered with the Packers and Stockyards Administration, the terms of the bond or that federal agency's regulations will control.
 
 ### History:
 
-1974 c 347 s 6 ; 1977 c 299 s 7 ; 1977 c 346 s 2 ,3; 1982 c 424 s 130 ; 1983 c 216 art 1 s 8 ; 1984 c 654 art 3 s 24 ; 1986 c 444
+1974 c 347 s 6 ; 1977 c 299 s 7 ; 1977 c 346 s 2 ,3; 1982 c 424 s 130 ; 1983 c 216 art 1 s 8 ; 1984 c 654 art 3 s 24 ; 1986 c 444; 2025 c 34 art 4 s 11 ,12
 
 ## 17A.07 PROHIBITED CONDUCT.
 
-It shall be unlawful for any person to (1) carry on the business of a livestock market agency, livestock dealer, or public stockyard without a valid and effective license issued by the commissioner under the provisions of section 17A.04 ; (2) carry on the business of a livestock market agency or livestock dealer without filing and maintaining a valid and effective surety bond in conformity with sections 17A.04 and 17A.05 ; (3) carry on the business of a livestock market agency or livestock dealer if the person cannot pay debts as they become due or ceases to pay debts in the ordinary course of business as they become due; (4) use or allow to be used any livestock scale or monorail scale which has not been certified and approved for official use or has been found to be inaccurate; (5) fail to maintain and operate livestock or monorail scales in a manner to ensure accurate and correct weights; (6) weigh livestock or carcasses at other than true and correct weights or issue accounts and records on the basis of inaccurate or incorrect weights; (7) engage in or use any unfair or deceptive practice or device in connection with marketing of livestock; (8) willfully make or cause to be made any false entry or statement of fact in any application, financial statement or report filed with the department under this chapter.
+It shall be unlawful for any person to: (1) carry on the business of a livestock market agency, livestock dealer, livestock dealer agent, meat packing company, meat packing company agent, or public stockyard without a valid and effective license issued by the commissioner under the provisions of section 17A.04 ; (2) carry on the business of a livestock market agency, meat packing company, or livestock dealer without filing and maintaining a valid and effective surety bond in conformity with sections 17A.04 and 17A.05 ; (3) carry on the business of a livestock market agency, meat packing company, or livestock dealer if the person cannot pay debts as they become due or ceases to pay debts in the ordinary course of business as they become due; (4) use or allow to be used any livestock scale or monorail scale which has not been certified and approved for official use or has been found to be inaccurate; (5) fail to maintain and operate livestock or monorail scales in a manner to ensure accurate and correct weights; (6) weigh livestock or carcasses at other than true and correct weights or issue accounts and records on the basis of inaccurate or incorrect weights; (7) engage in or use any unfair or deceptive practice or device in connection with marketing of livestock; (8) willfully make or cause to be made any false entry or statement of fact in any application, financial statement or report filed with the department under this chapter.
 
 ### History:
 
-1974 c 347 s 7 ; 1984 c 654 art 3 s 25 ; 1986 c 444
+1974 c 347 s 7 ; 1984 c 654 art 3 s 25 ; 1986 c 444; 2025 c 34 art 4 s 13
 
 ## 17A.08 RECORD KEEPING.
 
-Every person shall make and retain such accounts, records, and memoranda necessary to fully and correctly disclose all transactions involved in the person's business, including the true ownership of such business by stockholding or otherwise. Whenever the commissioner finds that the accounts, records, and memoranda of any such person do not fully and correctly disclose all transactions involved in the person's business, the commissioner may prescribe the manner or form and length of time for retention which such accounts, records, and memoranda shall be kept. The commissioner shall at all reasonable times have access to, for the purpose of examination, and the right to copy any documentary evidence of any person being investigated or proceeded against.
+Every person shall make and retain such accounts, records, and memoranda necessary to fully and correctly disclose all transactions involved in the person's business, including the true ownership of such business by stockholding or otherwise. Whenever the commissioner finds that the accounts, records, and memoranda of any such person do not fully and correctly disclose all transactions involved in the person's business, the commissioner may take enforcement actions in addition to prescribing the manner or form and length of time for retention which such accounts, records, and memoranda shall be kept. The commissioner shall at all reasonable times have access to, for the purpose of examination, and the right to copy any documentary evidence of any person being investigated or proceeded against.
 
 ### History:
 
-1974 c 347 s 8 ; 1986 c 444
+1974 c 347 s 8 ; 1986 c 444; 2025 c 34 art 4 s 14
 
 ## 17A.09 FEEDER PIG MARKETS.
 
@@ -370,11 +376,11 @@ Notwithstanding chapter 14, after an answer has been timely filed the case must 
 
 ## 17A.15 POWERS AND DUTIES OF COMMISSIONER.
 
-The commissioner shall enforce the provisions of Laws 1974, chapter 347 and shall promulgate, in the manner provided by law, such rules as the commissioner deems necessary or desirable, and may cooperate with any department of state or government, to carry out the provisions of sections 17A.01 to 17A.15 . The commissioner or a duly authorized agent shall have the power to issue subpoenas, administer oaths and affirmations, examine witnesses, receive evidence, and shall have the power to require by subpoena the attendance and testimony of witnesses and the production of all such documentary evidence relating to any matter under investigation or administrative proceeding.
+The commissioner shall enforce the provisions of this chapter and shall promulgate, in the manner provided by law, such rules as the commissioner deems necessary or desirable, and may cooperate with any department of state or government, to carry out the provisions of sections 17A.01 to 17A.15 . The commissioner or a duly authorized agent shall have the power to issue subpoenas, administer oaths and affirmations, examine witnesses, receive evidence, and shall have the power to require by subpoena the attendance and testimony of witnesses and the production of all such documentary evidence relating to any matter under investigation or administrative proceeding.
 
 ### History:
 
-1974 c 347 s 15 ; 1985 c 248 s 70 ; 1986 c 444
+1974 c 347 s 15 ; 1985 c 248 s 70 ; 1986 c 444; 2025 c 34 art 4 s 15
 
 ## 17A.151 DUTY TO PROSECUTE.
 
