@@ -1144,11 +1144,11 @@ Notwithstanding subdivision 1, nothing in sections 62A.049 , 62A.60 , and 72A.20
 
 ### Subd. 2. Coverage cancellation; nonrenewal.
 
-No health maintenance organization may cancel or fail to renew the coverage of an enrollee except for (1) failure to pay the charge for health care coverage; (2) termination of the health care plan; (3) termination of the group plan; (4) enrollee moving out of the area served, subject to section 62A.17 , subdivisions 1 and 6, and section 62D.104 ; (5) enrollee moving out of an eligible group, subject to section 62A.17 , subdivisions 1 and 6, and section 62D.104 ; (6) failure to make co-payments required by the health care plan; (7) fraud or misrepresentation by the enrollee with respect to eligibility for coverage or any other material fact; or (8) other reasons established in rules promulgated by the commissioner of health.
+No health maintenance organization may cancel or fail to renew the coverage of an enrollee except for: (1) failure to pay the charge for health care coverage; (2) termination of the health care plan subject to section 62A.65 , subdivisions 2 and 2a; (3) termination of the group plan; (4) enrollee moving out of the area served, subject to sections 62A.17 , subdivisions 1 and 6, and 62D.104 ; (5) enrollee moving out of an eligible group, subject to sections 62A.17 , subdivisions 1 and 6, and 62D.104 ; (6) failure to pay premiums as provided by the terms of the health care plan, including timeliness requirements; (7) fraud or misrepresentation by the enrollee with respect to eligibility for coverage or any other material fact; or (8) other reasons established in rules promulgated by the commissioner of health.
 
 ### Subd. 2a. Cancellation or nonrenewal notice.
 
-Enrollees shall be given 30 days' notice of any cancellation or nonrenewal, except that enrollees who are eligible to receive replacement coverage under section 62D.121, subdivision 1 , shall receive 90 days' notice as provided under section 62D.121, subdivision 5 .
+Enrollees shall be given 30 days' notice of any cancellation or nonrenewal, except that: (1) enrollees in a plan terminated under section 62A.65, subdivisions 2 , clause (4), and 2a, must receive the 90 days' notice required under section 62A.65, subdivision 2a , paragraph (a), clause (2); and (2) enrollees who are eligible to receive replacement coverage under section 62D.121, subdivision 1 , shall receive 90 days' notice as provided under section 62D.121, subdivision 5 .
 
 ### Subd. 3. Use of terms.
 
@@ -1252,13 +1252,13 @@ A health maintenance organization may not deny or limit coverage of a service wh
 
 ### History:
 
-1973 c 670 s 12 ; 1974 c 284 s 8 ,9; 1975 c 323 s 4 ; 1976 c 296 art 1 s 18 ; 1977 c 305 s 45 ; 1980 c 614 s 74 ; 1983 c 289 s 114 subd 1; 1984 c 464 s 30 -36; 1984 c 641 s 5 ; 1984 c 655 art 1 s 92 ; 1985 c 248 s 70 ; 1987 c 384 art 2 s 1 ; 1988 c 434 s 11 ,12; 1988 c 592 s 8 ,9; 1988 c 612 s 19 ,20; 1989 c 330 s 23 ; 1993 c 345 art 5 s 6 ; 1994 c 485 s 65 ; 1994 c 625 art 10 s 13 ; 1995 c 75 s 2 ; 1996 c 305 art 1 s 20 ; 1997 c 205 s 15 ; 1999 c 177 s 43 ; 1Sp2019 c 9 art 8 s 3 ; 2024 c 127 art 57 s 12
+1973 c 670 s 12 ; 1974 c 284 s 8 ,9; 1975 c 323 s 4 ; 1976 c 296 art 1 s 18 ; 1977 c 305 s 45 ; 1980 c 614 s 74 ; 1983 c 289 s 114 subd 1; 1984 c 464 s 30 -36; 1984 c 641 s 5 ; 1984 c 655 art 1 s 92 ; 1985 c 248 s 70 ; 1987 c 384 art 2 s 1 ; 1988 c 434 s 11 ,12; 1988 c 592 s 8 ,9; 1988 c 612 s 19 ,20; 1989 c 330 s 23 ; 1993 c 345 art 5 s 6 ; 1994 c 485 s 65 ; 1994 c 625 art 10 s 13 ; 1995 c 75 s 2 ; 1996 c 305 art 1 s 20 ; 1997 c 205 s 15 ; 1999 c 177 s 43 ; 1Sp2019 c 9 art 8 s 3 ; 2024 c 127 art 57 s 12 ; 1Sp2025 c 4 art 3 s 6 ,7
 
 ## 62D.121 REQUIRED REPLACEMENT COVERAGE.
 
 ### Subdivision 1. Replacement coverage.
 
-When membership of an enrollee who has individual health coverage is terminated by the health maintenance organization for a reason other than (a) failure to pay the charge for health care coverage; (b) failure to make co-payments required by the health care plan; (c) enrollee moving out of the area served; or (d) a materially false statement or misrepresentation by the enrollee in the application for membership, the health maintenance organization must offer or arrange to offer replacement coverage, without evidence of insurability, without preexisting condition exclusions, and without interruption of coverage.
+When membership of an enrollee who has individual health coverage is terminated by the health maintenance organization for a reason other than (a) failure to pay the charge for health care coverage; (b) failure to pay premiums as provided by the terms of the health care plan, including timeliness requirements; (c) enrollee moving out of the area served; or (d) a materially false statement or misrepresentation by the enrollee in the application for membership, the health maintenance organization must offer or arrange to offer replacement coverage, without evidence of insurability, without preexisting condition exclusions, and without interruption of coverage.
 
 ### Subd. 2. Health maintenance organization coverage required.
 
@@ -1294,7 +1294,7 @@ If the commissioner determines that there are not enough providers to assure tha
 
 ### History:
 
-1988 c 434 s 13 ; 1989 c 258 s 10 ; 1990 c 538 s 25 ,26; 2002 c 277 s 32
+1988 c 434 s 13 ; 1989 c 258 s 10 ; 1990 c 538 s 25 ,26; 2002 c 277 s 32 ; 1Sp2025 c 4 art 3 s 8
 
 62D.122 [Repealed, 1988 c 434 s 24 ; 1990 c 538 s 31 ]
 
@@ -1700,27 +1700,29 @@ The commissioner shall adopt rules that address the issue of appropriate prior a
 
 ## 62D.21 FEES.
 
-Every health maintenance organization subject to sections 62D.01 to 62D.30 shall pay to the commissioner of health fees as prescribed by the commissioner of health pursuant to section 144.122 for the following:
+Every health maintenance organization subject to sections 62D.01 to 62D.30 shall pay to the commissioner of health the following fees:
 
-(1) filing an application for a certificate of authority;
+(1) filing an application for a certificate of authority: $10,000;
 
-(2) filing an amendment to a certificate of authority;
+(2) filing an amendment to a certificate of authority: $125;
 
-(3) filing each annual report; and
+(3) filing each annual report: $400;
 
-(4) other filings, as specified by rule.
+(4) filing each quarterly report: $200; and
+
+(5) filing annual plan review documents, amendments to plan documents, and quality plans: $125.
 
 ### History:
 
-1973 c 670 s 21 ; 1975 c 310 s 1 ; 1977 c 305 s 45 ; 1985 c 248 s 70 ; 1987 c 384 art 2 s 1
+1973 c 670 s 21 ; 1975 c 310 s 1 ; 1977 c 305 s 45 ; 1985 c 248 s 70 ; 1987 c 384 art 2 s 1 ; 1Sp2025 c 3 art 1 s 1
 
 ## 62D.211 RENEWAL FEE.
 
-Each health maintenance organization subject to sections 62D.01 to 62D.30 shall submit to the commissioner of health each year before June 15 a certificate of authority renewal fee in the amount of $10,000 each plus 20 cents per person enrolled in the health maintenance organization on December 31 of the preceding year. The commissioner may adjust the renewal fee in rule under the provisions of chapter 14.
+Each health maintenance organization subject to sections 62D.01 to 62D.30 shall submit to the commissioner of health each year before June 15 a certificate of authority renewal fee in the amount of $30,000 each plus 88 cents per person enrolled in the health maintenance organization on December 31 of the preceding year.
 
 ### History:
 
-1987 c 384 art 2 s 1 ; 1987 c 403 art 2 s 2 ; 1990 c 538 s 30
+1987 c 384 art 2 s 1 ; 1987 c 403 art 2 s 2 ; 1990 c 538 s 30 ; 1Sp2025 c 3 art 1 s 2
 
 ## 62D.22 STATUTORY CONSTRUCTION AND RELATIONSHIP TO OTHER LAWS.
 
@@ -1782,9 +1784,13 @@ Health maintenance organizations are subject to sections 60A.135 , 60A.136 , 60A
 
 In addition to the conditions in section 60D.17, subdivision 1 , subjecting a health maintenance organization to filing requirements, no person other than the issuer shall acquire all or substantially all of the assets of a domestic nonprofit health maintenance organization through any means unless at the time the offer, request, or invitation is made or the agreement is entered into the person has filed with the commissioner and has sent to the health maintenance organization a statement containing the information required in section 60D.17 and the offer, request, invitation, agreement, or acquisition has been approved by the commissioner of health in the manner prescribed in section 60D.17 .
 
+### Subd. 3. Exception.
+
+Notwithstanding subdivision 1, health maintenance organizations are not subject to oversight under this section with respect to section 60D.20, subdivision 1, paragraphs (a), clauses (7) to (9), and (f).
+
 ### History:
 
-2024 c 127 art 57 s 16
+2024 c 127 art 57 s 16 ; 1Sp2025 c 4 art 4 s 23
 
 ## 62D.23 FILINGS AND REPORTS AS PUBLIC DOCUMENTS.
 
