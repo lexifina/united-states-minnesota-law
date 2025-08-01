@@ -140,7 +140,7 @@ For purposes of this chapter, the following terms have the meanings given them.
 
 (5) an agency, instrumentality, or political subdivision of Minnesota;
 
-(6) a regulated lender organized under chapter 56, except that a regulated lender must file the annual report required for lenders under section 58B.03, subdivision 11 ; or
+(6) a regulated lender organized under chapter 56, except that a regulated lender must file the annual report required for lenders under section 58B.03, subdivision 10 ; or
 
 (7) a person who is not in the business of making student loans and who makes no more than three student loans, with the person's own funds, during any 12-month period.
 
@@ -150,7 +150,7 @@ For purposes of this chapter, the following terms have the meanings given them.
 
 ### History:
 
-1Sp2021 c 4 art 6 s 3 ; 2024 c 114 art 3 s 11 ,12
+1Sp2021 c 4 art 6 s 3 ; 2024 c 114 art 3 s 11 ,12; 1Sp2025 c 4 art 2 s 8
 
 ## 58B.03 LICENSING OF STUDENT LOAN SERVICERS.
 
