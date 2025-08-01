@@ -1108,9 +1108,11 @@ The commissioner may by order take any or all of the following actions: (a) deny
 
 (9) has had a certificate of authority denied, suspended, or revoked, has been censured or reprimanded, has been the subject of any other discipline imposed by, or has paid or has been required to pay a monetary penalty or fine to, another state;
 
-(10) agents, officers, or directors refuse to submit to examination or perform any related legal obligation; or
+(10) agents, officers, or directors refuse to submit to examination or perform any related legal obligation;
 
-(11) has violated or failed to comply with, any of the provisions of the insurance laws including chapter 45 or chapters 60A to 72A or any rule or order under those chapters.
+(11) has violated or failed to comply with, any of the provisions of the insurance laws including chapter 45 or chapters 60A to 72A or any rule or order under those chapters; or
+
+(12) has failed to pay the assessment imposed under section 62E.23, subdivision 1a .
 
 ### Subd. 2. Suspension or revocation of authority or censure.
 
@@ -1130,7 +1132,7 @@ No insurer shall withdraw from this state until its direct liability to its poli
 
 ### History:
 
-1992 c 564 art 3 s 2 ; 1994 c 425 s 1 ; 1994 c 485 s 6 ; 1999 c 177 s 3 ,4; 2000 c 483 s 2 ,3
+1992 c 564 art 3 s 2 ; 1994 c 425 s 1 ; 1994 c 485 s 6 ; 1999 c 177 s 3 ,4; 2000 c 483 s 2 ,3; 1Sp2025 c 4 art 6 s 1
 
 60A.053 MS 2008 [Expired, 2000 c 367 s 1 ]
 
@@ -5226,15 +5228,15 @@ Insurance shall not be placed by the surplus lines broker with a nonadmitted ins
 
 There shall be a rebuttable presumption that the following coverages are available from a licensed insurer:
 
-(a) all mandatory automobile insurance coverages required by chapter 65B;
+(1) all mandatory automobile insurance coverages required by chapter 65B;
 
-(b) private passenger automobile physical damage coverage;
+(2) private passenger automobile physical damage coverage;
 
-(c) homeowners and property insurance on owner-occupied dwellings whose value is less than $500,000. This figure shall be changed annually by the commissioner by the same percentage as the Consumer Price Index for the Minneapolis-St. Paul Metropolitan Area is changed;
+(3) homeowners and property insurance on owner-occupied dwellings whose value is less than $500,000;
 
-(d) any coverage readily available from three or more licensed insurers unless the licensed insurers quote a premium and terms not competitive with a premium and terms quoted by an eligible surplus lines insurer; and
+(4) any coverage readily available from three or more licensed insurers unless the licensed insurers quote a premium and terms not competitive with a premium and terms quoted by an eligible surplus lines insurer; and
 
-(e) workers' compensation insurance, except excess workers' compensation insurance which is not available from the Workers' Compensation Reinsurance Association.
+(5) workers' compensation insurance, except excess workers' compensation insurance which is not available from the Workers' Compensation Reinsurance Association.
 
 ### Subd. 3. Unavailability of other coverage; presumption.
 
@@ -5260,9 +5262,13 @@ A surplus lines broker is not required to make a diligent search to determine wh
 
 Coverage for a risk that was referred to a surplus lines broker by a Minnesota licensed insurance producer who is not affiliated with the surplus lines broker is deemed unavailable from a licensed insurer.
 
+### Subd. 7. FAIR plan coverage; notice.
+
+If the insurance placed by the surplus lines broker with a nonadmitted insurer is homeowners or property insurance on an owner-occupied dwelling, the broker must print, type, or stamp in not less than ten-point type on the face of the policy the following notice: "YOU MAY BE ELIGIBLE FOR COVERAGE THROUGH THE MINNESOTA FAIR PLAN, WHICH MAKES AVAILABLE PROPERTY AND LIABILITY COVERAGE, AS DEFINED BY THE MINNESOTA FAIR PLAN ACT, TO QUALIFIED APPLICANTS WHO HAVE BEEN UNABLE TO SECURE PROPERTY AND LIABILITY INSURANCE THROUGH THE NORMAL INSURANCE MARKETS." The notice under this subdivision must not be covered or concealed in any manner, and is in addition to the notice required under section 60A.207 or 60A.209 .
+
 ### History:
 
-1981 c 221 s 6 ; 1992 c 564 art 1 s 21 ; 2009 c 178 art 1 s 9 ; 2011 c 108 s 14 ; 2024 c 114 art 1 s 1
+1981 c 221 s 6 ; 1992 c 564 art 1 s 21 ; 2009 c 178 art 1 s 9 ; 2011 c 108 s 14 ; 2024 c 114 art 1 s 1 ; 1Sp2025 c 4 art 3 s 1 ,2
 
 ## 60A.202 EVIDENCE OF PLACEMENT OF INSURANCE BY BROKER.
 
@@ -7986,7 +7992,7 @@ For claims incurred on or after January 1, 2004:
 
 The 1987 Commissioners Group Disability Income Table (87CGDT);
 
-(2) Single Premium Credit Disability
+(2) Single Premium Credit Disability.
 
 (a) Contract Reserves:
 
@@ -8244,7 +8250,7 @@ The definitions in this section apply to sections 60A.951 to 60A.956 .
 
 ### Subd. 2. Authorized person.
 
-"Authorized person" means the county attorney, sheriff, or chief of police responsible for investigations in the county where the suspected insurance fraud occurred; the superintendent of the Bureau of Criminal Apprehension; the commissioner of commerce; the Commerce Fraud Bureau; the commissioner of labor and industry; the attorney general; or any duly constituted criminal investigative department or agency of the United States.
+"Authorized person" means the county attorney, sheriff, or chief of police responsible for investigations in the county where the suspected insurance fraud occurred; the superintendent of the Bureau of Criminal Apprehension; the commissioner of commerce; the commissioner of labor and industry; the attorney general; or any duly constituted criminal investigative department or agency of the United States.
 
 ### Subd. 3. Commissioner.
 
@@ -8310,7 +8316,7 @@ The definitions in this section apply to sections 60A.951 to 60A.956 .
 
 ### History:
 
-1994 c 574 s 1 ; 1995 c 258 s 9 ,10; 1997 c 225 art 2 s 1 ; 2002 c 331 s 2 -8; 2013 c 135 art 3 s 22
+1994 c 574 s 1 ; 1995 c 258 s 9 ,10; 1997 c 225 art 2 s 1 ; 2002 c 331 s 2 -8; 2013 c 135 art 3 s 22 ; 2025 c 35 art 3 s 9
 
 ## 60A.952 DISCLOSURE OF INFORMATION.
 
@@ -8318,9 +8324,9 @@ The definitions in this section apply to sections 60A.951 to 60A.956 .
 
 After receiving a written request from an authorized person stating that the authorized person has reason to believe that a crime or civil fraud has been committed in connection with an insurance claim, insurance transaction, payment, or application, an insurer must release to the authorized person all relevant information in the insurer's possession.
 
-### Subd. 2. Notice to and cooperation with the Commerce Fraud Bureau.
+### Subd. 2. Notice to and cooperation with the Bureau of Criminal Apprehension.
 
-Any insurer or insurance professional that has reasonable belief that an act of insurance fraud will be, is being, or has been committed, shall furnish and disclose all relevant information to the Commerce Fraud Bureau or to any authorized person and cooperate fully with any investigation conducted by the Commerce Fraud Bureau. Any person that has a reasonable belief that an act of insurance fraud will be, is being, or has been committed, or any person who collects, reviews, or analyzes information concerning insurance fraud may furnish and disclose any information in its possession concerning the act to the Commerce Fraud Bureau, any authorized person, or to an authorized representative of an insurer that requests the information for the purpose of detecting, prosecuting, or preventing insurance fraud. The insurer may also release relevant information to any person authorized to receive the information under section 72A.502, subdivision 2 . If disclosure is made to an authorized person other than the Commerce Fraud Bureau, a copy of the disclosure must be sent to the Commerce Fraud Bureau.
+Any insurer or insurance professional that has reasonable belief that an act of insurance fraud will be, is being, or has been committed, shall furnish and disclose all relevant information to the Bureau of Criminal Apprehension or to any authorized person and cooperate fully with any investigation conducted by the Bureau of Criminal Apprehension. Any person that has a reasonable belief that an act of insurance fraud will be, is being, or has been committed, or any person who collects, reviews, or analyzes information concerning insurance fraud, may furnish and disclose any information in its possession concerning the act to the Bureau of Criminal Apprehension, any authorized person, or to an authorized representative of an insurer that requests the information for the purpose of detecting, prosecuting, or preventing insurance fraud. The insurer may also release relevant information to any person authorized to receive the information under section 72A.502, subdivision 2 . If disclosure is made to an authorized person other than the Bureau of Criminal Apprehension, a copy of the disclosure must be sent to the Bureau of Criminal Apprehension.
 
 ### Subd. 3. Immunity from liability.
 
@@ -8328,15 +8334,15 @@ If insurers, insurance support organizations as defined in section 72A.491, subd
 
 ### Subd. 4. Tolling of time periods.
 
-If an insurer has a reasonable or probable cause to believe that an insurance fraud has been committed in connection with an insurance claim, and has properly notified the Commerce Fraud Bureau of its suspicions according to subdivision 2, the notification tolls any applicable time period in any unfair claims practices statute or related regulations, or any action on the claim against the insurer to whom the claim had been presented for bad faith, until 30 days after determination by the Commerce Fraud Bureau and notice to the insurer that the division will not recommend action on the claim.
+If an insurer has a reasonable or probable cause to believe that an insurance fraud has been committed in connection with an insurance claim, and has properly notified the Bureau of Criminal Apprehension of its suspicions according to subdivision 2, the notification tolls any applicable time period in any unfair claims practices statute or related regulations, or any action on the claim against the insurer to whom the claim had been presented for bad faith, until 30 days after determination by the Bureau of Criminal Apprehension and notice to the insurer that the Bureau of Criminal Apprehension will not recommend action on the claim.
 
 ### Subd. 5. Reward for information.
 
-The Commerce Fraud Bureau, in cooperation with authorized insurers and insurance professionals, may establish a voluntary fund to reward persons not connected with the insurance industry who provide information or furnish evidence leading to the arrest and conviction of persons responsible for insurance fraud.
+The Bureau of Criminal Apprehension, in cooperation with authorized insurers and insurance professionals, may establish a voluntary fund to reward persons not connected with the insurance industry who provide information or furnish evidence leading to the arrest and conviction of persons responsible for insurance fraud.
 
 ### History:
 
-1994 c 574 s 2 ; 2002 c 331 s 9 -12; 2013 c 135 art 3 s 22 ; 2014 c 310 s 2
+1994 c 574 s 2 ; 2002 c 331 s 9 -12; 2013 c 135 art 3 s 22 ; 2014 c 310 s 2 ; 2025 c 35 art 3 s 10 -12
 
 ## 60A.953 ENFORCEMENT; REFUSAL TO COOPERATE WITH AN INVESTIGATION.
 
@@ -8360,11 +8366,11 @@ An insurer shall institute, implement, and maintain an antifraud plan. For the p
 
 ### Subd. 2. Review.
 
-The commissioner may review each insurer's antifraud plan to determine whether it complies with the requirements of this section. If the commissioner finds that an insurer's antifraud plan does not comply with the requirements of this section, the commissioner shall disapprove the plan and send a notice of disapproval, along with the reasons for disapproval, to the insurer. An insurer whose antifraud plan has been disapproved by the commissioner shall submit a new plan to the commissioner within 60 days after the plan was disapproved. The commissioner may examine an insurer's procedures to determine whether the insurer is complying with its antifraud plan. The commissioner shall withhold from public inspection any part of an insurer's antifraud plan for so long as the commissioner deems the withholding to be in the public interest.
+The commissioner may review each insurer's antifraud plan to determine whether it complies with the requirements of this section. If the commissioner finds that an insurer's antifraud plan does not comply with the requirements of this section, the commissioner shall disapprove the plan and send a notice of disapproval, along with the reasons for disapproval, to the insurer. An insurer whose antifraud plan has been disapproved by the commissioner shall submit a new plan to the commissioner within 60 days after the plan was disapproved. The commissioner may examine an insurer's procedures to determine whether the insurer is complying with its antifraud plan. The commissioner shall withhold from public inspection any part of an insurer's antifraud plan for so long as the commissioner deems the withholding to be in the public interest. The commissioner may share an insurer's complete antifraud plan with the Bureau of Criminal Apprehension.
 
 ### History:
 
-1994 c 574 s 4 ; 1995 c 258 s 11 ; 2022 c 93 art 2 s 25
+1994 c 574 s 4 ; 1995 c 258 s 11 ; 2022 c 93 art 2 s 25 ; 2025 c 35 art 3 s 13
 
 ## 60A.955 CLAIM FORMS TO CONTAIN FRAUD WARNING.
 
@@ -8376,11 +8382,11 @@ All insurance claim forms issued by an insurer for use in submitting a claim for
 
 ## 60A.956 OTHER LAW ENFORCEMENT AUTHORITY.
 
-Nothing in sections 60A.951 to 60A.956 preempts the authority of or relieves the duty of any other law enforcement agencies to investigate and prosecute alleged violations of law, prevents or prohibits a person from voluntarily disclosing any information concerning insurance fraud to any law enforcement agency other than the Commerce Fraud Bureau, or limits any of the powers granted elsewhere by the laws of this state to the commissioner of commerce to investigate alleged violations of law and to take appropriate action.
+Nothing in sections 60A.951 to 60A.956 preempts the authority of or relieves the duty of any other law enforcement agencies to investigate and prosecute alleged violations of law, prevents or prohibits a person from voluntarily disclosing any information concerning insurance fraud to any law enforcement agency other than the Bureau of Criminal Apprehension, or limits any of the powers granted elsewhere by the laws of this state to the commissioner of commerce to investigate alleged violations of law and to take appropriate action.
 
 ### History:
 
-2002 c 331 s 14 ; 2013 c 135 art 3 s 22
+2002 c 331 s 14 ; 2013 c 135 art 3 s 22 ; 2025 c 35 art 3 s 14
 
 ## VIATICAL SETTLEMENTS
 
