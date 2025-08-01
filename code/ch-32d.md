@@ -76,6 +76,8 @@ DAIRY TRADE PRACTICES
 
 32D.30 | DAIRY DEVELOPMENT AND PROFITABILITY ENHANCEMENT.
 
+32D.31 | MILK MARKETING LICENSE; PERMIT.
+
 ## 32D.01 DEFINITIONS.
 
 ### Subdivision 1. Scope.
@@ -126,6 +128,18 @@ The definitions in this section apply to this chapter.
 
 "Milk-receiving station" means a dairy plant where raw milk for pasteurization or for manufacture is received, handled, or prepared for processing or for resale as unpasteurized milk or fluid milk products.
 
+### Subd. 12a. Milk marketer.
+
+"Milk marketer" means any person who collects or procures milk from dairy producers in Minnesota or markets milk on behalf of Minnesota dairy producers. Milk marketer does not include:
+
+(1) a person who only brokers a contract between a milk producer and a milk contractor but does not become a party to the contract, take control of the milk, or accept payment on behalf of the milk producer;
+
+(2) a person who only buys or sells milk on a board of trade or commodity exchange;
+
+(3) a person who collects milk solely from their own farm, for use in their own dairy plant; or
+
+(4) a person who only sells milk direct to the end consumer, from their own farm.
+
 ### Subd. 13. Minnesota farmstead cheese.
 
 "Minnesota farmstead cheese" means cheese manufactured in Minnesota on the same farm that the milk used in its manufacturing is produced.
@@ -152,7 +166,7 @@ The definitions in this section apply to this chapter.
 
 ### History:
 
-2017 c 88 art 3 s 6
+2017 c 88 art 3 s 6 ; 2025 c 34 art 3 s 16
 
 ## INSPECTION AND ENFORCEMENT
 
@@ -701,3 +715,63 @@ No later than July 1 each year, the commissioner must submit a detailed accompli
 ### History:
 
 1Sp2021 c 3 art 1 s 6 ; 2024 c 126 art 2 s 55 ; 2024 c 127 art 38 s 55
+
+## 32D.31 MILK MARKETING LICENSE; PERMIT.
+
+### Subdivision 1. License requirement and eligibility.
+
+A current milk marketing license is required for any milk marketer who procures more than 700,000 pounds of milk annually from Minnesota farms. Before a milk marketing license is issued, the commissioner must determine that the applicant meets the relevant licensing requirements.
+
+### Subd. 2. Application.
+
+An applicant for a milk marketing license must apply on a form provided by the commissioner. An applicant must also submit:
+
+(1) a report of the total milk payroll obligations that the applicant incurred during the applicant's last completed fiscal year. If the applicant has not yet operated as a milk marketer in Minnesota, the applicant shall estimate the total milk payroll obligations that the applicant will incur during the applicant's first complete fiscal year;
+
+(2) a report of any milk payroll obligations to dairy producers that were unpaid during the applicant's last completed fiscal year and the payroll amount; and
+
+(3) the total amount of hundredweights procured, collected, or marketed from Minnesota milk producers during the applicant's last completed fiscal year.
+
+### Subd. 3. Term of license; transferability.
+
+A milk marketing license issued by the commissioner expires on December 31 of each year, must be renewed annually, and is not transferable.
+
+### Subd. 4. Fees and penalties.
+
+(a) The fee for a milk marketing license is:
+
+(1) $100 for an initial license; and
+
+(2) $250 annually for a license renewal.
+
+(b) The fee must be paid to the commissioner before the commissioner issues an initial or renewal license. If a person has not applied for a milk marketing license renewal before January 1, a late fee of $100 must be imposed. After January 1, 2026, any person who requires a milk marketing license and conducts activities subject to licensing within 365 days prior to obtaining a milk marketing license must pay a penalty of $250 to receive the person's initial license.
+
+### Subd. 5. License requirements.
+
+An applicant for a milk marketing license must:
+
+(1) complete monthly procurement payments under section 32D.11 , if applicable;
+
+(2) provide, upon request of the commissioner, a list of dairy producers from whom the applicant collects milk;
+
+(3) provide dairy field service as described in section 32D.02, subdivision 6 ;
+
+(4) submit associated farm inspection fees as required under sections 32D.06 and 32D.08 ;
+
+(5) provide, upon the request of the commissioner, a financial statement to demonstrate that sufficient financial resources are available to satisfy payroll obligations for milk that is procured or collected from Minnesota dairy producers; and
+
+(6) satisfy all contractual payments and agreements made with any Minnesota dairy producer that maintains a permit or certification as required under section 32D.05 or 32D.07 . A person's failure to pay dairy producers in accordance with contracts may result in the revocation or suspension of the person's milk marketing license.
+
+### Subd. 6. Permit requirement.
+
+(a) A person conducting the following activities must hold a valid milk marketing permit:
+
+(1) any activities subject to a milk marketing license; or
+
+(2) if the person is a Minnesota milk producer, marketing milk on the producer's own behalf.
+
+(b) An applicant must apply for a milk marketing permit on a form provided by the commissioner. A milk marketing permit must be issued to an applicant in conjunction with the initial license issued and must contain a milk marketing permit number. An applicant for a milk marketing permit must not be required to pay a fee to the commissioner when applying. A milk marketing permit is valid if the holder of the permit maintains a current milk marketing license or continues to market the permit holder's own milk, with no renewals required.
+
+### History:
+
+2025 c 34 art 3 s 17
