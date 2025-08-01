@@ -26,6 +26,8 @@ LOBBYIST AND PRINCIPAL REPORTS
 
 10A.065 | Subdivisions renumbered, repealed, or no longer in effect
 
+10A.066 | HANDBOOK FOR LOBBYING.
+
 PUBLIC OFFICIALS
 
 10A.07 | CONFLICTS OF INTEREST.
@@ -61,6 +63,8 @@ CAMPAIGN FINANCE; ORGANIZATION AND REPORTING
 10A.17 | EXPENDITURES.
 
 10A.173 | NONCAMPAIGN DISBURSEMENTS.
+
+10A.174 | INAUGURAL EVENT AND TRANSITION EXPENSES.
 
 10A.175 | COORDINATED AND NONCOORDINATED EXPENDITURES; DEFINITIONS.
 
@@ -189,6 +193,8 @@ MISCELLANEOUS
 10A.50 | [Repealed, 1999 c 220 s 51 ]
 
 10A.51 | [Repealed, 1999 c 220 s 51 ]
+
+10A.52 | MAJOR DECISION OF NONELECTED LOCAL OFFICIALS.
 
 ## GENERAL PROVISIONS; DUTIES OF BOARD
 
@@ -348,6 +354,10 @@ Except as provided in clause (1), "expenditure" includes the dollar value of a d
 
 (2) employed by a business that has contracted with the political subdivision to provide legal counsel, professional services, or policy recommendations to the political subdivision.
 
+### Subd. 16c. Expert witness.
+
+"Expert witness" means an individual preparing or delivering testimony or a report consisting of information, data, or professional opinions on which the individual has particular expertise gained through formal education, professional or occupational training, or experience in a field in which the individual is or has been employed.
+
 ### Subd. 17. Financial institution.
 
 "Financial institution" means a lending institution chartered by an agency of the federal government or regulated by the commissioner of commerce.
@@ -420,19 +430,21 @@ Except as provided in clause (1), "expenditure" includes the dollar value of a d
 
 (3) an elected local official;
 
-(4) a nonelected local official or an employee of a political subdivision acting in an official capacity, unless the nonelected official or employee of a political subdivision spends more than 50 hours in any month attempting to influence legislative or administrative action, or the official action of a political subdivision other than the political subdivision employing the official or employee, by communicating or urging others to communicate with public or local officials, including time spent monitoring legislative or administrative action, or the official action of a political subdivision, and related research, analysis, and compilation and dissemination of information relating to legislative or administrative policy in this state, or to the policies of political subdivisions;
+(4) a nonelected local official or an employee of a political subdivision acting in an official capacity, unless the local official or employee spends more than 50 hours in any month attempting to influence legislative or administrative action or the official action of a metropolitan governmental unit, other than a political subdivision employing the official or employee, by communicating with public or local officials;
 
 (5) a party or the party's representative appearing in a proceeding before a state board, commission, or agency of the executive branch unless the board, commission, or agency is taking administrative action;
 
 (6) an individual while engaged in selling goods or services to be paid for by public funds;
 
-(7) a news medium or its employees or agents while engaged in the publishing or broadcasting of news items, editorial comments, or paid advertisements which directly or indirectly urge official action;
+(7) a finance professional subject to Security Exchange Commission regulation who works with a registered lobbyist and a principal to the extent the finance professional is participating in conduit financing through a political subdivision;
 
-(8) a paid expert witness whose testimony is requested by the body before which the witness is appearing, but only to the extent of preparing or delivering testimony;
+(8) a news medium or its employees or agents while engaged in the publishing or broadcasting of news items, editorial comments, or paid advertisements which directly or indirectly urge official action;
 
-(9) a party or the party's representative appearing to present a claim to the legislature and communicating to legislators only by the filing of a claim form and supporting documents and by appearing at public hearings on the claim; or
+(9) an expert witness who communicates with public or local officials, other than the Public Utilities Commission, if the communication occurs at a public meeting or is made available to the general public;
 
-(10) an individual providing information or advice to members of a collective bargaining unit when the unit is actively engaged in the collective bargaining process with a state agency or a political subdivision.
+(10) a party or the party's representative appearing to present a claim to the legislature and communicating to legislators only by the filing of a claim form and supporting documents and by appearing at public hearings on the claim; or
+
+(11) an individual providing information or advice to members of a collective bargaining unit when the unit is actively engaged in the collective bargaining process with a state agency or a political subdivision.
 
 (c) An individual who volunteers personal time to work without pay or other consideration on a lobbying campaign, and who does not spend more than the limit in paragraph (a), clause (2), need not register as a lobbyist.
 
@@ -440,7 +452,13 @@ Except as provided in clause (1), "expenditure" includes the dollar value of a d
 
 ### Subd. 22. Local official.
 
-"Local official" means a person who holds elective office in a political subdivision or who is appointed to or employed in a public position in a political subdivision in which the person has authority to make, to recommend, or to vote on as a member of the governing body, major decisions regarding the expenditure or investment of public money.
+"Local official" means a person who holds elective office in a political subdivision or who is appointed to or employed in a public position in a political subdivision in which the person has:
+
+(1) the authority to make major decisions regarding the expenditure or investment of public money;
+
+(2) the responsibility to make recommendations to a chief executive or the governing body about major decisions regarding the expenditure or investment of public money; or
+
+(3) the authority to vote as a member of the governing body on major decisions regarding the expenditure or investment of public money.
 
 ### Subd. 23. Major political party.
 
@@ -514,9 +532,11 @@ Except as provided in clause (1), "expenditure" includes the dollar value of a d
 
 (28) a donation from a terminating principal campaign committee to a county obligated to incur special election expenses due to that candidate's resignation from state office;
 
-(29) during a period starting January 1 in the year following a general election and ending on December 31 of the year of general election, total payments of up to $3,000 for detection-related security monitoring expenses for a candidate, including home security hardware, maintenance of home security monitoring hardware, identity theft monitoring services, and credit monitoring services; and
+(29) during a period starting January 1 in the year following a general election and ending on December 31 of the year of general election, total payments of up to $3,000 for detection-related security monitoring expenses for a candidate, including home security hardware, maintenance of home security monitoring hardware, identity theft monitoring services, and credit monitoring services;
 
-(30) costs paid to repair or replace campaign property that was: (i) lost or stolen, or (ii) damaged or defaced to such a degree that the property no longer serves its intended purpose. For purposes of this clause, campaign property includes but is not limited to campaign lawn signs. The candidate must document the need for these costs in writing or with photographs.
+(30) costs paid to repair or replace campaign property that was: (i) lost or stolen, or (ii) damaged or defaced to such a degree that the property no longer serves its intended purpose. For purposes of this clause, campaign property includes but is not limited to campaign lawn signs. The candidate must document the need for these costs in writing or with photographs; and
+
+(31) transition expenses and inaugural event expenses as defined in section 10A.174 .
 
 (b) The board must determine whether an activity involves a noncampaign disbursement within the meaning of this subdivision.
 
@@ -528,7 +548,17 @@ Except as provided in clause (1), "expenditure" includes the dollar value of a d
 
 ### Subd. 26b. Official action of a political subdivision.
 
-"Official action of a political subdivision" means any action that requires a vote or approval by one or more elected local officials while acting in their official capacity; or an action by an appointed or employed local official to make, to recommend, or to vote on as a member of the governing body, major decisions regarding the expenditure or investment of public money.
+"Official action of a political subdivision" means:
+
+(1) any action that requires a vote or approval by one or more elected local officials while acting in their official capacity; or
+
+(2) an action by an appointed or employed local official if the official uses:
+
+(i) the authority to make major decisions regarding the expenditure or investment of public money;
+
+(ii) the responsibility to make recommendations to a chief executive or the governing body about major decisions regarding the expenditure or investment of public money; or
+
+(iii) the authority to vote as a member of the governing body on major decisions regarding the expenditure or investment of public money.
 
 ### Subd. 27. Political committee.
 
@@ -602,7 +632,7 @@ A prima facie determination is a determination that a complaint filed under sect
 
 (14) director of the Division of Alcohol and Gambling Enforcement in the Department of Public Safety;
 
-(15) member or executive director of the Higher Education Facilities Authority;
+(15) member or executive director of the Health and Education Facilities Authority;
 
 (16) member of the board of directors or president of Enterprise Minnesota, Inc.;
 
@@ -658,7 +688,7 @@ A prima facie determination is a determination that a complaint filed under sect
 
 ### History:
 
-1974 c 470 s 1 ; 1975 c 271 s 6 ; 1976 c 307 s 1 -4; 1978 c 463 s 1 -18; 1979 c 59 s 1 -3; 1980 c 509 s 1 ; 1980 c 587 art 2 s 1 -7; 1980 c 607 art 14 s 45 subd 1; art 17 s 1-8; 1980 c 614 s 40 ; 1980 c 615 s 60 ; 1981 c 29 art 7 s 1 ; 1981 c 346 s 1 ; 1981 c 356 s 248 ; 1982 c 424 s 130 ; 1983 c 247 s 5 ,6; 1983 c 258 s 10 ; 1983 c 289 s 114 subd 1; 1984 c 619 s 11 ; 1984 c 640 s 32 ; 1984 c 654 art 3 s 13 ; 1984 c 655 art 1 s 92 ; 1Sp1985 c 14 art 9 s 75 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 2 ; 1987 c 186 s 15 ; 1988 c 686 art 1 s 40 ; 1989 c 209 art 1 s 1 ,2; 1989 c 334 art 6 s 1 ; 1990 c 562 art 8 s 2 ; 1990 c 608 art 1 s 1 -5; art 3 s 1-3; 1991 c 233 s 109 ; 1991 c 322 s 19 ; 1991 c 349 s 1 ,2; 1993 c 13 art 1 s 1 ; 1993 c 318 art 2 s 1 -4; 1994 c 483 s 1 ; 1994 c 628 art 3 s 2 ; 1995 c 189 s 8 ; 1995 c 202 art 1 s 25 ; 1996 c 277 s 1 ; 1997 c 129 art 2 s 15 ; 1997 c 202 art 2 s 63 ; 1998 c 254 art 2 s 3 ; 1999 c 220 s 1 ,50; 2000 c 260 s 2 ,3; 2002 c 363 s 1 ; 1Sp2003 c 1 art 2 s 18 ; 2004 c 206 s 52 ; 2005 c 156 art 5 s 1 ; art 6 s 1,2; 2006 c 242 s 11 ; 2006 c 243 s 1 ; 2006 c 257 s 1 ; 2007 c 57 art 1 s 10 ; 2008 c 290 s 2 ; 2008 c 295 s 1 ,2; 2008 c 300 s 1,51 ; 2008 c 368 art 2 s 1 ; 2009 c 172 art 1 s 8 ; 2010 c 327 s 1 -4; 2010 c 397 s 1 -3; 1Sp2011 c 6 art 2 s 12 ; 2012 c 299 art 1 s 4 ; 2013 c 137 art 3 s 7 ; 2013 c 138 art 1 s 1 -10; art 2 s 1; art 3 s 1; 2014 c 185 s 1 ; 2014 c 275 art 1 s 1 ; 2014 c 309 s 1 -3; 2015 c 73 s 26 ; 2017 c 40 art 1 s 1 ; 1Sp2017 c 4 art 3 s 1 ,2; 2018 c 119 s 1 -4; 2018 c 214 art 5 s 8 ; 2021 c 31 art 4 s 1 -13; 1Sp2021 c 14 art 11 s 6 ; 2023 c 34 art 3 s 1 ; 2023 c 62 art 5 s 1 -10; 2024 c 112 art 4 s 1 -5
+1974 c 470 s 1 ; 1975 c 271 s 6 ; 1976 c 307 s 1 -4; 1978 c 463 s 1 -18; 1979 c 59 s 1 -3; 1980 c 509 s 1 ; 1980 c 587 art 2 s 1 -7; 1980 c 607 art 14 s 45 subd 1; art 17 s 1-8; 1980 c 614 s 40 ; 1980 c 615 s 60 ; 1981 c 29 art 7 s 1 ; 1981 c 346 s 1 ; 1981 c 356 s 248 ; 1982 c 424 s 130 ; 1983 c 247 s 5 ,6; 1983 c 258 s 10 ; 1983 c 289 s 114 subd 1; 1984 c 619 s 11 ; 1984 c 640 s 32 ; 1984 c 654 art 3 s 13 ; 1984 c 655 art 1 s 92 ; 1Sp1985 c 14 art 9 s 75 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 2 ; 1987 c 186 s 15 ; 1988 c 686 art 1 s 40 ; 1989 c 209 art 1 s 1 ,2; 1989 c 334 art 6 s 1 ; 1990 c 562 art 8 s 2 ; 1990 c 608 art 1 s 1 -5; art 3 s 1-3; 1991 c 233 s 109 ; 1991 c 322 s 19 ; 1991 c 349 s 1 ,2; 1993 c 13 art 1 s 1 ; 1993 c 318 art 2 s 1 -4; 1994 c 483 s 1 ; 1994 c 628 art 3 s 2 ; 1995 c 189 s 8 ; 1995 c 202 art 1 s 25 ; 1996 c 277 s 1 ; 1997 c 129 art 2 s 15 ; 1997 c 202 art 2 s 63 ; 1998 c 254 art 2 s 3 ; 1999 c 220 s 1 ,50; 2000 c 260 s 2 ,3; 2002 c 363 s 1 ; 1Sp2003 c 1 art 2 s 18 ; 2004 c 206 s 52 ; 2005 c 156 art 5 s 1 ; art 6 s 1,2; 2006 c 242 s 11 ; 2006 c 243 s 1 ; 2006 c 257 s 1 ; 2007 c 57 art 1 s 10 ; 2008 c 290 s 2 ; 2008 c 295 s 1 ,2; 2008 c 300 s 1,51 ; 2008 c 368 art 2 s 1 ; 2009 c 172 art 1 s 8 ; 2010 c 327 s 1 -4; 2010 c 397 s 1 -3; 1Sp2011 c 6 art 2 s 12 ; 2012 c 299 art 1 s 4 ; 2013 c 137 art 3 s 7 ; 2013 c 138 art 1 s 1 -10; art 2 s 1; art 3 s 1; 2014 c 185 s 1 ; 2014 c 275 art 1 s 1 ; 2014 c 309 s 1 -3; 2015 c 73 s 26 ; 2017 c 40 art 1 s 1 ; 1Sp2017 c 4 art 3 s 1 ,2; 2018 c 119 s 1 -4; 2018 c 214 art 5 s 8 ; 2021 c 31 art 4 s 1 -13; 1Sp2021 c 14 art 11 s 6 ; 2023 c 34 art 3 s 1 ; 2023 c 62 art 5 s 1 -10; 2024 c 112 art 4 s 1 -5; 2025 c 39 art 7 s 4 -8; 1Sp2025 c 3 art 7 s 2
 
 ## 10A.02 CAMPAIGN FINANCE AND PUBLIC DISCLOSURE BOARD.
 
@@ -746,7 +776,11 @@ By majority consent of all members of the board, the board may vote on a matter 
 
 ### Subd. 11b. Data privacy related to electronic reporting system.
 
-The board may develop and maintain systems to enable treasurers to enter and store electronic records online for the purpose of complying with this chapter. Data entered into such systems by treasurers or their authorized agents is not government data under chapter 13 and may not be accessed or used by the board for any purpose without the treasurer's written consent. Data from such systems that has been submitted to the board as a filed report is government data under chapter 13.
+(a) The board may develop and maintain systems to enable treasurers to enter and store electronic records online for the purpose of complying with this chapter. Data entered into such systems by treasurers or their authorized agents is not government data under chapter 13 and may not be accessed or used by the board for any purpose without the treasurer's written consent. Data from such systems that has been submitted to the board as a filed report is government data under chapter 13.
+
+(b) For purposes of administering the refund under section 290.06, subdivision 23 , the board may access or use the following data entered and stored in an electronic reporting system and share the data with the commissioner of revenue: (1) the amount of the contribution; (2) the name and address of the contributor; (3) any unique identifier for the contribution; (4) the name and campaign identification number of the party or candidate that received the contribution; and (5) the date on which the contribution was received. Data accessed, used, or maintained by the board under this paragraph are classified as nonpublic data, as defined in section 13.02, subdivision 9 , and private data on individuals, as defined in section 13.02, subdivision 12 .
+
+[See Note.]
 
 ### Subd. 12. Advisory opinions.
 
@@ -792,7 +826,9 @@ Notwithstanding section 8.15 , the board must not be assessed the cost of legal 
 
 ### History:
 
-1974 c 470 s 2 ; 1975 c 271 s 6 ; 1976 c 134 s 5 ; 1976 c 307 s 5 -8; 1978 c 463 s 19 -27; 1978 c 793 s 36 ; 1981 c 311 s 39 ; 1982 c 424 s 130 ; 1982 c 545 s 24 ; 1986 c 444 ; 1987 c 214 s 1 ; 1989 c 291 art 1 s 1 ; 1990 c 608 art 1 s 6 ; 1991 c 233 s 36 ; 1991 c 349 s 3 -8; 1994 c 377 s 1 ; 1994 c 629 s 5 ; 1997 c 202 art 2 s 63 ; 1999 c 1 s 1 ; 1999 c 220 s 2 ,50; 2002 c 363 s 2 ; 1Sp2003 c 1 art 2 s 19 ; 2013 c 138 art 1 s 11 -15; 2014 c 309 s 4 -10; 2015 c 73 s 1 ,26
+1974 c 470 s 2 ; 1975 c 271 s 6 ; 1976 c 134 s 5 ; 1976 c 307 s 5 -8; 1978 c 463 s 19 -27; 1978 c 793 s 36 ; 1981 c 311 s 39 ; 1982 c 424 s 130 ; 1982 c 545 s 24 ; 1986 c 444 ; 1987 c 214 s 1 ; 1989 c 291 art 1 s 1 ; 1990 c 608 art 1 s 6 ; 1991 c 233 s 36 ; 1991 c 349 s 3 -8; 1994 c 377 s 1 ; 1994 c 629 s 5 ; 1997 c 202 art 2 s 63 ; 1999 c 1 s 1 ; 1999 c 220 s 2 ,50; 2002 c 363 s 2 ; 1Sp2003 c 1 art 2 s 19 ; 2013 c 138 art 1 s 11 -15; 2014 c 309 s 4 -10; 2015 c 73 s 1 ,26; 1Sp2025 c 13 art 1 s 1
+
+NOTE: The amendment to subdivision 11b by Laws 2025, First Special Session chapter 13, article 1, section 1, is effective January 1, 2027. Laws 2025, First Special Session chapter 13, article 1, section 1, the effective date.
 
 ## 10A.022 VIOLATIONS AND ENFORCEMENT.
 
@@ -1104,6 +1140,8 @@ An entity or lobbyist whose activities are reported to the board by another lobb
 
 (i) On each report, a lobbyist must disclose the general lobbying categories that were lobbied on in the reporting period.
 
+(j) A lobbyist must report each expert witness that the lobbyist requested to communicate with public or local officials as described in section 10A.01, subdivision 21 , paragraph (b), clause (9), and each finance professional who participated in conduit financing as described in section 10A.01, subdivision 21 , paragraph (b), clause (7). The lobbyist must report the name of the expert witness or finance professional; the employer, if any, of the expert witness or finance professional; the government entity that received the communication from the expert witness or finance professional; and the specific subject on which the expert witness or finance professional communicated. The designated lobbyist must also report this information if the expert witness or finance professional is requested to communicate by the principal or association that the lobbyist represents.
+
 ### Subd. 4a.
 
 [Repealed by amendment, 1999 c 220 s 5 ]
@@ -1162,7 +1200,7 @@ Clauses (1) to (6) apply when a single individual, association, political subdiv
 
 ### History:
 
-1974 c 470 s 4 ; 1975 c 271 s 6 ; 1976 c 307 s 9 ,10; 1978 c 463 s 30 -32; 1984 c 654 art 2 s 37 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 3 ; 1990 c 608 art 1 s 7 -11; 1993 c 318 art 2 s 5 ; 1994 c 377 s 2 ; 1999 c 220 s 5 ,50; 2002 c 363 s 6 -8; 1Sp2003 c 1 art 2 s 22 -27; 1Sp2003 c 23 s 10 ; 2005 c 10 art 1 s 2 ; 2010 c 327 s 6 ; 2012 c 251 s 1 ; 2013 c 138 art 3 s 3 ; 1Sp2017 c 4 art 3 s 4 ; 2023 c 62 art 5 s 15 -18; 2024 c 112 art 4 s 6
+1974 c 470 s 4 ; 1975 c 271 s 6 ; 1976 c 307 s 9 ,10; 1978 c 463 s 30 -32; 1984 c 654 art 2 s 37 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 3 ; 1990 c 608 art 1 s 7 -11; 1993 c 318 art 2 s 5 ; 1994 c 377 s 2 ; 1999 c 220 s 5 ,50; 2002 c 363 s 6 -8; 1Sp2003 c 1 art 2 s 22 -27; 1Sp2003 c 23 s 10 ; 2005 c 10 art 1 s 2 ; 2010 c 327 s 6 ; 2012 c 251 s 1 ; 2013 c 138 art 3 s 3 ; 1Sp2017 c 4 art 3 s 4 ; 2023 c 62 art 5 s 15 -18; 2024 c 112 art 4 s 6 ; 2025 c 39 art 7 s 9
 
 ## 10A.05 LOBBYIST REPORT.
 
@@ -1174,11 +1212,15 @@ Within 30 days after each lobbyist filing date set by section 10A.04 , the execu
 
 ## 10A.06 CONTINGENT FEES PROHIBITED.
 
-No person may act as or employ a lobbyist for compensation that is dependent upon the result or outcome of any legislative or administrative action, or of the official action of a political subdivision. A person who violates this section is guilty of a gross misdemeanor.
+(a) No person may act as or employ a lobbyist for compensation that is dependent upon the result or outcome of any legislative or administrative action, or of the official action of a political subdivision.
+
+(b) This section does not apply to an attorney or financial professional to the extent that the attorney or financial professional is participating in conduit financing through a political subdivision.
+
+(c) A person who violates this section is guilty of a gross misdemeanor.
 
 ### History:
 
-1974 c 470 s 6 ; 1990 c 608 art 1 s 13 ; 1999 c 220 s 7 ; 2023 c 62 art 5 s 20
+1974 c 470 s 6 ; 1990 c 608 art 1 s 13 ; 1999 c 220 s 7 ; 2023 c 62 art 5 s 20 ; 2025 c 39 art 7 s 10
 
 ## 10A.065
 
@@ -1205,6 +1247,28 @@ No person may act as or employ a lobbyist for compensation that is dependent upo
 ### Subd. 5.
 
 [Repealed, 1999 c 220 s 51 ]
+
+## 10A.066 HANDBOOK FOR LOBBYING.
+
+(a) The board must publish on the board's website a handbook for lobbying written in plain language. At a minimum, the handbook must clearly explain:
+
+(1) lobbyist registration requirements, including:
+
+(i) an explanation of when a person is required to register as a lobbyist and what specific types of activities count toward reaching the dollar amount thresholds in section 10A.01 , subdivision 21; and
+
+(ii) how registration requirements apply if a person is employed by a government entity;
+
+(2) which activities and expenses do not count toward the dollar amount thresholds in section 10A.01, subdivision 21 , but are required to be reported as lobbying disbursements on a principal's report; and
+
+(3) any differences between lobbying the legislature, the executive branch, a political subdivision, and the Public Utilities Commission.
+
+(b) The board must regularly update the handbook to reflect changes to statutes and rules. In developing and updating the handbook, the board must consult individuals who are registered lobbyists and individuals who are not full-time lobbyists, including individuals from nonprofit organizations and small organizations.
+
+### History:
+
+2025 c 39 art 7 s 11
+
+NOTE: This section, as added by Laws 2025, chapter 39, article 7, section 11, is effective May 24, 2025, except that the board is not required to publish the handbook until January 15, 2026. Laws 2025, chapter 39, article 7, section 11, the effective date.
 
 ## PUBLIC OFFICIALS
 
@@ -1254,7 +1318,7 @@ Notwithstanding subdivisions 1 and 2, a public official who is a district court 
 
 (b) "Gift" means money, real or personal property, a service, a loan, a forbearance or forgiveness of indebtedness, or a promise of future employment, that is given and received without the giver receiving consideration of equal or greater value in return.
 
-(c) "Official" means a public official, an employee of the legislature, or a local official.
+(c) "Official" means a public official, an employee of the legislature, a local official, a member of a charter school board, or a charter school director or chief administrator.
 
 (d) "Plaque" means a decorative item with an inscription recognizing an individual for an accomplishment.
 
@@ -1292,7 +1356,7 @@ A lobbyist or principal may not give a gift or request another to give a gift to
 
 ### History:
 
-1994 c 377 s 5 ; 1999 c 220 s 50 ; 2005 c 156 art 6 s 4 ; 2008 c 295 s 3 ; 2010 c 327 s 7 ,8; 2013 c 138 art 1 s 18 ; art 2 s 3; 1Sp2017 c 4 art 3 s 5 ; 2023 c 62 art 5 s 21
+1994 c 377 s 5 ; 1999 c 220 s 50 ; 2005 c 156 art 6 s 4 ; 2008 c 295 s 3 ; 2010 c 327 s 7 ,8; 2013 c 138 art 1 s 18 ; art 2 s 3; 1Sp2017 c 4 art 3 s 5 ; 2023 c 62 art 5 s 21 ; 1Sp2025 c 10 art 5 s 1
 
 ## 10A.08 REPRESENTATION DISCLOSURE.
 
@@ -1328,7 +1392,7 @@ An individual must file a statement of economic interest:
 
 (2) within 60 days of assuming office as a district court judge, appeals court judge, supreme court justice, or county commissioner;
 
-(3) within 14 days after filing an affidavit of candidacy or petition to appear on the ballot for an elective state constitutional or legislative office or an elective local office in a metropolitan governmental unit other than county commissioner;
+(3) within 14 days after the end of the filing period for a candidate who filed an affidavit of candidacy or petition to appear on the ballot for an elective state constitutional or legislative office or an elective local office in a metropolitan governmental unit other than county commissioner;
 
 (4) in the case of a public official requiring the advice and consent of the senate, within 14 days after undertaking the duties of office; or
 
@@ -1462,7 +1526,7 @@ Upon written request and for good cause shown, the board may waive the requireme
 
 ### History:
 
-1974 c 470 s 9 ; 1975 c 271 s 6 ; 1976 c 307 s 11 ; 1978 c 463 s 35 -37; 1982 c 424 s 130 ; 1983 c 214 s 30 ,31; 1983 c 305 s 3 ,4; 1986 c 444 ; 1989 c 334 art 6 s 2 ; 1990 c 608 art 2 s 2 -4; 1991 c 233 s 109 ; 1997 c 202 art 2 s 6 ; 1999 c 220 s 12 ,50; 2002 c 363 s 10 ; 2010 c 327 s 10 ; 2013 c 138 art 2 s 5 ,6; 2014 c 309 s 13 -16; 2015 c 73 s 4 ,5,26; 2016 c 158 art 1 s 4 ; 1Sp2017 c 4 art 3 s 6 ,7; 2018 c 119 s 15 ,16; 2021 c 31 art 4 s 14 -18; 2023 c 62 art 5 s 22 ,23
+1974 c 470 s 9 ; 1975 c 271 s 6 ; 1976 c 307 s 11 ; 1978 c 463 s 35 -37; 1982 c 424 s 130 ; 1983 c 214 s 30 ,31; 1983 c 305 s 3 ,4; 1986 c 444 ; 1989 c 334 art 6 s 2 ; 1990 c 608 art 2 s 2 -4; 1991 c 233 s 109 ; 1997 c 202 art 2 s 6 ; 1999 c 220 s 12 ,50; 2002 c 363 s 10 ; 2010 c 327 s 10 ; 2013 c 138 art 2 s 5 ,6; 2014 c 309 s 13 -16; 2015 c 73 s 4 ,5,26; 2016 c 158 art 1 s 4 ; 1Sp2017 c 4 art 3 s 6 ,7; 2018 c 119 s 15 ,16; 2021 c 31 art 4 s 14 -18; 2023 c 62 art 5 s 22 ,23; 2025 c 39 art 7 s 12
 
 10A.10 [Renumbered 10A.025, subd 2 ]
 
@@ -1898,6 +1962,24 @@ Clause (3) does not require a committee to allocate a travel expense between an 
 
 2018 c 119 s 21 ; 2019 c 50 art 1 s 4
 
+## 10A.174 INAUGURAL EVENT AND TRANSITION EXPENSES.
+
+### Subdivision 1. Definitions.
+
+(a) For purposes of this section, the following terms have the meanings given.
+
+(b) "Inaugural event expenses" means expenses incurred for any event related to the individual's inauguration held between the date of the general election at which an individual is elected to a statewide office and January 31 of the year in which the officeholder takes office. In the event that an individual fills a vacancy in a constitutional office, "inaugural event expenses" means expenses incurred for any event related to the individual's inauguration between the time that it was confirmed that the individual would assume the constitutional office and the date four weeks after the individual is sworn into office.
+
+(c) "Transition expenses" means expenses incurred in preparing for the assumption of official duties as governor, lieutenant governor, secretary of state, state auditor, or attorney general. Expenses include but are not limited to establishment of a transition office, the dissolution of the office, office space and equipment, communications and technology support, consulting services, compensation and travel costs, and other reasonable expenses. Transition expenses do not include expenses that are incurred after the officeholder takes office.
+
+### Subd. 2. Inaugural event and transition expenses; contributions.
+
+A candidate or a candidate's principal campaign committee must not solicit or accept any contributions for or make any expenditure for inaugural event expenses or transition expenses except through the candidate's principal campaign committee or as otherwise prescribed by law.
+
+### History:
+
+2025 c 39 art 7 s 13
+
 ## 10A.175 COORDINATED AND NONCOORDINATED EXPENDITURES; DEFINITIONS.
 
 ### Subdivision 1. Scope.
@@ -2214,6 +2296,10 @@ received between the last day covered in the last report before an election and 
 
 (e) This subdivision does not apply to a ballot question or independent expenditure political committee or fund that has not met the registration threshold of section 10A.14 , subdivision 1a. However, if a contribution that would be subject to this section triggers the registration requirement in section 10A.14, subdivision 1a , then both registration under that section and reporting under this section are required.
 
+### Subd. 5a. Report on personal contributions.
+
+A candidate for constitutional or legislative office that makes a contribution or loan to the candidate's principal campaign committee that, in aggregate, exceeds the amount permitted by section 10A.27, subdivision 10 , must report the contribution or loan to the board by the next business day. A candidate must file a new report each time that the reporting threshold is exceeded during an election cycle segment.
+
 ### Subd. 6. Report when no committee.
 
 (a) A candidate who does not designate and cause to be formed a principal campaign committee and who makes campaign expenditures in aggregate in excess of $750 in a year must file with the board a report containing the information required by subdivision 3. Reports required by this subdivision must be filed by the dates on which reports by principal campaign committees must be filed.
@@ -2280,7 +2366,7 @@ A candidate whose opponent does not timely file the report due 15 days before th
 
 ### History:
 
-1974 c 470 s 20 ; 1975 c 271 s 6 ; 1976 c 307 s 14 -18; 1977 c 346 s 1 ; 1978 c 463 s 51 -59; 1978 c 793 s 37 ; 1979 c 59 s 5 ; 1980 c 587 art 2 s 9 ,10; 1980 c 607 art 17 s 10 ,11; 1985 c 40 s 1 ; 1986 c 444 ; 1987 c 214 s 3 ,4; 1990 c 608 art 3 s 5 -7; 1991 c 349 s 11 ,12; 1993 c 318 art 2 s 15 -18; 1996 c 459 s 1 ; 1997 c 202 art 2 s 7 ; 1999 c 220 s 23 ,50; 2002 c 363 s 20 -22; 2005 c 156 art 6 s 6 ; 2008 c 295 s 5 ; 2010 c 327 s 14 -18; 2010 c 397 s 7 -9; 2013 c 138 art 1 s 28 -34; art 3 s 5,6; 2014 c 309 s 18 ,19; 2015 c 73 s 10 -12; 2017 c 40 art 1 s 2 ; 1Sp2017 c 4 art 3 s 10 ; 2018 c 119 s 26 ; 2021 c 31 art 4 s 25 -28; 2023 c 62 art 5 s 32 -34; 2024 c 112 art 4 s 7 ,8
+1974 c 470 s 20 ; 1975 c 271 s 6 ; 1976 c 307 s 14 -18; 1977 c 346 s 1 ; 1978 c 463 s 51 -59; 1978 c 793 s 37 ; 1979 c 59 s 5 ; 1980 c 587 art 2 s 9 ,10; 1980 c 607 art 17 s 10 ,11; 1985 c 40 s 1 ; 1986 c 444 ; 1987 c 214 s 3 ,4; 1990 c 608 art 3 s 5 -7; 1991 c 349 s 11 ,12; 1993 c 318 art 2 s 15 -18; 1996 c 459 s 1 ; 1997 c 202 art 2 s 7 ; 1999 c 220 s 23 ,50; 2002 c 363 s 20 -22; 2005 c 156 art 6 s 6 ; 2008 c 295 s 5 ; 2010 c 327 s 14 -18; 2010 c 397 s 7 -9; 2013 c 138 art 1 s 28 -34; art 3 s 5,6; 2014 c 309 s 18 ,19; 2015 c 73 s 10 -12; 2017 c 40 art 1 s 2 ; 1Sp2017 c 4 art 3 s 10 ; 2018 c 119 s 26 ; 2021 c 31 art 4 s 25 -28; 2023 c 62 art 5 s 32 -34; 2024 c 112 art 4 s 7 ,8; 2025 c 39 art 7 s 14
 
 ## 10A.201 ELECTIONEERING COMMUNICATIONS; DEFINITIONS.
 
@@ -3046,8 +3132,6 @@ The commissioner of revenue must provide on the first page of the income tax for
 
 (b) In addition to the amounts in paragraph (a), $2,432,000 for each general election is appropriated from the general fund for transfer to the general account of the state elections campaign account.
 
-[See Note.]
-
 ### Subd. 5. Allocation.
 
 (a) General account. In each calendar year the money in the general account must be allocated to candidates as follows:
@@ -3162,8 +3246,6 @@ For the purposes of this section, a write-in candidate is a candidate only upon 
 
 1974 c 470 s 31 ; 1975 c 271 s 6 ; 1976 c 307 s 26 -33; 1978 c 463 s 87 -95; 1980 c 587 art 3 s 4 -6; 1981 c 343 s 1 ; 1982 c 523 art 5 s 1 ; 1983 c 216 art 1 s 2 ; 1984 c 502 art 2 s 1 ,2; 1984 c 514 art 2 s 1 ; 1985 c 248 s 3 ; 1Sp1985 c 14 art 1 s 1 ,2; 1986 c 444 ; 1987 c 268 art 1 s 1 -3; 1988 c 686 art 1 s 42 ; 1Sp1989 c 1 art 10 s 1 ; 1990 c 480 art 5 s 1 ; 1991 c 199 art 2 s 1 ; 1991 c 349 s 19 ,20; 1992 c 513 art 3 s 20 ; 1993 c 13 art 2 s 1 ; 1993 c 318 art 2 s 33 -36; 1Sp1993 c 3 s 3 ,4; 1996 c 471 art 1 s 1 ; 1997 c 202 art 2 s 63 ; 1999 c 220 s 39 ,50; 2000 c 467 s 1 ; 1Sp2001 c 10 art 18 s 1 ,2; 2002 c 363 s 38 ; 2004 c 277 s 1 ; 2005 c 156 art 6 s 9 ,10; 2009 c 101 art 2 s 18 ; 2010 c 184 s 1 ; 2010 c 327 s 20 ; 2013 c 138 art 3 s 10 ; art 4 s 3,4; 1Sp2017 c 4 art 3 s 15 ; 2023 c 62 art 1 s 50 ; 2024 c 101 art 3 s 2
 
-NOTE: The amendment to subdivision 4 by Laws 2023, chapter 62, article 1, section 50, is effective July 1, 2025. Laws 2023, chapter 62, article 1, section 50, the effective date.
-
 ## 10A.315 SPECIAL ELECTION SUBSIDY.
 
 (a) Each eligible candidate for a legislative office in a special election must be paid a public subsidy equal to the sum of:
@@ -3244,25 +3326,41 @@ The agreement, insofar as it relates to the expenditure limits in section 10A.25
 
 [Repealed by amendment, 1999 c 220 s 42 ]
 
-### Subd. 4. Refund receipt forms; penalty.
+### Subd. 4. Refund receipts; penalty.
 
-(a) The board must make available to a political party on request and to any candidate for whom an agreement under this section is effective, a supply of official refund receipt forms that state in boldface type that:
+(a) The board must make available to a political party on request and to any candidate for whom an agreement under this section is effective, official refund receipts in an electronic format that state in boldface type that:
 
-(1) a contributor who is given a receipt form is eligible to claim a refund as provided in section 290.06, subdivision 23 ; and
+(1) a contributor who is given a receipt is eligible to claim a refund as provided in section 290.06, subdivision 23 ; and
 
 (2) if the contribution is to a candidate, that the candidate has signed an agreement to limit campaign expenditures as provided in this section.
 
-The forms must provide duplicate copies of the receipt to be attached to the contributor's claim.
+An official refund receipt must only be issued for a contribution of $10 or more. Each receipt must be in an electronic format and include a unique receipt validation number that allows the commissioner of revenue to verify the information on the receipt with the Campaign Finance Board. A political party or candidate may provide a printed copy of the electronic receipt to the contributor.
 
-(b) The willful issuance of an official refund receipt form or a facsimile of one to any of the candidate's contributors by a candidate or treasurer of a candidate who did not sign an agreement under this section is subject to a civil penalty of up to $3,000 imposed by the board.
+(b) Once each business day, the board must provide the commissioner of revenue a receipt validation report. For each contribution reported to the board since the previous report, the report must include:
 
-(c) The willful issuance of an official refund receipt form or a facsimile to an individual not eligible to claim a refund under section 290.06, subdivision 23 , is subject to a civil penalty of up to $3,000 imposed by the board.
+(1) the date and amount of the contribution;
 
-(d) A violation of paragraph (b) or (c) is a misdemeanor.
+(2) the name and address of the contributor;
+
+(3) the name and campaign identification number of the party or candidate that received the contribution; and
+
+(4) the receipt validation number assigned to the contribution.
+
+(c) The willful issuance of an official refund receipt to any of the candidate's contributors by a candidate or treasurer of a candidate who did not sign an agreement under this section is subject to a civil penalty of up to $3,000 imposed by the board.
+
+(d) The willful issuance of an official refund receipt to an individual not eligible to claim a refund under section 290.06, subdivision 23 , is subject to a civil penalty of up to $3,000 imposed by the board.
+
+(e) A violation of paragraph (c) or (d) is a misdemeanor.
+
+(f) A receipt validation report and a receipt validation number prepared pursuant to this section are classified as nonpublic data, as defined in section 13.02, subdivision 9 , and private data on individuals, as defined in section 13.02, subdivision 12 .
+
+[See Note.]
 
 ### History:
 
-1990 c 608 art 3 s 24 ; 1991 c 291 art 6 s 1 ,2; 1993 c 318 art 2 s 39 ,40; 1999 c 220 s 42 ,50; 2002 c 363 s 39 ; 2008 c 295 s 6 ; 2010 c 184 s 3 ; 2010 c 327 s 21 ; 2013 c 138 art 3 s 12 ; 2014 c 275 art 1 s 2 ; 2015 c 73 s 18 ; 2018 c 119 s 31
+1990 c 608 art 3 s 24 ; 1991 c 291 art 6 s 1 ,2; 1993 c 318 art 2 s 39 ,40; 1999 c 220 s 42 ,50; 2002 c 363 s 39 ; 2008 c 295 s 6 ; 2010 c 184 s 3 ; 2010 c 327 s 21 ; 2013 c 138 art 3 s 12 ; 2014 c 275 art 1 s 2 ; 2015 c 73 s 18 ; 2018 c 119 s 31 ; 1Sp2025 c 13 art 1 s 2
+
+NOTE: The amendment to subdivision 4 by Laws 2025, First Special Session chapter 13, article 1, section 2, is effective for contributions made after December 31, 2026. Laws 2025, First Special Session chapter 13, article 1, section 2, the effective date.
 
 ## 10A.323 AFFIDAVIT OF CONTRIBUTIONS.
 
@@ -3423,3 +3521,43 @@ Nothing in this chapter may be construed to abridge the right of an association 
 10A.50 [Repealed, 1999 c 220 s 51 ]
 
 10A.51 [Repealed, 1999 c 220 s 51 ]
+
+## 10A.52 MAJOR DECISION OF NONELECTED LOCAL OFFICIALS.
+
+### Subdivision 1. Major decision regarding the expenditure of public money.
+
+(a) Attempting to influence a nonelected local official is lobbying if the nonelected local official uses:
+
+(1) the authority to make major decisions regarding the expenditure or investment of public money;
+
+(2) the responsibility to make recommendations to a chief executive or the governing body about major decisions regarding the expenditure or investment of public money; or
+
+(3) the authority to vote as a member of the governing body on major decisions regarding the expenditure or investment of public money.
+
+(b) The mere act of submitting an application for a grant or responding to a request for proposals is not lobbying. Communications of a purely administerial or technical nature regarding the submission of a grant application or response to requests for proposals are not lobbying.
+
+### Subd. 2. Actions that are a major decision regarding public funds.
+
+A major decision regarding the expenditure or investment of public money includes but is not limited to a decision on:
+
+(1) the development and ratification of operating and capital budgets of a political subdivision, including development of the budget request for an office or department within the political subdivision;
+
+(2) whether to apply for or accept state, federal, or private grant funding;
+
+(3) selecting recipients for government grants from the political subdivision; or
+
+(4) tax abatement, tax increment financing, or expenditures on public infrastructure used to support private housing or business developments.
+
+### Subd. 3. Actions that are not a major decision.
+
+A major decision regarding the expenditure of public money does not include:
+
+(1) the purchase of goods or services with public funds in the operating or capital budget of a political subdivision;
+
+(2) collective bargaining of a labor contract on behalf of a political subdivision; or
+
+(3) participating in discussions with a party or a party's representative regarding litigation between the party and the political subdivision of the local official.
+
+### History:
+
+2025 c 39 art 7 s 15
