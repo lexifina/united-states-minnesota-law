@@ -1080,7 +1080,7 @@ The disclosure may also inform the policyholders that the insurer offers flood i
 
 ### History:
 
-2024 c 114 art 1 s 10
+2024 c 114 art 1 s 10 ; 1Sp2025 c 4 art 3 s 19
 
 ## 65A.303 HOMEOWNER'S LIABILITY INSURANCE; DOGS.
 
