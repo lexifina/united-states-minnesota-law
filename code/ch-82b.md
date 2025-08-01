@@ -76,7 +76,7 @@ Section | Headnote
 
 82B.24 | PRIVATE RIGHT OF ACTION.
 
-82B.25 | VALUATION BIAS.
+82B.25 | MS 2024 [Repealed, 2024 c 114 art 3 s 104 ]
 
 82B.02 [Repealed, 2009 c 63 s 77]
 
@@ -864,13 +864,13 @@ The commissioner is authorized to establish a procedure for renewal of course ac
 
 (2) "synchronous educational offering" has the meaning given in the most recent version of the Real Property Appraiser Qualification Criteria, as established by the Appraiser Qualifications Board, and includes an educational process based on live or real-time instruction where there is no geographic separation of instructor and student.
 
-(b) Notwithstanding section 45.30, subdivisions 1 and 6, a real estate appraiser may submit, in a form prescribed by the commissioner, an application for continuing education credit for a synchronous educational offering that has not been submitted for prior approval in Minnesota. The commissioner must grant a real estate appraiser continuing education credit if:
+(b) Notwithstanding section 45.30, subdivisions 1 and 6, a real estate appraiser or course provider may submit, in a form prescribed by the commissioner, an application for continuing education credit for a synchronous educational offering that has not been submitted for prior approval in Minnesota. The commissioner must grant a real estate appraiser continuing education credit if:
 
 (1) the application is submitted on or before August 1 of the year in which the real estate appraiser license is due for renewal;
 
 (2) the synchronous educational offering has been approved for continuing education credit by the regulator of real estate appraisers in at least one other state or United States territory; and
 
-(3) an application is submitted by the real estate appraiser to the commissioner within 30 days of successful completion of the synchronous educational offering.
+(3) an application is submitted by the real estate appraiser or course provider to the commissioner within 60 days of successful completion of the synchronous educational offering.
 
 (c) The application must include a certificate of successful completion from the synchronous educational offering provider. The commissioner must grant a real estate appraiser the same number of continuing education credits for the successful completion of the synchronous educational offering as was approved for the offering by the out-of-state real estate appraiser regulatory authority. The commissioner must grant a real estate appraiser continuing education credit within 60 days of the submission of the completed application for out-of-state continuing education credit.
 
@@ -880,7 +880,7 @@ The commissioner is authorized to establish a procedure for renewal of course ac
 
 ### History:
 
-1989 c 341 art 1 s 19 ; 1991 c 97 s 12 ; 1992 c 363 art 1 s 5 ; 1993 c 309 s 27 ; 1994 c 632 art 4 s 42 ; 1996 c 439 art 3 s 11 ; 1997 c 222 s 41 ; 2002 c 387 s 10 ; 2005 c 100 s 17 ; 2009 c 63 s 73 ,74; 2014 c 198 art 1 s 7 -9; 2022 c 87 s 2 ; 2024 c 114 art 2 s 45
+1989 c 341 art 1 s 19 ; 1991 c 97 s 12 ; 1992 c 363 art 1 s 5 ; 1993 c 309 s 27 ; 1994 c 632 art 4 s 42 ; 1996 c 439 art 3 s 11 ; 1997 c 222 s 41 ; 2002 c 387 s 10 ; 2005 c 100 s 17 ; 2009 c 63 s 73 ,74; 2014 c 198 art 1 s 7 -9; 2022 c 87 s 2 ; 2024 c 114 art 2 s 45 ; 1Sp2025 c 4 art 7 s 12
 
 NOTE: The amendment to subdivision 1 by Laws 2024, chapter 114, article 2, section 45, is effective January 1, 2026. Laws 2024, chapter 114, article 2, section 45, the effective date.
 
@@ -1126,18 +1126,6 @@ The remedies provided in this section are cumulative and do not restrict any oth
 
 2007 c 74 s 6 ; 2017 c 37 s 5
 
-## 82B.25 VALUATION BIAS.
+82B.25 MS 2024 [Repealed, 2024 c 114 art 3 s 104 ]
 
-### Subdivision 1. Definition.
-
-For the purposes of this section, "valuation bias" means to explicitly, implicitly, or structurally select and apply data to an appraisal methodology or technique in a biased manner that harms a protected class, as defined by the Fair Housing Act of 1968, as amended.
-
-### Subd. 2. Education.
-
-A real property appraiser shall provide to the commissioner evidence of satisfactory completion of a continuing education course on the valuation bias of real property. An appraiser licensed after September 1, 2021, must complete the course required by this section prior to the appraiser's first license renewal.
-
-### History:
-
-2021 c 16 s 10 ; 2022 c 87 s 3 ; 2024 c 114 art 3 s 104
-
-NOTE: This section is repealed by Laws 2024, chapter 114, article 3, section 104, effective January 1, 2026. Laws 2024, chapter 114, article 3, section 104, the effective date.
+NOTE: The repeal of this section is effective January 1, 2026. The text may be viewed at MS 2024 in the statutes archives.
