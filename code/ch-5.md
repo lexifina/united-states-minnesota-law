@@ -84,6 +84,10 @@ Section | Headnote
 
 5.50 | EXECUTIVE ORDER LIST SERVE.
 
+5.51 | EXPENSES OF SECRETARY OF STATE-ELECT.
+
+5.60 | LATE RENEWAL PENALTY.
+
 ## 5.001 DEFINITIONS.
 
 ### Subdivision 1. Applicability.
@@ -688,23 +692,9 @@ A document approved pursuant to subdivision 1 may be filed with the secretary of
 
 (c) "Program" means a study abroad program offered or approved for credit by a postsecondary institution in which program participants travel outside of the United States in connection with an educational experience.
 
-### Subd. 2. Report.
+### Subd. 2.
 
-(a) A postsecondary institution must file by November 1 of each year a report on its programs with the secretary of state. The report must contain the following information from the previous academic year, including summer terms:
-
-(1) deaths of program participants that occurred during program participation as a result of program participation;
-
-(2) accidents and illnesses that occurred during program participation as a result of program participation and that required hospitalization; and
-
-(3) country, primary program host, and program type for all incidents reported in clauses (1) and (2).
-
-(b) For purposes of paragraph (a), "primary program host" is the institution or organization responsible for or in control of the majority of decisions being made on the program including, but not limited to, student housing, local transportation, and emergency response and support.
-
-(c) Information reported under paragraph (a), clause (1), may be supplemented by a brief explanatory statement.
-
-(d) A postsecondary institution must request, but not mandate, hospitalization and incident disclosure from students upon completion of the program.
-
-(e) A postsecondary institution must report to the secretary of state annually by November 1 whether its program complies with health and safety standards set by the Forum on Education Abroad or a similar study abroad program standard setting agency.
+MS 2024 [Repealed, 1Sp2025 c 5 art 2 s 63 ]
 
 ### Subd. 3. Secretary of state; publication of program information.
 
@@ -731,3 +721,49 @@ The secretary of state shall maintain a list of email addresses of people who ha
 ### History:
 
 1Sp2019 c 10 art 2 s 5
+
+## 5.51 EXPENSES OF SECRETARY OF STATE-ELECT.
+
+### Subdivision 1. Definitions.
+
+(a) For purposes of this section, the terms defined have the meanings given them.
+
+(b) "Secretary of state-elect" means the person who is not currently secretary of state and is the apparent successful candidate for the Office of Secretary of State following a general election.
+
+(c) "Commissioner" means the commissioner of the Department of Management and Budget.
+
+### Subd. 2. Transition expenses.
+
+In the fiscal year of an election for secretary of state and subject to availability of funds, the commissioner shall transfer up to $25,000 from the general contingent account in the general fund to the Department of Management and Budget. This transfer is subject to the review and advice of the Legislative Advisory Commission pursuant to section 3.30 . In consultation with the secretary of state-elect, the commissioner shall use the transferred funds to pay expenses of the secretary of state-elect associated with preparing for the assumption of official duties as secretary of state. The commissioner may use the transferred funds for expenses necessary and prudent for establishment of a transition office prior to the election and for dissolution of the office if the incumbent secretary of state is reelected or after the inauguration of a new secretary of state. Expenses of the secretary of state-elect may include suitable office space and equipment, communications and technology support, consulting services, compensation and travel costs, and other reasonable expenses. Compensation rates for temporary employees hired to support the secretary of state-elect and rates paid for consulting services for the secretary of state-elect shall be determined by the secretary of state-elect.
+
+### Subd. 3. Unused funds.
+
+No new obligations shall be incurred for expenses of the secretary of state-elect after the date of the inauguration. By March 31 of the year of the inauguration, the commissioner shall return to the general contingent account any funds transferred under this section that the commissioner determines are not needed to pay expenses of the secretary of state-elect.
+
+### History:
+
+2025 c 39 art 7 s 1
+
+## 5.60 LATE RENEWAL PENALTY.
+
+### Subdivision 1. Late penalty.
+
+The secretary of state may require a person to pay a late penalty of up to $40, as business needs require, when filing for renewal or reinstatement of a business entity that the secretary of state has dissolved, terminated, or revoked due to failure to file an annual renewal, or a business entity for which the secretary of state has canceled a certificate of authority. The secretary of state must deposit all late penalty revenue in the account created under subdivision 2. The late penalty is in addition to any other fee or assessment provided by law.
+
+### Subd. 2. Account; appropriation.
+
+The secretary of state fraud prevention and data security account is created in the special revenue fund. Money in the account is appropriated to the secretary of state to:
+
+(1) fulfill statutory and constitutional duties regarding fraud prevention and data privacy and security, including but not limited to cyber security and the Minnesota Business Filing Fraud Prevention Act under sections 300.70 to 300.78 ;
+
+(2) ensure the accuracy and completeness of documents that are permitted or required under law to be filed with the secretary of state; and
+
+(3) enhance the secretary of state's information and telecommunications technology systems and services.
+
+### Subd. 3. Annual report.
+
+By February 15 each year, the secretary of state must submit a report identifying the amount of revenue collected and outcomes achieved under this section to the chairs and ranking minority members of the legislative committees with jurisdiction over state government finance and policy.
+
+### History:
+
+2025 c 39 art 5 s 1
