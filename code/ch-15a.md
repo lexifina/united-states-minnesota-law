@@ -304,7 +304,7 @@ A Compensation Council is created each odd-numbered year to establish the compen
 
 ### Subd. 3. Submission of recommendations and determination.
 
-(a) By April 1 in each odd-numbered year, the Compensation Council shall submit to the speaker of the house and the president of the senate salary recommendations for justices of the supreme court, and judges of the court of appeals and district court. The recommended salaries take effect on July 1 of that year and July 1 of the subsequent even-numbered year and at whatever interval the council recommends thereafter, unless the legislature by law provides otherwise. The salary recommendations take effect if an appropriation of money to pay the recommended salaries is enacted after the recommendations are submitted and before their effective date. Recommendations may be expressly modified or rejected.
+(a) By September 1 in each even-numbered year, the Compensation Council shall submit to the speaker of the house and the president of the senate salary recommendations for justices of the supreme court, and judges of the court of appeals and district court. The recommended salaries take effect on July 1 of the next year and July 1 of the subsequent even-numbered year, unless the legislature by law provides otherwise. The salary recommendations take effect if an appropriation of money to pay the recommended salaries is enacted after the recommendations are submitted and before their effective date. Recommendations may be expressly modified or rejected.
 
 (b) By April 1 in each odd-numbered year, the Compensation Council must prescribe salaries for constitutional officers, and for the agency and metropolitan agency heads identified in section 15A.0815 . The prescribed salary for each office must take effect July 1 of that year and July 1 of the subsequent even-numbered year and at whatever interval the council determines thereafter, unless the legislature by law provides otherwise. An appropriation by the legislature to fund the relevant office, branch, or agency of an amount sufficient to pay the salaries prescribed by the council constitutes a prescription by law as provided in the Minnesota Constitution, article V, sections 4 and 5.
 
@@ -328,11 +328,11 @@ Each Compensation Council shall expire upon submission of the recommendations re
 
 ### Subd. 7. No ex parte communications.
 
-Members may not have any communication with a constitutional officer, a head of a state agency, a member of the judiciary, or a member of the Direct Care and Treatment executive board during the period after the first meeting is convened under this section and the date the prescribed and recommended salaries and daily compensation are submitted under subdivision 3.
+Members may not have any communication with a constitutional officer, a head of a state agency, a member of the judiciary, or a member of the Direct Care and Treatment executive board during the period after the first meeting is convened under this section and the date the prescribed and recommended salaries and daily compensation are submitted under subdivision 3. This subdivision does not apply to testimony provided to the council in the course of an official council meeting or to other communications when a majority of the members are present. This subdivision does not preclude a member who is an attorney from communicating with an agency head, judge, or justice as necessary to represent a client.
 
 ### History:
 
-1983 c 299 s 8 ; 1984 c 654 art 2 s 42 ; 1Sp1985 c 13 s 93 ,94; 1988 c 686 art 1 s 43 ; 1991 c 22 s 1 ; 1991 c 345 art 1 s 51 ; 1992 c 592 s 4 ; 1994 c 560 art 2 s 7 ,8; 1994 c 628 art 1 s 2 ; 1995 c 236 s 1 ; 2Sp1997 c 3 s 18 ; 1998 c 254 art 2 s 4 ,5; 2013 c 124 s 3 -6; 2013 c 142 art 6 s 6 -8; 2014 c 312 art 4 s 4 -6; 2023 c 62 art 2 s 39 -43; 2024 c 125 art 5 s 8 -10; 2024 c 127 art 50 s 8 -10
+1983 c 299 s 8 ; 1984 c 654 art 2 s 42 ; 1Sp1985 c 13 s 93 ,94; 1988 c 686 art 1 s 43 ; 1991 c 22 s 1 ; 1991 c 345 art 1 s 51 ; 1992 c 592 s 4 ; 1994 c 560 art 2 s 7 ,8; 1994 c 628 art 1 s 2 ; 1995 c 236 s 1 ; 2Sp1997 c 3 s 18 ; 1998 c 254 art 2 s 4 ,5; 2013 c 124 s 3 -6; 2013 c 142 art 6 s 6 -8; 2014 c 312 art 4 s 4 -6; 2023 c 62 art 2 s 39 -43; 2024 c 125 art 5 s 8 -10; 2024 c 127 art 50 s 8 -10; 2025 c 39 art 2 s 27 ,28
 
 ## 15A.0825 LEGISLATIVE SALARY COUNCIL.
 
