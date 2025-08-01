@@ -558,9 +558,11 @@ The following data collected, created, or maintained by MNsure are classified as
 
 (3) according to a state or federal law specifically authorizing access to the data;
 
-(4) with other state or federal agencies, only to the extent necessary to verify the identity of, determine the eligibility of, process premiums for, process enrollment of, or investigate fraud related to an individual, employer, or employee participating in MNsure, provided that MNsure must enter into a data-sharing agreement with the agency prior to sharing data under this clause; and
+(4) with other state or federal agencies, only to the extent necessary to verify the identity of, determine the eligibility of, process premiums for, process enrollment of, or investigate fraud related to an individual, employer, or employee participating in MNsure, provided that MNsure must enter into a data-sharing agreement with the agency prior to sharing data under this clause;
 
-(5) with a nongovernmental person or entity, only to the extent necessary to verify the identity of, determine the eligibility of, process premiums for, process enrollment of, or investigate fraud related to an individual, employer, or employee participating in MNsure, provided that MNsure must enter into a contract with the person or entity, as provided in section 13.05, subdivision 6 or 11, prior to disseminating data under this clause.
+(5) with a nongovernmental person or entity, only to the extent necessary to verify the identity of, determine the eligibility of, process premiums for, process enrollment of, or investigate fraud related to an individual, employer, or employee participating in MNsure, provided that MNsure must enter into a contract with the person or entity, as provided in section 13.05, subdivision 6 or 11, prior to disseminating data under this clause; and
+
+(6) with the Department of Revenue, as necessary, to implement the reinsurance credit under section 297I.20 .
 
 (b) MNsure may share or disseminate data classified as private or nonpublic in subdivision 4 as follows:
 
@@ -612,7 +614,7 @@ MNsure shall not collect information that indicates whether or not an individual
 
 ### History:
 
-2013 c 9 s 8 ; 2013 c 108 art 1 s 67
+2013 c 9 s 8 ; 2013 c 108 art 1 s 67 ; 1Sp2025 c 4 art 6 s 11
 
 ## 62V.07 FUNDS.
 
