@@ -1024,11 +1024,13 @@ The commissioner may audit the referral patterns of providers that qualify for e
 
 ### Subd. 3. Requirements for evaluation.
 
-(a) No later than August 1 of the year preceding the legislative session in which a legislator is planning on introducing a bill containing a mandated health benefit proposal, or is planning on offering an amendment to a bill that adds a mandated health benefit, the prospective author must notify the chair of one of the standing legislative committees that have jurisdiction over the subject matter of the proposal. No later than 15 days after notification is received, the chair must notify the commissioner that an evaluation of a mandated health benefit proposal is required to be completed in accordance with this section in order to inform the legislature before any action is taken on the proposal by either house of the legislature.
+(a) No later than August 1 of the year preceding the legislative session in which an incumbent legislator is planning on introducing a bill containing a mandated health benefit proposal or is planning on offering an amendment to a bill that adds a mandated health benefit, the prospective author must notify the chair of one of the standing legislative committees that have jurisdiction over the subject matter of the proposal. No later than 15 days after notification is received, the chair must notify the commissioner that an evaluation of a mandated health benefit proposal is required to be completed in accordance with this section in order to inform the legislature before any action is taken on the proposal by either house of the legislature.
 
 (b) The commissioner must conduct an evaluation described in subdivision 2 of each mandated health benefit proposal for which an evaluation is required under paragraph (a).
 
 (c) If the evaluation of multiple proposals are required, the commissioner must consult with the chairs of the standing legislative committees having jurisdiction over the subject matter of the mandated health benefit proposals to prioritize the evaluations and establish a reporting date for each proposal to be evaluated.
+
+(d) The commissioner must maintain the ability to conduct an evaluation for one mandated health benefit proposal per even-numbered year that is introduced or offered by a legislator who was not seated by the deadline for notification under paragraph (a). The commissioner must conduct an evaluation of the mandated health benefit proposal offered or introduced pursuant to this paragraph in an expedited manner, taking into consideration the complexity of the proposal.
 
 ### Subd. 4. Sources of funding.
 
@@ -1048,9 +1050,19 @@ The commissioner may audit the referral patterns of providers that qualify for e
 
 The commissioner must submit a written report on the evaluation to the author of the proposal and to the chairs and ranking minority members of the legislative committees with jurisdiction over health insurance policy and finance no later than 180 days after the commissioner receives notification from a chair as required under subdivision 3.
 
+### Subd. 6. Adoption of forms.
+
+(a) No later than July 1, 2026, the commissioner of commerce must adopt forms for:
+
+(1) an incumbent legislator to notify the chair of the mandated health benefit proposal under subdivision 3, paragraph (a); and
+
+(2) the chair to notify the commissioner of the mandated health benefit proposal under subdivision 3, paragraph (a).
+
+(b) The forms adopted under this subdivision must include all information needed from the legislator introducing or offering the mandated health benefit proposal for the commissioner to conduct the required evaluation.
+
 ### History:
 
-1Sp2003 c 14 art 7 s 13 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109 ; 1Sp2021 c 4 art 4 s 2 -6; 2023 c 57 art 2 s 20 ,21
+1Sp2003 c 14 art 7 s 13 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109 ; 1Sp2021 c 4 art 4 s 2 -6; 2023 c 57 art 2 s 20 ,21; 1Sp2025 c 4 art 3 s 9 ,10
 
 62J.29 [Repealed, 1993 c 345 art 6 s 26 ]
 
@@ -1496,7 +1508,11 @@ Beginning April 1, 2024, each 340B covered entity must maintain a current regist
 
 (1) the aggregated acquisition cost for prescription drugs obtained under the 340B program;
 
-(2) the aggregated payment amount received for drugs obtained under the 340B program and dispensed or administered to patients;
+(2) the aggregated payment amount received for drugs obtained under the 340B program and dispensed or administered to patients:
+
+(i) that are net of the contracted price for insurance claims payments; and
+
+(ii) that reflect the portion of payment received from grants, cash, or other payment types that relate to the dispensing or administering of drugs obtained under the 340B program;
 
 (3) the number of pricing units dispensed or administered for prescription drugs described in clause (2); and
 
@@ -1506,7 +1522,7 @@ Beginning April 1, 2024, each 340B covered entity must maintain a current regist
 
 (ii) to any other entity that is not the covered entity and is not a contract pharmacy for managing any aspect of the covered entity's 340B program; and
 
-(iii) for all other expenses related to administering the 340B program.
+(iii) for other internal, direct expenses related to administering the 340B program with a detailed description of the direct costs included.
 
 The information under clauses (2) and (3) must be reported by payer type, including but not limited to commercial insurance, medical assistance, MinnesotaCare, and Medicare, in the form and manner prescribed by the commissioner.
 
@@ -1516,13 +1532,13 @@ The information under clauses (2) and (3) must be reported by payer type, includ
 
 ### Subd. 4. Enforcement and exceptions.
 
-(a) Any health care entity subject to reporting under this section that fails to provide data in the form and manner prescribed by the commissioner is subject to a fine paid to the commissioner of up to $500 for each day the data are past due. Any fine levied against the entity under this subdivision is subject to the contested case and judicial review provisions of sections 14.57 and 14.69 .
+(a) Any covered entity subject to reporting under this section that fails to provide data in the form and manner prescribed by the commissioner is subject to the levy of a fine of up to $500 for each day the data are past due. Any fine levied against the entity under this subdivision is subject to the contested case and judicial review provisions of sections 14.57 to 14.69 .
 
-(b) The commissioner may grant an entity an extension of or exemption from the reporting obligations under this subdivision, upon a showing of good cause by the entity.
+(b) The commissioner may grant an entity an extension of or exemption from the reporting obligations under this section, upon a showing of good cause by the entity.
 
 ### Subd. 5. Reports to the legislature.
 
-By November 15, 2024, and by November 15 of each year thereafter, the commissioner shall submit to the chairs and ranking minority members of the legislative committees with jurisdiction over health care finance and policy, a report that aggregates the data submitted under subdivision 3, paragraphs (a) and (b). The following information must be included in the report for all 340B entities whose net 340B revenue constitutes a significant share, as determined by the commissioner, of all net 340B revenue across all 340B covered entities in Minnesota:
+By November 15, 2024, and by November 15 of each year thereafter, the commissioner shall submit to the chairs and ranking minority members of the legislative committees with jurisdiction over health care finance and policy, a report that aggregates the data submitted under subdivision 3, paragraphs (a) and (b). For all 340B entities whose net 340B revenue constitutes a significant share, as determined by the commissioner, of all net 340B revenue across all 340B covered entities in Minnesota, the following information must also be included in the report:
 
 (1) the information submitted under subdivision 2; and
 
@@ -1532,7 +1548,7 @@ For all other entities, the data in the report must be aggregated to the entity 
 
 ### History:
 
-2024 c 127 art 59 s 2
+2024 c 127 art 59 s 2 ; 1Sp2025 c 3 art 2 s 1 -3
 
 62J.47 [Repealed, 1999 c 86 art 1 s 83 ]
 
@@ -1608,7 +1624,7 @@ The commissioner of health, in consultation with the e-Health Advisory Committee
 
 (4) other related issues as requested by the commissioner.
 
-(b) The members of the e-Health Advisory Committee shall include the commissioners, or commissioners' designees, of health, human services, administration, and commerce and additional members to be appointed by the commissioner to include persons representing Minnesota's local public health agencies, licensed hospitals and other licensed facilities and providers, private purchasers, the medical and nursing professions, health insurers and health plans, the state quality improvement organization, academic and research institutions, consumer advisory organizations with an interest and expertise in health information technology, and other stakeholders as identified by the commissioner to fulfill the requirements of section 3013, paragraph (g), of the HITECH Act.
+(b) The members of the e-Health Advisory Committee shall include the commissioners, or commissioners' designees, of health, human services, administration, and commerce; a representative of the Direct Care and Treatment executive board; and additional members to be appointed by the commissioner to include persons representing Minnesota's local public health agencies, licensed hospitals and other licensed facilities and providers, private purchasers, the medical and nursing professions, health insurers and health plans, the state quality improvement organization, academic and research institutions, consumer advisory organizations with an interest and expertise in health information technology, and other stakeholders as identified by the commissioner to fulfill the requirements of section 3013, paragraph (g), of the HITECH Act.
 
 (c) This subdivision expires June 30, 2031.
 
@@ -1790,7 +1806,7 @@ To appeal, the provider shall file with the commissioner a written notice of app
 
 ### History:
 
-1Sp2005 c 4 art 6 s 1 ; 2007 c 147 art 15 s 2 ; 2008 c 358 art 4 s 2 ; 2009 c 79 art 4 s 1 ; 2009 c 102 s 1 ; 2010 c 336 s 1 -3; 1Sp2011 c 9 art 6 s 4 -12; 2013 c 81 s 1; 2013 c 134 s 30; 2013 c 142 art 3 s 36 ; 2014 c 275 art 1 s 5 ; 2014 c 286 art 8 s 5 ; 2015 c 42 s 1 ; 2015 c 78 art 5 s 1 ; 2016 c 189 art 20 s 5 ; 1Sp2019 c 9 art 11 s 2 ,3; 2020 c 115 art 4 s 5 ; 2021 c 30 art 3 s 1 ; 2021 c 31 art 2 s 16 ; 1Sp2021 c 7 art 3 s 1 -3
+1Sp2005 c 4 art 6 s 1 ; 2007 c 147 art 15 s 2 ; 2008 c 358 art 4 s 2 ; 2009 c 79 art 4 s 1 ; 2009 c 102 s 1 ; 2010 c 336 s 1 -3; 1Sp2011 c 9 art 6 s 4 -12; 2013 c 81 s 1; 2013 c 134 s 30; 2013 c 142 art 3 s 36 ; 2014 c 275 art 1 s 5 ; 2014 c 286 art 8 s 5 ; 2015 c 42 s 1 ; 2015 c 78 art 5 s 1 ; 2016 c 189 art 20 s 5 ; 1Sp2019 c 9 art 11 s 2 ,3; 2020 c 115 art 4 s 5 ; 2021 c 30 art 3 s 1 ; 2021 c 31 art 2 s 16 ; 1Sp2021 c 7 art 3 s 1 -3; 2025 c 38 art 3 s 5
 
 ## ELECTRONIC HEALTH RECORD SYSTEM
 
@@ -2432,9 +2448,9 @@ A health care clearinghouse acts as an agent of a health care provider or group 
 
 "Uniform dental billing form" means the most current version of the uniform dental claim form developed by the American Dental Association.
 
-### Subd. 19a. Uniform explanation of benefits document.
+### Subd. 19a. Uniform explanation of benefits.
 
-"Uniform explanation of benefits document" means the document associated with and explaining the details of a group purchaser's claim adjudication for services rendered, which is sent to a patient.
+"Uniform explanation of benefits" means either the document associated with and explaining the details of a group purchaser's claim adjudication for services rendered or its electronic equivalent under section 62J.581 , which is sent to a patient.
 
 ### Subd. 19b.
 
@@ -2450,7 +2466,7 @@ A health care clearinghouse acts as an agent of a health care provider or group 
 
 ### History:
 
-1994 c 625 art 9 s 2 ; 1996 c 440 art 1 s 22 -25; 2000 c 460 s 2 ,3; 2002 c 307 art 2 s 3 ; 2002 c 330 s 19 ; 2005 c 106 s 1 ,2; 2008 c 305 s 1 ,2; 2010 c 243 s 1 ,2; 2014 c 192 art 1 s 3
+1994 c 625 art 9 s 2 ; 1996 c 440 art 1 s 22 -25; 2000 c 460 s 2 ,3; 2002 c 307 art 2 s 3 ; 2002 c 330 s 19 ; 2005 c 106 s 1 ,2; 2008 c 305 s 1 ,2; 2010 c 243 s 1 ,2; 2014 c 192 art 1 s 3 ; 1Sp2025 c 3 art 2 s 4
 
 ## 62J.52 ESTABLISHMENT OF UNIFORM BILLING FORMS.
 
@@ -2830,27 +2846,37 @@ The commissioner, with the advice of the Minnesota Administrative Uniformity Com
 
 All group purchasers shall provide a uniform claim payment/advice transaction to health care providers when a claim is adjudicated. The uniform claim payment/advice transaction shall comply with section 62J.536, subdivision 1, paragraph (b), and rules adopted under section 62J.536 , subdivision 2.
 
-### Subd. 2. Minnesota uniform explanation of benefits document.
+### Subd. 2. Minnesota uniform explanation of benefits.
 
-(a) All group purchasers shall provide a uniform explanation of benefits document to health care patients when an explanation of benefits document is provided as otherwise required or permitted by law. The uniform explanation of benefits document shall comply with the standards prescribed in this section.
+(a) All group purchasers shall provide a uniform explanation of benefits to health care patients when an explanation of benefits is provided as otherwise required or permitted by law. The uniform explanation of benefits shall comply with the standards prescribed in this section.
 
 (b) Notwithstanding paragraph (a), this section does not apply to group purchasers not included as covered entities under United States Code, title 42, sections 1320d to 1320d-8, as amended from time to time, and the regulations promulgated under those sections.
 
 ### Subd. 3. Scope.
 
-For purposes of sections 62J.50 to 62J.61 , the uniform claim payment/advice transaction and uniform explanation of benefits document format specified in subdivision 4 shall apply to all health care services delivered by a health care provider or health care provider organization in Minnesota, regardless of the location of the payer. Health care services not paid on an individual claims basis, such as capitated payments, are not included in this section. A health plan company is excluded from the requirements in subdivisions 1 and 2 if they comply with section 62A.01 , subdivisions 2 and 3.
+For purposes of sections 62J.50 to 62J.61 , the uniform explanation of benefits format specified in subdivision 4 shall apply to all health care services delivered by a health care provider or health care provider organization in Minnesota, regardless of the location of the payer. Health care services not paid on an individual claims basis, such as capitated payments, are not included in this section. A health plan company is excluded from the requirements in subdivision 2 if they comply with section 62A.01 , subdivisions 2 and 3.
 
 ### Subd. 4. Specifications.
 
-The uniform explanation of benefits document shall be provided by use of a paper document conforming to the specifications in this section. The commissioner, after consulting with the Administrative Uniformity Committee, shall specify the data elements and definitions for the uniform explanation of benefits document. The commissioner and the Administrative Uniformity Committee must consult with the Minnesota Dental Association and Delta Dental Plan of Minnesota before requiring under this section the use of a paper document for the uniform explanation of benefits document or the uniform claim payment/advice transaction for dental care services.
+(a) The uniform explanation of benefits shall be provided by use of a paper document conforming to the specifications in this section or its electronic equivalent under paragraph (b).
 
-### Subd. 5. Effective date.
+(b) Group purchasers may make the uniform explanation of benefits available in a version that can be accessed by health care patients electronically if:
 
-The requirements in subdivisions 1 and 2 are effective June 30, 2007. The requirements in subdivisions 1 and 2 apply regardless of when the health care service was provided to the patient.
+(1) the group purchaser making the uniform explanation of benefits available electronically provides health care patients the ability to choose whether to receive paper, electronic, or both paper and electronic versions of their uniform explanation of benefits;
+
+(2) the group purchaser provides clear, readily accessible information and instructions for the patient to communicate their choice; and
+
+(3) health care patients not responding to the opportunity to make a choice will receive at a minimum a paper uniform explanation of benefits.
+
+(c) The commissioner, after consulting with the Administrative Uniformity Committee, shall specify the data elements and definitions for the paper uniform explanation of benefits. Any electronic version of the uniform explanation of benefits must use the same data elements and definitions as the paper uniform explanation of benefits.
+
+### Subd. 5.
+
+MS 2024 [Repealed by amendment, 1Sp2025 c 3 art 2 s 5 ]
 
 ### History:
 
-2000 c 460 s 7 ; 2002 c 307 art 2 s 7 ; 2002 c 330 s 23 ; 2005 c 106 s 8 ; 2014 c 192 art 1 s 14 -16; 2023 c 25 s 7
+2000 c 460 s 7 ; 2002 c 307 art 2 s 7 ; 2002 c 330 s 23 ; 2005 c 106 s 8 ; 2014 c 192 art 1 s 14 -16; 2023 c 25 s 7 ; 1Sp2025 c 3 art 2 s 5
 
 62J.59 [Repealed, 2014 c 192 art 1 s 19 ]
 
@@ -3788,25 +3814,19 @@ This section may be cited as the "Prescription Drug Price Transparency Act."
 
 (m) "Drug product family" means a group of one or more prescription drugs that share a unique generic drug description or nontrade name and dosage form.
 
-(n) "Individual salable unit" means the smallest container of product introduced into commerce by the manufacturer or repackager that is intended by the manufacturer or repackager for individual sale to a dispenser.
+(n) "National drug code" means the three-segment code maintained by the federal Food and Drug Administration that includes a labeler code, a product code, and a package code for a drug product and that has been converted to an 11-digit format consisting of five digits in the first segment, four digits in the second segment, and two digits in the third segment. A three-segment code shall be considered converted to an 11-digit format when, as necessary, at least one "0" has been added to the front of each segment containing less than the specified number of digits such that each segment contains the specified number of digits.
 
-(o) "National drug code" means the three-segment code maintained by the federal Food and Drug Administration that includes a labeler code, a product code, and a package code for a drug product and that has been converted to an 11-digit format consisting of five digits in the first segment, four digits in the second segment, and two digits in the third segment. A three-segment code shall be considered converted to an 11-digit format when, as necessary, at least one "0" has been added to the front of each segment containing less than the specified number of digits such that each segment contains the specified number of digits.
+(o) "Pharmacy" or "pharmacy provider" means a community/outpatient pharmacy as defined in Minnesota Rules, part 6800.0100 , subpart 2, that is also licensed as a pharmacy by the Board of Pharmacy under section 151.19 .
 
-(p) "Pharmacy" or "pharmacy provider" means a community/outpatient pharmacy as defined in Minnesota Rules, part 6800.0100 , subpart 2, that is also licensed as a pharmacy by the Board of Pharmacy under section 151.19 .
+(p) "Pharmacy benefit manager" or "PBM" means an entity licensed to act as a pharmacy benefit manager under section 62W.03 .
 
-(q) "Pharmacy benefit manager" or "PBM" means an entity licensed to act as a pharmacy benefit manager under section 62W.03 .
+(q) "Pricing unit" means the smallest dispensable amount of a prescription drug product that could be dispensed or administered.
 
-(r) "Pricing unit" means the smallest dispensable amount of a prescription drug product that could be dispensed.
+(r) "Rebate" means a discount, chargeback, or other price concession that affects the price of a prescription drug product, regardless of whether conferred through regular aggregate payments, on a claim-by-claim basis at the point of sale, as part of retrospective financial reconciliations, including reconciliations that also reflect other contractual arrangements, or by any other method. Rebate does not mean a bona fide service fee as defined in Code of Federal Regulations, title 42, section 447.502.
 
-(s) "Rebate" means a discount, chargeback, or other price concession that affects the price of a prescription drug product, regardless of whether conferred through regular aggregate payments, on a claim-by-claim basis at the point of sale, as part of retrospective financial reconciliations, including reconciliations that also reflect other contractual arrangements, or by any other method. "Rebate" does not mean a bona fide service fee as defined in Code of Federal Regulations, title 42, section 447.502.
+(s) "Reporting entity" means any manufacturer, pharmacy, pharmacy benefit manager, wholesale drug distributor, or any other entity required to submit data under this section.
 
-(t) "Reporting entity" means any manufacturer, pharmacy, pharmacy benefit manager, wholesale drug distributor, or any other entity required to submit data under this section.
-
-(u) "Wholesale drug distributor" or "wholesaler" means an entity that:
-
-(1) is licensed to act as a wholesale drug distributor under section 151.47 ; and
-
-(2) distributes prescription drugs, for which it is not the manufacturer, to persons or entities, or both, other than a consumer or patient in the state.
+(t) "Wholesale drug distributor" or "wholesaler" means an entity that is licensed to act as a wholesale drug distributor under section 151.47 .
 
 ### Subd. 3. Prescription drug price increases reporting.
 
@@ -3834,9 +3854,11 @@ This section may be cited as the "Prescription Drug Price Transparency Act."
 
 (3) the name of any generic version of the prescription drug available on the market;
 
-(4) the introductory price of the prescription drug when it was introduced for sale in the United States and the price of the drug on the last day of each of the five calendar years preceding the price increase;
+(4) the year the prescription drug was introduced for sale in the United States;
 
-(5) the direct costs incurred during the previous 12-month period by the manufacturer that are associated with the prescription drug, listed separately:
+(5) the introductory price of the prescription drug when it was introduced for sale in the United States and the price of the drug on the last day of each of the five calendar years preceding the price increase;
+
+(6) the direct costs incurred during the previous 12-month period by the manufacturer that are associated with the prescription drug, listed separately:
 
 (i) to manufacture the prescription drug;
 
@@ -3844,21 +3866,25 @@ This section may be cited as the "Prescription Drug Price Transparency Act."
 
 (iii) to distribute the prescription drug;
 
-(6) the total sales revenue for the prescription drug during the previous 12-month period;
+(7) the number of units of the prescription drug sold during the previous 12-month period;
 
-(7) the manufacturer's net profit attributable to the prescription drug during the previous 12-month period;
+(8) the total sales revenue for the prescription drug during the previous 12-month period;
 
-(8) the total amount of financial assistance the manufacturer has provided through patient prescription assistance programs during the previous 12-month period, if applicable;
+(9) the total rebate payable amount accrued for the prescription drug during the previous 12-month period;
 
-(9) any agreement between a manufacturer and another entity contingent upon any delay in offering to market a generic version of the prescription drug;
+(10) the manufacturer's net profit attributable to the prescription drug during the previous 12-month period;
 
-(10) the patent expiration date of the prescription drug if it is under patent;
+(11) the total amount of financial assistance the manufacturer has provided through patient prescription assistance programs during the previous 12-month period, if applicable;
 
-(11) the name and location of the company that manufactured the drug;
+(12) any agreement between a manufacturer and another entity contingent upon any delay in offering to market a generic version of the prescription drug;
 
-(12) if a brand name prescription drug, the highest price paid for the prescription drug during the previous calendar year in the ten countries, excluding the United States, that charged the highest single price for the prescription drug; and
+(13) the patent expiration date of the prescription drug if it is under patent;
 
-(13) if the prescription drug was acquired by the manufacturer during the previous 12-month period, all of the following information:
+(14) the name and location of the company that manufactured the drug;
+
+(15) if a brand name prescription drug, the highest price paid for the prescription drug during the previous calendar year in the ten countries, excluding the United States, that charged the highest single price for the prescription drug; and
+
+(16) if the prescription drug was acquired by the manufacturer during the previous 12-month period, all of the following information:
 
 (i) price at acquisition;
 
@@ -3912,9 +3938,11 @@ MS 2022 [Repealed, 2023 c 70 art 2 s 43 ]
 
 (a) The commissioner shall post on the department's website, or may contract with a private entity or consortium that satisfies the standards of section 62U.04, subdivision 6 , to meet this requirement, the following information:
 
-(1) a list of the prescription drugs reported under subdivisions 3, 4, and 11 to 14 and the manufacturers of those prescription drugs; and
+(1) a list of the prescription drugs reported under subdivisions 3, 4, and 11 to 14 and the manufacturers of those prescription drugs;
 
-(2) information reported to the commissioner under subdivisions 3, 4, and 11 to 14.
+(2) a list of reporting entities that reported prescription drug price information under subdivisions 3, 4, and 11 to 14; and
+
+(3) information reported to the commissioner under subdivisions 3, 4, and 11 to 14, aggregated on a per-drug basis in a manner that does not allow the identification of a reporting entity that is not the manufacturer of the drug.
 
 (b) The information must be published in an easy-to-read format and in a manner that identifies the information that is disclosed on a per-drug basis and must not be aggregated in a manner that prevents the identification of the prescription drug.
 
@@ -3972,7 +4000,11 @@ MS 2022 [Repealed, 2023 c 70 art 2 s 43 ]
 
 (3) that are identified by members of the public during a public comment process.
 
-(b) Not sooner than 30 days after publicly posting the list of prescription drugs under paragraph (a), the department shall notify, via email, reporting entities registered with the department of the requirement to report under subdivisions 11 to 14.
+(b) Not sooner than 30 days after publicly posting the list of prescription drugs under paragraph (a), the department shall notify, via email, reporting entities registered with the department of:
+
+(1) the requirement to report under subdivisions 11 to 14; and
+
+(2) the reporting period for which data must be provided.
 
 (c) The commissioner must not designate more than 500 prescription drugs as having a substantial public interest in any one notice.
 
@@ -4014,9 +4046,11 @@ MS 2022 [Repealed, 2023 c 70 art 2 s 43 ]
 
 (3) the price of the drug product on the date of the notification to report;
 
-(4) the introductory price of the prescription drug when it was introduced for sale in the United States and the price of the drug on the last day of each of the five calendar years preceding the date of the notification to report;
+(4) the year the prescription drug was introduced for sale in the United States;
 
-(5) the direct costs incurred during the 12-month period prior to the date of the notification to report by the manufacturers that are associated with the prescription drug, listed separately:
+(5) the introductory price of the prescription drug when it was introduced for sale in the United States and the price of the drug on the last day of each of the five calendar years preceding the date of the notification to report;
+
+(6) the direct costs incurred during the reporting period specified in the notification to report by the manufacturers that are associated with the prescription drug, listed separately:
 
 (i) to manufacture the prescription drug;
 
@@ -4024,25 +4058,25 @@ MS 2022 [Repealed, 2023 c 70 art 2 s 43 ]
 
 (iii) to distribute the prescription drug;
 
-(6) the number of units of the prescription drug sold during the 12-month period prior to the date of the notification to report;
+(7) the number of units of the prescription drug sold during the reporting period specified in the notification to report;
 
-(7) the total sales revenue for the prescription drug during the 12-month period prior to the date of the notification to report;
+(8) the total sales revenue for the prescription drug during the reporting period specified in the notification to report;
 
-(8) the total rebate payable amount accrued for the prescription drug during the 12-month period prior to the date of the notification to report;
+(9) the total rebate payable amount accrued for the prescription drug during the reporting period specified in the notification to report;
 
-(9) the manufacturer's net profit attributable to the prescription drug during the 12-month period prior to the date of the notification to report;
+(10) the manufacturer's net profit attributable to the prescription drug during the reporting period specified in the notification to report;
 
-(10) the total amount of financial assistance the manufacturer has provided through patient prescription assistance programs during the 12-month period prior to the date of the notification to report, if applicable;
+(11) the total amount of financial assistance the manufacturer has provided through patient prescription assistance programs during the reporting period specified in the notification to report, if applicable;
 
-(11) any agreement between a manufacturer and another entity contingent upon any delay in offering to market a generic version of the prescription drug;
+(12) any agreement between a manufacturer and another entity contingent upon any delay in offering to market a generic version of the prescription drug;
 
-(12) the patent expiration date of the prescription drug if the prescription drug is under patent;
+(13) the patent expiration date of the prescription drug if the prescription drug is under patent;
 
-(13) the name and location of the company that manufactured the drug;
+(14) the name and location of the company that manufactured the drug;
 
-(14) if the prescription drug is a brand name prescription drug, the ten countries other than the United States that paid the highest prices for the prescription drug during the previous calendar year and their prices; and
+(15) if the prescription drug is a brand name prescription drug, the ten countries other than the United States that paid the highest prices for the prescription drug during the previous calendar year and their prices; and
 
-(15) if the prescription drug was acquired by the manufacturer within a 12-month period prior to the date of the notification to report, all of the following information:
+(16) if the prescription drug was acquired by the manufacturer within the reporting period specified in the notification to report, all of the following information:
 
 (i) the price at acquisition;
 
@@ -4058,7 +4092,11 @@ MS 2022 [Repealed, 2023 c 70 art 2 s 43 ]
 
 ### Subd. 12. Pharmacy prescription drug substantial public interest reporting.
 
-(a) Beginning January 1, 2024, a pharmacy must submit to the commissioner the information described in paragraph (b) for any prescription drug included in a notification to report issued to the pharmacy by the department under subdivision 10.
+(a) Beginning January 1, 2024, a pharmacy must submit to the commissioner the information described in paragraph (b) for any prescription drug:
+
+(1) included in a notification to report issued to the pharmacy by the department under subdivision 10; and
+
+(2) that the pharmacy dispensed in Minnesota or mailed to a Minnesota address.
 
 (b) For each of the drugs described in paragraph (a), the pharmacy shall submit to the commissioner no later than 60 days after the date of the notification to report, in the form and manner prescribed by the commissioner, the following information, if applicable:
 
@@ -4074,19 +4112,19 @@ MS 2022 [Repealed, 2023 c 70 art 2 s 43 ]
 
 (v) the package size;
 
-(2) the number of units of the drug acquired during the 12-month period prior to the date of the notification to report;
+(2) the number of units of the drug acquired during the reporting period specified in the notification to report;
 
-(3) the total spent before rebates by the pharmacy to acquire the drug during the 12-month period prior to the date of the notification to report;
+(3) the total spent before rebates by the pharmacy to acquire the drug during the reporting period specified in the notification to report;
 
-(4) the total rebate receivable amount accrued by the pharmacy for the drug during the 12-month period prior to the date of the notification to report;
+(4) the total rebate receivable amount accrued by the pharmacy for the drug during the reporting period specified in the notification to report;
 
-(5) the number of pricing units of the drug dispensed by the pharmacy during the 12-month period prior to the date of the notification to report;
+(5) the number of pricing units of the drug dispensed by the pharmacy during the reporting period specified in the notification to report;
 
-(6) the total payment receivable by the pharmacy for dispensing the drug including ingredient cost, dispensing fee, and administrative fees during the 12-month period prior to the date of the notification to report;
+(6) the total payment receivable by the pharmacy for dispensing the drug including ingredient cost, dispensing fee, and administrative fees during the reporting period specified in the notification to report;
 
-(7) the total rebate payable amount accrued by the pharmacy for the drug during the 12-month period prior to the date of the notification to report; and
+(7) the total rebate payable amount accrued by the pharmacy for the drug during the reporting period specified in the notification to report; and
 
-(8) the average cash price paid by consumers per pricing unit for prescriptions dispensed where no claim was submitted to a health care service plan or health insurer during the 12-month period prior to the date of the notification to report.
+(8) the average cash price paid by consumers per pricing unit for prescriptions dispensed where no claim was submitted to a health care service plan or health insurer during the reporting period specified in the notification to report.
 
 (c) The pharmacy may submit any documentation necessary to support the information reported under this subdivision.
 
@@ -4094,7 +4132,11 @@ MS 2022 [Repealed, 2023 c 70 art 2 s 43 ]
 
 ### Subd. 13. PBM prescription drug substantial public interest reporting.
 
-(a) Beginning January 1, 2024, a PBM must submit to the commissioner the information described in paragraph (b) for any prescription drug included in a notification to report issued to the PBM by the department under subdivision 10.
+(a) Beginning January 1, 2024, a PBM must submit to the commissioner the information described in paragraph (b) for any prescription drug:
+
+(1) included in a notification to report issued to the PBM by the department under subdivision 10; and
+
+(2) for which the PBM fulfilled pharmacy benefit management duties for Minnesota residents.
 
 (b) For each of the drugs described in paragraph (a), the PBM shall submit to the commissioner no later than 60 days after the date of the notification to report, in the form and manner prescribed by the commissioner, the following information, if applicable:
 
@@ -4110,21 +4152,27 @@ MS 2022 [Repealed, 2023 c 70 art 2 s 43 ]
 
 (v) the package size;
 
-(2) the number of pricing units of the drug product filled for which the PBM administered claims during the 12-month period prior to the date of the notification to report;
+(2) the number of pricing units of the drug product filled during the reporting period specified in the notification to report;
 
-(3) the total reimbursement amount accrued and payable to pharmacies for pricing units of the drug product filled for which the PBM administered claims during the 12-month period prior to the date of the notification to report;
+(3) the total reimbursement amount accrued and payable to pharmacies for pricing units of the drug product filled during the reporting period specified in the notification to report;
 
-(4) the total reimbursement or administrative fee amount, or both, accrued and receivable from payers for pricing units of the drug product filled for which the PBM administered claims during the 12-month period prior to the date of the notification to report;
+(4) the total reimbursement amount accrued and receivable from payers for pricing units of the drug product filled during the reporting period specified in the notification to report;
 
-(5) the total rebate receivable amount accrued by the PBM for the drug product during the 12-month period prior to the date of the notification to report; and
+(5) the total administrative fee amount accrued and receivable from payers for pricing units of the drug product filled during the reporting period specified in the notification to report;
 
-(6) the total rebate payable amount accrued by the PBM for the drug product during the 12-month period prior to the date of the notification to report.
+(6) the total rebate receivable amount accrued by the PBM for the drug product during the reporting period specified in the notification to report; and
+
+(7) the total rebate payable amount accrued by the PBM for the drug product during the reporting period specified in the notification to report.
 
 (c) The PBM may submit any documentation necessary to support the information reported under this subdivision.
 
 ### Subd. 14. Wholesale drug distributor prescription drug substantial public interest reporting.
 
-(a) Beginning January 1, 2024, a wholesale drug distributor must submit to the commissioner the information described in paragraph (b) for any prescription drug included in a notification to report issued to the wholesale drug distributor by the department under subdivision 10.
+(a) Beginning January 1, 2024, a wholesale drug distributor that distributes prescription drugs, for which it is not the manufacturer, to persons or entities, or both, other than a consumer or patient in the state, must submit to the commissioner the information described in paragraph (b) for any prescription drug:
+
+(1) included in a notification to report issued to the wholesale drug distributor by the department under subdivision 10; and
+
+(2) that the wholesale drug distributor distributed within or into Minnesota.
 
 (b) For each of the drugs described in paragraph (a), the wholesale drug distributor shall submit to the commissioner no later than 60 days after the date of the notification to report, in the form and manner prescribed by the commissioner, the following information, if applicable:
 
@@ -4140,23 +4188,23 @@ MS 2022 [Repealed, 2023 c 70 art 2 s 43 ]
 
 (v) the package size;
 
-(2) the number of units of the drug product acquired by the wholesale drug distributor during the 12-month period prior to the date of the notification to report;
+(2) the number of units of the drug product acquired by the wholesale drug distributor during the reporting period specified in the notification to report;
 
-(3) the total spent before rebates by the wholesale drug distributor to acquire the drug product during the 12-month period prior to the date of the notification to report;
+(3) the total spent before rebates by the wholesale drug distributor to acquire the drug product during the reporting period specified in the notification to report;
 
-(4) the total rebate receivable amount accrued by the wholesale drug distributor for the drug product during the 12-month period prior to the date of the notification to report;
+(4) the total rebate receivable amount accrued by the wholesale drug distributor for the drug product during the reporting period specified in the notification to report;
 
-(5) the number of units of the drug product sold by the wholesale drug distributor during the 12-month period prior to the date of the notification to report;
+(5) the number of units of the drug product sold by the wholesale drug distributor during the reporting period specified in the notification to report;
 
-(6) gross revenue from sales in the United States generated by the wholesale drug distributor for this drug product during the 12-month period prior to the date of the notification to report; and
+(6) gross revenue from sales in the United States generated by the wholesale drug distributor for the drug product during the reporting period specified in the notification to report; and
 
-(7) total rebate payable amount accrued by the wholesale drug distributor for the drug product during the 12-month period prior to the date of the notification to report.
+(7) total rebate payable amount accrued by the wholesale drug distributor for the drug product during the reporting period specified in the notification to report.
 
 (c) The wholesale drug distributor may submit any documentation necessary to support the information reported under this subdivision.
 
 ### Subd. 15. Registration requirements.
 
-Beginning January 1, 2024, a reporting entity subject to this chapter shall register with the department in a form and manner prescribed by the commissioner.
+A reporting entity subject to this chapter shall register, or update existing registration information, with the department in a form and manner prescribed by the commissioner by January 30 each year.
 
 ### Subd. 16. Rulemaking.
 
@@ -4164,7 +4212,7 @@ For the purposes of this section, the commissioner may use the expedited rulemak
 
 ### History:
 
-2020 c 78 s 1 ; 2021 c 30 art 3 s 5 -9; 2023 c 70 art 2 s 8 -21; 2024 c 127 art 59 s 4
+2020 c 78 s 1 ; 2021 c 30 art 3 s 5 -9; 2023 c 70 art 2 s 8 -21; 2024 c 127 art 59 s 4 ; 1Sp2025 c 3 art 2 s 6 -14
 
 ## 62J.841 DEFINITIONS.
 
