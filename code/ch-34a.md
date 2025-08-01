@@ -46,8 +46,6 @@ The definitions in this section and chapters 28, 28A, 29, 30, 31, 31A, 32D, and 
 
 "Food" means every ingredient used for, entering into the consumption of, or used or intended for use in the preparation of food, drink, confectionery, or condiment for humans or other animals, whether simple, mixed, or compound; and articles used as components of these ingredients, except that edible cannabis products, as defined in section 342.01, subdivision 20 , lower-potency hemp edibles as defined in section 342.01, subdivision 50 , and hemp-derived consumer products, as defined in section 342.01, subdivision 37 , that are intended to be eaten or consumed as a beverage are not food.
 
-[See Note.]
-
 ### Subd. 5. Frozen food.
 
 "Frozen food" is food that is processed and preserved by freezing and which is intended to be sold in the frozen state.
@@ -88,17 +86,7 @@ The definitions in this section and chapters 28, 28A, 29, 30, 31, 31A, 32D, and 
 
 ### History:
 
-2012 c 244 art 2 s 23 ; 2017 c 88 art 3 s 34 ; 2022 c 98 art 13 s 1 ; 2023 c 63 art 6 s 6 ; art 7 s 1
-
-NOTE: The amendment to subdivision 4 by Laws 2023, chapter 63, article 6, section 6, is effective March 1, 2025. Laws 2023, chapter 63, article 6, section 6, the effective date.
-
-NOTE: Subdivision 4 was also amended by Laws 2023, chapter 63, article 7, section 1, to read as follows:
-
-### "Subd. 4. Food.
-
-"Food" means every ingredient used for, entering into the consumption of, or used or intended for use in the preparation of food, drink, confectionery, or condiment for humans or other animals, whether simple, mixed, or compound; and articles used as components of these ingredients, except that edible cannabinoid products, as defined in section 151.72, subdivision 1 , paragraph (g), are not food."
-
-Subdivision 4, as amended by Laws 2023, chapter 63, article 7, section 1, is repealed effective March 1, 2025. Laws 2024, chapter 85, section 115, the effective date.
+2012 c 244 art 2 s 23 ; 2017 c 88 art 3 s 34 ; 2022 c 98 art 13 s 1 ; 2023 c 63 art 6 s 6 ; art 7 s 1; 2024 c 85 s 115
 
 ## 34A.012 EXCLUSIONS.
 
