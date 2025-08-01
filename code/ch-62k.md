@@ -292,13 +292,13 @@ The commissioner of health shall enforce this section.
 
 For those counties in which a health carrier actively markets an individual health plan, the health carrier must offer, in those same counties, at least one individual health plan with a provider network that includes in-network access to more than a single health care provider system. This subdivision is applicable only for the year in which the health carrier actively markets an individual health plan.
 
-### Subd. 2. Primary care; mental health services; general hospital services.
+### Subd. 2. Time and distance standards.
 
-The maximum travel distance or time shall be the lesser of 30 miles or 30 minutes to the nearest provider of each of the following services: primary care services, mental health services, and general hospital services.
+Health carriers must meet the time and distance standards under Code of Federal Regulations, title 45, section 155.1050.
 
-### Subd. 3. Other health services.
+### Subd. 3.
 
-The maximum travel distance or time shall be the lesser of 60 miles or 60 minutes to the nearest provider of specialty physician services, ancillary services, specialized hospital services, and all other health services not listed in subdivision 2.
+MS 2024 [Repealed, 1Sp2025 c 3 art 2 s 36 ]
 
 ### Subd. 4. Network adequacy.
 
@@ -342,9 +342,9 @@ The maximum travel distance or time shall be the lesser of 60 miles or 60 minute
 
 ### Subd. 5. Waiver.
 
-(a) A health carrier may apply to the commissioner of health for a waiver of the requirements in subdivision 2 or 3 if it is unable to meet the statutory requirements. A waiver application must be submitted on a form provided by the commissioner, must be accompanied by an application fee of $500 for each application to waive the requirements in subdivision 2 or 3 for one or more provider types per county, and must:
+(a) A health carrier may apply to the commissioner of health for a waiver of the requirements in subdivision 2 if it is unable to meet the statutory requirements. A waiver application must be submitted on a form provided by the commissioner, must be accompanied by an application fee of $500 for each application to waive the requirements in subdivision 2 for one or more provider types per county, and must:
 
-(1) demonstrate with specific data that the requirement of subdivision 2 or 3 is not feasible in a particular service area or part of a service area; and
+(1) demonstrate with specific data that the requirement of subdivision 2 is not feasible in a particular service area or part of a service area; and
 
 (2) include specific information as to the steps that were and will be taken to address the network inadequacy, and, for steps that will be taken prospectively to address network inadequacy, the time frame within which those steps will be taken.
 
@@ -356,7 +356,7 @@ The maximum travel distance or time shall be the lesser of 60 miles or 60 minute
 
 (c) If, in its waiver application, a health carrier demonstrates to the commissioner that there are no providers of a specific type or specialty in a county, the commissioner may approve a waiver in which the health carrier is allowed to address network inadequacy in that county by providing for patient access to providers of that type or specialty via telehealth, as defined in section 62A.673, subdivision 2 .
 
-(d) The waiver shall automatically expire after one year. Upon or prior to expiration of a waiver, a health carrier unable to meet the requirements in subdivision 2 or 3 must submit a new waiver application under paragraph (a) and must also submit evidence of steps the carrier took to address the network inadequacy. When the commissioner reviews a waiver application for a network adequacy requirement which has been waived for the carrier for the most recent one-year period, the commissioner shall also examine the steps the carrier took during that one-year period to address network inadequacy, and shall only approve a subsequent waiver application that satisfies the requirements in paragraph (b), demonstrates that the carrier took the steps it proposed to address network inadequacy, and explains why the carrier continues to be unable to satisfy the requirements in subdivision 2 or 3.
+(d) The waiver shall automatically expire after one year. Upon or prior to expiration of a waiver, a health carrier unable to meet the requirements in subdivision 2 must submit a new waiver application under paragraph (a) and must also submit evidence of steps the carrier took to address the network inadequacy. When the commissioner reviews a waiver application for a network adequacy requirement which has been waived for the carrier for the most recent one-year period, the commissioner shall also examine the steps the carrier took during that one-year period to address network inadequacy, and shall only approve a subsequent waiver application that satisfies the requirements in paragraph (b), demonstrates that the carrier took the steps it proposed to address network inadequacy, and explains why the carrier continues to be unable to satisfy the requirements in subdivision 2.
 
 (e) Application fees collected under this subdivision shall be deposited in the state government special revenue fund in the state treasury.
 
@@ -366,7 +366,7 @@ MS 2017 Supp [Expired, 2017 c 2 art 2 s 11]
 
 ### Subd. 6. Referral centers.
 
-Subdivisions 2 and 3 shall not apply if an enrollee is referred to a referral center for health care services. A referral center is a medical facility that provides highly specialized medical care, including but not limited to organ transplants. A health carrier or preferred provider organization may consider the volume of services provided annually, case mix, and severity adjusted mortality and morbidity rates in designating a referral center.
+Subdivision 2 shall not apply if an enrollee is referred to a referral center for health care services. A referral center is a medical facility that provides highly specialized medical care, including but not limited to organ transplants. A health carrier or preferred provider organization may consider the volume of services provided annually, case mix, and severity adjusted mortality and morbidity rates in designating a referral center.
 
 ### Subd. 7. Essential community providers.
 
@@ -378,7 +378,7 @@ The commissioner of health shall enforce this section.
 
 ### History:
 
-2013 c 84 art 2 s 11 ,17; 2017 c 2 art 2 s 11 ; 2017 c 13 art 2 s 1 ; 1Sp2019 c 9 art 8 s 10 ; 1Sp2021 c 7 art 6 s 28 ; 2023 c 57 art 2 s 39 ; 2023 c 70 art 2 s 22 ; 2024 c 85 s 115
+2013 c 84 art 2 s 11 ,17; 2017 c 2 art 2 s 11 ; 2017 c 13 art 2 s 1 ; 1Sp2019 c 9 art 8 s 10 ; 1Sp2021 c 7 art 6 s 28 ; 2023 c 57 art 2 s 39 ; 2023 c 70 art 2 s 22 ; 2024 c 85 s 115 ; 1Sp2025 c 3 art 2 s 15 -17
 
 ## 62K.105 NETWORK ADEQUACY COMPLAINTS.
 
