@@ -10,7 +10,7 @@ POLICY AND DEFINITIONS
 
 GENERAL PROVISIONS
 
-86B.101 | WATERCRAFT SAFETY PROGRAM.
+86B.101 | MS 2024 [Repealed, 2023 c 60 art 4 s 112 ]
 
 86B.105 | SHERIFF'S SAFETY PROGRAM.
 
@@ -19,6 +19,8 @@ GENERAL PROVISIONS
 86B.1065 | COUNTY SHERIFF COSTS FOR UNSAFE ICE SEARCH AND RESCUE.
 
 86B.107 | REMOVING SUBMERGED VEHICLES FROM STATE WATERS.
+
+86B.109 | ABANDONED WATERCRAFT.
 
 86B.111 | NAVIGATION MARKERS AND BUOYS.
 
@@ -50,7 +52,7 @@ WATERCRAFT OPERATION
 
 86B.304 | WATERCRAFT SAFETY PROGRAM.
 
-86B.305 | YOUTH OPERATORS.
+86B.305 | MS 2024 [Repealed, 2023 c 60 art 4 s 112 ]
 
 86B.306 | MOTORBOAT RENTAL BUSINESSES.
 
@@ -324,31 +326,7 @@ The definitions in this section apply to this chapter.
 
 ## GENERAL PROVISIONS
 
-## 86B.101 WATERCRAFT SAFETY PROGRAM.
-
-### Subdivision 1. Safety program.
-
-The commissioner shall continue and expand the comprehensive boat safety and education program. The commissioner shall cooperate with boaters, governmental subdivisions, state agencies, other states, and the federal government in the operation of the program.
-
-### Subd. 2. Youth watercraft safety course.
-
-(a) The commissioner shall establish an educational course and a testing program for personal watercraft and watercraft operators and for persons age 12 or older but younger than age 18 required to take the watercraft safety course. The commissioner shall prescribe a written test as part of the course. A personal watercraft educational course and testing program that emphasizes safe and legal operation must be required for persons age 13 or older but younger than age 18 operating personal watercraft.
-
-(b) The commissioner shall issue a watercraft operator's permit to a person age 12 or older but younger than age 18 who successfully completes the educational program and the written test.
-
-### Subd. 3. Operator's permit.
-
-The commissioner shall issue a watercraft operator's permit to a person who successfully qualifies for a watercraft operator's permit under the boat safety education program.
-
-### Subd. 4. Boat safety education program; reciprocity with other states.
-
-The commissioner may enter into reciprocity agreements or otherwise certify boat safety education programs from other states that are substantially similar to in-state programs. The commissioner shall issue a watercraft operator's permit to a person who provides proof of completion of a program subject to a reciprocity agreement or certified as substantially similar.
-
-### History:
-
-1990 c 391 art 9 s 3 ; 1993 c 310 s 1 ; 1998 c 400 s 1 ; 1998 c 401 s 27 ; 2003 c 28 art 1 s 11
-
-NOTE: This section is repealed by Laws 2023, chapter 60, article 4, section 112, effective July 1, 2025. Laws 2023, chapter 60, article 4, section 112, the effective date.
+86B.101 MS 2024 [Repealed, 2023 c 60 art 4 s 112 ]
 
 ## 86B.105 SHERIFF'S SAFETY PROGRAM.
 
@@ -407,6 +385,46 @@ A county sheriff may be reimbursed for costs that are over and above the county 
 ### History:
 
 2001 c 185 s 15
+
+## 86B.109 ABANDONED WATERCRAFT.
+
+### Subdivision 1. Tagging authority; notice to owner.
+
+(a) A peace officer or an employee designated by the commissioner under section 84.0835 may place a tag on a watercraft unlawfully located on public accesses, public lands, and waters of this state or unlawfully located on property adjacent to waters of this state. A watercraft is unlawfully located if the watercraft appears to be:
+
+(1) inoperative and neglected, wrecked, stranded, or substantially dismantled;
+
+(2) in immediate danger of sinking; or
+
+(3) unmoored and unattended.
+
+(b) A peace officer or employee who places a tag on a watercraft under this subdivision must notify the commissioner of placing the tag within 48 hours. The notification must include a statement of the basis for the decision to place a tag on the watercraft.
+
+(c) Upon receiving notification under paragraph (b), the commissioner must send a notice by certified mail, return receipt requested, to the registered owner of the watercraft. The notice must state that:
+
+(1) the watercraft has been tagged and the condition that resulted in the watercraft being tagged must be remedied immediately; and
+
+(2) failure to remedy within 14 days of the notice being sent is a criminal violation that may result in civil and criminal penalties and forfeiture of the watercraft.
+
+### Subd. 2. Failure to remedy.
+
+The registered owner of a watercraft who knowingly fails to remedy the condition that resulted in the watercraft being tagged within 14 days of the commissioner sending the notice required by subdivision 1, paragraph (c), is guilty of a misdemeanor. In addition, the owner is liable to the Department of Natural Resources for all costs incurred by the commissioner in enforcing this section against the owner.
+
+### Subd. 3. Seizure of abandoned watercraft.
+
+Fourteen days after the commissioner sends the notice required by subdivision 1, paragraph (c), to the registered owner or concludes that there is no registered owner, the commissioner must investigate the watercraft. If, upon inspection, the watercraft has not been removed and the condition that prompted the peace officer or employee to tag it has not been substantially remedied, the watercraft is considered abandoned and the commissioner must seize and forfeit the watercraft according to section 97A.223 .
+
+### Subd. 4. Relation to other law.
+
+An abandoned watercraft that becomes submerged and subject to section 86B.107 must be removed and disposed of in accordance with that section.
+
+### Subd. 5. Exceptions.
+
+This section does not apply to previously sunk watercraft that are of historical significance or currently a destination for scuba divers or commercial tourism and that do not pose an ongoing environmental or public safety risk.
+
+### History:
+
+1Sp2025 c 1 art 4 s 4
 
 ## 86B.111 NAVIGATION MARKERS AND BUOYS.
 
@@ -712,8 +730,6 @@ The definitions in this section apply to sections 86B.30 to 86B.341 .
 
 2023 c 60 art 4 s 23
 
-NOTE: This section, as added by Laws 2023, chapter 60, article 4, section 23, is effective July 1, 2025. Laws 2023, chapter 60, article 4, section 23, the effective date.
-
 ## WATERCRAFT OPERATION
 
 ## 86B.301 WATERCRAFT LICENSES REQUIRED.
@@ -794,8 +810,6 @@ If a person uses an electronic device to display a document described in subdivi
 
 2023 c 60 art 4 s 24
 
-NOTE: This section, as added by Laws 2023, chapter 60, article 4, section 24, is effective July 1, 2025. Laws 2023, chapter 60, article 4, section 24, the effective date.
-
 ## 86B.303 OPERATING PERSONAL WATERCRAFT AND OTHER MOTORBOATS.
 
 ### Subdivision 1. Adult operators.
@@ -830,8 +844,6 @@ Notwithstanding the other provisions of this section, a person of any age may op
 
 2023 c 60 art 4 s 25
 
-NOTE: This section, as added by Laws 2023, chapter 60, article 4, section 25, is effective July 1, 2025. Laws 2023, chapter 60, article 4, section 25, the effective date.
-
 ## 86B.304 WATERCRAFT SAFETY PROGRAM.
 
 (a) The commissioner must establish a water safety course and testing program for personal watercraft and watercraft operators and must prescribe a written test as part of the course. The course must be approved by the National Association of State Boating Law Administrators and must be available online. The commissioner may allow designated water safety courses administered by third parties to meet the requirements of this paragraph and may enter into reciprocity agreements or otherwise certify boat safety education programs from other states that are substantially similar to in-state programs. The commissioner must establish a working group of interested parties to develop course content and implementation. The course must include content on best management practices for mitigating aquatic invasive species, reducing conflicts among user groups, and limiting the ecological impacts of watercraft.
@@ -842,29 +854,7 @@ NOTE: This section, as added by Laws 2023, chapter 60, article 4, section 25, is
 
 2023 c 60 art 4 s 26
 
-NOTE: This section, as added by Laws 2023, chapter 60, article 4, section 26, is effective July 1, 2025. Laws 2023, chapter 60, article 4, section 26, the effective date.
-
-## 86B.305 YOUTH OPERATORS.
-
-### Subdivision 1. Under age 12.
-
-(a) Except in case of an emergency, a person under age 12 may not operate or be allowed to operate a watercraft propelled by a motor with a factory rating of more than 25 horsepower unless there is present in the watercraft, in addition to the operator, at least one person age 21 or older who is within immediate reach of the controls of the motor. For purposes of section 169A.20 , the person age 21 or older, as well as the actual operator, is in physical control of the motorboat.
-
-(b) A person under age 12 may not operate or be allowed to operate a watercraft propelled by a motor with a factory rating of more than 75 horsepower.
-
-### Subd. 2. Age 12 to 17; permit required.
-
-Except as provided in this subdivision, a person age 12 or older and younger than age 18 may not operate a motorboat powered by a motor over 25 horsepower without possessing a valid watercraft operator's permit from this state or from the operator's state of residence unless there is a person age 21 or older in the motorboat who is within immediate reach of the controls of the motor. For purposes of section 169A.20 , the person age 21 or older, as well as the actual operator, is in physical control of the motorboat.
-
-### Subd. 3. Owners may not allow certain uses.
-
-An owner of a watercraft may not allow a watercraft to be operated contrary to the provisions of subdivision 2.
-
-### History:
-
-1990 c 391 art 9 s 13 ; 1993 c 269 s 2 ,3; 1993 c 310 s 2 ,3; 1996 c 396 s 2 ,3; 1Sp1997 c 2 s 67 ; 2000 c 478 art 2 s 7
-
-NOTE: This section is repealed by Laws 2023, chapter 60, article 4, section 112, effective July 1, 2025. Laws 2023, chapter 60, article 4, section 112, the effective date.
+86B.305 MS 2024 [Repealed, 2023 c 60 art 4 s 112 ]
 
 ## 86B.306 MOTORBOAT RENTAL BUSINESSES.
 
@@ -893,8 +883,6 @@ A motorboat rental business must provide to all persons who rent a personal wate
 ### History:
 
 2023 c 60 art 4 s 27
-
-NOTE: This section, as added by Laws 2023, chapter 60, article 4, section 27, is effective July 1, 2025. Laws 2023, chapter 60, article 4, section 27, the effective date.
 
 ## 86B.311 GENERAL RULES FOR OPERATION.
 
@@ -978,17 +966,13 @@ When approaching and passing a law enforcement watercraft with its emergency lig
 
 (b) Paragraph (a), clause (3), does not apply to a person operating a personal watercraft to launch or land a person on water skis, a kneeboard, or similar device by the most direct route to open water.
 
-### Subd. 2. Age of operator.
+### Subd. 2.
 
-Except in the case of an emergency, a person under the age of 13 years may not operate or be permitted to operate a personal watercraft, regardless of horsepower. It is unlawful for the owner of a personal watercraft to permit the personal watercraft to be operated contrary to this subdivision.
+MS 2024 [Repealed, 2023 c 60 art 4 s 112]
 
-[See Note.]
+### Subd. 3.
 
-### Subd. 3. Operator's permit; adult supervision.
-
-Except in the case of an emergency, a person 13 years of age or over but less than 18 years of age may not operate a personal watercraft, regardless of horsepower, without possessing a valid watercraft operator's permit as required by section 86B.305 , unless there is a person 21 years of age or older on board the craft. In addition to the permit requirement, a person 13 years of age operating a personal watercraft must remain under visual supervision by a person who is 21 years of age or older. An owner of a personal watercraft may not permit the personal watercraft to be operated contrary to this subdivision.
-
-[See Note.]
+MS 2024 [Repealed, 2023 c 60 art 4 s 112]
 
 ### Subd. 4. Dealers.
 
@@ -1000,15 +984,9 @@ Except in the case of an emergency, a person 13 years of age or over but less th
 
 (b) Each dealer of personal watercraft shall have the person who purchases a personal watercraft sign a form provided by the commissioner acknowledging that the purchaser has been provided a copy of the laws and rules regarding personal watercraft operation and has read them. The form must be retained by the dealer for six months following the date of signature and must be made available for inspection by sheriff's deputies or conservation officers during normal business hours.
 
-[See Note.]
-
 ### History:
 
 1991 c 225 s 3 ; 1992 c 573 s 4 ; 1993 c 219 s 1 ; 1996 c 396 s 4 ; 1998 c 400 s 2 -4; 1Sp2015 c 4 art 5 s 6 ,7; 2017 c 93 art 2 s 39 ; 2023 c 60 art 4 s 28
-
-NOTE: Subdivisions 2 and 3 are repealed by Laws 2023, chapter 60, article 4, section 112, effective July 1, 2025. Laws 2023, chapter 60, article 4, section 112, the effective date.
-
-NOTE: The amendment to subdivision 4 by Laws 2023, chapter 60, article 4, section 28, is effective July 1, 2025. Laws 2023, chapter 60, article 4, section 28, the effective date.
 
 ## 86B.315 TOWING PERSON ON WATER SKIS OR OTHER DEVICE.
 
@@ -1402,7 +1380,31 @@ The fee to transfer a watercraft license or be issued a duplicate license is $4.
 
 ### Subd. 7. Watercraft surcharge.
 
-A $10.60 surcharge is placed on each watercraft licensed under subdivisions 1 to 5 for control, public awareness, law enforcement, monitoring, and research of aquatic invasive species such as zebra mussel, purple loosestrife, and Eurasian watermilfoil in public waters and public wetlands.
+A surcharge is placed on each watercraft licensed under subdivisions 1 to 5 for control, public awareness, law enforcement, monitoring, and research of aquatic invasive species such as zebra mussel, purple loosestrife, and Eurasian watermilfoil in public waters and public wetlands. The surcharge is:
+
+(1) for a watercraft 19 feet or less in length, other than a watercraft listed in clauses (2) to (8), $29;
+
+(2) for a watercraft, other than personal watercraft, 19 feet in length or less that is offered for rent or lease, $25;
+
+(3) for a sailboat 19 feet in length or less, $20;
+
+(4) for a watercraft used by a nonprofit corporation for teaching boat and water safety, $14;
+
+(5) for a watercraft owned by a dealer under a dealer's license, $50;
+
+(6) for a personal watercraft, including one offered for rent or lease, $25;
+
+(7) for a watercraft less than 17 feet in length, other than a watercraft listed in clauses (2) to (6), $25;
+
+(8) for a canoe, kayak, sailboard, paddleboard, paddleboat, or rowing shell over ten feet in length, $20;
+
+(9) for a watercraft more than 19 feet but less than 26 feet in length, other than a watercraft listed in clauses (4), (5), (8), and (12), $38;
+
+(10) for a watercraft 26 feet but less than 40 feet in length, other than a watercraft listed in clauses (4), (5), (8), and (12), $50;
+
+(11) for a watercraft 40 feet in length or longer, other than a watercraft listed in clauses (4), (5), (8), and (12), $62; and
+
+(12) for a watercraft used primarily for charter fishing, commercial fishing, commercial passenger carrying, or other commercial operation, $50.
 
 ### Subd. 7a.
 
@@ -1438,7 +1440,7 @@ The commissioner may issue a refund on a license or title, not including any iss
 
 ### History:
 
-1990 c 391 art 9 s 24 ; 1991 c 199 art 1 s 12 ; 1991 c 254 art 2 s 19 ; 1992 c 594 s 10 ; 1993 c 235 s 3 ; 1995 c 220 s 73 ,74; 1998 c 401 s 28 ,29; 1999 c 231 s 112 ; 2003 c 128 art 1 s 47 ; 2004 c 243 s 37 ; 1Sp2005 c 1 art 2 s 58 -64; 2009 c 176 art 2 s 9 ; 2012 c 277 art 1 s 13 -15; 1Sp2019 c 4 art 3 s 34 ; 2023 c 60 art 4 s 29-34 ; 2023 c 69 s 5 ; 2024 c 90 art 1 s 18
+1990 c 391 art 9 s 24 ; 1991 c 199 art 1 s 12 ; 1991 c 254 art 2 s 19 ; 1992 c 594 s 10 ; 1993 c 235 s 3 ; 1995 c 220 s 73 ,74; 1998 c 401 s 28 ,29; 1999 c 231 s 112 ; 2003 c 128 art 1 s 47 ; 2004 c 243 s 37 ; 1Sp2005 c 1 art 2 s 58 -64; 2009 c 176 art 2 s 9 ; 2012 c 277 art 1 s 13 -15; 1Sp2019 c 4 art 3 s 34 ; 2023 c 60 art 4 s 29-34 ; 2023 c 69 s 5 ; 2024 c 90 art 1 s 18 ; 1Sp2025 c 1 art 4 s 5
 
 NOTE: The amendment to subdivision 11 by Laws 2024, chapter 90, article 1, section 18, is effective upon full implementation of the replacement electronic license system. The commissioner of natural resources must notify the revisor of statutes when the replacement electronic license system is fully implemented. Laws 2024, chapter 90, article 1, section 52.
 
