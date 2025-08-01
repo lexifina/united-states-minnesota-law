@@ -722,7 +722,7 @@ If an enrollee obtains coverage from a new health plan company and the health pl
 
 ### Subd. 2. Effect of change in prior authorization clinical criteria.
 
-(a) If, during a plan year, a utilization review organization changes coverage terms for a health care service or the clinical criteria used to conduct prior authorizations for a health care service, the change in coverage terms or change in clinical criteria shall not apply until the next plan year for any enrollee who received prior authorization for a health care service using the coverage terms or clinical criteria in effect before the effective date of the change.
+(a) If, during a plan year, or a calendar year for fee-for-service providers under chapters 256B and 256L, a utilization review organization changes coverage terms for a health care service or the clinical criteria used to conduct prior authorizations for a health care service, the change in coverage terms or change in clinical criteria shall not apply until the next plan year, or the next calendar year for fee-for-service providers under chapters 256B and 256L, for any enrollee who received prior authorization for a health care service using the coverage terms or clinical criteria in effect before the effective date of the change.
 
 (b) Paragraph (a) does not apply if a utilization review organization changes coverage terms for a drug or device that has been deemed unsafe by the United States Food and Drug Administration (FDA); that has been withdrawn by either the FDA or the product manufacturer; or when an independent source of research, clinical guidelines, or evidence-based standards has issued drug- or device-specific warnings or recommended changes in drug or device usage.
 
@@ -734,7 +734,7 @@ If an enrollee obtains coverage from a new health plan company and the health pl
 
 ### History:
 
-2020 c 114 art 1 s 19 ; 2024 c 127 art 57 s 30
+2020 c 114 art 1 s 19 ; 2024 c 127 art 57 s 30 ; 1Sp2025 c 3 art 8 s 2
 
 ## 62M.18 ANNUAL POSTING ON WEBSITE; PRIOR AUTHORIZATIONS.
 
