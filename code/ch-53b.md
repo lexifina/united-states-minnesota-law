@@ -1174,7 +1174,7 @@ Every licensee or authorized delegate must include on a receipt or disclose on t
 
 (a) A licensee must maintain at all times permissible investments that have a market value computed in accordance with United States generally accepted accounting principles of not less than the aggregate amount of all of the licensee's outstanding money transmission obligations.
 
-(b) Except for permissible investments enumerated in section 53B.62 , paragraph (a), the commissioner may by administrative rule or order, with respect to any licensee, limit the extent to which a specific investment maintained by a licensee within a class of permissible investments may be considered a permissible investment, if the specific investment represents undue risk to customers not reflected in the market value of investments.
+(b) Except for permissible investments enumerated in section 53B.62 , subdivision 1, clause (1), the commissioner may by administrative rule or order, with respect to any licensee, limit the extent to which a specific investment maintained by a licensee within a class of permissible investments may be considered a permissible investment, if the specific investment represents undue risk to customers not reflected in the market value of investments.
 
 (c) Permissible investments, even if commingled with other assets of the licensee, are held in trust for the benefit of the purchasers and holders of the licensee's outstanding money transmission obligations in the event of insolvency; the filing of a petition by or against the licensee under the United States Bankruptcy Code, United States Code, title 11, sections 101 to 110, as amended or recodified from time to time, for bankruptcy or reorganization; the filing of a petition by or against the licensee for receivership; the commencement of any other judicial or administrative proceeding for the licensee's dissolution or reorganization; or in the event of an action by a creditor against the licensee who is not a beneficiary of this statutory trust. No permissible investments impressed with a trust pursuant to this paragraph are subject to attachment, levy of execution, or sequestration by order of any court, except for a beneficiary of the statutory trust.
 
@@ -1184,7 +1184,7 @@ Every licensee or authorized delegate must include on a receipt or disclose on t
 
 ### History:
 
-2023 c 57 art 3 s 48
+2023 c 57 art 3 s 48 ; 1Sp2025 c 4 art 2 s 6
 
 ## 53B.62 PERMISSIBLE INVESTMENTS.
 
