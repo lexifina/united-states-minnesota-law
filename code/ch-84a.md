@@ -114,7 +114,13 @@ Beginning at a point where the range line between Ranges 26 and 27 west of the f
 
 (a) The Department of Natural Resources shall manage and control the Red Lake Game Preserve. The department may adopt and enforce rules for the care, preservation, protection, breeding, propagation, and disposition of all species of wildlife in the preserve. The department may adopt and enforce rules for the regulation, issuance, sale, and revocation of special licenses or special permits for hunting, fishing, camping, and other uses of this area, consistent with sections 84A.01 to 84A.101 . The department may by rule set the terms, conditions, and charges for these licenses and permits.
 
-(b) The rules may specify and control the terms under which wildlife may be taken, captured, or killed in the preserve, and under which fur-bearing animals, or animals and fish otherwise having commercial value, may be taken, captured, trapped, killed, sold, and removed from it. These rules may also provide for (1) the afforestation and reforestation of state lands in the preserve, (2) the sale of merchantable timber from these lands when, in the opinion of the department, it can be sold and removed without damage or injury to the further use and development of the land for wildlife and game in the preserve, and (3) the purposes for which the preserve is established by sections 84A.01 to 84A.101 .
+(b) The rules may specify and control the terms under which wildlife may be taken, captured, or killed in the preserve, and under which fur-bearing animals, or animals and fish otherwise having commercial value, may be taken, captured, trapped, killed, sold, and removed from it. These rules may also provide for:
+
+(1) the afforestation and reforestation of state lands in the preserve;
+
+(2) the sale of merchantable timber from these lands when, in the opinion of the department, it can be sold and removed without damage or injury to the further use and development of the land for wildlife and game in the preserve; and
+
+(3) the purposes for which the preserve is established by sections 84A.01 to 84A.101 .
 
 (c) The department may provide for the policing of the preserve as necessary for its proper development and use for the purposes specified. The commissioner of natural resources may employ and designate individuals according to section 84.0835 to enforce laws governing the use of the preserve.
 
@@ -126,7 +132,7 @@ Beginning at a point where the range line between Ranges 26 and 27 west of the f
 
 ### History:
 
-( 5620-2 ) 1929 c 258 s 2 ; 1961 c 560 s 9 ; 1985 c 248 s 70 ; 1986 c 386 art 4 s 16 ; 1987 c 229 art 1 s 1 ; 1991 c 259 s 8 ; 2003 c 128 art 1 s 36 ; 2004 c 260 s 4 ; 2014 c 290 s 69
+( 5620-2 ) 1929 c 258 s 2 ; 1961 c 560 s 9 ; 1985 c 248 s 70 ; 1986 c 386 art 4 s 16 ; 1987 c 229 art 1 s 1 ; 1991 c 259 s 8 ; 2003 c 128 art 1 s 36 ; 2004 c 260 s 4 ; 2014 c 290 s 69 ; 2025 c 20 s 23
 
 ## 84A.03 RED LAKE GAME PRESERVE FUND.
 
@@ -422,11 +428,11 @@ As soon as practicable after the approval and acceptance of a project, the audit
 
 On or before June 15 in each year after the report, the county auditor shall certify to the commissioner of management and budget a list of lands within the boundaries of a project, except lands within the boundaries of a city, and except lands described in any previous certificate, and upon which taxes are delinquent for three years or more and which have been bid in for the state at any delinquent tax sale and not redeemed or assigned to an actual purchaser. The certificate must contain:
 
-(1) The legal description of each parcel of the land, contained in an earlier certificate upon which all taxes have been redeemed.
+(1) the legal description of each parcel of the land, contained in an earlier certificate upon which all taxes have been redeemed;
 
-(2) The legal description of each parcel of the lands which, on May 14 of the year when the certificate is furnished, is delinquent for three years or more.
+(2) the legal description of each parcel of the lands which, on May 14 of the year when the certificate is furnished, is delinquent for three years or more; and
 
-(3) The name and number of the ditch and the amount of the principal and interest of each delinquent ditch assessment installment as it appears on the county tax books for all years before the date of the certificate against each parcel of land, together with interest on the amount at an annual rate of six percent since the due date of each installment. The certificate must not contain the delinquent drainage assessment installments included in any certificate furnished earlier.
+(3) the name and number of the ditch and the amount of the principal and interest of each delinquent ditch assessment installment as it appears on the county tax books for all years before the date of the certificate against each parcel of land, together with interest on the amount at an annual rate of six percent since the due date of each installment. The certificate must not contain the delinquent drainage assessment installments included in any certificate furnished earlier.
 
 ### Subd. 3. Drainage assessments; report when paid or assigned.
 
@@ -456,7 +462,7 @@ The commissioner of management and budget may provide and prescribe forms for re
 
 ### History:
 
-( 4031-79 ) 1933 c 402 s 5 ; 1973 c 123 art 5 s 7 ; 1973 c 492 s 14 ; 1986 c 444 ; 1987 c 229 art 1 s 1 ; 2003 c 112 art 2 s 11 ,50; 2009 c 101 art 2 s 109 ; 1Sp2019 c 10 art 3 s 16
+( 4031-79 ) 1933 c 402 s 5 ; 1973 c 123 art 5 s 7 ; 1973 c 492 s 14 ; 1986 c 444 ; 1987 c 229 art 1 s 1 ; 2003 c 112 art 2 s 11 ,50; 2009 c 101 art 2 s 109 ; 1Sp2019 c 10 art 3 s 16 ; 2025 c 20 s 24
 
 84A.34 [Repealed, 1949 c 498 s 8 ]
 
