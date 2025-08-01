@@ -1432,9 +1432,13 @@ In any fiscal year, at least five percent of that year's projected tax receipts 
 
 Any state agency or organization requesting a direct appropriation from the outdoor heritage fund must inform the Lessard-Sams Outdoor Heritage Council and the house of representatives and senate committees having jurisdiction over the outdoor heritage fund, at the time the request for funding is made, whether the request is supplanting or is a substitution for any previous funding that was not from a legacy fund and was used for the same purpose.
 
+### Subd. 25. Federal grant fund requirements.
+
+An interest in real property acquired with money appropriated from the outdoor heritage fund may be used to leverage federal grant funds for related conservation programs, such as Pittman-Robertson Wildlife Restoration, United States Code, title 16, section 669 et seq.; Dingell-Johnson Sport Fish Restoration, United States Code, title 16, section 777 et seq.; and the North American Wetlands Conservation Act, United States Code, title 16, section 4401. These grant programs may place conditions on land use that require the continued use of the land for conservation purposes. Placement of conditions on land use under these programs does not require prior review and approval of the Lessard-Sams Outdoor Heritage Council or its successor under subdivision 15, paragraph (b).
+
 ### History:
 
-2008 c 368 art 2 s 14 ; 2009 c 172 art 1 s 3 -6,8; 2010 c 361 art 1 s 4 -8; 1Sp2011 c 6 art 1 s 4 -9; art 5 s 3; 2012 c 264 art 1 s 3 -10; 2014 c 196 art 1 s 5 ; 2014 c 256 art 1 s 3 -5; 1Sp2015 c 2 art 1 s 4 -6; art 5 s 3; 2016 c 172 art 1 s 3 ,4; 2017 c 91 art 1 s 3 -5; 2018 c 208 s 3 ,4; 2020 c 104 art 1 s 3 ; 1Sp2021 c 1 art 1 s 3 ; 2023 c 40 art 1 s 3 -5
+2008 c 368 art 2 s 14 ; 2009 c 172 art 1 s 3 -6,8; 2010 c 361 art 1 s 4 -8; 1Sp2011 c 6 art 1 s 4 -9; art 5 s 3; 2012 c 264 art 1 s 3 -10; 2014 c 196 art 1 s 5 ; 2014 c 256 art 1 s 3 -5; 1Sp2015 c 2 art 1 s 4 -6; art 5 s 3; 2016 c 172 art 1 s 3 ,4; 2017 c 91 art 1 s 3 -5; 2018 c 208 s 3 ,4; 2020 c 104 art 1 s 3 ; 1Sp2021 c 1 art 1 s 3 ; 2023 c 40 art 1 s 3 -5; 2025 c 36 art 1 s 3
 
 ## 97A.057 FEDERAL LAW COMPLIANCE; RESTRICTION ON LICENSE REVENUE.
 
@@ -1530,13 +1534,13 @@ The wildlife acquisition account may be used for developing, preserving, restori
 
 ### Subdivision 1. Deer, bear, and lifetime licenses.
 
-(a) For purposes of this subdivision, "deer license" means a license issued under section 97A.475, subdivisions 2, clauses (5), (6), (7), (15), (16), and (17); 3, paragraph (a), clauses (2), (3), (4), (12), (13), and (14); and 8, paragraph (b), and licenses issued under section 97B.301, subdivision 4 .
+(a) For purposes of this subdivision, "deer license" means a license issued under section 97A.475, subdivisions 2 , clauses (5), (6), (7), (14), (15), and (16); 3, paragraph (a), clauses (2), (3), (4), (11), (12), and (13); and 8, paragraph (b), and licenses issued under section 97B.301, subdivision 4 .
 
 (b) The deer management account is established as an account in the game and fish fund and may be used only for deer habitat improvement or deer management programs, including a computerized licensing system. The following amounts must be credited to the deer management account:
 
 (1) $16 from each annual deer license issued under section 97A.475, subdivisions 2 , clauses (5), (6), and (7); 3, paragraph (a), clauses (2), (3), and (4); and 8, paragraph (b);
 
-(2) $2 from each annual deer license issued under sections 97A.475, subdivisions 2 , clauses (15), (16), and (17); and 3, paragraph (a), clauses (12), (13), and (14); and 97B.301 , subdivision 4; and
+(2) $2 from each annual deer license issued under sections 97A.475, subdivisions 2 , clauses (14), (15), and (16); and 3, paragraph (a), clauses (11), (12), and (13); and 97B.301, subdivision 4 ; and
 
 (3) $16 annually from the lifetime fish and wildlife trust fund, established under section 97A.4742 , for each license issued to a person 18 years of age or older under section 97A.473, subdivision 4 , and $2 annually from the lifetime fish and wildlife trust fund for each license issued to a person under 18 years of age.
 
@@ -1626,13 +1630,13 @@ Revenue from walleye stamps must be credited to the walleye stamp account and is
 
 ### Subd. 7. Wolf licenses; account established.
 
-(a) For purposes of this subdivision, "wolf license" means a license or permit issued under section 97A.475, subdivision 2 , clause (22); 3, paragraph (a), clause (18); or 20, paragraph (b).
+(a) For purposes of this subdivision, "wolf license" means a license or permit issued under section 97A.475, subdivision 2 , clause (21); 3, paragraph (a), clause (17); or 20, paragraph (b).
 
 (b) A wolf management and monitoring account is created in the game and fish fund. Revenue from wolf licenses must be credited to the wolf management and monitoring account and is appropriated to the commissioner only for wolf management, research, damage control, enforcement, and education. Notwithstanding any other law to the contrary, money credited to the account may not be used to pay indirect costs or agency shared services.
 
 ### History:
 
-1986 c 386 art 1 s 14 ; 1987 c 149 art 1 s 9 ; 1991 c 254 art 2 s 24 ; 1993 c 172 s 54 ; 1994 c 561 s 10 -12; 1996 c 294 s 1 ; 1996 c 364 s 3 ; 1997 c 216 s 80 ; 1997 c 226 s 16 ; 1999 c 249 s 11 ; 2000 c 341 s 2 ; 2002 c 376 s 8 ; 2003 c 128 art 1 s 51 -53; 1Sp2005 c 1 art 2 s 97 ; 2006 c 281 art 2 s 19 ; 2008 c 368 art 2 s 15 -18; 2009 c 37 art 1 s 33 ; 2009 c 176 art 2 s 12 ,13; 1Sp2011 c 2 art 4 s 12 ; art 5 s 21; 2012 c 277 art 1 s 22 ,23; art 2 s 2,38; 2016 c 189 art 3 s 36 ; 2017 c 40 art 1 s 9 ; 2017 c 93 art 2 s 70 ; 1Sp2019 c 4 art 3 s 48 ; 1Sp2021 c 6 art 2 s 50 ,51; 2024 c 90 art 2 s 12
+1986 c 386 art 1 s 14 ; 1987 c 149 art 1 s 9 ; 1991 c 254 art 2 s 24 ; 1993 c 172 s 54 ; 1994 c 561 s 10 -12; 1996 c 294 s 1 ; 1996 c 364 s 3 ; 1997 c 216 s 80 ; 1997 c 226 s 16 ; 1999 c 249 s 11 ; 2000 c 341 s 2 ; 2002 c 376 s 8 ; 2003 c 128 art 1 s 51 -53; 1Sp2005 c 1 art 2 s 97 ; 2006 c 281 art 2 s 19 ; 2008 c 368 art 2 s 15 -18; 2009 c 37 art 1 s 33 ; 2009 c 176 art 2 s 12 ,13; 1Sp2011 c 2 art 4 s 12 ; art 5 s 21; 2012 c 277 art 1 s 22 ,23; art 2 s 2,38; 2016 c 189 art 3 s 36 ; 2017 c 40 art 1 s 9 ; 2017 c 93 art 2 s 70 ; 1Sp2019 c 4 art 3 s 48 ; 1Sp2021 c 6 art 2 s 50 ,51; 2024 c 90 art 2 s 12 ; 2025 c 20 s 43 ,44
 
 NOTE: The amendment to subdivision 1 by Laws 2017, chapter 93, article 2, section 70, is effective July 1 of the year following the year the wolf is delisted under the federal Endangered Species Act. Laws 2017, chapter 93, article 2, section 70, the effective date.
 
@@ -1784,7 +1788,7 @@ The commissioner may designate and reserve public waters of the state to propaga
 
 ### Subd. 2. Management designation.
 
-(a) The commissioner may designate, reserve, and manage public waters for wildlife after giving notice and holding a public hearing. The hearing must be held in the county where the major portion of the waters is located. Notice of the hearing must be published in a legal newspaper within each county where the waters are located at least seven days before the hearing. The designation by the commissioner shall be by written order published in the State Register. Designations are not subject to the rulemaking provisions of chapter 14 and section 14.386 does not apply.
+(a) The commissioner may designate, reserve, and manage public waters for wildlife after giving notice and holding a public hearing. The hearing must be held in the county where the major portion of the waters is located. Notice of the hearing must be published in a legal newspaper within each county where the waters are located at least seven days before the hearing. The designation by the commissioner shall be by written order published in the State Register. Designations are not subject to the rulemaking provisions of chapter 14, and section 14.386 does not apply.
 
 (b) The commissioner may contract with riparian owners for water projects under section 103G.121, subdivision 3 , and may acquire land, accept local funding, and construct, maintain, and operate structures to control water levels under section 103G.505 to manage designated waters.
 
@@ -1796,13 +1800,13 @@ Seasons or methods of taking fish other than minnows may not be restricted under
 
 (a) The use of airboats is prohibited at all times on lakes designated for wildlife management purposes under this section unless otherwise authorized by the commissioner.
 
-(b) The commissioner may restrict the use of motorized watercraft and recreational vehicles on lakes designated for wildlife management purposes by posting all public access points on the designated lake. To minimize disturbance to wildlife or to protect wildlife habitat, the commissioner may restrict the type of allowable motorized watercraft or recreational vehicle, horsepower or thrust of motor, speed of operation, and season or area of use. Designation of areas, times, and types of restrictions to be posted shall be by written order published in the State Register. Posting of the restrictions is not subject to the rulemaking provisions of chapter 14 and section 14.386 does not apply.
+(b) The commissioner may restrict the use of motorized watercraft and recreational vehicles on lakes designated for wildlife management purposes by posting all public access points on the designated lake. To minimize disturbance to wildlife or to protect wildlife habitat, the commissioner may restrict the type of allowable motorized watercraft or recreational vehicle, horsepower or thrust of motor, speed of operation, and season or area of use. Designation of areas, times, and types of restrictions to be posted shall be by written order published in the State Register. Posting of the restrictions is not subject to the rulemaking provisions of chapter 14, and section 14.386 does not apply.
 
 (c) Before the commissioner establishes perpetual restrictions under paragraph (b), public comment must be received and a public meeting must be held in the county where the largest portion of the lake is located. Notice of the meeting must be published in a news release issued by the commissioner and in a newspaper of general circulation in the area where the waters are located. The notice must be published at least once between 30 and 60 days before the public meeting and at least once between seven and 30 days before the meeting. The notices required in this paragraph must summarize the proposed action, invite public comment, and specify a deadline for the receipt of public comments. The commissioner shall mail a copy of each required notice to persons who have registered their names with the commissioner for this purpose. The commissioner shall consider any public comments received in making a final decision. This paragraph does not apply to temporary restrictions that expire within 90 days of the effective date of the restrictions.
 
 ### History:
 
-1986 c 386 art 1 s 19 ; 1990 c 391 art 8 s 23 ; 1991 c 199 art 1 s 13 ; 1997 c 226 s 18 ; 2004 c 221 s 37 ; 2006 c 281 art 2 s 21 ; 1Sp2011 c 2 art 5 s 22
+1986 c 386 art 1 s 19 ; 1990 c 391 art 8 s 23 ; 1991 c 199 art 1 s 13 ; 1997 c 226 s 18 ; 2004 c 221 s 37 ; 2006 c 281 art 2 s 21 ; 1Sp2011 c 2 art 5 s 22 ; 2025 c 20 s 45 ,46
 
 ## 97A.105 GAME FARMS.
 
@@ -2116,7 +2120,7 @@ The consolidated conservation lands included in state wildlife management areas 
 
 (2) are areas of historic all-terrain vehicle use, including trails that end within a wildlife management area.
 
-The designated trails must be either within or contiguous to the wildlife management areas. The commissioner shall consult with wildlife management area users, including both motorized and nonmotorized trail users, in identifying and designating trails under this paragraph. Trail establishment must be in compliance with other state and federal law. Local governments and other trail sponsors may propose the designation of trails, including the designation as a grant-in-aid trail for the purposes of funding under section 84.927, subdivision 2 . Designation of trails by the commissioner, authorized under this subdivision, shall be by written order published in the State Register. Designations are not subject to the rulemaking provisions of chapter 14 and section 14.386 does not apply.
+The designated trails must be either within or contiguous to the wildlife management areas. The commissioner shall consult with wildlife management area users, including both motorized and nonmotorized trail users, in identifying and designating trails under this paragraph. Trail establishment must be in compliance with other state and federal law. Local governments and other trail sponsors may propose the designation of trails, including the designation as a grant-in-aid trail for the purposes of funding under section 84.927, subdivision 2 . Designation of trails by the commissioner, authorized under this subdivision, shall be by written order published in the State Register. Designations are not subject to the rulemaking provisions of chapter 14, and section 14.386 does not apply.
 
 (b) The following roads shall be open to travel by all-terrain vehicles when the roads are open to other noncommercial vehicles:
 
@@ -2144,7 +2148,7 @@ The designated trails must be either within or contiguous to the wildlife manage
 
 ### History:
 
-2000 c 485 s 16 ; 2002 c 353 s 1 ; 2004 c 221 s 38
+2000 c 485 s 16 ; 2002 c 353 s 1 ; 2004 c 221 s 38 ; 2025 c 20 s 47
 
 ### Subd. 4.
 
@@ -3076,9 +3080,11 @@ The appropriate agency and prosecuting authority shall report on forfeitures of 
 
 (a) An enforcement officer must seize:
 
-(1) firearms possessed in violation of state or federal law or court order; and
+(1) firearms possessed in violation of state or federal law or court order;
 
-(2) property described in section 97A.221, subdivision 1 , where no owner can be determined.
+(2) property described in section 97A.221, subdivision 1 , where no owner can be determined; and
+
+(3) a watercraft that is abandoned according to section 86B.109, subdivision 3 .
 
 (b) Property seized under this section is subject to administrative forfeiture.
 
@@ -3104,7 +3110,7 @@ The appropriate agency and prosecuting authority shall report on forfeitures of 
 
 ### History:
 
-2000 c 466 s 1 ; 2010 c 391 s 3
+2000 c 466 s 1 ; 2010 c 391 s 3 ; 1Sp2025 c 1 art 4 s 7
 
 ## 97A.225 SEIZURE AND CONFISCATION OF MOTOR VEHICLES AND BOATS.
 
@@ -3926,6 +3932,22 @@ A person may not obtain a license to take any wild animal or take wild animals u
 
 (5) possessing unlawful firearms in deer zones in violation of section 97B.041 .
 
+### Subd. 3c. Restrictions after conviction; abandoned watercraft.
+
+(a) After a conviction under section 86B.109, subdivision 2 , the following license and registration restrictions remain in effect until the person reimburses the Department of Natural Resources for all the department's costs under section 86B.109, subdivision 2 :
+
+(1) all the person's annual game and fish licenses are void;
+
+(2) the person may not act under any lifetime game and fish license;
+
+(3) all the person's watercraft licenses and registrations that are required to operate watercraft in the state are void;
+
+(4) all the person's off-highway vehicle and snowmobile licenses and registrations that are required to operate those vehicles in the state are void; and
+
+(5) the person may not obtain any of the licenses or registrations described in clauses (1) to (4).
+
+(b) If a conviction under section 86B.109, subdivision 2 , was for abandoning a watercraft in a boundary water of the state, the commissioner must coordinate with neighboring jurisdictions to ensure that, to the maximum extent practicable, the person is subject to similar consequences in the neighboring jurisdiction as those imposed under paragraph (a).
+
 ### Subd. 4. Issuance after conviction; intoxication or narcotics.
 
 A person convicted of a violation under section 97B.065 , relating to hunting while intoxicated or using narcotics, may not obtain a license to hunt with a firearm or by archery or hunt with a firearm or by archery under a lifetime license, issued under section 97A.473 or 97A.474 , for five years after conviction.
@@ -3956,7 +3978,7 @@ A person who takes a protected wild animal during the time the person is prohibi
 
 ### History:
 
-1986 c 386 art 1 s 57 ; 1987 c 149 art 1 s 27 ; 1987 c 373 s 3 ; 1992 c 589 s 1 ; 1997 c 226 s 21 ; 2000 c 341 s 4 ; 2001 c 185 s 26 ; 2002 c 270 s 6 ,7; 2002 c 351 s 6 ; 2004 c 215 s 9 ; 2007 c 131 art 1 s 25 ; 2009 c 176 art 2 s 19 ; 2012 c 272 s 25 ; 2012 c 277 art 1 s 31 ; 2015 c 65 art 3 s 3 ; 2017 c 93 art 2 s 78 ; 1Sp2021 c 6 art 2 s 55 ,56; 2023 c 60 art 4 s 51 ; 2024 c 90 art 2 s 14
+1986 c 386 art 1 s 57 ; 1987 c 149 art 1 s 27 ; 1987 c 373 s 3 ; 1992 c 589 s 1 ; 1997 c 226 s 21 ; 2000 c 341 s 4 ; 2001 c 185 s 26 ; 2002 c 270 s 6 ,7; 2002 c 351 s 6 ; 2004 c 215 s 9 ; 2007 c 131 art 1 s 25 ; 2009 c 176 art 2 s 19 ; 2012 c 272 s 25 ; 2012 c 277 art 1 s 31 ; 2015 c 65 art 3 s 3 ; 2017 c 93 art 2 s 78 ; 1Sp2021 c 6 art 2 s 55 ,56; 2023 c 60 art 4 s 51 ; 2024 c 90 art 2 s 14 ; 1Sp2025 c 1 art 4 s 8
 
 ## 97A.425 RECORD AND REPORTING REQUIREMENTS FOR DEALERS, TANNERS, AND TAXIDERMISTS.
 
@@ -4176,7 +4198,7 @@ A license to take fish by angling shall be issued without a fee to a citizen of 
 
 ### Subd. 3. Angling; residents of state institutions.
 
-The commissioner may issue a license, without a fee, to take fish by angling to a person that is a ward of the commissioner of human services and a resident of a state institution upon application by the commissioner of human services.
+The commissioner may issue a license, without a fee, to take fish by angling to a person that is a ward of the commissioner of human services and a resident of a state institution under the control of the Direct Care and Treatment executive board upon application by the commissioner of human services.
 
 ### Subd. 4. Angling; developmentally disabled residents.
 
@@ -4232,13 +4254,13 @@ The commissioner may issue, without a fee, licenses to take wild animals for the
 
 ### History:
 
-1986 c 386 art 1 s 61 ; 1987 c 384 art 1 s 7 ; 1993 c 172 s 55 ; 1993 c 231 s 26 ; 1994 c 623 art 1 s 23 ; 1994 c 632 art 2 s 24 ; 1997 c 95 s 1 ; 2000 c 473 s 3 ; 2001 c 185 s 28 ; 2003 c 128 art 1 s 56 ,57; 2005 c 56 s 1 ; 2005 c 146 s 14 ; 2007 c 131 art 1 s 26 ; 2008 c 368 art 2 s 24 ; 2009 c 176 art 2 s 20 ; 2012 c 277 art 1 s 35 ; 2013 c 121 s 30 ,31; 2014 c 290 s 23 -26; 2017 c 93 art 2 s 79
+1986 c 386 art 1 s 61 ; 1987 c 384 art 1 s 7 ; 1993 c 172 s 55 ; 1993 c 231 s 26 ; 1994 c 623 art 1 s 23 ; 1994 c 632 art 2 s 24 ; 1997 c 95 s 1 ; 2000 c 473 s 3 ; 2001 c 185 s 28 ; 2003 c 128 art 1 s 56 ,57; 2005 c 56 s 1 ; 2005 c 146 s 14 ; 2007 c 131 art 1 s 26 ; 2008 c 368 art 2 s 24 ; 2009 c 176 art 2 s 20 ; 2012 c 277 art 1 s 35 ; 2013 c 121 s 30 ,31; 2014 c 290 s 23 -26; 2017 c 93 art 2 s 79 ; 2025 c 38 art 3 s 6
 
 ## 97A.445 EXEMPTIONS FROM LICENSE REQUIREMENT.
 
 ### Subdivision 1. Angling; Take a Kid Fishing Weekends.
 
-(a) A resident age 16 years or older may take fish by angling without an angling license and may take fish by spearing from a dark house without a spearing license and without a fish house or dark house license during one three-day consecutive period of the open-water angling season and one three-day consecutive period of the ice angling season designated by the commissioner if the resident is accompanied by a child who is under age 16. The commissioner may, by written order published in the State Register, establish the three-day consecutive periods. The written order is not subject to the rulemaking provisions of chapter 14 and section 14.386 does not apply.
+(a) A resident age 16 years or older may take fish by angling without an angling license and may take fish by spearing from a dark house without a spearing license and without a fish house or dark house license during one three-day consecutive period of the open-water angling season and one three-day consecutive period of the ice angling season designated by the commissioner if the resident is accompanied by a child who is under age 16. The commissioner may, by written order published in the State Register, establish the three-day consecutive periods. The written order is not subject to the rulemaking provisions of chapter 14, and section 14.386 does not apply.
 
 (b) The commissioner may designate and publicize the three-day periods as "Take a Kid Fishing Weekend" for the open-water angling season and "Take a Kid Ice Fishing Weekend" for the ice angling season. The commissioner shall announce the date of each three-day weekend at least 30 days in advance of the date it occurs.
 
@@ -4286,7 +4308,7 @@ In the event of a disruption in the availability of hunting and angling licenses
 
 ### History:
 
-1986 c 386 art 1 s 62 ; 1987 c 149 art 1 s 29 ; 1987 c 384 art 1 s 8 ; 1987 c 404 s 120 ; 1988 c 588 s 5 ; 1989 c 242 s 1 ; 1990 c 605 s 4 ; 1991 c 241 s 5 ; 1991 c 259 s 23 ; 2000 c 473 s 4 ; 2006 c 212 art 1 s 4 ; 2007 c 131 art 1 s 27 ; 2009 c 176 art 2 s 21 ,22; 1Sp2011 c 2 art 5 s 31 ; 2013 c 121 s 32 ; 2024 c 90 art 1 s 28
+1986 c 386 art 1 s 62 ; 1987 c 149 art 1 s 29 ; 1987 c 384 art 1 s 8 ; 1987 c 404 s 120 ; 1988 c 588 s 5 ; 1989 c 242 s 1 ; 1990 c 605 s 4 ; 1991 c 241 s 5 ; 1991 c 259 s 23 ; 2000 c 473 s 4 ; 2006 c 212 art 1 s 4 ; 2007 c 131 art 1 s 27 ; 2009 c 176 art 2 s 21 ,22; 1Sp2011 c 2 art 5 s 31 ; 2013 c 121 s 32 ; 2024 c 90 art 1 s 28 ; 2025 c 20 s 48
 
 NOTE: Subdivision 6, as added by Laws 2024, chapter 90, article 1, section 28, is effective upon full implementation of the replacement electronic license system. The commissioner of natural resources must notify the revisor of statutes when the replacement electronic license system is fully implemented. Laws 2024, chapter 90, article 1, section 52.
 
@@ -4330,7 +4352,7 @@ Residents age 16 or over and under age 18 may take fish by spearing without a sp
 
 ### Subd. 3b. Nonresidents age 16 or over and under age 18; small game.
 
-A nonresident age 16 or over and under age 18 may take small game by firearms or archery and may obtain a small-game license at the youth fee under section 97A.475, subdivision 3 , paragraph (a), clause (14), if the nonresident possesses a firearms safety certificate or an apprentice-hunter validation as provided under section 97B.022 .
+A nonresident age 16 or over and under age 18 may take small game by firearms or archery and may obtain a small-game license at the youth fee under section 97A.475, subdivision 3 , paragraph (a), clause (16), if the nonresident possesses a firearms safety certificate or an apprentice-hunter validation as provided under section 97B.022 .
 
 ### Subd. 4. Residents and nonresidents under age 16; big game.
 
@@ -4376,7 +4398,7 @@ A resident age 90 or older may take fish without a license.
 
 ### History:
 
-1986 c 386 art 1 s 63 ; 1987 c 149 art 1 s 30 ,31; 1989 c 168 s 1 ; 1Sp1995 c 1 s 22 ; 1996 c 410 s 26 ,27; 2002 c 323 s 5 ; 2005 c 146 s 15 ,16; 2007 c 57 art 1 s 86 ; 2007 c 131 art 1 s 28 ; 2008 c 368 art 2 s 25 ,26; 2009 c 176 art 2 s 23 ,24,64; 2012 c 277 art 1 s 36 -38; art 2 s 6-9,37,38; 2013 c 121 s 33 -37
+1986 c 386 art 1 s 63 ; 1987 c 149 art 1 s 30 ,31; 1989 c 168 s 1 ; 1Sp1995 c 1 s 22 ; 1996 c 410 s 26 ,27; 2002 c 323 s 5 ; 2005 c 146 s 15 ,16; 2007 c 57 art 1 s 86 ; 2007 c 131 art 1 s 28 ; 2008 c 368 art 2 s 25 ,26; 2009 c 176 art 2 s 23 ,24,64; 2012 c 277 art 1 s 36 -38; art 2 s 6-9,37,38; 2013 c 121 s 33 -37; 2025 c 20 s 49
 
 ## 97A.455 NONRESIDENT STUDENTS; FISHING, SMALL GAME, AND BIG GAME.
 
@@ -4438,9 +4460,9 @@ A resident who is discharged from the United States armed forces during, or with
 
 (iii) has a service-connected disability rated at 100 percent as defined by the United States Department of Veterans Affairs; and
 
-(2) "active service" means service defined under section 190.05, subdivision 5b or 5c.
+(2) "active service" means service defined under section 190.05, subdivision 5b or 5c .
 
-(b) Notwithstanding any other provision of this chapter, chapter 97B or 97C, or administrative rules, the commissioner may give first preference to qualified service members or veterans in any drawing or lottery involving the selection of applicants for hunting or fishing licenses, permits, and special permits. This subdivision does not apply to licenses or permits for taking moose, elk, or prairie chickens. Actions of the commissioner under this subdivision are not rules under the Administrative Procedure Act and section 14.386 does not apply.
+(b) Notwithstanding any other provision of this chapter, chapter 97B or 97C, or administrative rules, the commissioner may give first preference to qualified service members or veterans in any drawing or lottery involving the selection of applicants for hunting or fishing licenses, permits, and special permits. This subdivision does not apply to licenses or permits for taking moose, elk, or prairie chickens. Actions of the commissioner under this subdivision are not rules under the Administrative Procedure Act, and section 14.386 does not apply.
 
 ### Subd. 6. Special hunts for military personnel.
 
@@ -4460,9 +4482,23 @@ The commissioner may by rule establish criteria, special seasons, and limits for
 
 (c) For purposes of this section, the term "member of the National Guard" means an active member of the state's National Guard or an active member of another state's National Guard who is temporarily stationed in this state.
 
+### Subd. 9. Resident disabled veterans; reduced fee licenses.
+
+A person authorized to issue licenses must issue the following licenses for the reduced fee specified under section 97A.475 to a resident who is a veteran, as defined in section 197.447 , and who has a 50 to 99 percent service-connected disability as defined by the United States Department of Veterans Affairs upon being furnished satisfactory evidence:
+
+(1) a license to take deer by firearms, archery, or muzzleloader;
+
+(2) a license to take small game; and
+
+(3) a license to take fish by angling.
+
+[See Note.]
+
 ### History:
 
-1986 c 386 art 1 s 66 ; 1987 c 373 s 6 ,7; 1987 c 384 art 1 s 9 ; 1997 c 226 s 22 ; 2005 c 146 s 17 ; 2006 c 281 art 2 s 29 ; 2007 c 57 art 1 s 87 ,88; 2009 c 176 art 2 s 25 ; 1Sp2011 c 2 art 5 s 32 ; 1Sp2015 c 4 art 5 s 17 ; 2016 c 189 art 3 s 38 ; 2023 c 60 art 4 s 52 ,53
+1986 c 386 art 1 s 66 ; 1987 c 373 s 6 ,7; 1987 c 384 art 1 s 9 ; 1997 c 226 s 22 ; 2005 c 146 s 17 ; 2006 c 281 art 2 s 29 ; 2007 c 57 art 1 s 87 ,88; 2009 c 176 art 2 s 25 ; 1Sp2011 c 2 art 5 s 32 ; 1Sp2015 c 4 art 5 s 17 ; 2016 c 189 art 3 s 38 ; 2023 c 60 art 4 s 52 ,53; 2025 c 20 s 50 ; 1Sp2025 c 1 art 4 s 9
+
+NOTE: Subdivision 9, as added by Laws 2025, First Special Session chapter 1, article 4, section 9, is effective March 1, 2027. Laws 2025, First Special Session chapter 1, article 4, section 9, the effective date.
 
 ## 97A.471 NONRESIDENT COURTESY LICENSES.
 
@@ -4744,9 +4780,13 @@ Fees for the following licenses, to be issued to residents only, are:
 
 (23) for persons age 10, 11, or 12 to take deer by firearm, no fee;
 
-(24) for persons age 10, 11, or 12 to take deer by archery, no fee; and
+(24) for persons age 10, 11, or 12 to take deer by archery, no fee;
 
-(25) for persons age 10, 11, or 12 to take deer by muzzleloader during the muzzleloader season, no fee.
+(25) for persons age 10, 11, or 12 to take deer by muzzleloader during the muzzleloader season, no fee; and
+
+(26) for disabled veterans to take deer or small game under section 97A.465, subdivision 9, $5.
+
+[See Note.]
 
 ### Subd. 3. Nonresident hunting.
 
@@ -4834,9 +4874,13 @@ Fees for the following licenses, to be issued to residents only, are:
 
 (5) for persons age 18 or over to take fish by angling for a consecutive 72-hour period selected by the licensee, $14;
 
-(6) for persons age 18 or over to take fish by angling for three consecutive years, $71; and
+(6) for persons age 18 or over to take fish by angling for three consecutive years, $71;
 
-(7) for persons age 16 or over and under age 18 to take fish by angling, $5.
+(7) for persons age 16 or over and under age 18 to take fish by angling, $5; and
+
+(8) for disabled veterans to take fish by angling under section 97A.465, subdivision 9 , $5.
+
+[See Note.]
 
 ### Subd. 7. Nonresident fishing.
 
@@ -5134,7 +5178,11 @@ The application fee for the Camp Ripley archery deer hunt is $14.
 
 ### History:
 
-1986 c 386 art 1 s 68 ; 1987 c 149 art 1 s 32 ; 1987 c 318 s 2 ; 1987 c 373 s 9 ; 1987 c 404 s 122 -131; 1988 c 437 s 1 ,2; 1989 c 266 s 1 ; 1989 c 335 art 1 s 87 -123; 1990 c 605 s 5 ; 1991 c 254 art 2 s 30 -32; 1993 c 172 s 56 ; 1993 c 231 s 27 ; 1994 c 561 s 16 -20; 1994 c 623 art 1 s 24 ; 1Sp1995 c 1 s 23 ,24; 1996 c 364 s 4 ; 1996 c 410 s 29 -36; 1997 c 216 s 83 ; 1997 c 226 s 23 ,24; 1999 c 57 s 1 ; 2000 c 341 s 8 ; 2000 c 463 s 5 -13; 2000 c 473 s 5 ; 2000 c 495 s 34 ,35; 1Sp2001 c 2 s 113 -115; 2002 c 351 s 11 ,12; 2003 c 128 art 1 s 58 -73; 2004 c 215 s 12 -15; 2004 c 255 s 31 ,51; 2005 c 146 s 18 ,19; 1Sp2005 c 1 art 2 s 100 ; 2006 c 281 art 2 s 30 -32; 2007 c 57 art 1 s 91 -95; 2007 c 131 art 1 s 29 ,30; 2008 c 363 art 5 s 13 ; 2008 c 368 art 2 s 30 -35; 2009 c 176 art 2 s 31 -36; 1Sp2011 c 2 art 5 s 33 ; 2012 c 277 art 1 s 42 -47; art 2 s 16-27,38; 2013 c 121 s 38 -40; 2014 c 290 s 31 ,32; 2017 c 93 art 2 s 87 -92; 2018 c 182 art 1 s 7 ,8; 1Sp2021 c 6 art 2 s 57 -60; 2023 c 60 art 4 s 54 ; 2024 c 90 art 2 s 15 ; 2024 c 116 art 3 s 33 ,34
+1986 c 386 art 1 s 68 ; 1987 c 149 art 1 s 32 ; 1987 c 318 s 2 ; 1987 c 373 s 9 ; 1987 c 404 s 122 -131; 1988 c 437 s 1 ,2; 1989 c 266 s 1 ; 1989 c 335 art 1 s 87 -123; 1990 c 605 s 5 ; 1991 c 254 art 2 s 30 -32; 1993 c 172 s 56 ; 1993 c 231 s 27 ; 1994 c 561 s 16 -20; 1994 c 623 art 1 s 24 ; 1Sp1995 c 1 s 23 ,24; 1996 c 364 s 4 ; 1996 c 410 s 29 -36; 1997 c 216 s 83 ; 1997 c 226 s 23 ,24; 1999 c 57 s 1 ; 2000 c 341 s 8 ; 2000 c 463 s 5 -13; 2000 c 473 s 5 ; 2000 c 495 s 34 ,35; 1Sp2001 c 2 s 113 -115; 2002 c 351 s 11 ,12; 2003 c 128 art 1 s 58 -73; 2004 c 215 s 12 -15; 2004 c 255 s 31 ,51; 2005 c 146 s 18 ,19; 1Sp2005 c 1 art 2 s 100 ; 2006 c 281 art 2 s 30 -32; 2007 c 57 art 1 s 91 -95; 2007 c 131 art 1 s 29 ,30; 2008 c 363 art 5 s 13 ; 2008 c 368 art 2 s 30 -35; 2009 c 176 art 2 s 31 -36; 1Sp2011 c 2 art 5 s 33 ; 2012 c 277 art 1 s 42 -47; art 2 s 16-27,38; 2013 c 121 s 38 -40; 2014 c 290 s 31 ,32; 2017 c 93 art 2 s 87 -92; 2018 c 182 art 1 s 7 ,8; 1Sp2021 c 6 art 2 s 57 -60; 2023 c 60 art 4 s 54 ; 2024 c 90 art 2 s 15 ; 2024 c 116 art 3 s 33 ,34; 1Sp2025 c 1 art 4 s 10 ,11
+
+NOTE: The amendment to subdivision 2 by Laws 2025, First Special Session chapter 1, article 4, section 10, is effective March 1, 2027. Laws 2025, First Special Session chapter 1, article 4, section 10, the effective date.
+
+NOTE: The amendment to subdivision 6 by Laws 2025, First Special Session chapter 1, article 4, section 11, is effective March 1, 2027. Laws 2025, First Special Session chapter 1, article 4, section 11, the effective date.
 
 ## 97A.481 LICENSE APPLICATIONS; PENALTY.
 
