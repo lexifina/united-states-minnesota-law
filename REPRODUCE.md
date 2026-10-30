@@ -946,3 +946,7 @@ Model assistance was used for the private parser and validation code.
 The code that builds this repository was written with AI tools. No model output is used as legal text.
 
 Annual-edition append: source URLs and SHA-256 hashes are listed in data/annual-editions.tsv. Historical text is from the named Revisor editions; current files and existing legal-date evidence are preserved. Annual-edition index dates do not establish commencement.
+
+## Annual-edition record, 1997–2009
+
+The Office of the Revisor of Statutes archive supplies 41 distinct earlier chapter versions for the chapters listed in data/annual-history-1997-2009.json. Each source is identified by its edition URL and SHA-256 in data/annual-editions.tsv. The complete official chapter text, including chapter and group headings, History, status and post-history notes, was compared word for word with each recorded version. Annual edition dates are year indexes with Text-as-of and In-force-basis: annual edition, not inferred commencement days. Labelled current corrections restore complete official chapter organization and annotations at the retained published capture boundaries. Contingent replacement wording remains explicitly contingent.
