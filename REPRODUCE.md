@@ -945,3 +945,4 @@ Model assistance was used for the private parser and validation code.
 
 The code that builds this repository was written with AI tools. No model output is used as legal text.
 
+Annual-edition append: source URLs and SHA-256 hashes are listed in data/annual-editions.tsv. Historical text is from the named Revisor editions; current files and existing legal-date evidence are preserved. Annual-edition index dates do not establish commencement.
