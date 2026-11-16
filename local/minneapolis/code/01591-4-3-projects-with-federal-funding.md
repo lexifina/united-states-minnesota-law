@@ -1,0 +1,3 @@
+# 4.3. Projects with Federal Funding.
+
+The City acknowledges that the Company may request reimbursement for utility relocation costs from federal and/or state sources. The City will not object to the Company’s requests for reimbursement from federal or state sources provided such costs do not directly or indirectly reduce funds available to the City from these sources or reduce funds for projects that will benefit the City. The City reserves its right to oppose the Company’s requests if the City has a reasonable basis to believe such a request will negatively impact the feasibility of a project, or reduce funds as described above.
