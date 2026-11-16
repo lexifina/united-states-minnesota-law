@@ -1,0 +1,3 @@
+# 1.9. Gross Revenues.
+
+All gas distribution revenues received by the Company from retail customers of the Company who purchase, receive, or transport Gas Energy from or through the Company's Gas Facilities within the City. For Gas Energy transported but not sold by the Company, gross revenues shall include only the revenues for the Company's transportation of gas energy and not the revenues for a third party's sale of gas energy to customers within the City. Gross Revenue for the purposes of calculating the franchise fee imposed by Section 8 shall be subject to adjustment only as specifically provided in Section 8.3.
