@@ -1,0 +1,3 @@
+# Section 5. Tree trimming.
+
+The Company may trim all trees and shrubs in the Public Ground and Public Way of the City as the Company finds may be necessary to avoid interference with the proper construction, operation, repair, and maintenance of any Electric Facilities installed hereunder; provided that the Company shall be subject to permit or other reasonable regulation by the City and the Minneapolis Park and Recreation Board (the “Park Board”) and provided that the Company shall hold harmless the City and Park Board from any liability arising therefrom. The Company agrees to work cooperatively with the City and the Park Board regarding the trimming and removal of trees and shrubs.
