@@ -1,0 +1,14 @@
+# ARTICLE IV. UA UNIVERSITY AREA OVERLAY DISTRICT
+
+**535.300. Purpose.** The UA University Area Overlay District is established to ensure high quality residential development through site design and off-street parking regulations that acknowledge the unique demands placed on land uses near a major center of educational employment and enrollment.
+
+**535.310. Established boundaries.** The boundaries of the UA University Area Overlay District shall be the areas shown on the official zoning map.
+
+**535.320. Definitions.** As used in this article, the following definitions shall mean:
+
+*Bedroom.* For the purpose of the UA University Area Overlay District, a bedroom shall be defined as any space that can operate as a sleeping area within a dwelling unit that is separated from open areas of the dwelling unit by interior walls, is greater than seventy (70) square feet, and is located along an exterior wall. Areas dedicated to other functions may be classified as bedrooms as determined by the zoning administrator. Studio and efficiency units, which have no internal walls separating living and sleeping spaces, will be considered to have one (1) bedroom. In single-, two-, and three-family dwellings, cluster developments, and common lot developments located in the BFI1 and BFI2 Built Form Overlay Districts, a bedroom greater than one hundred fifty (150) square feet shall be counted as two (2) bedrooms and every additional one hundred (100) square feet or fraction thereof shall count as an additional bedroom.
+
+**535.330. Maximum bedroom count for single-, two-, and three-family dwellings, cluster developments, and common lot developments.** In the BFI1 and BFI2 Built Form Overlay Districts, single-, two-, and three-family dwellings, cluster developments, and common lot developments shall be limited to no more than nine (9) total bedrooms in any principal structure.
+
+**535.340. Off-street parking location.** Off-street parking for residential uses with up to three (3) units, when located in a surface lot, shall be landscaped and screened as required by the zoning ordinance and shall be located entirely within the rear twenty-five (25) feet of the lot when an alley is present. When no alley is present, surface parking shall be limited to the rear forty (40) feet of the lot.
+**535.350. Bicycle and motorized scooter parking.** Residential uses shall provide at least one (1) bicycle or motorized scooter parking space per one (1) bedroom. At least ninety (90) percent of the required parking shall comply with the standards for long-term bicycle parking in Chapter 555, Off-Street Parking, Loading, and Mobility. Such bicycle or motorized scooter parking space shall not be located in any required yard or between the principal building and a public street, except as allowed in Table 540-22, Permitted Obstructions in Required Yards.
