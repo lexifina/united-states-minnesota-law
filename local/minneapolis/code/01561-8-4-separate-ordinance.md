@@ -1,0 +1,3 @@
+# 8.4. Separate Ordinance.
+
+The franchise fee shall be imposed by the separate Fee Ordinance duly adopted by the City Council and Mayor. No amendment to the Fee Ordinance shall be adopted until at least sixty (60) days after notice enclosing such proposed ordinance or ordinance amendment has been provided to the Company. Section 2.8 of this ordinance shall constitute the sole remedy for resolving disputes between the Company and the City in regard to the interpretation, or enforcement, of the separate Fee Ordinance. The Fee Ordinance may be changed by the City from time to time by ordinance; provided, however, such changes shall not occur more often than once within any twelve (12) consecutive calendar months and shall be effective upon the same notice requirements.
