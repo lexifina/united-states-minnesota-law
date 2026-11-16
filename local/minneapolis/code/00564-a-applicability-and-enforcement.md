@@ -1,0 +1,3 @@
+# (a) Applicability and enforcement.
+
+Any establishment required by this Code to hold a business license which qualifies as an adult entertainment center as defined in the zoning code shall comply with all requirements of this section. Any violation of a requirement of this section shall constitute a violation of this Code subject to all authorized penalties and methods of enforcement and shall additionally and alternatively constitute good cause for the imposition of reasonable, progressive, and appropriate adverse license action. The requirements of this section shall be enforced by the licensing official or the licensing official’s designee and enforcement shall be in accord with any applicable standard protocols.
