@@ -1,0 +1,20 @@
+# ARTICLE I. GENERAL PROVISIONS
+
+**555.10. Purpose.** Parking, loading, and mobility regulations are established to advance the land use and transportation policies of the city, to enhance the compatibility between parking and loading areas and their surroundings, and to regulate the location of off-street parking and loading spaces and the driveways and aisles that provide access and maneuvering space. The regulations do not mandate a minimum number of automobile parking spaces and recognize that excessive off-street parking for automobiles conflicts with the city’s policies related to transportation, land use, urban design, and sustainability.
+
+**555.20. Scope of regulations.** The parking and loading provisions set forth in this chapter shall apply to all land uses, except as otherwise provided in this zoning ordinance.
+
+**555.30. Use of parking and loading facilities.** Parking shall be solely for the parking of passenger automobiles for customers, occupants, employees and guests, and for the parking of vehicles necessary for the operation of the use, subject to district regulations governing the parking of commercial vehicles. Fees may be charged for the use of parking, however such accessory parking shall not be leased, subleased or rented to anyone who is not a customer, occupant, employee or guest, nor shall the parking and loading facilities in any other way be made unavailable for the use served, except as otherwise provided in this zoning ordinance. This section shall not be construed to prevent the sharing of accessory parking between multiple properties, subject to compliance with Article VI, Parking Location Requirements.
+
+**555.40. Intensification of use.** When the intensity of any use is increased through the addition of dwelling units, gross floor area, capacity or other unit of measurement used for determining loading requirements, loading facilities and bicycle parking shall be provided for such intensification as specified in Table 555-9, Specific Off-Street Loading Requirements, and Table 555-2, Bicycle Parking Requirements, as determined by the zoning administrator.
+
+**555.50. Change of use.** Whenever the use of a structure is changed to a new use or divided into two (2) or more uses, loading facilities and bicycle parking shall be provided as required for each use. However, if said structure was erected prior to the effective date of this ordinance, loading facilities and bicycle parking shall be provided in the amount by which the requirements for the new use, or the sum of the requirements for the new uses, exceed those for the former use, as specified in Table 555-9, Specific Off-Street Loading Requirements and Table 555-2, Bicycle Parking Requirements, as determined by the zoning administrator.
+
+**555.60. Inoperable vehicles.** The parking and storage of inoperable vehicles shall be located within an enclosed garage only. Parking of such inoperable vehicles outdoors shall be prohibited.
+
+**555.70. Repair and service.** (a) *Repair and service in urban neighborhood and residential mixed-use districts.* Minor service and repair of vehicles in a parking area shall be allowed, provided that the vehicle is registered to a resident of the site. Service and repair of vehicles not registered to a resident of the site shall be prohibited, except that emergency service required to start a vehicle shall be permitted.
+
+(b) *Repair and service in commercial mixed-use districts.* No motor vehicle repair work or service of any kind shall be permitted in conjunction with any unenclosed parking or loading area in a commercial mixed-use zoning district, except that emergency service required to start a vehicle shall be permitted.
+MINNEAPOLIS CODE
+
+(c) Repair and service in production districts. No motor vehicle repair work or service of any kind shall be permitted in conjunction with any unenclosed parking or loading area in a production zoning district within three hundred (300) feet of any nonproduction zoning district boundary, except that emergency service required to start a vehicle shall be permitted.
