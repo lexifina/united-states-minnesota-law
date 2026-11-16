@@ -1,0 +1,3 @@
+# 3.2. Field Locations and Mapping.
+
+The Company shall provide field locations for its underground Gas Facilities within the City consistent with the requirements of Minnesota Statutes Section 216D, Minnesota Rules, and Minneapolis Code of Ordinances Section 429.90. In addition, upon written request by the City, the Company must promptly provide complete and accurate mapping information for Gas Facilities in accordance with the requirements of Minnesota Rules 7819.4000 and 7819.4100. City shall specify the locations for which such mapping information is requested and, to the extent possible, treat all infrastructure information shared by Company as proprietary, confidential, and non-public data pursuant to the Minnesota Data Practices Act and applicable federal law.
