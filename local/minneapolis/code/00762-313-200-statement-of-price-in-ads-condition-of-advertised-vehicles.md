@@ -1,0 +1,3 @@
+# 313.200. Statement of price in ads; condition of advertised vehicles.
+
+When in any advertisement relating to new motor vehicles the price is advertised, the advertisement shall clearly indicate if the price is subject to addition of state or local taxes and delivery charges, and when the price is included in an advertisement for used motor vehicles, such price shall be the complete delivered price, exclusive of finance and insurance charges and license fees, and all such motor vehicles, both new and used, when so advertised, shall be in proper and efficient operating condition, unless otherwise plainly stated in the advertisement. (Code 1960, As Amend., § 357.200)
