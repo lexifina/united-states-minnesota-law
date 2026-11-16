@@ -1,0 +1,3 @@
+# 3.9. Permit or Other Fees.
+
+Notwithstanding anything to the contrary herein, the Company shall pay, in lieu of any permit or other fees or expenses charged by the City, an annual right-of-way permitting flat fee of one hundred thousand dollars ($100,000.00). ?The Company shall be subject to penalties or administrative fines in the same manner as other right-of-way users. The only other fees chargeable under this agreement shall be franchise fees in accordance with the Fee Ordinance. The flat fee is payable to the City’s utility connections division, or its successor, by December 30 of each calendar year of the agreement and any extensions, unless otherwise mutually agreed by the parties.
