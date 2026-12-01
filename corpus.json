@@ -1,0 +1,17 @@
+{
+  "corpus": "us/minnesota/acts",
+  "path": "united-states/minnesota/acts",
+  "name": "Minnesota law: the constitution, the code, session laws, the administrative code, the register, court rules and city codes",
+  "label": "Minnesota law",
+  "language": "en",
+  "code": "MN",
+  "coverage": "35,344 dated versions of 59,094 files from 1930-07-10 to 2026-12-01: constitution 138 files; code 48,804 files; session laws 4,766 files, 1930-2026; administrative code 832 files; register 2,103 files, 1995-2026; court rules 1,128 files; city codes (4 cities) 1,323 files",
+  "history": "in-force",
+  "history_from": "1930-07-10",
+  "record_to": "2026-12-01",
+  "checked_on": "2026-12-01",
+  "in_force_trailer": "In-force",
+  "publisher": "Office of the Revisor of Statutes, State of Minnesota",
+  "future_branch": "future",
+  "record_note": "Publisher: Office of the Revisor of Statutes, State of Minnesota. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. 1,223 versions are secondary copies (official source blocked or without a free copy), each labelled."
+}
